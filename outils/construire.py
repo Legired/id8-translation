@@ -1,0 +1,32 @@
+"""Applique les traductions a la copie du jeu indiquee dans config.json (jamais a une borne).
+  python -I outils/construire.py --langue fr     (ou en)
+Les fichiers d'origine sont sauvegardes une fois pour toutes dans travail/orig/ et servent toujours
+de source : on peut reconstruire autant de fois qu'on veut. --restaurer remet les originaux.
+Pour l'instant : textes de l'exe (lignes avec statut fait, doute ou relu)."""
+import sys, os, csv, shutil, argparse, glob
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import commun, exe
+R = commun.RACINE; J = commun.jeu(); cfg = commun.config()
+ORIG = os.path.join(R, 'travail', 'orig')
+def original(rel):
+    s = os.path.join(ORIG, rel)
+    if not os.path.exists(s):
+        os.makedirs(os.path.dirname(s), exist_ok=True); shutil.copyfile(os.path.join(J, rel), s)
+    return s
+a = argparse.ArgumentParser(); a.add_argument('--langue', choices=['en', 'fr'], default='fr')
+a.add_argument('--restaurer', action='store_true')
+a.add_argument('--code-seulement', action='store_true', help='diagnostic : ne corriger que les references dans le code')
+a.add_argument('--sans-deplacement', action='store_true', help='diagnostic : ne pas deplacer les textes trop longs'); args = a.parse_args()
+if args.restaurer:
+    for r, _, fs in os.walk(ORIG):
+        for f in fs:
+            rel = os.path.relpath(os.path.join(r, f), ORIG); shutil.copyfile(os.path.join(r, f), os.path.join(J, rel))
+    print('originaux restaures'); sys.exit()
+# exe
+trad = {}
+for p in sorted(glob.glob(os.path.join(R, 'traductions', 'exe', '*.tsv'))):
+    for l in csv.DictReader(open(p, encoding='utf-8'), delimiter='\t'):
+        if l['statut'] in ('fait', 'doute', 'relu') and l[args.langue]:
+            trad[int(l['id'], 16)] = l[args.langue]
+src = original(cfg['exe'])
+print('exe :', len(trad), 'textes', exe.injecter(src, os.path.join(J, cfg['exe']), trad, deplacer=not args.sans_deplacement, refs_donnees=not args.code_seulement))

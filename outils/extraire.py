@@ -20,7 +20,9 @@ def preparer_traduction(p, ids):
                deja.get(i, {}).get('statut', ''), deja.get(i, {}).get('note', '')] for i in ids]
     ecrire_tsv(p, ['id', 'en', 'fr', 'statut', 'note'], lignes)
 # exe : lots de 250 textes, id = offset hexadecimal dans l'exe
-d = open(os.path.join(J, cfg['exe']), 'rb').read()
+# toujours lire l'exe d'origine : la sauvegarde de construire.py si elle existe (la copie du jeu peut etre deja traduite)
+orig = os.path.join(R, 'travail', 'orig', cfg['exe'])
+d = open(orig if os.path.exists(orig) else os.path.join(J, cfg['exe']), 'rb').read()
 cs = [c for c in exe.chaines(d) if c['refs'] and exe.est_texte(c['texte'])]
 for k in range(0, len(cs), TAILLE_LOT):
     lot = cs[k:k + TAILLE_LOT]; nom = 'exe_%03d.tsv' % (k // TAILLE_LOT)
@@ -30,9 +32,10 @@ for k in range(0, len(cs), TAILLE_LOT):
 print('exe :', len(cs), 'textes,', (len(cs) + TAILLE_LOT - 1) // TAILLE_LOT, 'lots')
 # monologues : un fichier par personnage, id = fichier.mlg:numero
 M = os.path.join(J, 'data', 'MONOLOGUE'); par_perso = {}
+MO = os.path.join(R, 'travail', 'orig', 'data', 'MONOLOGUE')
 for f in sorted(os.listdir(M)):
     perso = f.split('_')[0]
-    for n, r in enumerate(mlg.lire(os.path.join(M, f))):
+    for n, r in enumerate(mlg.lire(os.path.join(MO if os.path.exists(os.path.join(MO, f)) else M, f))):
         par_perso.setdefault(perso, []).append(['%s:%d' % (f, n), mlg.voix(r), r['texte']])
 for perso, lignes in par_perso.items():
     ecrire_tsv(os.path.join(R, 'extraits', 'monologues', perso + '.tsv'), ['id', 'voix', 'japonais'], lignes)

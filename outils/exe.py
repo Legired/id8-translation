@@ -42,10 +42,12 @@ def chaines(d):
             except UnicodeDecodeError: continue
             if not JP.search(t): continue
             va = off2va(base, secs, o)
-            # place disponible : la chaine et les zeros qui la suivent jusqu'a la suivante
+            # place sure : la chaine, son 0 final et le bourrage jusqu'au multiple de 4 suivant.
+            # Les autres zeros qui suivent peuvent appartenir a d'autres donnees : on n'y touche pas.
             fin = o + len(b)
             while fin < len(d) and d[fin] == 0: fin += 1
-            out.append(dict(off=o, va=va, texte=t, place=fin - o - 1, refs=refs.get(va, [])))
+            aligne = o + (len(b) + 1 + 3) // 4 * 4
+            out.append(dict(off=o, va=va, texte=t, place=min(fin, aligne) - o - 1, refs=refs.get(va, [])))
     return out
 if __name__ == '__main__':
     d = open(sys.argv[1], 'rb').read()
@@ -63,6 +65,15 @@ def est_texte(t):
     """Vrai texte de jeu : au moins 2 caracteres japonais pleine chasse, et pas une majorite de demi-chasse."""
     pleins = len(PLEIN.findall(t)); demi = len(re.findall('[\uff61-\uff9f]', t))
     return pleins >= 2 and demi <= pleins
+
+def pointeur_de_table(d, r, base):
+    """Une reference dans les donnees n'est retenue que si elle est alignee sur 4 octets et entouree
+    d'au moins deux autres valeurs qui pointent dans l'image : c'est alors une vraie table de pointeurs,
+    et pas une coincidence au milieu d'un texte ou d'une structure (le jeu plantait sinon)."""
+    if r % 4: return False
+    fin = base + 0x2000000
+    voisins = sum(base + 0x1000 <= struct.unpack_from('<I', d, r + k)[0] < fin for k in (-8, -4, 4, 8))
+    return voisins >= 2
 
 OPCODES = {0x68, 0xB8, 0xB9, 0xBA, 0xBB, 0xBC, 0xBD, 0xBE, 0xBF}
 def ajouter_section(d, nom, taille):
@@ -82,7 +93,7 @@ def ajouter_section(d, nom, taille):
     d += b'\0' * (raw + rsz - len(d))
     return d, raw, base + va
 
-def injecter(src, dst, traductions, codage='cp932'):
+def injecter(src, dst, traductions, codage='cp932', deplacer=True, refs_donnees=True):
     """traductions : {offset de la chaine japonaise: texte}. Sur place si ca tient, sinon dans une
     section .trad ajoutee, et les references (push / mov imm32 dans .text, pointeurs dans les donnees) sont corrigees."""
     d = bytearray(open(src, 'rb').read())
@@ -95,7 +106,7 @@ def injecter(src, dst, traductions, codage='cp932'):
         else:
             dehors.append((c, b))
     rapport = dict(sur_place=len(traductions) - len(dehors), deplacees=len(dehors), refs=0, refs_douteuses=0)
-    if dehors:
+    if dehors and deplacer:
         taille = sum(len(b) + 1 for _, b in dehors)
         d, raw, va = ajouter_section(bytes(d), '.trad', taille)
         base, secs, _, _ = pe(d); text = [s for s in secs if s['nom'] == '.text'][0]
@@ -105,6 +116,10 @@ def injecter(src, dst, traductions, codage='cp932'):
             for r in c['refs']:
                 dans_code = text['raw'] <= r < text['raw'] + text['rsz']
                 if dans_code and d[r - 1] not in OPCODES and not (d[r - 2] == 0xC7):
+                    rapport['refs_douteuses'] += 1; continue
+                if not dans_code and not refs_donnees:
+                    rapport['refs_douteuses'] += 1; continue
+                if not dans_code and not pointeur_de_table(d, r, base):
                     rapport['refs_douteuses'] += 1; continue
                 struct.pack_into('<I', d, r, va + p); rapport['refs'] += 1
             p += len(b) + 1

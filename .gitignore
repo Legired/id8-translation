@@ -1,0 +1,14 @@
+# Game data and anything extracted from it: never published
+jeu-test/
+extraits/
+travail/
+config.json
+*.exe
+*.xaf
+*.abr
+*.abd
+*.efo
+*.mlg
+*.dds
+__pycache__/
+*.pyc

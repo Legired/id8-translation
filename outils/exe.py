@@ -1,0 +1,112 @@
+"""Textes Shift-JIS de l'exe d'ID8 (PE 32 bits).
+Une chaine n'est retenue que si son adresse (VA) apparait comme valeur 32 bits ailleurs dans l'exe :
+ca elimine le bruit (donnees binaires qui ressemblent a du Shift-JIS) et donne les references a corriger
+si la traduction ne tient pas en place."""
+import struct, re, sys, csv, collections
+def pe(d):
+    e = struct.unpack_from('<I', d, 0x3C)[0]
+    nsec = struct.unpack_from('<H', d, e + 6)[0]; opt = struct.unpack_from('<H', d, e + 20)[0]
+    base = struct.unpack_from('<I', d, e + 24 + 28)[0]
+    secs = []
+    for k in range(nsec):
+        s = e + 24 + opt + 40 * k
+        nom = d[s:s + 8].rstrip(b'\0').decode()
+        vsz, va, rsz, raw = struct.unpack_from('<IIII', d, s + 8)
+        secs.append(dict(nom=nom, va=va, vsz=vsz, raw=raw, rsz=rsz, car=struct.unpack_from('<I', d, s + 36)[0]))
+    return base, secs, e, opt
+def off2va(base, secs, o):
+    for s in secs:
+        if s['raw'] <= o < s['raw'] + s['rsz']: return base + s['va'] + o - s['raw']
+SJ = rb'(?:[\x81-\x9f\xe0-\xef][\x40-\x7e\x80-\xfc]|[\x20-\x7e\t\n\r]|[\xa1-\xdf])+\x00'
+JP = re.compile('[\u3040-\u30ff\u4e00-\u9fff\uff00-\uffef]')
+def chaines(d):
+    base, secs, _, _ = pe(d)
+    refs = collections.defaultdict(list)
+    for s in secs:
+        if s['nom'] in ('.text',):
+            seg = d[s['raw']:s['raw'] + s['rsz']]
+            for k in range(len(seg) - 3):
+                v = struct.unpack_from('<I', seg, k)[0]
+                refs[v].append(s['raw'] + k)
+    for s in secs:
+        if s['nom'] not in ('.rdata', '.data'): continue
+        seg = d[s['raw']:s['raw'] + s['rsz']]
+        for k in range(len(seg) - 3):
+            refs[struct.unpack_from('<I', seg, k)[0]].append(s['raw'] + k)
+    out = []
+    for s in secs:
+        if s['nom'] not in ('.rdata', '.data'): continue
+        for m in re.finditer(SJ, d[s['raw']:s['raw'] + s['rsz']]):
+            o = s['raw'] + m.start(); b = m.group()[:-1]
+            try: t = b.decode('cp932')
+            except UnicodeDecodeError: continue
+            if not JP.search(t): continue
+            va = off2va(base, secs, o)
+            # place disponible : la chaine et les zeros qui la suivent jusqu'a la suivante
+            fin = o + len(b)
+            while fin < len(d) and d[fin] == 0: fin += 1
+            out.append(dict(off=o, va=va, texte=t, place=fin - o - 1, refs=refs.get(va, [])))
+    return out
+if __name__ == '__main__':
+    d = open(sys.argv[1], 'rb').read()
+    cs = chaines(d)
+    ref = [c for c in cs if c['refs']]
+    print('chaines japonaises', len(cs), 'dont referencees', len(ref), 'uniques', len({c['texte'] for c in ref}),
+          'caracteres', sum(len(t) for t in {c['texte'] for c in ref}))
+    if len(sys.argv) > 2:
+        with open(sys.argv[2], 'w', encoding='utf-8', newline='') as o:
+            w = csv.writer(o, delimiter='\t'); w.writerow(['offset', 'place', 'refs', 'japonais'])
+            for c in ref: w.writerow(['%x' % c['off'], c['place'], len(c['refs']), c['texte']])
+
+PLEIN = re.compile('[\u3040-\u30ff\u4e00-\u9fff]')
+def est_texte(t):
+    """Vrai texte de jeu : au moins 2 caracteres japonais pleine chasse, et pas une majorite de demi-chasse."""
+    pleins = len(PLEIN.findall(t)); demi = len(re.findall('[\uff61-\uff9f]', t))
+    return pleins >= 2 and demi <= pleins
+
+OPCODES = {0x68, 0xB8, 0xB9, 0xBA, 0xBB, 0xBC, 0xBD, 0xBE, 0xBF}
+def ajouter_section(d, nom, taille):
+    """Ajoute une section lisible a la fin de l'image ; renvoie (d, offset fichier, VA)."""
+    d = bytearray(d)
+    base, secs, e, opt = pe(d)
+    falign = struct.unpack_from('<I', d, e + 24 + 36)[0]; salign = struct.unpack_from('<I', d, e + 24 + 32)[0]
+    nsec = len(secs); h = e + 24 + opt + 40 * nsec
+    assert not any(d[h:h + 40]), 'pas de place pour un en-tete de section'
+    der = secs[-1]
+    va = (der['va'] + der['vsz'] + salign - 1) // salign * salign
+    raw = (len(d) + falign - 1) // falign * falign
+    rsz = (taille + falign - 1) // falign * falign
+    d[h:h + 40] = nom.encode().ljust(8, b'\0') + struct.pack('<IIIIIIHHI', taille, va, rsz, raw, 0, 0, 0, 0, 0x40000040)
+    struct.pack_into('<H', d, e + 6, nsec + 1)
+    struct.pack_into('<I', d, e + 24 + 56, (va + taille + salign - 1) // salign * salign)
+    d += b'\0' * (raw + rsz - len(d))
+    return d, raw, base + va
+
+def injecter(src, dst, traductions, codage='cp932'):
+    """traductions : {offset de la chaine japonaise: texte}. Sur place si ca tient, sinon dans une
+    section .trad ajoutee, et les references (push / mov imm32 dans .text, pointeurs dans les donnees) sont corrigees."""
+    d = bytearray(open(src, 'rb').read())
+    infos = {c['off']: c for c in chaines(bytes(d)) if c['refs']}
+    dehors = []
+    for off, t in traductions.items():
+        b = t.encode(codage); c = infos[off]
+        if len(b) <= c['place']:
+            d[off:off + c['place'] + 1] = b + b'\0' * (c['place'] + 1 - len(b))
+        else:
+            dehors.append((c, b))
+    rapport = dict(sur_place=len(traductions) - len(dehors), deplacees=len(dehors), refs=0, refs_douteuses=0)
+    if dehors:
+        taille = sum(len(b) + 1 for _, b in dehors)
+        d, raw, va = ajouter_section(bytes(d), '.trad', taille)
+        base, secs, _, _ = pe(d); text = [s for s in secs if s['nom'] == '.text'][0]
+        p = 0
+        for c, b in dehors:
+            d[raw + p:raw + p + len(b)] = b
+            for r in c['refs']:
+                dans_code = text['raw'] <= r < text['raw'] + text['rsz']
+                if dans_code and d[r - 1] not in OPCODES and not (d[r - 2] == 0xC7):
+                    rapport['refs_douteuses'] += 1; continue
+                struct.pack_into('<I', d, r, va + p); rapport['refs'] += 1
+            p += len(b) + 1
+    open(dst, 'wb').write(d)
+    return rapport

@@ -28,5 +28,19 @@ for p in sorted(glob.glob(os.path.join(R, 'traductions', 'exe', '*.tsv'))):
     for l in csv.DictReader(open(p, encoding='utf-8'), delimiter='\t'):
         if l['statut'] in ('fait', 'doute', 'relu') and l[args.langue]:
             trad[int(l['id'], 16)] = l[args.langue]
+# un texte japonais identique recoit la meme traduction partout dans l'exe (sauf lignes « ignorer »)
 src = original(cfg['exe'])
+par_jp, ignores = {}, set()
+for p in sorted(glob.glob(os.path.join(R, 'extraits', 'exe', '*.tsv'))):
+    t = os.path.join(R, 'traductions', 'exe', os.path.basename(p))
+    for e, l in zip(csv.DictReader(open(p, encoding='utf-8'), delimiter='\t'), csv.DictReader(open(t, encoding='utf-8'), delimiter='\t')):
+        if l['statut'] == 'ignorer': ignores.add(int(e['id'], 16))
+        elif l['statut'] in ('fait', 'doute', 'relu') and l[args.langue]: par_jp.setdefault(e['japonais'].strip(), l[args.langue])
+avant = len(trad)
+for p in sorted(glob.glob(os.path.join(R, 'extraits', 'exe', '*.tsv'))):
+    for e in csv.DictReader(open(p, encoding='utf-8'), delimiter='\t'):
+        o = int(e['id'], 16)
+        if o not in trad and o not in ignores and e['japonais'].strip() in par_jp:
+            trad[o] = par_jp[e['japonais'].strip()]
+print('textes identiques ailleurs dans l\'exe :', len(trad) - avant)
 print('exe :', len(trad), 'textes', exe.injecter(src, os.path.join(J, cfg['exe']), trad, deplacer=not args.sans_deplacement, refs_donnees=not args.code_seulement))

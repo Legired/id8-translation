@@ -19,6 +19,14 @@ Read `README.md` first. Then read `lots.md` and `glossaire.tsv` before translati
 - Debug strings (C-like, `getActor`, `->`, file names…): leave `en`/`fr` empty and put `ignorer` in `statut`.
 - `statut` values: empty (to do), `fait` (translated), `relu` (reviewed by the other person), `ignorer`, `doute` (explain in `note`).
 
+## Images
+- Source = the `.xaf` archives (original Japanese). A loose `data/ACROBATA/` folder, if present, is a third-party English patch: never use it as a source.
+- Deliver translated `.abr`/`.efo` as loose files in `data/ACROBATA/`.
+
+## Status `brouillon`
+- `brouillon` = machine draft (note `gemma`): review it, then set `fait`. Prioritise what players see: story, menus, messages.
+- Only load one local model at a time; unload when done.
+
 ## Workflow for two people
 1. `git pull` before starting.
 2. Claim a batch in `lots.md` (your name + date), commit and push that line **before** translating, so you never both work on the same file.

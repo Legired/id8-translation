@@ -6,9 +6,9 @@ Statuses: `libre` (free), `en cours` (in progress), `fait` (done, en+fr), `relu`
 ## Executable (`traductions/exe/`)
 | Batch | Who | Status | Date |
 |---|---|---|---|
-| exe_000 | | libre | |
-| exe_001 | | libre | |
-| exe_002 | | libre | |
+| exe_000 | Legired (Claude) | en cours | 2026-12-17 |
+| exe_001 | Legired (Claude) | en cours | 2026-12-17 |
+| exe_002 | Legired (Claude) | en cours | 2026-12-17 |
 | exe_003 | | libre | |
 | exe_004 | | libre | |
 | exe_005 | | libre | |

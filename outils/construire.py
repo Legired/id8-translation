@@ -2,7 +2,7 @@
   python -I outils/construire.py --langue fr     (ou en)
 Les fichiers d'origine sont sauvegardes une fois pour toutes dans travail/orig/ et servent toujours
 de source : on peut reconstruire autant de fois qu'on veut. --restaurer remet les originaux.
-Pour l'instant : textes de l'exe (lignes avec statut fait, doute ou relu)."""
+Pour l'instant : textes de l'exe (lignes avec statut fait, doute, relu ou brouillon)."""
 import sys, os, csv, shutil, argparse, glob
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import commun, exe
@@ -26,7 +26,7 @@ if args.restaurer:
 trad = {}
 for p in sorted(glob.glob(os.path.join(R, 'traductions', 'exe', '*.tsv'))):
     for l in csv.DictReader(open(p, encoding='utf-8'), delimiter='\t'):
-        if l['statut'] in ('fait', 'doute', 'relu') and l[args.langue]:
+        if l['statut'] in ('fait', 'doute', 'relu', 'brouillon') and l[args.langue]:
             trad[int(l['id'], 16)] = l[args.langue]
 # un texte japonais identique recoit la meme traduction partout dans l'exe (sauf lignes « ignorer »)
 src = original(cfg['exe'])
@@ -35,7 +35,7 @@ for p in sorted(glob.glob(os.path.join(R, 'extraits', 'exe', '*.tsv'))):
     t = os.path.join(R, 'traductions', 'exe', os.path.basename(p))
     for e, l in zip(csv.DictReader(open(p, encoding='utf-8'), delimiter='\t'), csv.DictReader(open(t, encoding='utf-8'), delimiter='\t')):
         if l['statut'] == 'ignorer': ignores.add(int(e['id'], 16))
-        elif l['statut'] in ('fait', 'doute', 'relu') and l[args.langue]: par_jp.setdefault(e['japonais'].strip(), l[args.langue])
+        elif l['statut'] in ('fait', 'doute', 'relu', 'brouillon') and l[args.langue]: par_jp.setdefault(e['japonais'].strip(), l[args.langue])
 avant = len(trad)
 for p in sorted(glob.glob(os.path.join(R, 'extraits', 'exe', '*.tsv'))):
     for e in csv.DictReader(open(p, encoding='utf-8'), delimiter='\t'):

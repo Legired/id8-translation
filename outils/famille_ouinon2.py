@@ -66,6 +66,18 @@ def croix(orig):
     kh = np.stack([np.interp(k, np.arange(20), haut[:, c]) for c in range(3)], -1)
     kb = np.stack([np.interp(k, np.arange(20), bas[:, c]) for c in range(3)], -1)
     return 1.35 * (kh * (1 - t) + kb * t)
+def accorder(t, o, exclus):
+    """Accorde les couleurs (Lab, moyenne + ecart-type, et un terme selon y) de la source t sur l'original o, hors zones exclues."""
+    inter = np.array(vide('sombre'))[..., 3] > 0
+    ok = inter & ~exclus & (cv2.erode(inter.astype(np.uint8), np.ones((41, 41), np.uint8)) > 0)
+    lt = cv2.cvtColor(np.clip(t[..., :3], 0, 255).astype(np.uint8), cv2.COLOR_RGB2LAB).astype(np.float32)
+    lo = cv2.cvtColor(np.clip(o[..., :3], 0, 255).astype(np.uint8), cv2.COLOR_RGB2LAB).astype(np.float32)
+    a, b_ = lt[ok], lo[ok]
+    r = lt.copy()
+    r[..., 0] = (lt[..., 0] - a[:, 0].mean()) / (a[:, 0].std() + 1e-3) * b_[:, 0].std() + b_[:, 0].mean()
+    r[..., 1:] = (lt[..., 1:] - a[:, 1:].mean(0)) * 0.9 + b_[:, 1:].mean(0)
+    out = t.copy(); out[..., :3] = cv2.cvtColor(np.clip(r, 0, 255).astype(np.uint8), cv2.COLOR_LAB2RGB)
+    return out
 def bouton(orig, cadre, fond_type, cy=None):
     """Bouton reconstruit (RGBA 262x260) sans texte."""
     if fond_type == 'cuivreX':
@@ -74,6 +86,7 @@ def bouton(orig, cadre, fond_type, cy=None):
         t = np_(TML[fond_type].crop((262, 0, 524, 260))); o = np_(orig)
         plaque = np.zeros((260, 262), bool); plaque[116:174, 30:232] = True
         lettres = masque_lettres(orig)
+        if fond_type == 'bleu': t = accorder(t, o, plaque | lettres)     # la source TML est plus claire que le bleu d'origine
         b = t.copy(); prendre = plaque & ~lettres; b[prendre] = o[prendre]
         reste = (plaque & lettres).astype(np.uint8) * 255
         b[..., :3] = cv2.inpaint(np.clip(b[..., :3], 0, 255).astype(np.uint8), reste, 5, cv2.INPAINT_TELEA)

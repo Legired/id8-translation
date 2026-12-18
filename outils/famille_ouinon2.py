@@ -31,22 +31,41 @@ def masque_lettres(o):
     return cv2.dilate(cv2.morphologyEx(m, cv2.MORPH_CLOSE, np.ones((9, 9), np.uint8)), np.ones((9, 9), np.uint8)) > 0
 def vide(fond):
     b = Image.new('RGBA', (262, 260)); b.alpha_composite(FOND[fond], (37, 37)); return b
+CROIX = [((65.3, 63.6), (0.785, 0.619)), ((196.3, 62.5), (0.809, -0.587))]   # 2 bandes droites (mesurees sur CNTmain020_T_panel_02)
+def _dist(x0, y0, vx, vy):
+    yy, xx = np.mgrid[0:260, 0:262].astype(np.float32); return (xx - x0) * vy - (yy - y0) * vx
+def _profil():
+    """Profil d'intensite en travers d'une bande (version blanche tres visible de CNTmain020)."""
+    q = np_(L('JP_CNTmain020_T_a_D8.abr/CNTmain020_T_panel_02_a_D8.png').crop((0, 0, 262, 260)))
+    d = (q[..., :3] - np_(vide('sombre'))[..., :3]).mean(2); zone = np.zeros((260, 262), bool); zone[42:84, 42:220] = True
+    bins = np.zeros(26); n = np.zeros(26)
+    for (x0, y0), (vx, vy) in CROIX:
+        dd = np.abs(_dist(x0, y0, vx, vy)); ok = zone & (dd < 25)
+        k = dd[ok].astype(int); np.add.at(bins, k, d[ok]); np.add.at(n, k, 1)
+    p = bins / np.maximum(n, 1); p = np.clip(p - p[18:].mean(), 0, None); return p / p.max()
+PROFIL = None
 def croix(orig):
-    """X jaune du bouton cuivre : bras visibles en haut (original - fond vide) -> deux droites prolongees, meme profil."""
+    """Croix du bouton cuivre redessinee : profil couleur en travers des bandes mesure sur le bouton lui-meme,
+    en haut (bras visibles) et en bas (entre les lettres), interpole selon y."""
     o = np_(orig)[..., :3]; v = np_(vide('sombre'))[..., :3]; d = o - v
-    m = (d[..., 0] > 12) & (d[..., 1] > 8) & (d[..., 0] - d[..., 2] > 12); m[72:] = False   # trait jaune; m[:, :45] = False; m[:, 217:] = False; m[:42] = False
-    out = np.zeros((260, 262, 4), np.float32); prof = d[m].mean(0)
-    for gauche in (True, False):
-        mm = m.copy(); mm[:, 131 if gauche else 0:(262 if gauche else 131)] = False
-        pts = np.argwhere(mm)[:, ::-1].astype(np.float32)
-        if len(pts) < 20: continue
-        vx, vy, x0, y0 = cv2.fitLine(pts, cv2.DIST_L2, 0, 0.01, 0.01).ravel()
-        # epaisseur : ecart-type de la distance des points a la droite
-        dist = np.abs((pts[:, 0] - x0) * vy - (pts[:, 1] - y0) * vx); ep = max(2.0, dist.std() * 2.2)
-        yy, xx = np.mgrid[0:260, 0:262]; dd = np.abs((xx - x0) * vy - (yy - y0) * vx)
-        w = np.clip(1 - dd / ep, 0, 1) ** 0.8
-        out[..., :3] += w[..., None] * prof * 1.0
-    return out[..., :3]
+    hsv = cv2.cvtColor(o.astype(np.uint8), cv2.COLOR_RGB2HSV)
+    propre = (np.abs(d).sum(2) < 160) & (hsv[..., 2] > 14) & ~masque_lettres(orig)
+    propre[:, :40] = False; propre[:, 222:] = False
+    dds = [np.abs(_dist(x0, y0, vx, vy)) for (x0, y0), (vx, vy) in CROIX]
+    dmin = np.minimum(*dds)
+    def prof(y0, y1):
+        z = propre.copy(); z[:y0] = False; z[y1:] = False
+        P = np.zeros((20, 3)); n = np.zeros(20); k = np.clip(dmin[z].astype(int), 0, 19)
+        np.add.at(P, k, d[z]); np.add.at(n, k, 1); P = P / np.maximum(n, 1)[:, None]
+        P = P - P[14:].mean(0)                     # fond -> 0
+        P[12:] = 0; return P, n[:6].sum()
+    haut, nh = prof(42, 84); bas, nb = prof(150, 232)
+    if nb < 30: bas = haut
+    t = np.clip((np.arange(260) - 70) / 120.0, 0, 1)[:, None, None]
+    k = np.clip(dmin, 0, 19)
+    kh = np.stack([np.interp(k, np.arange(20), haut[:, c]) for c in range(3)], -1)
+    kb = np.stack([np.interp(k, np.arange(20), bas[:, c]) for c in range(3)], -1)
+    return 1.35 * (kh * (1 - t) + kb * t)
 def bouton(orig, cadre, fond_type, cy=None):
     """Bouton reconstruit (RGBA 262x260) sans texte."""
     if fond_type == 'cuivreX':

@@ -1,34 +1,34 @@
 id	en	fr	statut	note
-SHINIGAMI_BEHIND.mlg:0				
-SHINIGAMI_BEHIND.mlg:1				
-SHINIGAMI_BEHIND.mlg:2				
-SHINIGAMI_BEHIND.mlg:3				
-SHINIGAMI_BEHIND.mlg:4				
-SHINIGAMI_BEHIND.mlg:5				
-SHINIGAMI_BEHIND.mlg:6				
-SHINIGAMI_BEHIND.mlg:7				
-SHINIGAMI_BEHIND.mlg:8				
-SHINIGAMI_BEHIND.mlg:9				
-SHINIGAMI_LEADER.mlg:0				
-SHINIGAMI_LEADER.mlg:1				
-SHINIGAMI_LEADER.mlg:2				
-SHINIGAMI_LEADER.mlg:3				
-SHINIGAMI_LEADER.mlg:4				
-SHINIGAMI_LEADER.mlg:5				
-SHINIGAMI_LEADER.mlg:6				
-SHINIGAMI_LEADER.mlg:7				
-SHINIGAMI_LEADER.mlg:8				
-SHINIGAMI_LEADER.mlg:9				
-SHINIGAMI_START.mlg:0				
-SHINIGAMI_START.mlg:1				
-SHINIGAMI_START.mlg:2				
-SHINIGAMI_STRIDE.mlg:0				
-SHINIGAMI_STRIDE.mlg:1				
-SHINIGAMI_STRIDE.mlg:2				
-SHINIGAMI_STRIDE.mlg:3				
-SHINIGAMI_STRIDE.mlg:4				
-SHINIGAMI_TAKEN.mlg:0				
-SHINIGAMI_TAKEN.mlg:1				
-SHINIGAMI_TAKEN.mlg:2				
-SHINIGAMI_TAKEN.mlg:3				
-SHINIGAMI_TAKEN.mlg:4				
+SHINIGAMI_BEHIND.mlg:0	You've certainly got spirit.	Tu as de l'audace, c'est tout.	brouillon	gemma
+SHINIGAMI_BEHIND.mlg:1	What a sore loser...	Quel acharne...	brouillon	gemma
+SHINIGAMI_BEHIND.mlg:2	Hmph.	Hmpf.	brouillon	gemma
+SHINIGAMI_BEHIND.mlg:3	Hmm...	Hmm...	brouillon	gemma
+SHINIGAMI_BEHIND.mlg:4	I see...	Je vois...	brouillon	gemma
+SHINIGAMI_BEHIND.mlg:5	Is that all you've got?	C'est tout ce que tu as ?	brouillon	gemma
+SHINIGAMI_BEHIND.mlg:6	You're too slow.	Trop lent.	brouillon	gemma
+SHINIGAMI_BEHIND.mlg:7	That's more like it...	C'est comme ca qu'il faut etre...	brouillon	gemma
+SHINIGAMI_BEHIND.mlg:8	One more... the next one's gonna be tough.	Encore un effort... le prochain va etre dur.	brouillon	gemma
+SHINIGAMI_BEHIND.mlg:9	That's it... keep it up...	C'est bien... Continue comme ca...	brouillon	gemma
+SHINIGAMI_LEADER.mlg:0	How humble...	C'est touchant...	brouillon	gemma
+SHINIGAMI_LEADER.mlg:1	It's not just this, is it?	Tu ne comptes pas t'arreter la, si ?	brouillon	gemma
+SHINIGAMI_LEADER.mlg:2	Good grief...	Bon, bon...	brouillon	gemma
+SHINIGAMI_LEADER.mlg:3	Are you afraid...?	Tu as peur... ?	brouillon	gemma
+SHINIGAMI_LEADER.mlg:4	You're no fun...	Tu n'es vraiment pas facile a vivre...	brouillon	gemma
+SHINIGAMI_LEADER.mlg:5	Whoa, whoa...	He, he...	brouillon	gemma
+SHINIGAMI_LEADER.mlg:6	Are you getting cold feet...?	Tu as pris peur... ?	brouillon	gemma
+SHINIGAMI_LEADER.mlg:7	Pathetic...	Inutile...	brouillon	gemma
+SHINIGAMI_LEADER.mlg:8	Heh.	Pff.	brouillon	gemma
+SHINIGAMI_LEADER.mlg:9	Ho...	Ho...	brouillon	gemma
+SHINIGAMI_START.mlg:0	This is just the perfect warm-up.	C'est parfait pour s'echauffer.	brouillon	gemma
+SHINIGAMI_START.mlg:1	That's more like it... otherwise, it wouldn't be any fun.	C'est comme ca que ca devient interessant...	brouillon	gemma
+SHINIGAMI_START.mlg:2	I'm not letting you off easy...	Je ne te laisserai pas repartir comme ca...	brouillon	gemma
+SHINIGAMI_STRIDE.mlg:0	This is just a warm-up...!!	Ceci n'est qu'un simple echauffement...!!	brouillon	gemma
+SHINIGAMI_STRIDE.mlg:1	No time to be looking away.	T'as pas le temps de regarder ailleurs.	brouillon	gemma
+SHINIGAMI_STRIDE.mlg:2	You piece of trash!!	Espece de dechet !!	brouillon	gemma
+SHINIGAMI_STRIDE.mlg:3	Too bad, but this is goodbye!!	C'est dommage, mais c'est l'heure des adieux !!	brouillon	gemma
+SHINIGAMI_STRIDE.mlg:4	You were unlucky.	Tu n'as pas eu de chance.	brouillon	gemma
+SHINIGAMI_TAKEN.mlg:0	Do you really think you can escape...?	Tu crois vraiment que tu vas pouvoir t'echapper... ?	brouillon	gemma
+SHINIGAMI_TAKEN.mlg:1	You've really done it now.	Tu as ose faire ca !	brouillon	gemma
+SHINIGAMI_TAKEN.mlg:2	I've been given the cold shoulder, huh...	On m'a rejete si froidement...	brouillon	gemma
+SHINIGAMI_TAKEN.mlg:3	So, you thought that would work?	Tu pensais vraiment reussir ton coup avec ca ?	brouillon	gemma
+SHINIGAMI_TAKEN.mlg:4	That's right... try running for your life!!	C'est vrai... essaie de t'enfuir de toutes tes forces !!	brouillon	gemma

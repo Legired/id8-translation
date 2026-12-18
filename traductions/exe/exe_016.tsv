@@ -1,251 +1,251 @@
 id	en	fr	statut	note
-b95f1c				
-b95f50				
-b95f58				
-b95f78				
-b95f80				
-b95fa0				
-b95fa8				
-b9623c				
-b9638c				
-b96394				
-b963b4				
-b963bc				
-b963dc				
-b963e4				
-b96444				
-b9644c				
-b9646c				
-b96474				
-b96494				
-b9649c				
-b964bc				
-b964c4				
-b964e4				
-b964ec				
-b9674c				
-b96754				
-b96794				
-b9679c				
-b967a4				
-b96c6c				
-b96c74				
-b96f8c				
-b96fc0				
-b96fcc				
-b97288				
-b97374				
-b9767c				
-b9768c				
-b97ad8				
-b97bf4				
-b97bfc				
-b97c1c				
-b97c24				
-b97c44				
-b97c4c				
-b97c78				
-b97c80				
-b97ca0				
-b97ca8				
-b97cc8				
-b97cd0				
-b97cf0				
-b97cf8				
-b97d00				
-b97d18				
-b97d20				
-b97d40				
-b97d48				
-b97e04				
-b97e0c				
-b97e14				
-b98084				
-b9808c				
-b98680				
-b9868c				
-b9869c				
-b986b0				
-b986c4				
-b986d8				
-b986e8				
-b986fc				
-b98710				
-b98724				
-b98734				
-b98748				
-b9875c				
-b98770				
-b98784				
-b98798				
-b987ac				
-b98b00				
-b98e28				
-b99164				
-b99198				
-b9acb8				
-b9ade8				
-b9adfc				
-b9ae04				
-b9ae10				
-b9ae18				
-b9ae20				
-b9ae28				
-b9ae34				
-b9ae3c				
-b9ae44				
-b9b3a0				
-b9b3c0				
-b9b3cc				
-b9b3e8				
-b9b3f4				
-b9b410				
-b9b41c				
-b9b43c				
-b9baf0				
-b9bb04				
-b9bb10				
-b9bb24				
-b9bcc8				
-b9bcdc				
-b9bcfc				
-b9bd18				
-b9bd34				
-b9bffc				
-b9c008				
-b9c020				
-b9c038				
-b9c050				
-b9c060				
-b9c078				
-b9c08c				
-b9c0a8				
-b9c0c0				
-b9c0e0				
-b9c0f4				
-b9c108				
-b9c124				
-b9c144				
-b9c15c				
-b9c178				
-b9c194				
-b9c1a8				
-b9c1bc				
-b9c1c8				
-b9c1e4				
-b9c200				
-b9c214				
+b95f1c	DISABLED	INVALIDE	brouillon	gemma
+b95f50	 Valid	 Valide	brouillon	gemma
+b95f58	Invalid 	Invalide 	brouillon	gemma
+b95f78	 Valid	 Valide	brouillon	gemma
+b95f80	Invalid 	Invalide 	brouillon	gemma
+b95fa0	 Valid	 Valide	brouillon	gemma
+b95fa8	Invalid 	Invalide 	brouillon	gemma
+b9623c	Random Course Selection %d time(s) Course ID=%d	Tirage aleatoire du circuit %d eme fois Circuit ID=%d	brouillon	gemma
+b9638c	Active	Valide	brouillon	gemma
+b96394	Invalid 	Invalide 	brouillon	gemma
+b963b4	Active	Valide	brouillon	gemma
+b963bc	Invalid 	Invalide 	brouillon	gemma
+b963dc	Active	Valide	brouillon	gemma
+b963e4	Invalid 	Invalide 	brouillon	gemma
+b96444	 Valid	 Valide	brouillon	gemma
+b9644c	DISABLED	INVALIDE	brouillon	gemma
+b9646c	 Valid	 Valide	brouillon	gemma
+b96474	DISABLED	INVALIDE	brouillon	gemma
+b96494	 Valid	 Valide	brouillon	gemma
+b9649c	DISABLED	INVALIDE	brouillon	gemma
+b964bc	 Valid	 Valide	brouillon	gemma
+b964c4	Invalid 	Invalide 	brouillon	gemma
+b964e4	 Valid	 Valide	brouillon	gemma
+b964ec	Invalid 	Invalide 	brouillon	gemma
+b9674c	No	Non	brouillon	gemma
+b96754	Select Mode	Selection du mode	brouillon	gemma
+b96794	Yes	Oui	brouillon	gemma
+b9679c	No	Non	brouillon	gemma
+b967a4	Select Mode	Selection du mode	brouillon	gemma
+b96c6c	Valid	Valide	brouillon	gemma
+b96c74	Invalid	Invalide	brouillon	gemma
+b96f8c			ignorer	debogage (auto)
+b96fc0	Got it!	Touche !	brouillon	gemma
+b96fcc	Pre-race: %d  Post-race: %d (Bonus: %d)	Avant la course : %d  Apres la course : %d (Bonus : %d)	brouillon	gemma
+b97288	Next Request ID %d	ID de la prochaine requete %d	brouillon	gemma
+b97374	Enter	Entree	brouillon	gemma
+b9767c	Player 1	Joueur 1	brouillon	gemma
+b9768c	Player 2	Joueur 2	brouillon	gemma
+b97ad8	Random Course Selection %d time(s) Course ID=%d	Tirage aleatoire du circuit %d eme fois Circuit ID=%d	brouillon	gemma
+b97bf4	Active	Valide	brouillon	gemma
+b97bfc	Invalid 	Invalide 	brouillon	gemma
+b97c1c	Active	Valide	brouillon	gemma
+b97c24	Invalid 	Invalide 	brouillon	gemma
+b97c44	Active	Valide	brouillon	gemma
+b97c4c	Invalid 	Invalide 	brouillon	gemma
+b97c78	 Valid	 Valide	brouillon	gemma
+b97c80	DISABLED	INVALIDE	brouillon	gemma
+b97ca0	 Valid	 Valide	brouillon	gemma
+b97ca8	DISABLED	INVALIDE	brouillon	gemma
+b97cc8	 Valid	 Valide	brouillon	gemma
+b97cd0	DISABLED	INVALIDE	brouillon	gemma
+b97cf0	 Valid	 Valide	brouillon	gemma
+b97cf8	Invalid 	Invalide 	brouillon	gemma
+b97d00	Player Boost:%s	Boost joueur : %s	brouillon	gemma
+b97d18	 Valid	 Valide	brouillon	gemma
+b97d20	Invalid 	Invalide 	brouillon	gemma
+b97d40	 Valid	 Valide	brouillon	gemma
+b97d48	Invalid 	Invalide 	brouillon	gemma
+b97e04	Yes	Oui	brouillon	gemma
+b97e0c	No	Non	brouillon	gemma
+b97e14	Select Mode	Selection du mode	brouillon	gemma
+b98084	Valid	Valide	brouillon	gemma
+b9808c	Invalid	Invalide	brouillon	gemma
+b98680	Known as %s	Son nom est %s	brouillon	gemma
+b9868c	The impact of %s's appearance is...	L'impact de l'arrivee de %s est...	brouillon	gemma
+b9869c	Insane %s !!	%s a tout dechire !!	brouillon	gemma
+b986b0	That %s's driving...	Ta conduite, %s...	brouillon	gemma
+b986c4	The talent within %s...	Le talent de %s est...	brouillon	gemma
+b986d8	Achieved %s...	Accompli %s ..	brouillon	gemma
+b986e8	%s through them	%s a travers eux	brouillon	gemma
+b986fc	%s VS White Comet...	%s VS la Comete Blanche...	brouillon	gemma
+b98710	%s is truly terrifying	%s est terrifiant...	brouillon	gemma
+b98724	The evolved %s	%s a evolue	brouillon	gemma
+b98734	The embodiment of %s	L'incarnation de %s	brouillon	gemma
+b98748	1( ` ) %s	1( ` ) %s	brouillon	gemma
+b9875c	2( ` ) %s	2( ` ) %s	brouillon	gemma
+b98770	3( ` ) %s	3( ` ) %s	brouillon	gemma
+b98784	4( ` ) %s	4( ` ) %s	brouillon	gemma
+b98798	5( ` ) %s	5( ` ) %s	brouillon	gemma
+b987ac	6( ` ) %s	6( ` ) %s	brouillon	gemma
+b98b00	Random Course Selection %d time(s) Course ID=%d	Tirage aleatoire du circuit %d eme fois Circuit ID=%d	brouillon	gemma
+b98e28			ignorer	debogage (auto)
+b99164	Option 2: Do not accept exhibition	Option 2 : Ne pas participer a l'Exhibition	brouillon	gemma
+b99198	Option 1: Accept Exhibition	Option 1 : Accepter l'Exhibition	brouillon	gemma
+b9acb8			ignorer	debogage (auto)
+b9ade8	Next Rival %s %s %s	Prochain rival %s %s %s	brouillon	gemma
+b9adfc	Finish	Fin	brouillon	gemma
+b9ae04	Select Mode	Selection du mode	brouillon	gemma
+b9ae10	Rematch	Revanche	brouillon	gemma
+b9ae18	Expedition	Expedition	brouillon	gemma
+b9ae20	Finish	Fin	brouillon	gemma
+b9ae28	Select Mode	Selection du mode	brouillon	gemma
+b9ae34	Rematch	Revanche	brouillon	gemma
+b9ae3c	Finish	Fin	brouillon	gemma
+b9ae44	Select Mode	Selection du mode	brouillon	gemma
+b9b3a0	Original [ Rematch ]	Original [ Revanche ]	brouillon	gemma
+b9b3c0	Original	Original	brouillon	gemma
+b9b3cc	Another [ Rematch ]	Autre [ Match Retour ]	brouillon	gemma
+b9b3e8	Another	Autre	brouillon	gemma
+b9b3f4	Reverse [ Rematch ]	Reverse [ Revanche ]	brouillon	gemma
+b9b410	Reverse	Reverse	brouillon	gemma
+b9b41c	Legend %d [Area %d][ID %d]	Legende %d [Zone %d][ID %d]	brouillon	gemma
+b9b43c	Challenge Bunta	Defi contre Bunta	brouillon	gemma
+b9baf0	He's not supposed to be here.	Il ne devrait pas etre ici.	brouillon	gemma
+b9bb04	Paper cup	Gobelet en papier	brouillon	gemma
+b9bb10	Orange Juice	Jus d'orange	brouillon	gemma
+b9bb24	Green Tea	The vert	brouillon	gemma
+b9bcc8	He's not supposed to be here.	Il ne devrait pas etre ici.	brouillon	gemma
+b9bcdc	Akina SpeedStars Sticker	Autocollant Akina SpeedStars	brouillon	gemma
+b9bcfc	Akagi Red Suns Sticker	Autocollant Akagi RedSuns	brouillon	gemma
+b9bd18	Myogi Night Kids Sticker	Autocollant Night Kids de Myogi	brouillon	gemma
+b9bd34	Emperor Sticker	Autocollant Emperor	brouillon	gemma
+b9bffc	No Display	Aucun affichage	brouillon	gemma
+b9c008	Leave your rivals in the dust!	Laisse tes rivaux loin derriere !	brouillon	gemma
+b9c020	Don't let your rivals pull away!	Ne te laisse pas distancer par ton rival !	brouillon	gemma
+b9c038	Don't let your rivals overtake you!	Ne te laisse pas doubler par ton rival !	brouillon	gemma
+b9c050	Don't hit the wall	Ne fonce pas dans le mur	brouillon	gemma
+b9c060	Don't spill the water in the cup.	Ne renverse pas l'eau du verre.	brouillon	gemma
+b9c078	Make Iketani faint!	Fais s'evanouir Iketani	brouillon	gemma
+b9c08c	Don't oversteer.	Ne braque pas trop le volant.	brouillon	gemma
+b9c0a8	Go with the no-braking technique!	Utilise la technique du freinage zero.	brouillon	gemma
+b9c0c0	Beat the target time	Bat le temps imparti	brouillon	gemma
+b9c0e0	Defeat your rivals	Bats ton rival !	brouillon	gemma
+b9c0f4	Hit the gutter!	Prends le virage en bordure de fosse !	brouillon	gemma
+b9c108	Go with Simulation 3	Lance la simulation 3	brouillon	gemma
+b9c124	Decide on an even deeper line than the inside.	Trouve la trajectoire encore plus interieure.	brouillon	gemma
+b9c144	Decide on a shortcut	Trouve un raccourci.	brouillon	gemma
+b9c15c	Pull off a blind attack!	Reussis ton blind attack !	brouillon	gemma
+b9c178	Hit that in-wheel lift!	Reussis ton in-wheel lift !	brouillon	gemma
+b9c194	Make Natsuki obsessed.	Fais succomber Natsuki.	brouillon	gemma
+b9c1a8	Impress Mika!	Epate Mika !	brouillon	gemma
+b9c1bc	No Display	Aucun affichage	brouillon	gemma
+b9c1c8	Win by a gap of %d m at the finish line	Gagne avec %d m d'ecart a l'arrivee	brouillon	gemma
+b9c1e4	Win without letting them get more than %d m ahead during the race	Gagne sans te laisser distancer de %d m pendant la course	brouillon	gemma
+b9c200	Win %d times without being overtaken	Gagner %d fois sans se faire depasser	brouillon	gemma
+b9c214	Keep wall hits to %d or less	Limite les impacts muraux a %d fois	brouillon	gemma
 b9c22c				
-b9c23c				
-b9c24c				
-b9c260				
-b9c278				
-b9c294				
-b9c2a4				
-b9c2b8				
-b9c2d4				
-b9c2e8				
-b9c300				
-b9c31c				
-b9c338				
-b9c348				
-b9c358				
-b9c820				
-b9c838				
-b9c86c				
-b9c874				
-b9c8b4				
-b9c8bc				
-b9c8c4				
-b9c980				
-b9c98c				
-b9c998				
-b9c9a0				
-b9cd50				
-b9ce3c				
-b9ce68				
-b9d170				
-b9d1b0				
-b9d1f4				
-b9d404				
-b9d40c				
-b9d418				
-b9d424				
-b9d430				
-b9d43c				
-b9d634				
-b9d644				
-b9d7c0				
-b9db84				
-b9db90				
-b9dba8				
-b9e294				
-b9e29c				
-b9e568				
-b9e89c				
-b9ea54				
-b9ea5c				
-b9fb00				
-b9fd24				
-b9fd2c				
-b9fd34				
-b9ff98				
-b9ffdc				
-ba0020				
-ba0068				
-ba00ac				
-ba00e4				
-ba0120				
-ba0154				
-ba018c				
-ba01c8				
-ba0210				
-ba0250				
-ba0290				
-ba02e0				
-ba0314				
-ba03d4				
-ba040c				
-ba0414				
-ba05a8				
-ba05b0				
-ba05c0				
-ba05c8				
-ba0744				
-ba076c				
-ba0780				
-ba0794				
-ba0838				
-ba0858				
-ba0860				
-ba0880				
-ba0888				
-ba08f8				
-ba090c				
-ba0920				
-ba0934				
-ba09f0				
-ba09f8				
-ba0f40				
-ba0f48				
-ba10c0				
-ba10c8				
-ba10d0				
-ba11b4				
-ba11bc				
-ba11c4				
-ba3374				
-ba33a4				
-ba33b4				
-ba33c8				
-ba33d8				
-ba34e4				
-ba3724				
-ba38f0				
-ba3914				
-ba3924				
-ba3930				
-ba393c				
-ba3954				
-ba396c				
-ba3980				
+b9c23c	Knock out %d times	Faire perdre connaissance %d fois	brouillon	gemma
+b9c24c	Leave %d gauges remaining	Il reste %d jauges	brouillon	gemma
+b9c260	Limit braking to %d times	Limite le freinage a %d fois	brouillon	gemma
+b9c278	"Finish in %d'%02d""%03d"	"Terminer en %d'%02d""%03d"	brouillon	
+b9c294	%d wins	%d victoire(s)	brouillon	gemma
+b9c2a4	Drop the inner edge %d times	%d fois de mordre le vibreur	brouillon	gemma
+b9c2b8	Don't overtake me until %d section.	Ne depasse pas la section %d	brouillon	gemma
+b9c2d4	Jump %d times	Sauter %d fois	brouillon	gemma
+b9c2e8	Shortcut %d times	%d raccourcis effectues	brouillon	gemma
+b9c300	Perform blind attack %d times	Effectuer %d Blind Attack(s)	brouillon	gemma
+b9c31c	%d wheel lifts	%d fois de l'in-wheel lift	brouillon	gemma
+b9c338	Addicted %d times	Rendre accro %d fois	brouillon	gemma
+b9c348	%d times awe-inspiring	%d fois plus impressionnant	brouillon	gemma
+b9c358	Win without being overtaken even once.	Gagner sans jamais se faire depasser	brouillon	gemma
+b9c820	Invert	Inversion	brouillon	gemma
+b9c838	Normal	Normal	brouillon	gemma
+b9c86c	No	Non	brouillon	gemma
+b9c874	Select Mode	Selection du mode	brouillon	gemma
+b9c8b4	Yes	Oui	brouillon	gemma
+b9c8bc	No	Non	brouillon	gemma
+b9c8c4	Select Mode	Selection du mode	brouillon	gemma
+b9c980	Retry	Recommencer	brouillon	gemma
+b9c98c	Course Select	Selection du parcours	brouillon	gemma
+b9c998	Finish	Fin	brouillon	gemma
+b9c9a0	Select Mode	Selection du mode	brouillon	gemma
+b9cd50	Next Request ID %d	ID de la prochaine requete %d	brouillon	gemma
+b9ce3c	Ghost data not updating	Les donnees fantomes ne se mettent pas a jour	brouillon	gemma
+b9ce68	Update Ghost Data	Mise a jour des donnees Ghost	brouillon	gemma
+b9d170			ignorer	debogage (auto)
+b9d1b0			ignorer	debogage (auto)
+b9d1f4			ignorer	debogage (auto)
+b9d404	None	Aucun	brouillon	gemma
+b9d40c	Bronze	Bronze	brouillon	gemma
+b9d418	Silver	Argent	brouillon	gemma
+b9d424	Gold	Or	brouillon	gemma
+b9d430	Platinum	Platine	brouillon	gemma
+b9d43c	Specialist	Specialiste	brouillon	gemma
+b9d634	Player 1	Joueur 1	brouillon	gemma
+b9d644	Player 2	Joueur 2	brouillon	gemma
+b9d7c0	Free National Tagging~~~~~~~~~~~~~~~~~~~~~~	~~~~~~~~~~~ Vers le Tag National Gratuit~~~~~~~~~~~	brouillon	gemma
+b9db84	%3d Conquest %s	%3d Victoire %s	brouillon	gemma
+b9db90	You haven't conquered it yet, so you came?	Tu es venu parce que je n'ai pas encore tout conquis ?	brouillon	gemma
+b9dba8			ignorer	debogage (auto)
+b9e294	Valid	Valide	brouillon	gemma
+b9e29c	Invalid	Invalide	brouillon	gemma
+b9e568	Ending	Fin	brouillon	gemma
+b9e89c	%s %s & %s [%c] Project D	%s %s & %s [%c] Projet D	brouillon	gemma
+b9ea54	Uphill	Montee	brouillon	gemma
+b9ea5c	Downhill	Descente	brouillon	gemma
+b9fb00	Your opponent has disconnected.	L'adversaire s'est deconnecte	brouillon	gemma
+b9fd24	Yes	Oui	brouillon	gemma
+b9fd2c	No	Non	brouillon	gemma
+b9fd34	Select Mode	Selection du mode	brouillon	gemma
+b9ff98			ignorer	debogage (auto)
+b9ffdc			ignorer	debogage (auto)
+ba0020			ignorer	debogage (auto)
+ba0068			ignorer	debogage (auto)
+ba00ac			ignorer	debogage (auto)
+ba00e4			ignorer	debogage (auto)
+ba0120			ignorer	debogage (auto)
+ba0154			ignorer	debogage (auto)
+ba018c			ignorer	debogage (auto)
+ba01c8			ignorer	debogage (auto)
+ba0210			ignorer	debogage (auto)
+ba0250			ignorer	debogage (auto)
+ba0290			ignorer	debogage (auto)
+ba02e0			ignorer	debogage (auto)
+ba0314	--- Since I have no choice, I'll take that as a YES	--- Je n'ai pas le choix, donc je dis OUI	brouillon	gemma
+ba03d4	Failed to update DB	Echec de la mise a jour de la DB	brouillon	gemma
+ba040c	Yes	Oui	brouillon	gemma
+ba0414	No	Non	brouillon	gemma
+ba05a8	Downhill	Descente	brouillon	gemma
+ba05b0	Uphill	Montee	brouillon	gemma
+ba05c0	National	National	brouillon	gemma
+ba05c8	Inside the shop	Dans le magasin	brouillon	gemma
+ba0744	Since this is a continuous play, Up/Down mode will remain as is.	Comme c'est une partie en serie, le mode haut/bas reste inchange.	brouillon	gemma
+ba076c	National Tag Mode	Duel National - Mode Tag	brouillon	gemma
+ba0780	In-Store Tag Mode	Mode Tag - Boutique	brouillon	gemma
+ba0794	National Tag Mode	Duel National - Mode Tag	brouillon	gemma
+ba0838	Since this is continuous play, keep the top and bottom as they are.	Comme c'est une partie en serie, ne change rien en haut et en bas.	brouillon	gemma
+ba0858	Uphill	Montee	brouillon	gemma
+ba0860	Downhill	Descente	brouillon	gemma
+ba0880	Downhill	Descente	brouillon	gemma
+ba0888	Uphill	Montee	brouillon	gemma
+ba08f8	National Tag Mode	Duel National - Mode Tag	brouillon	gemma
+ba090c	In-Store Tag Mode	Mode Tag - Boutique	brouillon	gemma
+ba0920	National Tag Mode	Duel National - Mode Tag	brouillon	gemma
+ba0934	To Tag Mode Selection	Vers le mode Tag	brouillon	gemma
+ba09f0	National	National	brouillon	gemma
+ba09f8	Inside the shop	Dans le magasin	brouillon	gemma
+ba0f40	Valid	Valide	brouillon	gemma
+ba0f48	Invalid	Invalide	brouillon	gemma
+ba10c0	Win	Victoire	brouillon	gemma
+ba10c8	Loss	Defaite	brouillon	gemma
+ba10d0	Result 1: As an individual race, %s	Resultat 1 : En tant que course individuelle, %s	brouillon	gemma
+ba11b4	Win	Victoire	brouillon	gemma
+ba11bc	Loss	Defaite	brouillon	gemma
+ba11c4	Result 2 As a Tag %s	Resultat 2 En tant que partenaire %s	brouillon	gemma
+ba3374	Up: Add  Down: Subtract 3p  Right: Confirm  Left: Subtract 5000p	Haut : Ajouter  Bas : Soustraire 3p  Droite : Confirmer  Gauche : Soustraire 5000p	brouillon	gemma
+ba33a4	Up: Add start	Haut : Ajout start	brouillon	gemma
+ba33b4	Lower: -3p start	Bas : Soustraction 3p start	brouillon	gemma
+ba33c8	Right: Confirm start	Droite : Confirmer start	brouillon	gemma
+ba33d8	Left: -5000p start	Gauche : -5000p start	brouillon	gemma
+ba34e4	Name Name Name	Nom Nom Nom	brouillon	gemma
+ba3724	(All information will be printed during your next play session)	(Toutes les infos s'afficheront lors de ta prochaine partie)	brouillon	gemma
+ba38f0			ignorer	debogage (auto)
+ba3914			ignorer	debogage (auto)
+ba3924	Exclusive to D5JAMMA	Reserve au D5JAMMA uniquement	brouillon	gemma
+ba3930	D5 Products Japan	Produit D5 Japon	brouillon	gemma
+ba393c	D5 Product Overseas Arrangement Version	Version arrangee a l'etranger du produit D5	brouillon	gemma
+ba3954			ignorer	debogage (auto)
+ba396c			ignorer	debogage (auto)
+ba3980	D6 Domestic Version Dev 1	D6 Version Japonaise Developpement 1	brouillon	gemma

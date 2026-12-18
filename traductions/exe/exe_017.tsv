@@ -1,251 +1,251 @@
 id	en	fr	statut	note
-ba3990				
-ba39a0				
-ba39b0				
-ba39c0				
-ba39d0				
-ba39e0				
-ba39f0				
-ba3a00				
-ba3a10				
-ba3a24				
-ba3a34				
-ba3a40				
-ba3a4c				
-ba3a58				
-ba3a68				
-ba3a7c				
-ba3a8c				
-ba3a98				
-ba3aa4				
-ba4c1c				
-ba4c68				
-ba4c98				
-ba4d54				
-ba4dd4				
-ba4e44				
-ba4ed4				
-ba5278				
-ba6c50				
-ba6ca4				
-ba716c				
-ba7188				
-ba71a8				
-ba71dc				
-ba7224				
-ba7244				
-ba7694				
-ba81a4				
-ba86bc				
-ba86d4				
-ba8738				
-ba8768				
-ba8a38				
-ba8a5c				
-ba8a84				
-ba8ab0				
-ba8ad0				
-ba8af4				
-ba8b18				
-ba8b44				
-ba8b64				
-ba8b98				
-ba8bd0				
-ba8f78				
+ba3990	D6 Domestic Version (Location)	D6 Version Japonaise (Local)	brouillon	gemma
+ba39a0	D6 Domestic Version Dev 2	D6 Version Japonaise Developpement 2	brouillon	gemma
+ba39b0	D6 Overseas Version Dev 1	D6 Version Internationale Developpement 1	brouillon	gemma
+ba39c0	D6 Product Domestic Version	Version japonaise du produit D6	brouillon	gemma
+ba39d0	D6 Product Overseas Version	Version internationale du produit D6	brouillon	gemma
+ba39e0	D6 Chinese Version Dev 1	D6 Version Chinoise Developpement 1	brouillon	gemma
+ba39f0	D6 Product Chinese Version	Produit D6 Version Chinoise	brouillon	gemma
+ba3a00	D7 Domestic Version Development	D7 Version Japonaise Developpement	brouillon	gemma
+ba3a10	D7 Asia Version Development	D7 Version Asie Developpement	brouillon	gemma
+ba3a24	D7 Chinese Version Development	D7 Version Chinoise Developpement	brouillon	gemma
+ba3a34	D7 Domestic Version	D7 Version Japonaise	brouillon	gemma
+ba3a40	D7 Asia Version	D7 Version Asie	brouillon	gemma
+ba3a4c	D7 Chinese Version	D7 Version Chinoise	brouillon	gemma
+ba3a58	D8 Japanese Version Development	D8 Version Japonaise Developpement	brouillon	gemma
+ba3a68	D8 Asia Version Development	D8 Version Asie Developpement	brouillon	gemma
+ba3a7c	D8 Chinese Version Development	D8 Version Chinoise Developpement	brouillon	gemma
+ba3a8c	D8 Japanese Version	D8 Version Japonaise	brouillon	gemma
+ba3a98	D8 Asia Version	D8 Version Asie	brouillon	gemma
+ba3aa4	D8 Chinese Version	D8 Version Chinoise	brouillon	gemma
+ba4c1c	* Tune *	* Tuning *	brouillon	gemma
+ba4c68	* Legend of the Streets *	* Legende des routes *	brouillon	gemma
+ba4c98	* Kanto's Fastest *	* Le plus rapide du Kanto *	brouillon	gemma
+ba4d54	* National Tag *	* Tag National *	brouillon	gemma
+ba4dd4	* National Battle *	* Duel national *	brouillon	gemma
+ba4e44	* In-Store Battle *	* Duel en salle *	brouillon	gemma
+ba4ed4	* Newcomer *	* Nouveau venu *	brouillon	gemma
+ba5278	(All information will be printed during your next play session)	(Toutes les infos s'afficheront lors de ta prochaine partie)	brouillon	gemma
+ba6c50	Sapporo	Sapporo	brouillon	gemma
+ba6ca4	Removable Parts	Pieces amovibles	brouillon	gemma
+ba716c	Settings saved to %s.	Parametres enregistres pour %s.	brouillon	gemma
+ba7188			ignorer	debogage (auto)
+ba71a8	The currently selected camera settings cannot be saved.	Le reglage de la camera actuellement selectionne ne peut pas etre sauvegarde.	brouillon	gemma
+ba71dc	Please select another camera from the camera tab.	Selectionne une autre camera dans l'onglet camera.	brouillon	gemma
+ba7224			ignorer	debogage (auto)
+ba7244			ignorer	debogage (auto)
+ba7694	Close your eyes	Ferme les yeux	brouillon	gemma
+ba81a4	That cut cannot be found.	Cette sequence est introuvable.	brouillon	gemma
+ba86bc			ignorer	debogage (auto)
+ba86d4			ignorer	debogage (auto)
+ba8738			ignorer	debogage (auto)
+ba8768			ignorer	debogage (auto)
+ba8a38			ignorer	debogage (auto)
+ba8a5c			ignorer	debogage (auto)
+ba8a84	Please note that color settings will not be saved.	Attention, les reglages de colorimetrie ne seront pas sauvegardes.	brouillon	gemma
+ba8ab0	Color settings %s saved.	Parametres de couleur %s sauvegardes.	brouillon	gemma
+ba8ad0			ignorer	debogage (auto)
+ba8af4			ignorer	debogage (auto)
+ba8b18			ignorer	debogage (auto)
+ba8b44			ignorer	debogage (auto)
+ba8b64			ignorer	debogage (auto)
+ba8b98			ignorer	debogage (auto)
+ba8bd0			ignorer	debogage (auto)
+ba8f78	%c %e%t of the Pass	%c Le %e%t du col	brouillon	gemma
 ba8f84				
-ba8f94				
-ba900c				
-ba906c				
-ba907c				
-ba9090				
-ba90a0				
-ba90b0				
-ba90c0				
-ba90d0				
-ba90d8				
-ba90e4				
-ba90f4				
-ba9104				
-ba9114				
-ba9138				
-ba914c				
-ba915c				
-ba9174				
-ba9188				
-ba919c				
-ba91b0				
-ba91c4				
-ba91d4				
-ba91ec				
-ba91fc				
-ba921c				
-ba9250				
-ba9260				
-ba9274				
-ba9284				
-ba9298				
-ba92ec				
-ba9414				
-ba9458				
-ba9470				
-ba9488				
-ba94a4				
-ba95f8				
-ba9618				
-ba9638				
-ba9960				
-ba996c				
-ba9974				
-ba9984				
-ba9990				
-ba99ac				
-ba99b8				
-ba99d8				
-ba99e8				
-ba99f4				
-ba9a04				
-ba9ccc				
-ba9cd8				
-ba9ce8				
-ba9cf4				
-ba9d00				
-ba9d14				
-ba9d3c				
-ba9f84				
-ba9fa0				
-ba9fbc				
-baa2b4				
-baa324				
-baa3cc				
-baa3e8				
-baa414				
-baa4a4				
-baa4bc				
-baa4d8				
-baa4f4				
-baa510				
-baa540				
-baa554				
-baae50				
-bab590				
-bab964				
-bab9c8				
-baba18				
-baba68				
-babaac				
-babad4				
-babb20				
-babb50				
-babb64				
-babb70				
-bacf88				
-bacfa8				
-bad240				
-bad2c4				
-bad2d8				
-bad2f0				
-bad30c				
-bad328				
-bad344				
-bad35c				
-bad37c				
-bad394				
-bad3a4				
-bad3bc				
-bad604				
-bad610				
-bad61c				
-bad640				
-bad694				
-bad6d0				
-bad728				
-bad750				
-bad774				
-bad798				
-bad7c8				
-bad7f8				
-bad820				
-bad878				
-bad8d0				
-bad928				
-bad980				
-bad9b4				
-bad9f4				
-bada30				
-bade1c				
-bade24				
-bade2c				
-bade40				
-bade50				
-badeb8				
-badec8				
-badef8				
-badf10				
-badf64				
-badf88				
-badfc0				
-badff0				
-bae030				
-bae080				
-bae128				
-bae134				
-bae140				
-bae148				
-bae154				
-bae15c				
-bae164				
-bae16c				
-bae174				
-bae17c				
-bae184				
-bae200				
-bae250				
-bae274				
-bae2a0				
-bae2c8				
-bae36c				
+ba8f94	%c%e%t %y %s Formation	%c%e%t %y %s de la formation	brouillon	gemma
+ba900c	%c%xBattle Royal	%c%xBattle Royale	brouillon	gemma
+ba906c	%fFesta	%fFesta	brouillon	gemma
+ba907c	%fMeeting	%fReunion	brouillon	gemma
+ba9090	%f limited %c%r%e%t	%f limite %c%r%e%t	brouillon	gemma
+ba90a0	%f limited %c%r%t	%f limite %c%r%t	brouillon	gemma
+ba90b0	%f Day %y in %c	%f jour %y a %c	brouillon	gemma
+ba90c0	%f day in %c	%f jour en %c	brouillon	gemma
+ba90d0	%f Festival	Festival %f	brouillon	gemma
+ba90d8	%f Festival %y	Festival %f %y	brouillon	gemma
+ba90e4	%f Festival %y in %c	Festival %f %y a %c	brouillon	gemma
+ba90f4	%f Festival in %c	Festival %f dans %c	brouillon	gemma
+ba9104	%f Limited %c%e%t	%f limite %c%e%t	brouillon	gemma
+ba9114	Only %f %x %c%r%t	%f limite %x de %c%r%t	brouillon	gemma
+ba9138	%g Car Only %c%r%e%t	Limite aux voitures %g %c%r%e%t	brouillon	gemma
+ba914c	%g Car Only %c%r%t	Limite aux voitures de %g %c%r%t	brouillon	gemma
+ba915c	%g Car Only %t <%c%r>	Limite aux voitures %g %t <%c%r>	brouillon	gemma
+ba9174	%g Car Only %t <%c>	Limite aux voitures %g %t <%c>	brouillon	gemma
+ba9188	%g Car Only %x's %c%e%t	Limite a %g voitures %x de %c%e%t	brouillon	gemma
+ba919c	%g Festival	Festival %g	brouillon	gemma
+ba91b0	%g Car Only %c%r%x%t	Limite aux voitures %g %c%r%x%t	brouillon	gemma
+ba91c4	%g Car Only %a%e%t	Limite aux voitures de %g %a%e%t	brouillon	gemma
+ba91d4	%g Car Only %a%e%t <%c>	Limite aux voitures %g %a%e%t <%c>	brouillon	gemma
+ba91ec	%g Car Only %c%r%e	Limite aux voitures %g %c%r%e	brouillon	gemma
+ba91fc	%g Car Exclusive %c Championship	%g Voiture Exclusif %c Championnat	brouillon	
+ba921c	%g Car Limited %x's %c%r%t	Limite a %g voitures %x de %c%r%t	brouillon	gemma
+ba9250	%h Car Only %c%r%t	Limite aux %h %c%r%t	brouillon	gemma
+ba9260	%hCar Limited %c%r%x%t	Limite a %h voiture %c%r%x%t	brouillon	gemma
+ba9274	%h Car Limited %c%e%t	Limite aux %h %c%e%t	brouillon	gemma
+ba9284	%h Car Only %c%r%e%t	Limite aux %h %c%r%e%t	brouillon	gemma
+ba9298	%h car only %x's %c%r%t	Limite aux %h %x de %c%r%t	brouillon	gemma
+ba92ec	%n %c Pass of the %e%t	%n %c Passage de la %e%t	brouillon	
+ba9414	%s %c%x Meister Deciding Battle	Championnat des Maitres %s %c%x	brouillon	gemma
+ba9458	%s Special Event!%c%t	Evenement special %s !%c%t	brouillon	gemma
+ba9470	I don't give a damn about %s	%s, je m'en fiche completement !	brouillon	gemma
+ba9488	%s doesn't matter at all %y	%s, on s'en fout ! Night %y	brouillon	gemma
+ba94a4	%s doesn't matter at all. Revenge!	%s on s'en fout, Night Revenge	brouillon	gemma
+ba95f8	Opening Challenge <%c%r>	Defi d'ouverture <%c%r>	brouillon	gemma
+ba9618	Opening Challenge <%c>	Defi d'ouverture <%c>	brouillon	gemma
+ba9638	Street Racing %y	Course %y	brouillon	gemma
+ba9960	Settings	Parametres de configuration	brouillon	gemma
+ba996c	title	titre	brouillon	gemma
+ba9974	My Frame	My Frame	brouillon	gemma
+ba9984	My Chara	My Chara	brouillon	gemma
+ba9990	Gacha Type	Type de Gacha	brouillon	gemma
+ba99ac	Patch Unlocked	Deblocage de patch	brouillon	gemma
+ba99b8	Transitioning to internal settings	Passage aux parametres internes	brouillon	gemma
+ba99d8	Slot Settings	Reglage du slot	brouillon	gemma
+ba99e8	Settings Content	Parametres du contenu	brouillon	gemma
+ba99f4	Completely Random	Aleatoire total	brouillon	gemma
+ba9a04	Start ( `)	Depart ( `)	brouillon	gemma
+ba9ccc	Mild	Doux	brouillon	gemma
+ba9cd8	Stability	Stabilite	brouillon	gemma
+ba9ce8	Balance	Equilibre	brouillon	gemma
+ba9cf4	Peaky	Instable	brouillon	gemma
+ba9d00	Location Shop	Loca de Shop	brouillon	gemma
+ba9d14	I'm not going.	Je n'y vais pas.	brouillon	gemma
+ba9d3c	New Purchase	Nouvel achat	brouillon	gemma
+ba9f84	Failed to create course instance	Echec de la creation de l'instance du circuit	brouillon	gemma
+ba9fa0	Failed to create car instance	Echec de la creation de l'instance du vehicule	brouillon	gemma
+ba9fbc	Texture Combiner creation failed	Echec de la creation du combineur de textures	brouillon	gemma
+baa2b4	Confirmed(` )	Confirme (` )	brouillon	gemma
+baa324	Don't swap them out.	Pas de changement.	brouillon	gemma
+baa3cc	%d/%d/%d %sday	%d an %d mois %d jour %s	brouillon	gemma
+baa3e8	Search for %d Year %d Month [%d] Stamp 5 evno[%d]	%d an %d mois [%d] Rechercher avec le tampon 5 evno[%d]	brouillon	gemma
+baa414	Search for %d year, %d month [%d] Stamp 10 evno[%d]	%d an %d mois [%d] Rechercher avec le tampon 10 evno[%d]	brouillon	gemma
+baa4a4	Monthly Frame Stamp 5	Stamp mensuel Frame 5	brouillon	gemma
+baa4bc	Monthly Frame Stamp 10	Stamp mensuel de cadre 10	brouillon	gemma
+baa4d8	Random Frame Variety	Frame aleatoire Variete	brouillon	gemma
+baa4f4	Random Frame Pantone	Cadre aleatoire Pantone	brouillon	gemma
+baa510	%d items Random Result %d item decided	%d resultat(s) aleatoire(s) : le %deme est decide	brouillon	gemma
+baa540	This is it  %d %s	C'est ca  %d %s	brouillon	gemma
+baa554	Can't find it.	Je ne trouve rien.	brouillon	gemma
+baae50	The following path file for the particles has been output. Please commit it to SVN.	Le fichier de chemin pour les prochaines particules a ete genere. Merci de le commiter sur SVN.	brouillon	gemma
+bab590	Export OK	Exportation OK	brouillon	gemma
+bab964			ignorer	debogage (auto)
+bab9c8	Failed to open file	Echec de l'ouverture du fichier	brouillon	gemma
+baba18	Failed to open file	Echec de l'ouverture du fichier	brouillon	gemma
+baba68	Export is only possible when not currently playing back a replay.	L'exportation n'est possible que lorsque la relecture d'un replay n'est pas en cours.	brouillon	gemma
+babaac	Failed to open export file	Echec de l'ouverture du fichier d'exportation	brouillon	gemma
+babad4	Export Complete	Exportation terminee	brouillon	gemma
+babb20	Failed to open file	Echec de l'ouverture du fichier	brouillon	gemma
+babb50	Smoothing not implemented	Lissage non implemente	brouillon	gemma
+babb64	Invalid range	Plage invalide	brouillon	gemma
+babb70	Wirecars are only 0 and 1.	Le wirecar n'est disponible que pour les positions 0 et 1.	brouillon	gemma
+bacf88	Large integrated resin body bumper	Pare-chocs large en resine monobloc	brouillon	gemma
+bacfa8	Large integrated resin body bumper	Pare-chocs large en resine monobloc	brouillon	gemma
+bad240			ignorer	debogage (auto)
+bad2c4	Issuing card...	Distribution de la carte en cours...	brouillon	gemma
+bad2d8	Please wait a moment	Veuillez patienter...	brouillon	gemma
+bad2f0	No card inserted	Aucune carte n'est inseree	brouillon	gemma
+bad30c	Please insert card	Veuillez inserer la carte	brouillon	gemma
+bad328			ignorer	debogage (auto)
+bad344	Please wait a moment	Veuillez patienter...	brouillon	gemma
+bad35c			ignorer	debogage (auto)
+bad37c	Please wait a moment	Veuillez patienter...	brouillon	gemma
+bad394	Writing...	Ecriture en cours...	brouillon	gemma
+bad3a4	Please wait a moment	Veuillez patienter...	brouillon	gemma
+bad3bc	Distance from car center to center path: %f	Distance entre le centre de la voiture et le trace : %f	brouillon	gemma
+bad604			ignorer	debogage (auto)
+bad610	Write/Post	Ecriture	brouillon	gemma
+bad61c			ignorer	debogage (auto)
+bad640			ignorer	debogage (auto)
+bad694			ignorer	debogage (auto)
+bad6d0	- Basic Controls ----------------------------------------------------------------------	- Commandes de base ----------------------------------------------------------------------------	brouillon	gemma
+bad728	[/]          Accelerator / Brake	[/]          Accelerateur / Frein	brouillon	gemma
+bad750	[/]          Steer Left / Right	[/]          Volant Gauche / Droite	brouillon	gemma
+bad774			ignorer	debogage (auto)
+bad798			ignorer	debogage (auto)
+bad7c8			ignorer	debogage (auto)
+bad7f8			ignorer	debogage (auto)
+bad820			ignorer	debogage (auto)
+bad878			ignorer	debogage (auto)
+bad8d0			ignorer	debogage (auto)
+bad928			ignorer	debogage (auto)
+bad980			ignorer	debogage (auto)
+bad9b4	sun color        Sun Color (Radial gradient from the sun)	couleur du soleil (degrade radial provenant du soleil)	brouillon	gemma
+bad9f4	mie color        Light attenuation due to atmospheric scattering (multiplicative fog)	mie color        Attenuation de la lumiere par diffusion atmospherique (fog multiplicatif)	brouillon	gemma
+bada30	Rayleigh color: Light intensity due to atmospheric scattering (Additive Fog)	Couleur Rayleigh : intensite lumineuse due a la diffusion atmospherique (Fog additif)	brouillon	gemma
+bade1c	Right is Gold	L'or est a droite	brouillon	gemma
+bade24	The one on the right is Silver	L'argent est a droite	brouillon	gemma
+bade2c	Tag Panel Position	Position du panneau tag	brouillon	gemma
+bade40	Difference from center	Difference par rapport au centre	brouillon	gemma
+bade50	Distance from car center to center path:	Distance entre le centre de la voiture et le trace :	brouillon	gemma
+badeb8	Waiting for card insertion	En attente de l'insertion de la carte	brouillon	gemma
+badec8	Please wait a moment.	Veuillez patienter un instant	brouillon	gemma
+badef8	[How to Use Cards]	[Utilisation de la carte]	brouillon	gemma
+badf10	"ALT + SHIFT + , : Select Card (Refer to ""InidCrdxxx.crd"" in the bottom right of the screen)"	"ALT + SHIFT + ,  : Selection de la carte (Veuillez vous referer a ""InidCrdxxx.crd"" en bas a droite de l'ecran)"	brouillon	gemma
+badf64			ignorer	debogage (auto)
+badf88	Card Output (Not Saved)	ALT + SHIFT + END: Carte emise (non sauvegarde)	brouillon	gemma
+badfc0	"load"" Generates the car from the selected slot"	"load"" Genere la voiture du slot selectionne"	brouillon	gemma
+badff0	"Save"" Saves the current car configuration to the selected slot."	"sauvegarder"" Enregistre la configuration actuelle de la voiture dans l'emplacement selectionne"	brouillon	gemma
+bae030	Writing to card... The card will be ejected after writing is complete.	Ecriture sur la carte en cours... La carte sera ejectee apres l'operation.	brouillon	gemma
+bae080	Race Test cannot be ended while accessing the card. Please be aware of this in advance.	Impossible de terminer le Race Test pendant l'acces a la carte. Veuillez en tenir compte.	brouillon	gemma
+bae128	Yellow	Jaune	brouillon	gemma
+bae134	Green	Vert	brouillon	gemma
+bae140	Blue	Bleu	brouillon	gemma
+bae148	Rainbow	Rainbow	brouillon	gemma
+bae154	Normal	Normal	brouillon	gemma
+bae15c	Scorching Heat	Chaleur ardente	brouillon	gemma
+bae164	Whirlwind	Tourbillon	brouillon	gemma
+bae16c	Lightning Flash	Eclair	brouillon	gemma
+bae174	Malice	Mauvais esprit	brouillon	gemma
+bae17c	Supreme King	Souverain	brouillon	gemma
+bae184	Flight	Envol	brouillon	gemma
+bae200	Copied everything except the character parameters for %s to rivalscene.	Tout, sauf les parametres autour du personnage de %s, a ete copie dans rivalscene.	brouillon	gemma
+bae250	Light info saved to %s.	Les infos des phares ont ete sauvegardees dans %s.	brouillon	gemma
+bae274	Failed to save light information to %s.	Impossible de sauvegarder les infos des phares dans %s.	brouillon	gemma
+bae2a0			ignorer	debogage (auto)
+bae2c8	Failed to load light information from %s.	Impossible de lire les infos des phares depuis %s.	brouillon	gemma
+bae36c	Generated car for slot %d (%s).	La voiture du slot %d (%s) a ete generee.	brouillon	gemma
 bae394				
 bae3c4				
-bae7ac				
-bae7dc				
-bae7f0				
-bae83c				
-bae850				
-baecd4				
-baecfc				
-baed74				
-baed90				
-baed98				
-baeda4				
-baedb0				
-baedc0				
-baedd0				
-baef40				
-baef58				
-baef60				
-baef6c				
-baef78				
-baef84				
-baef90				
-baefa8				
-baefcc				
-baf368				
-baf3a8				
-baf610				
-baf618				
-baf620				
-baf628				
-baf630				
-baf63c				
-baf6f0				
-baf6fc				
-baf704				
-baf70c				
-baf718				
-baf720				
-baf738				
-baf740				
-baf748				
-baf750				
-baf758				
-baf760				
+bae7ac	A key already exists at that time.	Une cle existe deja a cette heure-la.	brouillon	gemma
+bae7dc	Saved to %s	Enregistre dans %s	brouillon	gemma
+bae7f0			ignorer	debogage (auto)
+bae83c			ignorer	debogage (auto)
+bae850			ignorer	debogage (auto)
+baecd4	Uploading screenshot...	Telechargement de la capture d'ecran en cours...	brouillon	gemma
+baecfc	Please wait a moment...	Veuillez patienter un instant...	brouillon	gemma
+baed74	Set time release status	Configuration de la liberation du temps	brouillon	gemma
+baed90	Settings	Parametres	brouillon	gemma
+baed98	Stream Status	Etat de la diffusion	brouillon	gemma
+baeda4	Default State	Etat initial	brouillon	gemma
+baedb0	Momiji+ A	Momiji+ A	brouillon	gemma
+baedc0	Hakone + B	Hakone + B	brouillon	gemma
+baedd0	All Models [+ C]	Tous les modeles + C	brouillon	gemma
+baef40	Car Unlock Campaign	Campagne de deblocage des modeles	brouillon	gemma
+baef58	Not held	Non organise	brouillon	gemma
+baef60	Event - ER34	Evenement - ER34	brouillon	gemma
+baef6c	Event - BRZ	Evenement - BRZ	brouillon	gemma
+baef78	Event - EVO5	Evenement - EVO5	brouillon	gemma
+baef84	Event - EVO6	Evenement - EVO6	brouillon	gemma
+baef90	Plays Required	Nombre de parties necessaires	brouillon	gemma
+baefa8	Duration (days from current time)	Duree (nombre de jours depuis l'heure actuelle)	brouillon	gemma
+baefcc	Reflect ( `)	Reflexion ( `)	brouillon	gemma
+baf368			ignorer	debogage (auto)
+baf3a8			ignorer	debogage (auto)
+baf610	Lake Akina	Lac d'Akina	brouillon	gemma
+baf618	Myogi	Myogi	brouillon	gemma
+baf620	Akagi	Akagi	brouillon	gemma
+baf628	Akina	Akina	brouillon	gemma
+baf630	Irohazaka	Irohazaka	brouillon	gemma
+baf63c	Tsukuba	Tsukuba	brouillon	gemma
+baf6f0	Settings	Parametres de configuration	brouillon	gemma
+baf6fc	Gender	Sexe	brouillon	gemma
+baf704	Microtransactions	Paiement	brouillon	gemma
+baf70c	Patch Unlocked	Deblocage de patch	brouillon	gemma
+baf718	Gakuto	Gakuto	brouillon	gemma
+baf720	Default Avatar	Avatar initial	brouillon	gemma
+baf738	None	Aucun	brouillon	gemma
+baf740	Got it	Pret	brouillon	gemma
+baf748	Vol. 1	Premier volet	brouillon	gemma
+baf750	Vol. 2	Deuxieme volet	brouillon	gemma
+baf758	Vol. 3	3eme volet	brouillon	gemma
+baf760	Vol. 4	Vol. 4	brouillon	gemma

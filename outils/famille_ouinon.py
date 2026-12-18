@@ -9,6 +9,9 @@ MOTS = {'yes': {'en': 'YES', 'fr': 'OUI'}, 'no': {'en': 'NO', 'fr': 'NON'}}
 ARGENT = [(0, (255, 255, 255)), (0.45, (205, 210, 215)), (0.5, (120, 126, 132)), (0.75, (175, 180, 186)), (1, (240, 242, 245))]
 GROS = [(28, 78, 228, 240), (288, 78, 488, 240)]       # zone de texte des 2 gros boutons (x0,y0,x1,y1)
 PETIT = (535, 30, 640, 120)
+ANNEAU_INT = 31   # bord interieur du 2e cadre
+YMIR = 186   # ligne sous le nouveau mot
+ANNEAU = 38   # epaisseur des deux cadres emboites des gros boutons (px)
 def sorte(p):
     t = open(os.path.join(IMG, '..', '..', 'travail', 'images', 'tri.tsv'), encoding='utf-8')  # non utilise
 def vider_petit(img, x0=516, y0=0, x1=660, y1=132):
@@ -27,11 +30,58 @@ def vider_petit(img, x0=516, y0=0, x1=660, y1=132):
     noir = interieur > 0
     z[noir, :3] = 0; z[noir, 3] = 255
     a[y0:y1, x0:x1] = z; img.paste(Image.fromarray(a))
+def masque_texte(o, k):
+    """Pixels du texte d'un gros bouton : ecart entre l'original et un flou median (lettres contrastees), dilate."""
+    import numpy as np, cv2
+    a = np.array(o.convert('RGB')).astype(np.int16); g = cv2.cvtColor(a.astype(np.uint8), cv2.COLOR_RGB2GRAY)
+    x0, y0, x1, y1 = GROS[k]; m = np.zeros(g.shape, np.uint8)
+    z = g[y0:y1, x0:x1]; fond = cv2.medianBlur(z, 31)
+    m[y0:y1, x0:x1] = (np.abs(z.astype(int) - fond) > 28).astype(np.uint8) * 255
+    hsv = cv2.cvtColor(a.astype(np.uint8), cv2.COLOR_RGB2HSV)[y0:y1, x0:x1]
+    m[y0:y1, x0:x1] |= ((hsv[..., 2] > 150)).astype(np.uint8) * 255      # lettres claires (argent, cuivre, cyan)
+    n, lab, st, _ = cv2.connectedComponentsWithStats(m)
+    for i in range(1, n):
+        if st[i, cv2.CC_STAT_AREA] < 25: m[lab == i] = 0
+    m = cv2.morphologyEx(m, cv2.MORPH_CLOSE, np.ones((9, 9), np.uint8))
+    return Image.fromarray(cv2.dilate(m, np.ones((11, 11), np.uint8)))
+def remplir_doux(a, zone):
+    """Remplit zone par interpolation (Telea a basse resolution) + grain releve sur la partie propre du fond."""
+    import numpy as np, cv2
+    rgb = a[..., :3].copy(); m = zone.astype(np.uint8) * 255; H, W = m.shape; k = 4
+    pt = cv2.resize(rgb, (W // k, H // k), interpolation=cv2.INTER_AREA); mt = cv2.resize(m, (W // k, H // k), interpolation=cv2.INTER_NEAREST)
+    lisse = cv2.resize(cv2.inpaint(pt, cv2.dilate(mt, np.ones((3, 3), np.uint8)), 6, cv2.INPAINT_TELEA), (W, H), interpolation=cv2.INTER_CUBIC)
+    lisse = cv2.GaussianBlur(lisse, (0, 0), 3)
+    propre = (cv2.erode((a[..., 3] > 128).astype(np.uint8), np.ones((51, 51), np.uint8)) > 0) & ~zone
+    hp = rgb.astype(np.float32) - cv2.GaussianBlur(rgb, (0, 0), 3).astype(np.float32)
+    grain = hp[propre]; rng = np.random.default_rng(0)
+    g = grain[rng.integers(0, len(grain), H * W)].reshape(H, W, 3) if len(grain) else 0
+    rempli = np.clip(lisse.astype(np.float32) + 0.6 * g, 0, 255).astype(np.uint8)
+    out = a.copy(); out[zone, :3] = rempli[zone]
+    return out
 def rendre(src, mot, lang):
     o = Image.open(src).convert('RGBA')
     e = o.copy()
+    import numpy as np, cv2
     for (cx0, cx1), (x0, y0, x1, y1) in zip(((0, 262), (262, 516)), GROS):   # chaque bouton isole : LaMa ne recopie pas le voisin
-        morceau = style.effacer(o.crop((cx0, 0, cx1, 260)), [(x0 - cx0, y0, x1 - cx0, y1)])
+        c = o.crop((cx0, 0, cx1, 260)); a = np.array(c)
+        opaque = (a[..., 3] > 128).astype(np.uint8)
+        interieur = cv2.erode(opaque, np.ones((2 * ANNEAU + 1, 2 * ANNEAU + 1), np.uint8))
+        # 1) bas du cadre refait par symetrie verticale du haut (le texte japonais le recouvrait)
+        ys, xs = np.nonzero(opaque); cy = (ys.min() + ys.max()) / 2.0
+        miroir = a.copy()
+        for y in range(int(cy) + 1, a.shape[0]):
+            ys_ = int(round(2 * cy - y))
+            if 0 <= ys_ < a.shape[0]: miroir[y] = a[ys_]
+        anneau_bas = (opaque > 0) & (interieur == 0)
+        anneau_bas[:int(cy) + 1] = False
+        anneau_bas[YMIR:] |= opaque[YMIR:] > 0          # sous le nouveau mot : tout le bas refait par symetrie
+        a[anneau_bas] = miroir[anneau_bas]
+        # 2) interieur efface par LaMa (seulement dans la zone de texte, jamais le cadre)
+        c = Image.fromarray(a, 'RGBA')
+        lettres = np.array(masque_texte(o, 0 if cx0 == 0 else 1).crop((cx0, 0, cx1, 260))) > 0
+        zone = cv2.erode(opaque, np.ones((2 * ANNEAU_INT + 1, 2 * ANNEAU_INT + 1), np.uint8)) > 0
+        zone &= ~anneau_bas; zone[:66] = False
+        morceau = Image.fromarray(remplir_doux(a, zone), 'RGBA')
         e.paste(morceau, (cx0, 0))
     vider_petit(e)
     f = style.police('rodin', 120)

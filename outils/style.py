@@ -39,7 +39,7 @@ def ajuster(img, wmax, hmax):
     return img.resize((max(1, int(img.width * s)), max(1, int(img.height * s))), Image.LANCZOS) if s < 1 else img
 def poser_centre(fond, c, cx, cy): fond.alpha_composite(c, (int(cx - c.width / 2), int(cy - c.height / 2)))
 _lama = None
-def effacer(rgba, boites, pad=4, passes=2, echelle=2):
+def effacer(rgba, boites, pad=4, passes=2, echelle=2, masque=None):
     """Efface (LaMa large, cuda) les rectangles boites=[(x0,y0,x1,y1)] ; garde l'alpha d'origine. Renvoie RGBA."""
     global _lama
     MIT = 'H:/outils-trad/manga-image-translator'
@@ -53,6 +53,9 @@ def effacer(rgba, boites, pad=4, passes=2, echelle=2):
         W, H = rgba.size; rgb = np.array(fond.convert('RGB').resize((W * echelle, H * echelle), Image.LANCZOS))
         m = np.zeros(rgb.shape[:2], np.uint8)
         for x0, y0, x1, y1 in boites: m[max(0, y0 - pad) * echelle:(y1 + pad) * echelle, max(0, x0 - pad) * echelle:(x1 + pad) * echelle] = 255
+        if masque is not None:   # n'effacer que le texte (masque L de la taille de rgba), limite aux boites
+            mm = np.array(masque.resize((W * echelle, H * echelle), Image.NEAREST)) > 0
+            m = np.where(mm & (m > 0), 255, 0).astype(np.uint8)
         for _ in range(passes):
             rgb = asyncio.run(dispatch(Inpainter.lama_large, rgb, m, InpainterConfig(), 2048, 'cuda'))
         out = np.array(Image.fromarray(rgb).resize((W, H), Image.LANCZOS))

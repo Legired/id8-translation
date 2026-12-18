@@ -55,6 +55,8 @@ Translation files are TSV (tab-separated, UTF-8) with columns `id | en | fr | st
 - So: extract images from the `.xaf` archives, and ship our translated `.abr` / `.efo` as **loose files** in `data/ACROBATA/` (archives untouched).
 
 ## Image pipeline
+Full method, layers already found and style rules: [`docs/images.md`](docs/images.md). Families: `python outils/familles.py`.
+
 Images are rebuilt **from the game's own layers**, never by AI inpainting or mirroring: empty frames and empty backgrounds found in other textures, then the motif (D logo, D Coin, X) in the right colour, then the text. Colours are matched to the original (Lab). Each family goes through a comparison sheet (JP | EN | FR) and is validated before injection.
 
 1. `outils/images.py extraire`: every texture from the `.xaf` archives to `travail/images/jp/` + `index.tsv`.

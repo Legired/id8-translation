@@ -20,6 +20,7 @@ Read `README.md` first. Then read `lots.md` and `glossaire.tsv` before translati
 - `statut` values: empty (to do), `fait` (translated), `relu` (reviewed by the other person), `ignorer`, `doute` (explain in `note`).
 
 ## Images
+- **Read `docs/images.md` before any image work**: rebuild from the game's own layers (empty frames, backgrounds, motifs), never LaMa or mirroring; colours matched to the original; one script per family; comparison sheet validated by the other person before injection. Pick a family in `traductions/images/textures.tsv` and claim it in `lots.md`.
 - Source = the `.xaf` archives (original Japanese). A loose `data/ACROBATA/` folder, if present, is a third-party English patch: never use it as a source.
 - Deliver translated `.abr`/`.efo` as loose files in `data/ACROBATA/`.
 

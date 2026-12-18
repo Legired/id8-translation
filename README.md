@@ -47,13 +47,26 @@ Translation files are TSV (tab-separated, UTF-8) with columns `id | en | fr | st
 ## Numbers (Japanese source)
 - Executable: 6,197 texts (4,601 unique, ~42,000 characters). Some are debug strings: mark them `ignorer`.
 - Monologues: 9,772 lines (8,971 unique, ~205,000 characters). Still to confirm in game that they are displayed and not voice-only.
-- UI images: ~3,500 textures in `ACROBATA` (`.abr`, `.efo`). The image pipeline (LaMa erasing + text rendering per language) is not built yet.
+- UI images: ~3,900 textures in `ACROBATA` (`.abr`, `.efo`), 397 unique ones carry Japanese text. See the image pipeline below.
 
 ## Images: where the Japanese originals are
 - The **original Japanese UI textures are inside `data/ACROBATA.xaf` and `data/ACROBATA_PATCH.xaf`**. A clean SBZZ 1.00.00 install has no `data/ACROBATA/` folder.
 - Some copies have a third-party **English patch as loose files in `data/ACROBATA/`**: the game reads loose files **before** the archives. Never use those as a source (we redo everything from scratch).
 - So: extract images from the `.xaf` archives, and ship our translated `.abr` / `.efo` as **loose files** in `data/ACROBATA/` (archives untouched).
-- The image pipeline itself (extract, OCR triage, LaMa erasing, EN/FR text rendering, comparison sheets) is not built yet.
+
+## Image pipeline
+Images are rebuilt **from the game's own layers**, never by AI inpainting or mirroring: empty frames and empty backgrounds found in other textures, then the motif (D logo, D Coin, X) in the right colour, then the text. Colours are matched to the original (Lab). Each family goes through a comparison sheet (JP | EN | FR) and is validated before injection.
+
+1. `outils/images.py extraire`: every texture from the `.xaf` archives to `travail/images/jp/` + `index.tsv`.
+2. `outils/tri_images.py`: text detection + OCR, keeps the textures with Japanese (`travail/images/tri.tsv`).
+3. `outils/brouillon_gemma.py images`: local EN/FR drafts of the OCR'd text into `traductions/images/images.tsv`.
+4. One script per family renders `travail/images/a-valider/{en,fr}/` and a `planche_<family>.png`:
+   - `outils/famille_ouinon2.py`: YES/NO buttons (validated);
+   - `outils/famille_continuer.py`: continue screen (photo buttons; texts in `traductions/images/continuer.tsv`), to validate.
+   Shared helpers: `outils/style.py` (fonts, metal gradients, outlines, shadows), `outils/fonds.py` (finding layers in other textures).
+5. Validated renders are moved to `travail/images/valide/{en,fr}/`; `outils/injecter_images.py --langue en|fr` converts them to DDS at the exact same size/format and writes loose `.abr`/`.efo` to `data/ACROBATA/` (existing loose files backed up; `--retirer` puts them back).
+
+`traductions/images/textures.tsv` lists every texture with Japanese text, its family and its status (`valide`, `a valider`, `a faire`) and the script that renders it. Pick a family there before starting, as with `lots.md`.
 
 ## Local drafts
 - LM Studio + Gemma 4 26B-A4B (Q4_K_M) gave the best tone in our 150-line benchmark (PLaMo 3 Translate 8B close behind and 3x faster). Drafts are only a starting point: visible text (story, menus, messages) must be reviewed.

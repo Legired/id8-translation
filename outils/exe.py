@@ -2,7 +2,7 @@
 Une chaine n'est retenue que si son adresse (VA) apparait comme valeur 32 bits ailleurs dans l'exe :
 ca elimine le bruit (donnees binaires qui ressemblent a du Shift-JIS) et donne les references a corriger
 si la traduction ne tient pas en place."""
-import struct, re, sys, csv, collections
+import os, struct, re, sys, csv, collections
 def pe(d):
     e = struct.unpack_from('<I', d, 0x3C)[0]
     nsec = struct.unpack_from('<H', d, e + 6)[0]; opt = struct.unpack_from('<H', d, e + 20)[0]
@@ -117,10 +117,12 @@ def injecter(src, dst, traductions, codage='cp932', deplacer=True, refs_donnees=
                 dans_code = text['raw'] <= r < text['raw'] + text['rsz']
                 if dans_code and d[r - 1] not in OPCODES and not (d[r - 2] == 0xC7):
                     rapport['refs_douteuses'] += 1; continue
-                if not dans_code and not refs_donnees:
+                if not dans_code and (not refs_donnees or (callable(refs_donnees) and not refs_donnees(c['off'], r))):
                     rapport['refs_douteuses'] += 1; continue
                 if not dans_code and not pointeur_de_table(d, r, base):
                     rapport['refs_douteuses'] += 1; continue
+                if not dans_code and os.environ.get('ID8_DUMP'):
+                    open(os.environ['ID8_DUMP'], 'a').write('%x\n' % r)
                 struct.pack_into('<I', d, r, va + p); rapport['refs'] += 1
             p += len(b) + 1
     open(dst, 'wb').write(d)

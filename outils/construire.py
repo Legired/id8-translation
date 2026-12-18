@@ -43,4 +43,13 @@ for p in sorted(glob.glob(os.path.join(R, 'extraits', 'exe', '*.tsv'))):
         if o not in trad and o not in ignores and e['japonais'].strip() in par_jp:
             trad[o] = par_jp[e['japonais'].strip()]
 print('textes identiques ailleurs dans l\'exe :', len(trad) - avant)
-print('exe :', len(trad), 'textes', exe.injecter(src, os.path.join(J, cfg['exe']), trad, deplacer=not args.sans_deplacement, refs_donnees=not args.code_seulement))
+def filtre_refs():
+    """Refs dans les donnees : toutes, aucune (--code-seulement), ou seulement la liste de ID8_REFS (diagnostic), moins travail/refs_interdites.txt."""
+    if args.code_seulement: return False
+    interdit = set()
+    fi = os.path.join(commun.RACINE, 'outils', 'refs_interdites.txt')   # refs de donnees qui font planter le jeu (zone 0xDD), trouvees par dichotomie
+    if os.path.exists(fi): interdit = {int(x, 16) for x in open(fi).read().split()}
+    liste = os.environ.get('ID8_REFS')
+    ok = {int(x, 16) for x in open(liste).read().split()} if liste else None
+    return lambda off, r: r not in interdit and (ok is None or r in ok)
+print('exe :', len(trad), 'textes', exe.injecter(src, os.path.join(J, cfg['exe']), trad, deplacer=not args.sans_deplacement, refs_donnees=filtre_refs()))

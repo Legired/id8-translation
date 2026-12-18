@@ -7,6 +7,8 @@ Read this before touching an image. The goal is that every translated texture lo
 2. `python outils/tri_images.py`: text detection + OCR gives `travail/images/tri.tsv` (needs manga-image-translator, CUDA).
 3. `python outils/familles.py`: groups the 397 textures that have Japanese into families. It writes `travail/images/familles.txt` (local, with the Japanese) and refreshes `traductions/images/textures.tsv`.
 
+4. `python outils/calques.py masques` then `python outils/calques.py chercher` (about 2 h, resumable): for every texture, lists in `travail/images/calques.tsv` the other textures that share its frame/background (offset `dx,dy`), and whether they are clean where ours has text (`couvre_texte = propre`, low `bords` = few edges there = probably no text). Start each family from there, then check by eye.
+
 Never use a loose `data/ACROBATA/` folder as a source: it is a third-party English patch. The originals are in the `.xaf` files.
 
 ## 1. Pick a family

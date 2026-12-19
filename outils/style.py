@@ -39,6 +39,14 @@ def calque(m, arrets, contours=(), ombre=None, pad=30):
 def ajuster(img, wmax, hmax):
     s = min(wmax / img.width, hmax / img.height, 1.0)
     return img.resize((max(1, int(img.width * s)), max(1, int(img.height * s))), Image.LANCZOS) if s < 1 else img
+def verifier_masque(grand, petit, zone, tol=1, rayon=8):
+    """Verifie que le petit masque (agrandi a la taille du grand bouton) tombe sur le bouton, dans zone = (x0,y0,x1,y1). Renvoie (dx, dy, correlation)."""
+    f = Image.new('RGBA', grand.size, (70, 70, 70, 255)); f.alpha_composite(grand)
+    g = np.array(f.convert('L')).astype(float); m = np.array(petit.convert('L').resize(grand.size, Image.LANCZOS)).astype(float); x0, y0, x1, y1 = zone
+    c, dx, dy = max((np.corrcoef(g[y0:y1, x0:x1].ravel(), m[y0 + v:y1 + v, x0 + u:x1 + u].ravel())[0, 1], u, v)
+                    for u in range(-rayon, rayon + 1) for v in range(-rayon, rayon + 1))
+    if max(abs(dx), abs(dy)) > tol or c < 0.6: raise SystemExit('le masque ne tombe pas sur le bouton : decalage (%d, %d), correlation %.2f' % (dx, dy, c))
+    return dx, dy, c
 def poser_centre(fond, c, cx, cy): fond.alpha_composite(c, (int(cx - c.width / 2), int(cy - c.height / 2)))
 _lama = None
 def effacer(rgba, boites, pad=4, passes=2, echelle=2, masque=None):

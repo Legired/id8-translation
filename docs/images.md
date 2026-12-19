@@ -42,6 +42,9 @@ If a piece really exists nowhere (for example a photo half hidden by the text), 
 - Images may have accents (unlike the exe and the monologues).
 - Fonts: the game uses New Rodin B/EB, Matisse V B, New Cezanne B, SEGA Kaku/Maru Gothic, Rodin L. We use FOT-NewRodinProN-EB for titles. `outils/style.py` has the effects: `masque_txt` (italic by shearing), `degrade` (metal gradient), `calque` (stacked outlines + drop shadow), `ajuster` (fit to a box), `poser_centre`.
 - Copy the original's look: same italic, same silver/metal gradient, same outline colours (dark, then copper or cyan rim), same position and size. Measure on the original, don't guess.
+- **Same size as the Japanese**: measure its line boxes and set ours to the same height inside the same box. Running over the frame is fine, as in the original, but not further out than the Japanese. If a word does not fit, choose a shorter wording instead of shrinking it.
+- Small and big versions of a button use the same text layout, only scaled. Compare the **visible** text height with the original: a black rim on a black background does not count.
+- **Always check that a small mask image lies on its big button** (most likely the glow mask): `style.verifier_masque()` overlays them and stops the script if they are more than 1 px apart.
 - Keep the layout: if the original subtitle is on two lines, ours is too, with the same size for both lines.
 
 ## 4. Validate

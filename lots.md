@@ -89,9 +89,10 @@ To confirm in game first: are they displayed on screen?
 ## Open points (remove a line when it is settled)
 | Point | Who | Status |
 |---|---|---|
-| Z_select: accept the sheet and the wording (CHALLENGE / NOT NOW, RELEVER LE DEFI / PAS MAINTENANT) | Legired | open |
+| Z_select: accept the sheet and the wording (TRY IT / NOT NOW, J'Y VAIS / PLUS TARD) | Legired | open |
+| Z_select: see it in game (injected in Endprodukt's test copy with `injecter_images.py --langue en --essai`) | Endprodukt | open |
+| 2 PNGs named `CMN_cnt_time_S_n_D8` (`CRSmain_a`, `RACload_T_n`) stand for several different textures: only the first one is extracted, `injecter_images.py` warns and leaves the others | | libre |
 | Monologues: our two game copies have different `data/MONOLOGUE` files, so the ids differ. Endprodukt does not touch `traductions/monologues/` until we decide | both | open |
-| `injecter_images.py`: textures with the same name in one file share one PNG, only the last one is replaced (51 PNGs, 2 of them with different content). Fix before testing Z_select in game | | libre |
 | Hardcoded `H:/outils-trad/...` paths in `fonds.py`, `famille_ouinon.py`, `efface_images.py`, `tri_images.py`, `style.py` (LaMa) | | libre |
 
 ## Tools still to build

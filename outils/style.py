@@ -2,7 +2,9 @@
 import os, sys, asyncio
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
-POLICES = {'rodin': 'C:/Users/Legi/AppData/Local/Microsoft/Windows/Fonts/FOT-NewRodinProN-EB.ttf'}
+import commun
+# chemin de la police : cle facultative "police" de config.json, sinon l'emplacement par defaut
+POLICES = {'rodin': commun.config().get('police', 'C:/Users/Legi/AppData/Local/Microsoft/Windows/Fonts/FOT-NewRodinProN-EB.ttf')}
 def police(nom, t): return ImageFont.truetype(POLICES.get(nom, nom), t)
 def masque_txt(txt, f, italique=0.2, marge=40, espace=0):
     """Masque L du texte (italique par cisaillement), recadre avec marge."""

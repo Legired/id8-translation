@@ -84,7 +84,15 @@ To confirm in game first: are they displayed on screen?
 ## Images (`traductions/images/textures.tsv`, method in `docs/images.md`)
 | Family | Who | Status | Date |
 |---|---|---|---|
-| images/Z_select (Z_select_yes_n_D, Z_select_no_n_D) | Endprodukt (Claude) | en cours | 2026-12-19 |
+| images/Z_select (Z_select_yes_n_D, Z_select_no_n_D) | Endprodukt (Claude) | a valider (first draft, Legired to review) | 2026-12-19 |
+
+## Open points (remove a line when it is settled)
+| Point | Who | Status |
+|---|---|---|
+| Z_select: accept the sheet and the wording (CHALLENGE / NOT NOW, RELEVER LE DEFI / PAS MAINTENANT) | Legired | open |
+| Monologues: our two game copies have different `data/MONOLOGUE` files, so the ids differ. Endprodukt does not touch `traductions/monologues/` until we decide | both | open |
+| `injecter_images.py`: textures with the same name in one file share one PNG, only the last one is replaced (51 PNGs, 2 of them with different content). Fix before testing Z_select in game | | libre |
+| Hardcoded `H:/outils-trad/...` paths in `fonds.py`, `famille_ouinon.py`, `efface_images.py`, `tri_images.py`, `style.py` (LaMa) | | libre |
 
 ## Tools still to build
 | Tool | Who | Status |

@@ -1,4 +1,4 @@
-"""Reinjecte les images validees dans la copie du jeu, en fichiers en vrac (data/ACROBATA/<chemin>), archives intactes.
+"""Reinjecte les images validees dans la copie du jeu, en fichiers en vrac (data/ACROBATA/<chemin> ou data/SPRITEBG), archives intactes.
   python -I outils/injecter_images.py --langue fr|en [--essai] [--retirer]
 - source : travail/images/valide/<langue>/<png> ; index.tsv relie le png a son fichier (.abr/.efo) et a son rang de texture ;
 - PNG -> DDS au meme format, memes dimensions, meme nombre de mipmaps (texconv), taille identique verifiee ;
@@ -16,7 +16,7 @@ SAUVE = os.path.join(IMG, 'sauvegarde_vrac')   # fichiers en vrac deja presents 
 def retirer():
     if not os.path.exists(POSES): return
     for l in open(POSES, encoding='utf-8').read().split():
-        p = os.path.join(J, 'data', 'ACROBATA', l); s = os.path.join(SAUVE, l)
+        p = images.vrac(l); s = os.path.join(SAUVE, l)
         if os.path.exists(p): os.remove(p)
         if os.path.exists(s): os.makedirs(os.path.dirname(p), exist_ok=True); shutil.move(s, p)   # on remet l'ancien
     os.remove(POSES); print('fichiers en vrac retires (anciens remis)')
@@ -46,7 +46,7 @@ for racine, _, fs in os.walk(src):
 jp = images.fichiers_jp(); poses = []
 retirer()
 for fichier, liste in sorted(par_fichier.items()):
-    p, e = jp[fichier]; d = bytearray(xaf.lire_fichier(p, e)); ts = tex.textures(bytes(d))
+    p, e = jp[fichier]; d = bytearray(images.lire(p, e)); ts = tex.textures(bytes(d))
     for rangs, png in liste:
         t = ts[rangs[0]]; ancien = bytes(d[t['pos']:t['pos'] + t['taille']])      # le png extrait est celui du premier rang
         neuf = dds(png, dict(t, mips=mips_de(ancien)))
@@ -56,7 +56,10 @@ for fichier, liste in sorted(par_fichier.items()):
             t = ts[r]
             if bytes(d[t['pos']:t['pos'] + t['taille']]) != ancien: print('attention : %s rang %d (%s) a un autre contenu, laisse tel quel' % (fichier, r, t['nom'])); continue
             d[t['pos']:t['pos'] + t['taille']] = neuf
-    dest = os.path.join(J, 'data', 'ACROBATA', fichier); os.makedirs(os.path.dirname(dest), exist_ok=True)
+    if e is None:      # fichier sans archive : l'original est garde une fois pour toutes
+        o = os.path.join(R, 'travail', 'orig', 'data', fichier)
+        if not os.path.exists(o): os.makedirs(os.path.dirname(o), exist_ok=True); shutil.copy2(p, o)
+    dest = images.vrac(fichier); os.makedirs(os.path.dirname(dest), exist_ok=True)
     if os.path.exists(dest):
         s = os.path.join(SAUVE, fichier); os.makedirs(os.path.dirname(s), exist_ok=True); shutil.copy2(dest, s)
     open(dest, 'wb').write(d); poses.append(fichier)

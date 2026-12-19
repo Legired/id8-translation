@@ -235,7 +235,7 @@ XRKmain030_clear_06_n_D7	clear_n_D	a faire
 XRKmain030_clear_05_n_D7	clear_n_D	a faire	
 CMN_makerLogo_S_n_D8	makerLogo_S_n_D	a faire	
 ADVmain040_font_n_D7	font_n_D	a faire	
-ADVmain050_traffic_n_D7	traffic_n_D	a faire	
+ADVmain050_traffic_n_D7	traffic_n_D	a valider	famille_avertissements.py
 ADVrank_E_top01_a_D8	E_top_a_D	a faire	
 ADVrank_E_title_n_D7	E_title_n_D	a faire	
 ADVrank_E_panel_n_D7	E_panel_n_D	a faire	
@@ -396,3 +396,11 @@ RSLmain023_Z_select_no_n_D8	Z_select_no_n_D	a valider	famille_zselect.py
 XRKmain030_image_05_n_D7	image_n_D	a faire	
 XRKmain030_image_05_a_D8	image_a_D	a faire	
 XRKmain010_bg_character_03_a_D8	bg_character_a_D	a faire	
+adv_cardempty	avertissements	a valider	famille_avertissements.py
+adv_cardnouse	avertissements	a valider	famille_avertissements.py
+adv_cardnoresponse	avertissements	a valider	famille_avertissements.py
+adv_close0	avertissements	a valider	famille_avertissements.py
+adv_close1	avertissements	a valider	famille_avertissements.py
+insertcleaner	avertissements	a valider	famille_avertissements.py
+Common_inst_dialog_temp_m	inst_dialog_temp_m	a faire	
+RAC000_wait_sync_m	wait_sync_m	a faire	

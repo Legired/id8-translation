@@ -1,6 +1,7 @@
 """Images d'interface d'ID8 : extraction des textures japonaises d'origine (archives .xaf, jamais le dossier en vrac).
   python -I outils/images.py extraire     -> travail/images/jp/<fichier>/<texture>.png + travail/images/index.tsv
-ACROBATA_PATCH.xaf remplace ACROBATA.xaf pour un meme chemin."""
+ACROBATA_PATCH.xaf remplace ACROBATA.xaf pour un meme chemin.
+data/SPRITEBG/*.efo (avertissements du demarrage...) n'existe qu'en vrac : chemin 'SPRITEBG/<fichier>', original garde dans travail/orig."""
 import sys, os, csv, subprocess, tempfile, shutil
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import commun, xaf, tex
@@ -15,7 +16,17 @@ def fichiers_jp():
         p = os.path.join(J, 'data', a + '.xaf'); h, es = xaf.entrees(p); cs = xaf.chemins(es)
         for e in es:
             if e['drap'] & 1 and cs[e['i']].lower().endswith(('.abr', '.efo')): out[cs[e['i']]] = (p, e)
+    d = os.path.join(J, 'data', 'SPRITEBG')
+    for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
+        if f.lower().endswith('.efo'):
+            o = os.path.join(R, 'travail', 'orig', 'data', 'SPRITEBG', f); out['SPRITEBG/' + f] = (o if os.path.exists(o) else os.path.join(d, f), None)
     return out
+def lire(p, e):
+    """Contenu d'origine d'une entree de fichiers_jp()."""
+    return open(p, 'rb').read() if e is None else xaf.lire_fichier(p, e)
+def vrac(chemin):
+    """Emplacement du fichier en vrac lu par le jeu."""
+    return os.path.join(J, 'data', *([] if chemin.startswith('SPRITEBG/') else ['ACROBATA']), chemin)
 def png(dds, dest):
     """DDS -> PNG (RGBA non compresse directement, DXT via texconv)."""
     w, h = int.from_bytes(dds[16:20], 'little'), int.from_bytes(dds[12:16], 'little')
@@ -32,7 +43,7 @@ def png(dds, dest):
 def extraire():
     lignes = []
     for chemin, (p, e) in sorted(fichiers_jp().items()):
-        d = xaf.lire_fichier(p, e)
+        d = lire(p, e)
         for k, t in enumerate(tex.textures(d)):
             if t['l'] < 16 or t['h'] < 16: continue
             nom = (t['nom'][:-4] if t['nom'] else 'tex%02d' % k)

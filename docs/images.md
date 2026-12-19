@@ -57,6 +57,7 @@ If a piece really exists nowhere (for example a photo half hidden by the text), 
 
 ## Families done so far
 - `famille_ouinon2.py`: YES/NO buttons (validated). Reference for the layer method.
+- `famille_avertissements.py`: start-up warnings from `data/SPRITEBG` + traffic notice, first draft, to validate. Plain text on plain backgrounds; optional font key `police_kaku` (SEGA KakuGothic DB) in `config.json`, NewRodin without it.
 - `famille_continuer.py`: continue screen (photo buttons), first draft, to validate. The photos are found nowhere else in the game; open question.
 
 ## Never publish

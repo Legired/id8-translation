@@ -85,12 +85,17 @@ To confirm in game first: are they displayed on screen?
 | Family | Who | Status | Date |
 |---|---|---|---|
 | images/Z_select (Z_select_yes_n_D, Z_select_no_n_D) | Endprodukt (Claude) | a valider (first draft, Legired to review) | 2026-12-19 |
+| images/avertissements (start-up warnings: 5 card errors, cleaning card, traffic notice) | Endprodukt (Claude) | a valider (first draft, Legired to review) | 2026-12-19 |
 
 ## Open points (remove a line when it is settled)
 | Point | Who | Status |
 |---|---|---|
 | Z_select: accept the sheet and the wording (TRY IT / NOT NOW, J'Y VAIS / PLUS TARD) | Legired | open |
 | Z_select: see it in game (injected in Endprodukt's test copy with `injecter_images.py --langue en --essai`) | Endprodukt | open |
+| Start-up warnings: accept the sheet and the wording | Legired | open |
+| Start-up warnings: see them in game, above all the gap where the game writes the minutes (`adv_close0`) | Endprodukt | open |
+| `data/SPRITEBG/*.efo` is outside the archives, so it was missing from the list: run `images.py extraire` again (11 more textures). Still to do there: `Common_inst_dialog_temp_m`, `RAC000_wait_sync_m` | | libre |
+| `ADVmain010_warning` (already English) and `ADVmain040_font` (font trademarks) are legal notices: left as they are | Legired | to confirm |
 | 2 PNGs named `CMN_cnt_time_S_n_D8` (`CRSmain_a`, `RACload_T_n`) stand for several different textures: only the first one is extracted, `injecter_images.py` warns and leaves the others | | libre |
 | Monologues: our two game copies have different `data/MONOLOGUE` files, so the ids differ. Endprodukt does not touch `traductions/monologues/` until we decide | both | open |
 | Hardcoded `H:/outils-trad/...` paths in `fonds.py`, `famille_ouinon.py`, `efface_images.py`, `tri_images.py`, `style.py` (LaMa) | | libre |

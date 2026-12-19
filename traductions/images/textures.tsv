@@ -40,8 +40,8 @@ GARnewc010_bg_chara_38_n_D8	bg_chara_n_D	a faire
 CNT_panel_01_a_D8	panel_a_D	a valider	famille_continuer.py
 CRSmain010_panel_13_a_D8	panel_a_D	a faire	
 GOVpass010_panel_01_a_D8	panel_a_D	a faire	
-LIC_panel_02_a_D8	panel_a_D	a faire	
-LICupdt010_panel_02_a_D8	panel_a_D	a faire	
+LIC_panel_02_a_D8	panel_a_D	a valider	famille_permis.py
+LICupdt010_panel_02_a_D8	panel_a_D	a valider	famille_permis.py
 MODmain010_panel_a_D8	panel_a_D	a faire	
 MODmain020_panel_01_a_D8	panel_a_D	a faire	
 TMLmain010_panel_02_a_D8	panel_a_D	a faire	
@@ -61,8 +61,8 @@ CRSmain010_panel_05_a_D8	panel_a_D	a faire
 CRSmain010_panel_06_a_D8	panel_a_D	a faire	
 CRSmain020_panel_04_a_D8	panel_a_D	a faire	
 GOVpass010_panel_02_a_D8	panel_a_D	a faire	
-LIC_panel_01_a_D8	panel_a_D	a faire	
-LICupdt010_panel_01_a_D8	panel_a_D	a faire	
+LIC_panel_01_a_D8	panel_a_D	a valider	famille_permis.py
+LICupdt010_panel_01_a_D8	panel_a_D	a valider	famille_permis.py
 MODmain020_panel_03_a_D8	panel_a_D	a faire	
 MODmain020_panel_05_a_D8	panel_a_D	a faire	
 TMLcstm010_panel_03_a_D8	panel_a_D	a faire	
@@ -116,37 +116,37 @@ RACload_K_advise_15_n_D8	K_advise_n_D	a faire
 RACload_K_advise_16_n_D8	K_advise_n_D	a faire	
 RACload_K_advise_17_n_D8	K_advise_n_D	a faire	
 RACload_K_advise_18_n_D8	K_advise_n_D	a faire	
-GARpart10_headline_n_D8	headline_n_D	a faire	
-GARnewc010_headline_n_D8	headline_n_D	a faire	
-GOVscsh010_headline_n_D8	headline_n_D	a faire	
-GOVstmp010_headline_n_D8	headline_n_D	a faire	
-LICeven020_headline_n_D8	headline_n_D	a faire	
-LICeven070_headline_n_D8	headline_n_D	a faire	
-RSLmain020_headline_n_D8	headline_n_D	a faire	
-RSLmain010_headline_n_D8	headline_n_D	a faire	
-RSLmain021_headline_n_D8	headline_n_D	a faire	
-RSLmain040_headline_n_D8	headline_n_D	a faire	
-RSLmain070_headline_n_D8	headline_n_D	a faire	
-TUNmain010_headline_n_D8	headline_n_D	a faire	
-XRSmain030_headline_n_D8	headline_n_D	a faire	
-XRSmain070_headline_n_D8	headline_n_D	a faire	
-XRZmain070_headline_n_D8	headline_n_D	a faire	
-ZENmain010_headline_n_D8	headline_n_D	a faire	
-CINmain010_headline_a_D8	headline_a_D	a faire	
-GOVestc010_headline_a_D8	headline_a_D	a faire	
-GOVpass010_headline_a_D8	headline_a_D	a faire	
-LICstar030_headline_a_D8	headline_a_D	a faire	
-LICstar030_headline_a_D8	headline_a_D	a faire	
-LICrene010_headline_a_D8	headline_a_D	a faire	
-LICupdt010_headline_a_D8	headline_a_D	a faire	
-LICupdt050_headline_a_D8	headline_a_D	a faire	
-MOD_headline_a_D8	headline_a_D	a faire	
-TMLadvt010_headline_a_D8	headline_a_D	a faire	
-TMLcstm010_headline_a_D8	headline_a_D	a faire	
-TMLdnet010_headline_a_D8	headline_a_D	a faire	
-TMLmain010_headline_a_D8	headline_a_D	a faire	
-TMLplad010_headline_a_D8	headline_a_D	a faire	
-XRKmain010_headline_a_D8	headline_a_D	a faire	
+GARpart10_headline_n_D8	headline_n_D	a valider	famille_titres.py
+GARnewc010_headline_n_D8	headline_n_D	a valider	famille_titres.py
+GOVscsh010_headline_n_D8	headline_n_D	a valider	famille_titres.py
+GOVstmp010_headline_n_D8	headline_n_D	a valider	famille_titres.py
+LICeven020_headline_n_D8	headline_n_D	a valider	famille_titres.py
+LICeven070_headline_n_D8	headline_n_D	a valider	famille_titres.py
+RSLmain020_headline_n_D8	headline_n_D	a valider	famille_titres.py
+RSLmain010_headline_n_D8	headline_n_D	a valider	famille_titres.py
+RSLmain021_headline_n_D8	headline_n_D	a valider	famille_titres.py
+RSLmain040_headline_n_D8	headline_n_D	a valider	famille_titres.py
+RSLmain070_headline_n_D8	headline_n_D	a valider	famille_titres.py
+TUNmain010_headline_n_D8	headline_n_D	a valider	famille_titres.py
+XRSmain030_headline_n_D8	headline_n_D	a valider	famille_titres.py
+XRSmain070_headline_n_D8	headline_n_D	a valider	famille_titres.py
+XRZmain070_headline_n_D8	headline_n_D	a valider	famille_titres.py
+ZENmain010_headline_n_D8	headline_n_D	a valider	famille_titres.py
+CINmain010_headline_a_D8	headline_a_D	a valider	famille_titres.py
+GOVestc010_headline_a_D8	headline_a_D	a valider	famille_titres.py
+GOVpass010_headline_a_D8	headline_a_D	a valider	famille_titres.py
+LICstar030_headline_a_D8	headline_a_D	a valider	famille_titres.py
+LICstar030_headline_a_D8	headline_a_D	a valider	famille_titres.py
+LICrene010_headline_a_D8	headline_a_D	a valider	famille_titres.py
+LICupdt010_headline_a_D8	headline_a_D	a valider	famille_titres.py
+LICupdt050_headline_a_D8	headline_a_D	a valider	famille_titres.py
+MOD_headline_a_D8	headline_a_D	a valider	famille_titres.py
+TMLadvt010_headline_a_D8	headline_a_D	a valider	famille_titres.py
+TMLcstm010_headline_a_D8	headline_a_D	a valider	famille_titres.py
+TMLdnet010_headline_a_D8	headline_a_D	a valider	famille_titres.py
+TMLmain010_headline_a_D8	headline_a_D	a valider	famille_titres.py
+TMLplad010_headline_a_D8	headline_a_D	a valider	famille_titres.py
+XRKmain010_headline_a_D8	headline_a_D	a valider	famille_titres.py
 HDEcmn000_mode_01_n_D8	mode_n_D	a faire	
 HDEcmn000_mode_03_n_D8	mode_n_D	a faire	
 HDEcmn000_mode_04_n_D8	mode_n_D	a faire	
@@ -192,9 +192,9 @@ KDSmain010_select_ep_15_n_D8	select_ep_n_D	a faire
 GOVestc010_n_D7	n_D	a faire	
 HDEpair010_n_D8	n_D	a faire	
 HDEpair020_n_D7	n_D	a faire	
-LICrene010_panel_02	panel	a faire	
-LICrene010_panel_01	panel	a faire	
-LICrene010_panel_02	panel	a faire	
+LICrene010_panel_02	panel	a valider	famille_permis.py
+LICrene010_panel_01	panel	a valider	famille_permis.py
+LICrene010_panel_02	panel	a valider	famille_permis.py
 ADVload020_body_ET_n_D8	body_ET_n_D	a faire	
 ADVload030_body_ET_n_D8	body_ET_n_D	a faire	
 ADVload020_body_EV_n_D8	body_EV_n_D	a faire	
@@ -219,8 +219,8 @@ DIA_main_n_D7	main_n_D	a faire
 XRSmain030_main_n_D7	main_n_D	a faire	
 LICload020_E_day_a_D8	E_day_a_D	a faire	
 LICload030_E_day_a_D8	E_day_a_D	a faire	
-LICnewc_040_headline_a_D8	_headline_a_D	a faire	
-LICnewc_050_headline_a_D8	_headline_a_D	a faire	
+LICnewc_040_headline_a_D8	_headline_a_D	a valider	famille_titres.py
+LICnewc_050_headline_a_D8	_headline_a_D	a valider	famille_titres.py
 CMN_select_panel_no_n_D8	select_panel_no_n_D	valide	famille_ouinon2.py
 CMN_select_panel_no_n_D8	select_panel_no_n_D	valide	famille_ouinon2.py
 XRZmain040_base_load_n_D8	base_load_n_D	a faire	
@@ -307,10 +307,10 @@ MODmain020_mode_caption_a_D8	mode_caption_a_D	a faire
 MODmain020_mode_notice_a_D8	mode_notice_a_D	a faire	
 MODmain020_mode_a_D8	mode_a_D	a faire	
 MYCmain010_mychara_base_n_D7	mychara_base_n_D	a faire	
-PRTmain010_parts_headline_n_D8	parts_headline_n_D	a faire	
+PRTmain010_parts_headline_n_D8	parts_headline_n_D	a valider	famille_titres.py
 P_parts_main_n_D6	parts_main_n_D	a faire	
 P_aero_main_n_D6	aero_main_n_D	a faire	
-PRTmain010_aero_headline_n_D8	aero_headline_n_D	a faire	
+PRTmain010_aero_headline_n_D8	aero_headline_n_D	a valider	famille_titres.py
 RACfins030_best_a_D8	best_a_D	a faire	
 RAChud_advantage_ghost_bg_n_D8	advantage_ghost_bg_n_D	a faire	
 RAChud_mode_sub_n_D8	mode_sub_n_D	a faire	
@@ -351,11 +351,11 @@ RSLmain023_Z_dem_succeed_n_D8	Z_dem_succeed_n_D	a faire
 RSLmain023_Z_dem_fail_n_D8	Z_dem_fail_n_D	a faire	
 RSLmain070_mychara_gauge_n_D7	mychara_gauge_n_D	a faire	
 TMLdnet010_info_a_D8	info_a_D	a faire	
-TMLslot010_headline_mych_n_D8	headline_mych_n_D	a faire	
+TMLslot010_headline_mych_n_D8	headline_mych_n_D	a valider	famille_titres.py
 TMLslot010_icon_mych_n_D8	icon_mych_n_D	a faire	
 TMLslot020_stock_n_D8	stock_n_D	a faire	
 TMLslot010_cmn_notice_n_D8	cmn_notice_n_D	a faire	
-TMLslot010_headline_myfm_n_D8	headline_myfm_n_D	a faire	
+TMLslot010_headline_myfm_n_D8	headline_myfm_n_D	a valider	famille_titres.py
 TMLplad010_other_a_D8	other_a_D	a faire	
 TMLplad010_cnt_plofile_a_D8	cnt_plofile_a_D	a faire	
 TMLplad010_episode_a_D8	episode_a_D	a faire	
@@ -403,4 +403,13 @@ adv_close0	avertissements	a valider	famille_avertissements.py
 adv_close1	avertissements	a valider	famille_avertissements.py
 insertcleaner	avertissements	a valider	famille_avertissements.py
 Common_inst_dialog_temp_m	inst_dialog_temp_m	a faire	
-RAC000_wait_sync_m	wait_sync_m	a faire	
+RAC000_wait_sync_m	wait_sync_m	a faire
+CNT_headline_a_D8	headline	a valider	famille_titres.py
+CNTmain020_T_headline_a_D8	headline	a valider	famille_titres.py
+CRS_headline_a_D8	headline	a valider	famille_titres.py
+GARmain010_headline_n_D8	headline	a valider	famille_titres.py
+GOVmile010_headline_n_D8	headline	a valider	famille_titres.py
+LICnewc_060_headline_a_D8	headline	a valider	famille_titres.py
+RSLmain021_headline_XZ_n_D8	headline	a valider	famille_titres.py
+TMLcnfg010_headline_a_D8	headline	a valider	famille_titres.py
+TMLslot010_headline_000_n_D8	headline	a valider	famille_titres.py

@@ -58,6 +58,8 @@ If a piece really exists nowhere (for example a photo half hidden by the text), 
 ## Families done so far
 - `famille_ouinon2.py`: YES/NO buttons (validated). Reference for the layer method.
 - `famille_avertissements.py`: start-up warnings from `data/SPRITEBG` + traffic notice, first draft, to validate. Plain text on plain backgrounds; optional font key `police_kaku` (SEGA KakuGothic DB) in `config.json`, NewRodin without it.
+- `famille_titres.py`: the 46 silver screen titles, first draft, to validate. The metal colours are read on all the Japanese titles together (height in the letter x distance to its edge) and laid on our letters; the glow copy has its own strength in each title.
+- `famille_permis.py`: license buttons, first draft, to validate. Same layers as `famille_zselect.py`; the old letters' shadow goes 16 px below them, replace the frame that far.
 - `famille_continuer.py`: continue screen (photo buttons), first draft, to validate. The photos are found nowhere else in the game; open question.
 
 ## Never publish

@@ -6,9 +6,9 @@ import os, sys, csv, hashlib
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np, cv2
 from PIL import Image
-import style
-J = 'H:/outils-trad/id8/travail/images/jp/'
-IMG = 'H:/outils-trad/id8/travail/images'
+import commun, style
+IMG = os.path.join(commun.RACINE, 'travail', 'images').replace('\\', '/')
+J = IMG + '/jp/'
 def L(p): return Image.open(J + p).convert('RGBA')
 KDS = L('JP_KDSmain010_n_D8.abr/KDSmain010_select_st_base_n_D8.png')
 XRK = L('JP_XRKmain060_a_D8.abr/XRKmain060_main_a_D8.png')

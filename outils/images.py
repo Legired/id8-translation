@@ -25,6 +25,8 @@ def png(dds, dest):
     try:
         f = os.path.join(d, 't.dds'); open(f, 'wb').write(dds)
         subprocess.run([TEXCONV, '-nologo', '-y', '-ft', 'png', '-o', d, f], capture_output=True)
+        if not os.path.exists(os.path.join(d, 't.png')):  # RGBA16 (B4G4R4A4) : texconv ne l'ecrit pas tel quel en PNG
+            subprocess.run([TEXCONV, '-nologo', '-y', '-ft', 'png', '-f', 'R8G8B8A8_UNORM', '-o', d, f], capture_output=True)
         shutil.move(os.path.join(d, 't.png'), dest)
     finally: shutil.rmtree(d, ignore_errors=True)
 def extraire():

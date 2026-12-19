@@ -81,6 +81,11 @@ To confirm in game first: are they displayed on screen?
 | TORU | | libre | |
 | WATARU | | libre | |
 
+## Images (`traductions/images/textures.tsv`, method in `docs/images.md`)
+| Family | Who | Status | Date |
+|---|---|---|---|
+| images/Z_select (Z_select_yes_n_D, Z_select_no_n_D) | Endprodukt (Claude) | en cours | 2026-12-19 |
+
 ## Tools still to build
 | Tool | Who | Status |
 |---|---|---|

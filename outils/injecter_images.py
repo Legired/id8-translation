@@ -2,15 +2,18 @@
   python -I outils/injecter_images.py --langue fr|en [--essai] [--retirer]
 - source : travail/images/valide/<langue>/<png> ; index.tsv relie le png a son fichier (.abr/.efo) et a son rang de texture ;
 - PNG -> DDS au meme format, memes dimensions, meme nombre de mipmaps (texconv), taille identique verifiee ;
+- les textes des memes ecrans (traductions/abr/textes.tsv) sont poses en meme temps, aussi dans les ecrans sans image traduite ;
+- un ecran = .abr (images, textes) + .abd (structure) : le jeu lit les deux au meme endroit, donc le .abd d'origine est pose a cote
+  de chaque .abr (sans lui le jeu plante au chargement), sauf s'il y est deja ;
 - le fichier d'origine est lu dans les archives (.xaf), jamais dans le dossier en vrac.
 --essai : prend les rendus de travail/images/a-valider (test en jeu avant validation) au lieu de valide.
 --retirer : supprime les fichiers en vrac poses par ce script et remet ceux qu'ils remplacaient."""
 import sys, os, csv, argparse, subprocess, tempfile, shutil
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import commun, xaf, tex, images
+import commun, xaf, tex, images, textes_abr
 R = commun.RACINE; J = commun.jeu(); IMG = os.path.join(R, 'travail', 'images'); POSES = os.path.join(IMG, 'poses.txt')
 TEXCONV = os.path.join(os.path.dirname(R), 'texconv.exe')
-FMT = {'DXT1': 'BC1_UNORM', 'DXT3': 'BC2_UNORM', 'DXT5': 'BC3_UNORM', 'RGBA': 'B8G8R8A8_UNORM'}
+FMT = {'DXT1': 'BC1_UNORM', 'DXT3': 'BC2_UNORM', 'DXT5': 'BC3_UNORM', 'RGBA16': 'B4G4R4A4_UNORM', 'RGBA': 'B8G8R8A8_UNORM'}
 a = argparse.ArgumentParser(); a.add_argument('--langue', choices=['en', 'fr']); a.add_argument('--essai', action='store_true'); a.add_argument('--retirer', action='store_true'); args = a.parse_args()
 SAUVE = os.path.join(IMG, 'sauvegarde_vrac')   # fichiers en vrac deja presents (patch d'un tiers) que nous remplacons
 def retirer():
@@ -45,8 +48,11 @@ for racine, _, fs in os.walk(src):
         if rel in index: par_fichier.setdefault(index[rel][0]['fichier'], []).append((sorted(int(x['rang']) for x in index[rel]), os.path.join(racine, f)))
 jp = images.fichiers_jp(); poses = []
 retirer()
+textes = textes_abr.traductions(args.langue); ecrans = {x['ecrans'] for x in textes_abr.lire(textes_abr.EX) if x['japonais'].replace('\\n', '\n') in textes}; ecrans = set(' '.join(ecrans).split()); lignes = 0
+for f in jp:
+    if os.path.basename(f)[:-4] in ecrans: par_fichier.setdefault(f, [])
 for fichier, liste in sorted(par_fichier.items()):
-    p, e = jp[fichier]; d = bytearray(images.lire(p, e)); ts = tex.textures(bytes(d))
+    p, e = jp[fichier]; d, n = textes_abr.poser(images.lire(p, e), textes); d = bytearray(d); lignes += n; ts = tex.textures(bytes(d))
     for rangs, png in liste:
         t = ts[rangs[0]]; ancien = bytes(d[t['pos']:t['pos'] + t['taille']])      # le png extrait est celui du premier rang
         neuf = dds(png, dict(t, mips=mips_de(ancien)))
@@ -63,5 +69,10 @@ for fichier, liste in sorted(par_fichier.items()):
     if os.path.exists(dest):
         s = os.path.join(SAUVE, fichier); os.makedirs(os.path.dirname(s), exist_ok=True); shutil.copy2(dest, s)
     open(dest, 'wb').write(d); poses.append(fichier)
+abd = images.fichiers_jp(('.abd',)); abr = [f for f in poses if f.endswith('.abr')]
+for f in abr:
+    c = f[:-4] + '.abd'; dest = images.vrac(c)
+    if c not in abd: raise SystemExit('pas de .abd pour ' + f)
+    if not os.path.exists(dest): open(dest, 'wb').write(images.lire(*abd[c])); poses.append(c)
 open(POSES, 'w', encoding='utf-8').write('\n'.join(poses))
-print(len(poses), 'fichiers poses en vrac (%s)' % args.langue)
+print(len(poses), 'fichiers poses en vrac (%s), %d lignes de texte' % (args.langue, lignes))

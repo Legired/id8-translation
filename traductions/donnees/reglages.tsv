@@ -1,0 +1,144 @@
+id	en	fr	statut	note
+7c6ea7	Mechanical LSD	Autobloquant (LSD)	fait	
+24af35	Stops inside wheelspin$nand adds traction!	Limite le patinage interieur$net ajoute de la motricite !	fait	
+208d7f	Removed	Supprime	fait	
+206bd0	%s removed	%s supprime	fait	
+52db5b	Strut bar	Barre anti-rapp.	fait	
+175235	Makes the body stiffer!	Rigidifie la caisse !	fait	
+37a48c	Racing brake pads	Plaquettes racing	fait	
+00ccf2	Better braking!	Meilleur freinage !	fait	
+6a0f91	Grounding kit	Kit de masse	fait	
+de98a5	Steady voltage. Less power$nlost to misfires!	Tension stable. Moins de$npertes dues aux rates !	fait	
+4dccec	Air filter	Filtre a air	fait	
+a630da	Better intake. More power!	Admission + : puissance + !	fait	
+3ca4c6	Light flywheel	Volant moteur allege	fait	
+4d5321	The engine revs freely$nand responds faster!	Le moteur monte plus vite$nen regime et repond mieux !	fait	
+8cdd12	Reinforced duct	Conduit renforce	fait	
+3cf8a1	Braided hoses	Durites tressees	fait	
+b933b9	Front ladder bar	Renfort echelle avant	fait	
+04b66e	Racing spark plugs	Bougies racing	fait	
+c2f2b8	Better ignition. Less power$nlost to misfires!	Meilleur allumage. Moins de$npertes dues aux rates !	fait	
+8aa3e6	Heavy-duty clutch	Embrayage renforce	fait	
+9a914d	Better power transfer.$nLess power lost!	Meilleure transmission.$nMoins de pertes !	fait	
+fb0e99	Performance suspension	Suspension sport	fait	
+6e2531	Suspension tracks better.$nBetter cornering!	La suspension suit mieux.$nMeilleur en virage !	fait	
+dedc74	Sports catalyst	Catalyseur sport	fait	
+a1794b	Better exhaust. More power!	Echapp. + : puissance + !	fait	
+3b0668	Dry battery	Batterie seche	fait	
+226a4d	A smaller and better battery$nsaves weight!	Une batterie plus petite$nallege la voiture !	fait	
+64ff9d	Oil cooler	Radiateur d'huile	fait	
+673688	Better cooling. Less power$nlost to engine heat!	Mieux refroidi. Moins de$npertes dues a la chaleur !	fait	
+fc8613	Rear ladder bar	Renfort echelle arriere	fait	
+a20f60	High-lift camshaft	Arbre a cames sport	fait	
+b005c2	The engine breathes better.$nMore power!	Le moteur respire mieux.$nPuissance + !	fait	
+0c2a90	Weight reduction (LV1)	Allegement (LV1)	fait	
+270538	Unneeded parts out. Lighter!	Pieces inutiles otees. Leger !	fait	
+003673	Stiffer sway bar	Barre stabilisatrice	fait	
+00cd6c	Less body roll.$nBetter cornering!	Moins de roulis.$nMeilleur en virage !	fait	
+e7395f	Port polishing	Polissage des conduits	fait	
+3250c0	ROM rewrite	Reprogrammation ROM	fait	
+fe94b2	Stock ECU timing and fuel$nare tuned. More power!	Allumage et melange regles.$nPuissance + !	fait	
+11bb25	Roll bar	Arceau	fait	
+0c668e	Exhaust manifold	Collecteur echapp.	fait	
+012168	Piggyback ECU	Calculateur additionnel	fait	
+417b67	Added to the stock ECU for$nfiner control. More power!	S'ajoute au calculateur:$ncontrole fin. Puissance + !	fait	
+177ffe	Reinforced arms	Bras renforces	fait	
+ed63fd	Corrects the suspension.$nBetter cornering!	Corrige la suspension.$nMeilleur en virage !	fait	
+8bfaba	Big calipers	Gros etriers	fait	
+366d0d	Weight reduction (LV2)	Allegement (LV2)	fait	
+1349f0	Comfort gear and trim$nremoved. Lighter!	Confort et garnitures$nretires. Plus leger !	fait	
+78db82	Ignition coil	Bobine d'allumage	fait	
+89ba4a	Sends voltage to the plugs$nmore efficiently!	Alimente mieux les bougies$nen tension !	fait	
+fe282e	Bore up	Realesage	fait	
+4ecc99	More displacement.$nMore power!	Plus de cylindree.$nPuissance + !	fait	
+1f2d6d	High-capacity radiator	Gros radiateur	fait	
+45ead6	Better cooling.$nLess power lost to heat!	Mieux refroidi.$nMoins de pertes !	fait	
+f020d6	Standalone ECU	Calculateur complet	fait	
+a7748c	A new ECU with full and fine$ncontrol. More power!	Un calculateur complet$net precis. Puissance + !	fait	
+0701e9	Racing carburetors	Carburateurs racing	fait	
+5c845e	Better intake and$ndirect response!	Meilleure admission et$nreponse directe !	fait	
+28deec	Large brake rotors	Grands disques	fait	
+990e48	Extra spot welds	Points de soudure	fait	
+bff657	Special power tuning	Preparation speciale	fait	
+063a16	Special tuning$njust for this car!	Une preparation speciale$npour cette voiture !	fait	
+446884	Bolt-on turbo	Kit turbo	fait	
+4f1932	Adds a turbo. More power!	Turbo ajoute. Puissance + !	fait	
+5eaf6f	Itsuki Takeuchi part	Piece Itsuki Takeuchi	fait	
+99b075	Supercharger	Compresseur	fait	
+41a934	Adds a supercharger.$nMore power!	Ajoute un compresseur.$nPuissance + !	fait	
+1aa774	Full balancing	Equilibrage complet	fait	
+817622	Parts balanced to spin$nsmoothly. More power!	Pieces equilibrees: tourne$nmieux. Puissance + !	fait	
+b31513	Wheel alignment	Geometrie	fait	
+f9e784	Axles realigned. More stable$nand better turning!	Essieux regles. Plus stable$net plus agile !	fait	
+8378d0	Urethane filling	Renfort urethane	fait	
+5a77a3	Foam in the side sills$nmakes the body stiffer!	De la mousse dans les bas$nde caisse la rigidifie !	fait	
+0154f2	ROM resetting	Reglage ROM	fait	
+f3af80	Timing and fuel retuned.$nMore power everywhere!	Allumage et melange revus.$nPuissance + partout !	fait	
+f50719	Panel bonding	Collage des panneaux	fait	
+61efb0	Glued panel joints$nmake the body stiffer!	Les panneaux colles$nrigidifient la caisse !	fait	
+55a5de	Engine overhaul	Revision moteur	fait	
+de5527	Engine stripped. Worn parts$nreplaced. More power!	Moteur ouvert. Pieces usees$nchangees. Puissance + !	fait	
+3e087c	Full bushing swap	Silentblocs neufs	fait	
+7725b6	New suspension arm rubber.$nBetter turning!	Caoutchoucs de bras neufs.$nPlus agile !	fait	
+e41ea4	Gearbox overhaul	Revision de boite	fait	
+82ce0a	Gearbox rebuilt with new$nparts. More power!	Boite remontee avec des$npieces neuves. Puissance + !	fait	
+e66311	Full suspension overhaul	Revision suspension	fait	
+d72f33	Suspension fully rebuilt.$nBetter turning!	Suspension toute refaite.$nPlus agile !	fait	
+61175c	Full spot welding	Soudure complete	fait	
+9b21fd	Spot welds all over$nmake the body stiffer!	Des soudures par points$nrigidifient la caisse !	fait	
+9a8ae2	Full engine overhaul	Refection du moteur	fait	
+872328	Engine rebuilt with more$nprecision. More power!	Moteur remonte avec plus$nde precision. Puissance + !	fait	
+e7897c	Wataru roll bar (early)	Arceau Wataru (debut)	fait	
+e93f85	Wataru part (early)	Piece Wataru (debut)	fait	
+3c9e07	Wataru roll bar (late)	Arceau Wataru (fin)	fait	
+126d40	Wataru part (late)	Piece Wataru (fin)	fait	
+1819cb	More displacement.$nMore power!	Plus de cylindree.$nPuissance + !	fait	
+ca5049	Makes the body stiffer!$n	Rigidifie la caisse !$n	fait	
+d03ee8	Race engine	Moteur de course	fait	
+80f03f	Swaps in a high-revving$nrace engine. More power!	Un moteur de course a haut$nregime. Puissance + !	fait	
+51983c	Takumi Fujiwara part	Piece Takumi Fujiwara	fait	
+2003f8	Large throttle body	Gros papillon	fait	
+30bd20	More intake air. More power!	Plus d'air. Puissance + !	fait	
+428684	High-flow turbine	Turbine haut debit	fait	
+bee0e1	Stock turbo upgraded.$nMore power!	Turbo d'origine ameliore.$nPuissance + !	fait	
+76b6f3	Boost up	Pression de turbo +	fait	
+aa7f2e	More boost. More power!	Plus de boost. Puissance + !	fait	
+0cabb2	Large intercooler	Gros intercooler	fait	
+391a63	Large turbine	Grosse turbine	fait	
+d31f72	A bigger turbo.$nMore power!	Un plus gros turbo.$nPuissance + !	fait	
+4bc6a5	Misfiring ECU	Calculateur anti-lag	fait	
+c6f596	No more turbo lag.$nSharper acceleration!	Plus de temps de reponse.$nAcceleration plus vive !	fait	
+fb6e35	Kyoichi Sudo's part	Piece de Kyoichi Sudo	fait	
+f6283e	Better intake. More power!	Admission + : puissance + !	fait	
+e6f0dd	Better exhaust. More power!	Echapp. + : puissance + !	fait	
+c75bc9	Suspension tracks better.$nBetter cornering!	La suspension suit mieux.$nMeilleur en virage !	fait	
+1a2268	More intake air. More power!	Plus d'air. Puissance + !	fait	
+c79d98	Stock turbo upgraded.$nMore power!	Turbo d'origine ameliore.$nPuissance + !	fait	
+0cbcfa	The engine breathes better.$nMore power!	Le moteur respire mieux.$nPuissance + !	fait	
+62ff83	Stock ECU timing and fuel$nare tuned. More power!	Allumage et melange regles.$nPuissance + !	fait	
+076a3c	Added to the stock ECU for$nfiner control. More power!	S'ajoute au calculateur:$ncontrole fin. Puissance + !	fait	
+3f5e5b	Corrects the suspension.$nBetter cornering!	Corrige la suspension.$nMeilleur en virage !	fait	
+fc14aa	More boost. More power!	Plus de boost. Puissance + !	fait	
+19f0c1	More displacement.$nMore power!	Plus de cylindree.$nPuissance + !	fait	
+002ce6	A new ECU with full and fine$ncontrol. More power!	Un calculateur complet$net precis. Puissance + !	fait	
+7e59b0	A bigger turbo.$nMore power!	Un plus gros turbo.$nPuissance + !	fait	
+8fec89	Smiley Sakai's part	Piece de Smiley Sakai	fait	
+cb60e9	Side porting	Lumieres laterales	fait	
+f8d9ec	More air flow. More power!	Plus de debit. Puissance + !	fait	
+956298	Stronger apex seals	Segments renforces	fait	
+105366	Better sealing and sliding.$nLess power lost!	Plus etanche et plus fluide.$nMoins de pertes !	fait	
+9af02e	Toe control canceller	Bloqueur de pince	fait	
+994d2c	Less toe change.$nBetter cornering!	Moins de variation de pince.$nMeilleur en virage !	fait	
+c5c132	The engine breathes better.$nMore power!	Le moteur respire mieux.$nPuissance + !	fait	
+18915e	V-mount intercooler	Intercooler en V	fait	
+3c1575	A bigger turbo.$nMore power!	Un plus gros turbo.$nPuissance + !	fait	
+b7dc03	Keisuke spec roll bar	Arceau Keisuke	fait	
+2eaf6e	K. Takahashi part	Piece K. Takahashi	fait	
+cdb02f	Kyoko spec roll bar	Arceau Kyoko	fait	
+d966a2	Kyoko Iwase's part	Piece de Kyoko Iwase	fait	
+1412b7	Not shown	Non affiche	fait	
+ef7aae	Better cooling.$nLess power lost to heat!	Mieux refroidi.$nMoins de pertes !	fait	
+35d832	Radiator cooling plate	Plaque de radiateur	fait	
+baec64	Adds a turbo. More power!	Turbo ajoute. Puissance + !	fait	
+21f721	Ryuji Ikeda's part	Piece de Ryuji Ikeda	fait	
+3886e3	Parts balanced to spin$nsmoothly. More power!	Pieces equilibrees: tourne$nmieux. Puissance + !	fait	

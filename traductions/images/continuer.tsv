@@ -1,5 +1,5 @@
 texture	jp_titre	jp_sous_titre	en_titre	en_sous_titre	fr_titre	fr_sous_titre
-CNT_panel_01_a_D8	終了	ゲームを終了します	QUIT	End the game	FIN	Terminer la partie
+CNT_panel_01_a_D8	終了	ゲームを終了します	QUIT	End the game	FIN	Quitter le jeu
 CNT_panel_02_a_D8	モード選択へ	ゲームモードを変更します	MODE SELECT	Change game mode	CHOIX DU MODE	Changer de mode de jeu
 CNT_panel_11_a_D8	次のバトル	次のステージへ進みます	NEXT BATTLE	Go to the next stage	DUEL SUIVANT	Passer à l'étape suivante
 CNT_panel_12_a_D8	ステージ選択へ	ステージを変更します	STAGE SELECT	Change stage	CHOIX D'ÉTAPE	Changer d'étape
@@ -8,5 +8,5 @@ CNT_panel_21_a_D8	リトライ	同じコースで走行します	RETRY	Race the 
 CNT_panel_22_a_D8	遠征	別のコースで走行します	EXPEDITION	Race another course	EXPÉDITION	Autre parcours
 CNT_panel_31_a_D8	再エントリー	全国対戦を続けます	RE-ENTRY	Continue National Battle	CONTINUER	Poursuivre le duel national
 CNT_panel_41_a_D8	再エントリー	走り屋イベントを続けます	RE-ENTRY	Continue the racer event	CONTINUER	Poursuivre l'événement
-CNT_panel_51_a_D8	再エントリー	タッグバトルを続けます	RE-ENTRY	Continue Tag Battle	CONTINUER	Poursuivre le duel en équipe
+CNT_panel_51_a_D8	再エントリー	タッグバトルを続けます	RE-ENTRY	Continue Tag Battle	CONTINUER	Poursuivre le duel en duo
 CNT_panel_71_a_D8	再エントリー	店内対戦を続けます	RE-ENTRY	Continue In-Store Battle	CONTINUER	Poursuivre le duel en salle

@@ -1,251 +1,251 @@
 id	en	fr	statut	note
-bf2380	Supreme King	Souverain	brouillon	gemma
-bf2388	Malice	Mauvais esprit	brouillon	gemma
-bf2390	Lightning Flash	Eclair	brouillon	gemma
-bf2398	Whirlwind	Tourbillon	brouillon	gemma
-bf23a0	Scorching Heat	Chaleur ardente	brouillon	gemma
-bf23a8	Normal	Normal	brouillon	gemma
-bf23cc	For Takumi	Pour Takumi	brouillon	gemma
-bf23d4	Step 5	Etape 5	brouillon	gemma
-bf23e0	Step 4	Etape 4	brouillon	gemma
-bf23ec	Step 3	Etape 3	brouillon	gemma
-bf23f8	Step 2	Etape 2	brouillon	gemma
-bf2404	Step 1	Etape 1	brouillon	gemma
-bf2540	 Proficiency	Maitrise du col	brouillon	gemma
-bf254c	Street Racer Class	Classe de pilote de rue	brouillon	gemma
-bf2568	Hold the L key while entering mode selection to...	En maintenant la touche L enfoncee lors de l'acces au mode de selection...	brouillon	gemma
-bf2590	Will be overwritten by your current street racer class and promotion/demotion status.	La classe de pilote de rue et l'etat de promotion/relegation configures seront ecrases.	brouillon	gemma
-bf267c	Street Racer Class	Classe de pilote de rue	brouillon	gemma
-bf268c	None	Aucun	brouillon	gemma
-bf2694	Promotion Battle	Course de promotion	brouillon	gemma
-bf269c	Relegation Match	Course de relegation	brouillon	gemma
-bf48a4	"The text provided ""<;"" appears to be corrupted mojibake (character encoding error) and does not contain readable Japanese text. Please provide the correct Japanese text for translation."	L'entree est corrompue.	brouillon	gemma
-bf4d1c	Missing required resources (%s).	Ressources necessaires (%s) manquantes.	brouillon	gemma
-bf5154	Sports Catalytic Converter	Catalyseur sport	brouillon	gemma
-bf5164	Sports Catalyst Equipped	Catalyseur Sport equipe	brouillon	gemma
-bf5178	Sports Catalytic Converter	Catalyseur sport	brouillon	gemma
-bf5188	Sports Catalyst Equipped	Catalyseur Sport equipe	brouillon	gemma
-bf57a8	Sapporo	Sapporo	brouillon	gemma
-bf57b0	Hakodate	Hakodate	brouillon	gemma
-bf57b8	Asahikawa	Asahikawa	brouillon	gemma
-bf57c0	Muroran	Muroran	brouillon	gemma
-bf57c8	Kushiro	Kushiro	brouillon	gemma
-bf57d0	Obihiro	Obihiro	brouillon	gemma
-bf57d8	Kitami	Kitami	brouillon	gemma
-bf57e0	Aomori	Aomori	brouillon	gemma
-bf57e8	Hachinohe	Hachinohe	brouillon	gemma
-bf57f0	Iwate	Iwate	brouillon	gemma
-bf57f8	Miyagi	Miyagi	brouillon	gemma
-bf5800	Sendai	Sendai	brouillon	gemma
-bf5808	Fukushima	Fukushima	brouillon	gemma
-bf5810	Iwaki	Iwaki	brouillon	gemma
-bf5818	Aizu	Aizu	brouillon	gemma
-bf5820	Yamagata	Yamagata	brouillon	gemma
-bf5828	Shonai	Shonai	brouillon	gemma
-bf5830	Akita	Akita	brouillon	gemma
-bf5838	Mito	Mito	brouillon	gemma
-bf5840	Tsuchiura	Tsuchiura	brouillon	gemma
-bf5848	Tsukuba	Tsukuba	brouillon	gemma
-bf5850	Tochigi	Tochigi	brouillon	gemma
-bf5858	Utsunomiya	Utsunomiya	brouillon	gemma
-bf5860	Tochigi	Tochigi	brouillon	gemma
-bf5868	Nasu	Nasu	brouillon	gemma
-bf5870	Gunma	Gunma	brouillon	gemma
-bf5878	Takasaki	Takasaki	brouillon	gemma
-bf5880	Chiba	Chiba	brouillon	gemma
-bf5888	Noda	Noda	brouillon	gemma
-bf5890	Narashino	Narashino	brouillon	gemma
-bf5898	Sodegaura	Sodegaura	brouillon	gemma
-bf58a0	Narita	Narita	brouillon	gemma
-bf58ac	Omiya	Omiya	brouillon	gemma
-bf58b4	Kumagaya	Kumagaya	brouillon	gemma
-bf58bc	Kasukabe	Kasukabe	brouillon	gemma
-bf58c4	Tokorozawa	Tokorozawa	brouillon	gemma
-bf58cc	Kawagoe	Kawagoe	brouillon	gemma
-bf58d4	Shinagawa	Shinagawa	brouillon	gemma
-bf58dc	Adachi	Adachi	brouillon	gemma
-bf58e4	Nerima	Nerima	brouillon	gemma
-bf58ec	Tama	Tama	brouillon	gemma
-bf58f4	Hachioji	Hachioji	brouillon	gemma
-bf58fc	Yokohama	Yokohama	brouillon	gemma
-bf5904	Kawasaki	Kawasaki	brouillon	gemma
-bf590c	Sagami	Sagami	brouillon	gemma
-bf5914	Shonan	Shonan	brouillon	gemma
-bf591c	Yamanashi	Yamanashi	brouillon	gemma
-bf5924	Niigata	Niigata	brouillon	gemma
-bf592c	Nagaoka	Nagaoka	brouillon	gemma
-bf5934	Nagano	Nagano	brouillon	gemma
-bf593c	Matsumoto	Matsumoto	brouillon	gemma
-bf5944	Suwa	Suwa	brouillon	gemma
-bf594c	Toyama	Toyama	brouillon	gemma
-bf5954	Ishikawa	Ishikawa	brouillon	gemma
-bf595c	Kanazawa	Kanazawa	brouillon	gemma
-bf5964	Nagoya	Nagoya	brouillon	gemma
-bf596c	Mikawa	Mikawa	brouillon	gemma
-bf5974	Owari Komaki	Owari Komaki	brouillon	gemma
-bf5980	Toyohashi	Toyohashi	brouillon	gemma
-bf5988	Toyota	Toyota	brouillon	gemma
-bf5990	Okazaki	Okazaki	brouillon	gemma
-bf5998	Ichinomiya	Ichinomiya	brouillon	gemma
-bf59a0	Shizuoka	Shizuoka	brouillon	gemma
-bf59a8	Numazu	Numazu	brouillon	gemma
-bf59b0	Hamamatsu	Hamamatsu	brouillon	gemma
-bf59b8	Izu	Izu	brouillon	gemma
-bf59c0	Gifu	Gifu	brouillon	gemma
-bf59c8	Hida	Hida	brouillon	gemma
-bf59d0	Mie	Mie	brouillon	gemma
-bf59d8	Suzuka	Suzuka	brouillon	gemma
-bf59e0	Fukui	Fukui	brouillon	gemma
-bf59e8	Osaka	Osaka	brouillon	gemma
-bf59f0	Naniwa	Naniwa	brouillon	gemma
-bf59f8	Izumi	Izumi	brouillon	gemma
-bf5a04	Kyoto	Kyoto	brouillon	gemma
-bf5a0c	Nara	Nara	brouillon	gemma
-bf5a14	Shiga	Shiga	brouillon	gemma
-bf5a1c	Wakayama	Wakayama	brouillon	gemma
-bf5a24	Kobe	Kobe	brouillon	gemma
-bf5a2c	Himeji	Himeji	brouillon	gemma
-bf5a34	Hiroshima	Hiroshima	brouillon	gemma
-bf5a3c	Fukuyama	Fukuyama	brouillon	gemma
-bf5a44	Tottori	Tottori	brouillon	gemma
-bf5a4c	Shimane	Shimane	brouillon	gemma
-bf5a54	Okayama	Okayama	brouillon	gemma
-bf5a5c	Kurashiki	Kurashiki	brouillon	gemma
-bf5a64	Yamaguchi	Yamaguchi	brouillon	gemma
-bf5a6c	Shimonoseki	Shimonoseki	brouillon	gemma
-bf5a74	Tokushima	Tokushima	brouillon	gemma
-bf5a7c	Kagawa	Kagawa	brouillon	gemma
-bf5a84	Ehime	Ehime	brouillon	gemma
-bf5a8c	Kochi	Kochi	brouillon	gemma
-bf5a94	Fukuoka	Fukuoka	brouillon	gemma
-bf5a9c	Kitakyushu	Kitakyushu	brouillon	gemma
-bf5aa4	Chikuho	Chikuho	brouillon	gemma
-bf5aac	Kurume	Kurume	brouillon	gemma
-bf5ab4	Saga	Saga	brouillon	gemma
-bf5abc	Nagasaki	Nagasaki	brouillon	gemma
-bf5ac4	Sasebo	Sasebo	brouillon	gemma
-bf5acc	Kumamoto	Kumamoto	brouillon	gemma
-bf5ad4	Oita	Oita	brouillon	gemma
-bf5adc	Miyazaki	Miyazaki	brouillon	gemma
-bf5ae4	Kagoshima	Kagoshima	brouillon	gemma
-bf5aec	Okinawa	Okinawa	brouillon	gemma
-bf5af4	Mount Fuji	Mont Fuji	brouillon	gemma
-bf5c90	aiueokakikukekesashisusesotachitsutetonaninu nenuhohahi fufhehomamimume moyuyuyorarirururerowo n ga gigigugegozajizuzedozodadijiduzudedobabibubebopapipupepo	  	brouillon	gemma
-bf7610	Initial D	Initial D	brouillon	gemma
-bf7618	Offline Store	Magasin hors ligne	brouillon	gemma
-bfba07	The input text contains corrupted characters (mojibake) that do not form recognizable Japanese words or sentences. As a result, it is impossible to provide an accurate translation. Please provide the correct Japanese text.	?H?H?H?H?H?H?H?H?H?H?H?H?H?H?H?H?H?H?H?H?H?H?H?H?H?H?H?H?H?H?H?H?	brouillon	gemma
-bfbb07	??	?? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ?	brouillon	gemma
-c0e7f7	The text provided appears to be corrupted (mojibake). Please provide the correct Japanese text so I can translate it for you.	L'entree est corrompue.	brouillon	gemma
-c0e9a7	Decoy	L'entree est bloquee.	brouillon	gemma
-c0eeae	"The input provided ""(>"" appears to be corrupted text (mojibake). Please provide the correct Japanese text you would like me to translate."	(>	brouillon	gemma
-c2850f	Decoy	L'entree est bloquee.	brouillon	gemma
-c28880	DecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoyDecoy	L'appat	brouillon	gemma
-c4b2ac	%sTeam Side%d cleared!	%s Team Side %d chapitre termine !	brouillon	gemma
-c4b2cc	%s Rival Side Clear!	%s Rival Side Clear !	brouillon	gemma
-c4b2ec	You obtained the Flying Aura!%s	Tu as obtenu l'aura de vol !%s	brouillon	gemma
-c4b308	National Battle %s%d wins!	Duel national %s%d victoires !	brouillon	
-c4b320	National Battle %s%d win streak!	Serie de %s%d victoires en duel national !	brouillon	
-c4b338	Shop Battle %s%d played!	%s%d parties de duel en boutique jouees !	brouillon	
-c4b354	Shop Battle %s%d win streak!	Serie de %s%d victoires en duel en boutique !	brouillon	
-c4b36c	Cleared all %s passes in Time Attack!	Time Attack : tous les cols %s completes !	brouillon	gemma
-c4b390	%s earned the SPECIALIST title!	%s a obtenu le titre SPECIALIST !	brouillon	gemma
-c4b3b0	Played National Tag Battle for the first time!%s	J'ai joue au Duel National en equipe pour la premiere fois !%s	brouillon	gemma
-c4b3d8	Tag Mode %s%d wins!	Mode Tag %s%d victoires !	brouillon	
-c4b3f4	Cleared all Kanto's fastest projects! %s	Tout le projet du plus rapide de Kanto est termine !%s	brouillon	gemma
-c4b418	Reached Tag Level %s%d!	Niveau Tag %s%d atteint !	brouillon	gemma
-c4b434	Rivals %s%d achieved!	%s%d rivaux atteints !	brouillon	
-c4b450	Partners %s%d achieved!	%s%d partenaires atteints !	brouillon	
-c4b46c	Reached %s%dkm mileage!	%s%d km de kilometrage atteints !	brouillon	gemma
-c4b48c	Project D Mission Complete! %s	Mission Projet D completee ! %s	brouillon	gemma
-c4b4ac	Drove %s %d times!	%s a ete parcouru %d fois !	brouillon	gemma
-c4b4c4	The street racer class has reached Infinity!%s	La classe des pilotes de rue est devenue Infinity ! %s	brouillon	gemma
-c4b4f0	Overall Ranking %s%s 1st Place!!	Classement general %s%s 1ere place obtenue !!	brouillon	gemma
-c4b514	Overall Ranking %s%s 1st Place!!	Classement general %s%s 1ere place obtenue !!	brouillon	gemma
-c4b538	Rankings by Car Type %s 1st Place	Classement par modele %s 1ere place	brouillon	gemma
-c4b550	%s%d car models tuned!	%s%d modeles de voitures ajustes !	brouillon	
-c4b56c	%s%d Car EX Tuned!	%s%d La voiture a ete tunee en EX !	brouillon	gemma
-c4b58c	Inherited from D7 %s Class	Transfert depuis D7 %s classe	brouillon	gemma
-c4b5a8	Achieved %s%d0,000 Driver Points!	%s%d mille pts de pilote atteints !	brouillon	gemma
-c4b5d4	Played National Battle for the first time!%s	Premier Duel national ! %s	brouillon	gemma
-c4b5f4	I played my first in-store battle!%s	J'ai joue au duel en salle pour la premiere fois !%s	brouillon	gemma
-c4b614	You've driven %s at least %d times!	Tu as roule sur %s plus de %d fois !	brouillon	gemma
-c4b630	EX-tuned all cars in %s!	Tous les vehicules %s ont ete regles en EX Tuning !	brouillon	gemma
-c4b650	Bought all car models at the shop!%s	J'ai achete tous les modeles au shop !%s	brouillon	gemma
-c4b670	Fully EX-tuned %s!	Tout le %s a ete regle en EX Tuning !	brouillon	gemma
-c4b690	"Defeated ""SEGA Official ACE""!!%s"	"Tu as vaincu "" SEGA Official ACE "" !!%s"	brouillon	gemma
-c4b720	%sCleared the final episode of Team Side!	%sDernier episode de Team Side termine !	brouillon	gemma
-c4b798	Course 8	8eme circuit	brouillon	gemma
-c4b7a4	All Courses	Tous les circuits	brouillon	gemma
-c4b824	Initial D	Initial D	brouillon	gemma
-c4b830	Complete Car	Voiture complete	brouillon	gemma
-c4b850	Hachi-Roku	Hachi-Roku	brouillon	gemma
-c4b868	Impreza	Impreza	brouillon	gemma
-c4b878	Lancer Evo	Lancer Evo	brouillon	gemma
-c4b89c	Rotary car	Voiture rotative	brouillon	gemma
-c4b8b8	The World's Fastest Left-Hand Turn (Lake)	Le trace antihoraire le plus rapide au monde (lac)	brouillon	gemma
-c4b8d0	The World's Fastest Left-Hand Turn (Usui)	Le trace antihoraire le plus rapide au monde (Usui)	brouillon	gemma
-c4b8e8	The World's Fastest Downhill Racer (Myogi)	Le plus rapide des descendeurs au monde (Myogi)	brouillon	gemma
-c4b908	The World's Fastest Downhill Racer (Red)	Le plus rapide des downhillers (Rouge)	brouillon	gemma
-c4b928	The World's Fastest Downhill Racer (Akina)	Le plus rapide des descendeurs (Akina)	brouillon	gemma
-c4b948	The World's Fastest Downhill (er)	Le plus rapide des specialistes de la descente (i)	brouillon	gemma
-c4b968	The World's Fastest Downhill Racer (Box)	Le plus rapide des descendeurs au monde (Box)	brouillon	gemma
-c4b988	The World's Fastest Downhill Racer (Chiku)	Le plus rapide des descendeurs au monde (Chiku)	brouillon	gemma
-c4b9a8	The World's Fastest Downhill Racer (Fixed)	Le plus rapide des specialistes de la descente (fixe)	brouillon	gemma
-c4b9c8	The World's Fastest Downhill Racer (Sat)	Le plus rapide des descendeurs au monde (Sam.)	brouillon	gemma
-c4b9e8	The world's fastest downhill racer (or)	Le plus rapide des downhillers (du)	brouillon	gemma
-c4ba08	The World's Fastest Downhill Racer (VIII)	Le plus rapide des descendeurs au monde (Huit)	brouillon	gemma
-c4ba28	The World's Fastest Downhill Racer (VII)	Le plus rapide des descendeurs du monde (7)	brouillon	gemma
-c4ba48	World's Fastest Downhill (Long)	Le plus rapide des descendeurs au monde (Long)	brouillon	gemma
-c4ba68	The World's Fastest Downhill Racer (Tsubaki)	Le plus rapide des descendeurs au monde (Tsubaki)	brouillon	gemma
-c4ba88	The World's Fastest Downhill Racer (Snow)	Le plus rapide descendeur du monde (Neige)	brouillon	gemma
-c4baa8	The World's Fastest Clockwise (Lake)	Le trace horaire le plus rapide au monde (lac)	brouillon	gemma
-c4bac0	The World's Fastest Clockwise (Usui)	Le trace horaire le plus rapide au monde (Usui)	brouillon	gemma
-c4bad8	The World's Fastest Hill Climber (Myogi)	Le plus rapide grimpeur du monde (Myogi)	brouillon	gemma
-c4baf8	World's Fastest Hillclimber (Red)	Le plus rapide grimpeur du monde (Rouge)	brouillon	gemma
-c4bb18	The World's Fastest Hill Climber (Autumn)	Le plus rapide grimpeur du monde (Automne)	brouillon	gemma
-c4bb38	The World's Fastest Hill Climber(s)	Le plus rapide monteur de cote au monde (ou presque)	brouillon	gemma
-c4bb58	The World's Fastest Hillclimber (Box)	Le plus rapide monteur de cote au monde (Box)	brouillon	gemma
-c4bb78	World's Fastest Hillclimber (Chiku)	Le plus rapide monteur de cote au monde (Chiku)	brouillon	gemma
-c4bb98	The World's Fastest Hillclimber (Fixed)	Le plus rapide monteur de cote au monde (fixe)	brouillon	gemma
-c4bbb8	The World's Fastest Hillclimber (Sat)	Le plus rapide grimpeur du monde (Samedi)	brouillon	gemma
-c4bbd8	The world's fastest hill climber (too)	Le(la) plus rapide monteur de cote au monde	brouillon	gemma
-c4bbf8	The World's Fastest Hillclimber (8)	Le plus rapide grimpeur du monde (8)	brouillon	gemma
-c4bc18	The World's Fastest Hill Climber (Part 7)	Le plus rapide grimpeur du monde (7)	brouillon	gemma
-c4bc38	World's Fastest Hillclimber (Long)	Le plus rapide monteur de cote au monde (Long)	brouillon	gemma
-c4bc58	The World's Fastest Hillclimber (Tsubaki)	Le plus rapide monteur de cote au monde (Tsubaki)	brouillon	gemma
-c4bc78	The World's Fastest Hill Climber (Snow)	Le plus rapide grimpeur au monde (neige)	brouillon	gemma
-c4bc98	I was playing Initial D 7.	Je jouais a Initial D 7.	brouillon	gemma
-c4bcb0	Experienced street racer	Pilote de rue experimente	brouillon	gemma
-c4bcc0	Veteran Street Racer	Pilote de rue experimente	brouillon	gemma
-c4bcd0	Refined Street Racer	Pilote de rue chevronne	brouillon	gemma
-c4bce0	Super Skilled Street Racer	Pilote de rue d'elite	brouillon	gemma
-c4bcf0	God-tier Street Racer	Pilote de rue legendaire	brouillon	gemma
-c4bd00	Swift as Lightning	Velocite fulgurante	brouillon	gemma
-c4bd0c	Bourgeoisie	Bourgeoisie	brouillon	gemma
-c4bd1c	One who has amassed vast wealth	Celui qui a amasse une fortune colossale	brouillon	gemma
-c4bd30	Majestic	Majestueux	brouillon	gemma
-c4bd54	Street Racer Debut	Debuts de pilote de rue	brouillon	gemma
-c4bd64	Fainted after only 3 corners	Evanouissement apres seulement 3 virages	brouillon	gemma
-c4bd7c	Fastest on Mt. Akina	Le plus rapide du Mont Akina	brouillon	gemma
-c4bd88	The pinnacle of weight transfer	La maitrise du transfert de charge	brouillon	gemma
-c4bd98	Challenge the Kanto Region	Defier la region de Sekihachi	brouillon	gemma
-c4bda8	Full-blown Insane Mode	Mode ultra dangereux	brouillon	gemma
-c4bdc0	I don't particularly hate the rain.	La pluie ne me derange pas tant que ca.	brouillon	gemma
-c4bdd8	TA Performer	Performeur TA	brouillon	gemma
-c4bdec	Solitary Spirit	Esprit solitaire	brouillon	gemma
-c4be00	Local street racing that breaks all the rules	Un pilote de rue local qui ne respecte aucune regle	brouillon	gemma
-c4be18	Time to take this nationwide!!	On va tout casser au niveau national !!	brouillon	gemma
-c4be34	Whimsical Joker	Le Joker imprevisible	brouillon	gemma
-c4be4c	Farewell Ritual	Le rituel de l'adieu	brouillon	gemma
-c4be5c	Invincible Fighter	L'avion de chasse invincible	brouillon	gemma
-c4be6c	A battle of motivation	Une bataille de motivation	brouillon	gemma
-c4be84	A reckless street racer	Un pilote de rue imprudent	brouillon	gemma
-c4be94	One-hand steering	Une main sur le volant	brouillon	gemma
-c4bea8	Drifting is just a pre-breakfast warm-up.	Le drift, c'est avant le petit-dejeuner.	brouillon	gemma
-c4bec0	Booty Shake Dance	Danse du dehanchement	brouillon	gemma
-c4bed0	The one and only	Une existence unique au monde	brouillon	gemma
-c4bee0	A Mind of Zero	L'esprit du vide (Zero)	brouillon	gemma
-c4bef0	Super Natural Material	Materiel sur-naturel	brouillon	
-c4befc	Touge Master	L'artisan du touge	brouillon	gemma
-c4bf08	The one who conquers the silver snow	Celui qui maitrise l'argente	brouillon	gemma
-c4bf18	The Undefeated Legend R	La legende invaincue de R	brouillon	gemma
+bf2380	Overlord	Souverain	fait	
+bf2388	Malice	Malefice	fait	
+bf2390	Lightning	Foudre	fait	
+bf2398	Whirlwind	Tourbillon	fait	
+bf23a0	Inferno	Fournaise	fait	
+bf23a8	Normal	Normal	fait	
+bf23cc			ignorer	
+bf23d4			ignorer	
+bf23e0			ignorer	
+bf23ec			ignorer	
+bf23f8			ignorer	
+bf2404			ignorer	
+bf2540	Course Mastery	Maitrise du col	fait	
+bf254c	Racer Class	Classe Pilote	fait	
+bf2568			ignorer	
+bf2590			ignorer	
+bf267c	Racer Class	Classe Pilote	fait	
+bf268c	None	Aucun	fait	
+bf2694	Promotion Match	Match de promotion	fait	
+bf269c	Relegation Match	Match de relegation	fait	
+bf48a4			ignorer	
+bf4d1c	Missing resource (%s).	Ressource manquante (%s).	fait	
+bf5154	Sports catalyst	Catalyseur sport	fait	
+bf5164	Sports catalyst owned	Catalyseur sport possede	fait	
+bf5178	Sports catalyst	Catalyseur sport	fait	
+bf5188	Sports catalyst owned	Catalyseur sport possede	fait	
+bf57a8	Sapporo	Sapporo	fait	
+bf57b0	Hakodate	Hakodate	fait	
+bf57b8	Asahikawa	Asahikawa	fait	
+bf57c0	Muroran	Muroran	fait	
+bf57c8	Kushiro	Kushiro	fait	
+bf57d0	Obihiro	Obihiro	fait	
+bf57d8	Kitami	Kitami	fait	
+bf57e0	Aomori	Aomori	fait	
+bf57e8	Hachinohe	Hachinohe	fait	
+bf57f0	Iwate	Iwate	fait	
+bf57f8	Miyagi	Miyagi	fait	
+bf5800	Sendai	Sendai	fait	
+bf5808	Fukushima	Fukushima	fait	
+bf5810	Iwaki	Iwaki	fait	
+bf5818	Aizu	Aizu	fait	
+bf5820	Yamagata	Yamagata	fait	
+bf5828	Shonai	Shonai	fait	
+bf5830	Akita	Akita	fait	
+bf5838	Mito	Mito	fait	
+bf5840	Tsuchiura	Tsuchiura	fait	
+bf5848	Tsukuba	Tsukuba	fait	
+bf5850	Tochigi	Tochigi	fait	
+bf5858	Utsunomiya	Utsunomiya	fait	
+bf5860	Tochigi	Tochigi	fait	
+bf5868	Nasu	Nasu	fait	
+bf5870	Gunma	Gunma	fait	
+bf5878	Takasaki	Takasaki	fait	
+bf5880	Chiba	Chiba	fait	
+bf5888	Noda	Noda	fait	
+bf5890	Narashino	Narashino	fait	
+bf5898	Sodegaura	Sodegaura	fait	
+bf58a0	Narita	Narita	fait	
+bf58ac	Omiya	Omiya	fait	
+bf58b4	Kumagaya	Kumagaya	fait	
+bf58bc	Kasukabe	Kasukabe	fait	
+bf58c4	Tokorozawa	Tokorozawa	fait	
+bf58cc	Kawagoe	Kawagoe	fait	
+bf58d4	Shinagawa	Shinagawa	fait	
+bf58dc	Adachi	Adachi	fait	
+bf58e4	Nerima	Nerima	fait	
+bf58ec	Tama	Tama	fait	
+bf58f4	Hachioji	Hachioji	fait	
+bf58fc	Yokohama	Yokohama	fait	
+bf5904	Kawasaki	Kawasaki	fait	
+bf590c	Sagami	Sagami	fait	
+bf5914	Shonan	Shonan	fait	
+bf591c	Yamanashi	Yamanashi	fait	
+bf5924	Niigata	Niigata	fait	
+bf592c	Nagaoka	Nagaoka	fait	
+bf5934	Nagano	Nagano	fait	
+bf593c	Matsumoto	Matsumoto	fait	
+bf5944	Suwa	Suwa	fait	
+bf594c	Toyama	Toyama	fait	
+bf5954	Ishikawa	Ishikawa	fait	
+bf595c	Kanazawa	Kanazawa	fait	
+bf5964	Nagoya	Nagoya	fait	
+bf596c	Mikawa	Mikawa	fait	
+bf5974	Owari Komaki	Owari Komaki	fait	
+bf5980	Toyohashi	Toyohashi	fait	
+bf5988	Toyota	Toyota	fait	
+bf5990	Okazaki	Okazaki	fait	
+bf5998	Ichinomiya	Ichinomiya	fait	
+bf59a0	Shizuoka	Shizuoka	fait	
+bf59a8	Numazu	Numazu	fait	
+bf59b0	Hamamatsu	Hamamatsu	fait	
+bf59b8	Izu	Izu	fait	
+bf59c0	Gifu	Gifu	fait	
+bf59c8	Hida	Hida	fait	
+bf59d0	Mie	Mie	fait	
+bf59d8	Suzuka	Suzuka	fait	
+bf59e0	Fukui	Fukui	fait	
+bf59e8	Osaka	Osaka	fait	
+bf59f0	Naniwa	Naniwa	fait	
+bf59f8	Izumi	Izumi	fait	
+bf5a04	Kyoto	Kyoto	fait	
+bf5a0c	Nara	Nara	fait	
+bf5a14	Shiga	Shiga	fait	
+bf5a1c	Wakayama	Wakayama	fait	
+bf5a24	Kobe	Kobe	fait	
+bf5a2c	Himeji	Himeji	fait	
+bf5a34	Hiroshima	Hiroshima	fait	
+bf5a3c	Fukuyama	Fukuyama	fait	
+bf5a44	Tottori	Tottori	fait	
+bf5a4c	Shimane	Shimane	fait	
+bf5a54	Okayama	Okayama	fait	
+bf5a5c	Kurashiki	Kurashiki	fait	
+bf5a64	Yamaguchi	Yamaguchi	fait	
+bf5a6c	Shimonoseki	Shimonoseki	fait	
+bf5a74	Tokushima	Tokushima	fait	
+bf5a7c	Kagawa	Kagawa	fait	
+bf5a84	Ehime	Ehime	fait	
+bf5a8c	Kochi	Kochi	fait	
+bf5a94	Fukuoka	Fukuoka	fait	
+bf5a9c	Kitakyushu	Kitakyushu	fait	
+bf5aa4	Chikuho	Chikuho	fait	
+bf5aac	Kurume	Kurume	fait	
+bf5ab4	Saga	Saga	fait	
+bf5abc	Nagasaki	Nagasaki	fait	
+bf5ac4	Sasebo	Sasebo	fait	
+bf5acc	Kumamoto	Kumamoto	fait	
+bf5ad4	Oita	Oita	fait	
+bf5adc	Miyazaki	Miyazaki	fait	
+bf5ae4	Kagoshima	Kagoshima	fait	
+bf5aec	Okinawa	Okinawa	fait	
+bf5af4	Mount Fuji	Mount Fuji	fait	
+bf5c90			ignorer	
+bf7610	Ini. D	Ini. D	fait	
+bf7618	Offline store	Salle hors ligne	fait	
+bfba07			ignorer	
+bfbb07			ignorer	
+c0e7f7			ignorer	
+c0e9a7			ignorer	
+c0eeae			ignorer	
+c2850f			ignorer	
+c28880			ignorer	
+c4b2ac	%sCleared TeamSide Ep. %d!	%sTeamSide episode %d fini !	fait	
+c4b2cc	%sCleared RivalSide!	%sRivalSide termine !	fait	
+c4b2ec	Got the Soaring Aura!%s	Aura Envol obtenue !%s	fait	
+c4b308	National Battle:%s %d wins!	Duel national :%s %d victoires !	fait	
+c4b320	National Battle:%s %d in a row!	Duel national :%s serie de %d !	fait	
+c4b338	Store Battle:%s %d plays!	Duel en salle :%s %d parties !	fait	
+c4b354	Store Battle:%s %d in a row!	Duel en salle :%s serie de %d !	fait	
+c4b36c	Time Attack: %s on all courses!	Time Attack : %s partout !	fait	
+c4b390	%sBecame a SPECIALIST!	%sSPECIALIST obtenu !	fait	
+c4b3b0	First National Tag battle!%s	Premier duel en duo national !%s	fait	
+c4b3d8	Tag Mode:%s %d wins!	Mode Duo :%s %d victoires !	fait	
+c4b3f4	Kanto Project fully cleared!%s	Projet Kanto termine !%s	fait	
+c4b418	Tag Level%s %d reached!	Niveau Duo%s %d atteint !	fait	
+c4b434	Rivals:%s %d reached!	Rivaux :%s %d atteints !	fait	
+c4b450	Partners:%s %d reached!	Partenaires :%s %d atteints !	fait	
+c4b46c	Mileage:%s %d km reached!	Distance :%s %d km atteints !	fait	
+c4b48c	Project D missions complete!%s	Missions Projet D finies !%s	fait	
+c4b4ac	Raced %s %d times!	%s : %d courses !	fait	
+c4b4c4	Racer Class is now Infinity!%s	Classe Pilote : Infinity !%s	fait	
+c4b4f0	Overall Ranking%s %s: No. 1!!	Classement general%s %s : 1er !!	fait	
+c4b514	Overall Ranking%s %s: No. 1!!	Classement general%s %s : 1er !!	fait	
+c4b538	Car Ranking%s: No. 1	Classement par voiture%s : 1er	fait	
+c4b550	%s%d cars tuned!	%s%d voitures preparees !	fait	
+c4b56c	%s%d cars EX-tuned!	%s%d voitures preparees EX !	fait	
+c4b58c	Carried over from D7:%s class	Repris de D7 :%s classe	fait	
+c4b5a8	Driver Points:%s %d0,000 pt!	Points pilote :%s %d0 000 pt !	fait	
+c4b5d4	First National Battle!%s	Premier Duel national !%s	fait	
+c4b5f4	First Store Battle!%s	Premier Duel en salle !%s	fait	
+c4b614	Raced %s %d times or more!	%s : %d courses ou plus !	fait	
+c4b630	%sEX-tuned every car!	%sToutes les voitures en EX !	fait	
+c4b650	Bought every car!%s	Toutes les voitures achetees !%s	fait	
+c4b670	EX-tuned every %s!	%s : toutes en EX !	fait	
+c4b690	"Beat a ""SEGA Official ACE""!!%s"	"""ACE officiel SEGA"" battu !!%s"	fait	
+c4b720	%sCleared TeamSide's finale!	%sFinal de TeamSide termine !	fait	
+c4b798	8 courses	8 circuits	fait	
+c4b7a4	all courses	tous les circuits	fait	
+c4b824	Initial D	Initial D	fait	
+c4b830	Complete Car	Voiture Complete Car	fait	
+c4b850	Hachi-Roku	Hachi-Roku	fait	
+c4b868	Impreza	Impreza	fait	
+c4b878	Lan Evo	Lan Evo	fait	
+c4b89c	Rotary car	Voiture a rotatif	fait	
+c4b8b8	World's Fastest CCW (Lake Akina)	Roi mondial antihoraire (Lake Akina)	fait	
+c4b8d0	World's Fastest CCW (Usui)	Roi mondial antihoraire (Usui)	fait	
+c4b8e8	World's Fastest DH (Myogi)	Roi mondial descente (Myogi)	fait	
+c4b908	World's Fastest DH (Akagi)	Roi mondial descente (Akagi)	fait	
+c4b928	World's Fastest DH (Akina)	Roi mondial descente (Akina)	fait	
+c4b948	World's Fastest DH (Irohazaka)	Roi mondial descente (Irohazaka)	fait	
+c4b968	World's Fastest DH (Hakone)	Roi mondial descente (Hakone)	fait	
+c4b988	World's Fastest DH (Tsukuba)	Roi mondial descente (Tsukuba)	fait	
+c4b9a8	World's Fastest DH (Sadamine)	Roi mondial descente (Sadamine)	fait	
+c4b9c8	World's Fastest DH (Tsuchisaka)	Roi mondial descente (Tsuchisaka)	fait	
+c4b9e8	World's Fastest DH (Momiji Line)	Roi mondial descente (Momiji Line)	fait	
+c4ba08	World's Fastest DH (Happogahara)	Roi mondial descente (Happogahara)	fait	
+c4ba28	World's Fastest DH (Nanamagari)	Roi mondial descente (Nanamagari)	fait	
+c4ba48	World's Fastest DH (Nagao)	Roi mondial descente (Nagao)	fait	
+c4ba68	World's Fastest DH (Tsubaki Line)	Roi mondial descente (Tsubaki Line)	fait	
+c4ba88	World's Fastest DH (Akina Snow)	Roi mondial descente (Akina Snow)	fait	
+c4baa8	World's Fastest CW (Lake Akina)	Roi mondial horaire (Lake Akina)	fait	
+c4bac0	World's Fastest CW (Usui)	Roi mondial horaire (Usui)	fait	
+c4bad8	World's Fastest HC (Myogi)	Roi mondial montee (Myogi)	fait	
+c4baf8	World's Fastest HC (Akagi)	Roi mondial montee (Akagi)	fait	
+c4bb18	World's Fastest HC (Akina)	Roi mondial montee (Akina)	fait	
+c4bb38	World's Fastest HC (Irohazaka)	Roi mondial montee (Irohazaka)	fait	
+c4bb58	World's Fastest HC (Hakone)	Roi mondial montee (Hakone)	fait	
+c4bb78	World's Fastest HC (Tsukuba)	Roi mondial montee (Tsukuba)	fait	
+c4bb98	World's Fastest HC (Sadamine)	Roi mondial montee (Sadamine)	fait	
+c4bbb8	World's Fastest HC (Tsuchisaka)	Roi mondial montee (Tsuchisaka)	fait	
+c4bbd8	World's Fastest HC (Momiji Line)	Roi mondial montee (Momiji Line)	fait	
+c4bbf8	World's Fastest HC (Happogahara)	Roi mondial montee (Happogahara)	fait	
+c4bc18	World's Fastest HC (Nanamagari)	Roi mondial montee (Nanamagari)	fait	
+c4bc38	World's Fastest HC (Nagao)	Roi mondial montee (Nagao)	fait	
+c4bc58	World's Fastest HC (Tsubaki Line)	Roi mondial montee (Tsubaki Line)	fait	
+c4bc78	World's Fastest HC (Akina Snow)	Roi mondial montee (Akina Snow)	fait	
+c4bc98	I Played Initial D 7	J'ai joue a Initial D 7	fait	
+c4bcb0	Experienced Racer	Pilote experimente	fait	
+c4bcc0	Veteran Racer	Pilote aguerri	fait	
+c4bcd0	Refined Racer	Pilote chevronne	fait	
+c4bce0	Super Skilled Racer	Pilote surdoue	fait	
+c4bcf0	Godlike Racer	Pilote divin	fait	
+c4bd00	Swift as Lightning	Rapide comme l'eclair	fait	
+c4bd0c	Bourgeoisie	Bourgeoisie	fait	
+c4bd1c	Owner of Vast Wealth	Detenteur d'une fortune	fait	
+c4bd30	Majestic	Majestueux	fait	
+c4bd54	Racer Debut	Debuts de pilote	fait	
+c4bd64	Fainted in 3 Corners	Evanoui en 3 virages	fait	
+c4bd7c	Fastest on Mt. Akina	Le plus rapide du mont Akina	fait	
+c4bd88	Master of Weight Transfer	As du transfert de charge	fait	
+c4bd98	Challenging All of Kanto	A l'assaut du Kanto	fait	
+c4bda8	Totally Insane Mode	Mode completement fou	fait	
+c4bdc0	I Don't Mind the Rain	La pluie ne me gene pas	fait	
+c4bdd8	TA Performer	Performeur TA	fait	
+c4bdec	Lone Spirit	Esprit solitaire	fait	
+c4be00	Rule-Breaking Local Run	Conduite locale hors regles	fait	
+c4be18	Storming the Nation!!	A l'assaut du pays !!	fait	
+c4be34	Fickle Joker	Joker capricieux	fait	
+c4be4c	Farewell Ritual	Rituel d'adieu	fait	
+c4be5c	Invincible Fighter Jet	Avion de chasse invincible	fait	
+c4be6c	Battle of Motivation	Duel de motivation	fait	
+c4be84	Cocky Racer	Pilote frimeur	fait	
+c4be94	One-Handed Steering	Volant a une main	fait	
+c4bea8	Drifting? Piece of Cake	Drifter, un jeu d'enfant	fait	
+c4bec0	Tail-Wagging Dance	Danse du train arriere	fait	
+c4bed0	One and Only	Unique au monde	fait	
+c4bee0	Mind of Zero	L'esprit zero	fait	
+c4bef0	Pure Raw Talent	Talent a l'etat brut	fait	
+c4befc	Craftsman of the Pass	Artisan du col	fait	
+c4bf08	Conqueror of the Snow	Maitre de la neige	fait	
+c4bf18	R of the Undefeated Myth	Le R du mythe invaincu	fait	

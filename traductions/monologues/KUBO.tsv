@@ -1,16 +1,16 @@
 id	en	fr	statut	note
-KUBO_BEHIND.mlg:0	Please provide the Japanese text you would like me to translate.	Please provide the Japanese text you would like me to translate.	brouillon	gemma
-KUBO_BEHIND.mlg:1	Please provide the Japanese text you would like me to translate.	Please provide the Japanese text you would like me to translate.	brouillon	gemma
-KUBO_BEHIND.mlg:2	Please provide the Japanese text you would like me to translate.	Please provide the Japanese text you would like me to translate.	brouillon	gemma
-KUBO_LEADER.mlg:0	Please provide the Japanese text you would like me to translate.	Please provide the Japanese text you would like me to translate.	brouillon	gemma
-KUBO_LEADER.mlg:1	Please provide the Japanese text you would like me to translate.	Please provide the Japanese text you would like me to translate.	brouillon	gemma
-KUBO_LEADER.mlg:2	Please provide the Japanese text you would like me to translate.	Please provide the Japanese text you would like me to translate.	brouillon	gemma
-KUBO_START.mlg:0	Please provide the Japanese text you would like me to translate.	Please provide the Japanese text you would like me to translate.	brouillon	gemma
-KUBO_START.mlg:1	Please provide the Japanese text you would like me to translate.	Please provide the Japanese text you would like me to translate.	brouillon	gemma
-KUBO_START.mlg:2	Please provide the Japanese text you would like me to translate.	Please provide the Japanese text you would like me to translate.	brouillon	gemma
-KUBO_STRIDE.mlg:0	Please provide the Japanese text you would like me to translate.	Please provide the Japanese text you would like me to translate.	brouillon	gemma
-KUBO_STRIDE.mlg:1	Please provide the Japanese text you would like me to translate.	Please provide the Japanese text you would like me to translate.	brouillon	gemma
-KUBO_STRIDE.mlg:2	Please provide the Japanese text you would like me to translate.	Please provide the Japanese text you would like me to translate.	brouillon	gemma
-KUBO_TAKEN.mlg:0	Please provide the Japanese text you would like me to translate.	Please provide the Japanese text you would like me to translate.	brouillon	gemma
-KUBO_TAKEN.mlg:1	Please provide the Japanese text you would like me to translate.	Please provide the Japanese text you would like me to translate.	brouillon	gemma
-KUBO_TAKEN.mlg:2	Please provide the Japanese text you would like me to translate.	Please provide the Japanese text you would like me to translate.	brouillon	gemma
+KUBO_BEHIND.mlg:0			ignorer	empty in the game
+KUBO_BEHIND.mlg:1			ignorer	empty in the game
+KUBO_BEHIND.mlg:2			ignorer	empty in the game
+KUBO_LEADER.mlg:0			ignorer	empty in the game
+KUBO_LEADER.mlg:1			ignorer	empty in the game
+KUBO_LEADER.mlg:2			ignorer	empty in the game
+KUBO_START.mlg:0			ignorer	empty in the game
+KUBO_START.mlg:1			ignorer	empty in the game
+KUBO_START.mlg:2			ignorer	empty in the game
+KUBO_STRIDE.mlg:0			ignorer	empty in the game
+KUBO_STRIDE.mlg:1			ignorer	empty in the game
+KUBO_STRIDE.mlg:2			ignorer	empty in the game
+KUBO_TAKEN.mlg:0			ignorer	empty in the game
+KUBO_TAKEN.mlg:1			ignorer	empty in the game
+KUBO_TAKEN.mlg:2			ignorer	empty in the game

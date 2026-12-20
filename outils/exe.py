@@ -38,6 +38,9 @@ def chaines(d):
         if s['nom'] not in ('.rdata', '.data'): continue
         for m in re.finditer(SJ, d[s['raw']:s['raw'] + s['rsz']]):
             o = s['raw'] + m.start(); b = m.group()[:-1]
+            if off2va(base, secs, o) not in refs:   # 1 a 3 octets de bruit colles devant une vraie chaine (alignee sur 4)
+                k = -o % 4
+                if k and len(b) > k + 3 and off2va(base, secs, o + k) in refs: o += k; b = b[k:]
             try: t = b.decode('cp932')
             except UnicodeDecodeError: continue
             if not JP.search(t): continue
@@ -66,14 +69,32 @@ def est_texte(t):
     pleins = len(PLEIN.findall(t)); demi = len(re.findall('[\uff61-\uff9f]', t))
     return pleins >= 2 and demi <= pleins
 
+# zone de .data ou le compilateur a range les tables fixes : dialogues (0xe1f..-0xe22..), succes, boutique, titres (0xe56..-0xe5a..).
+# Une ligne de dialogue isolee n'a qu'un seul pointeur voisin : sans cette exception elle restait en japonais.
+TABLES = (0xe1f000, 0xe5b000)
 def pointeur_de_table(d, r, base):
     """Une reference dans les donnees n'est retenue que si elle est alignee sur 4 octets et entouree
     d'au moins deux autres valeurs qui pointent dans l'image : c'est alors une vraie table de pointeurs,
     et pas une coincidence au milieu d'un texte ou d'une structure (le jeu plantait sinon)."""
     if r % 4: return False
     fin = base + 0x2000000
+    if TABLES[0] <= r < TABLES[1]: return True
     voisins = sum(base + 0x1000 <= struct.unpack_from('<I', d, r + k)[0] < fin for k in (-8, -4, 4, 8))
     return voisins >= 2
+
+def ref_code(d, r):
+    """push / mov reg, imm32 / mov [memoire], imm32 (avec ou sans deplacement) ; pas les lectures directes de la chaine (copies en ligne)."""
+    if d[r - 1] in OPCODES or d[r - 2] == 0xC7: return True
+    if d[r - 4] == 0xC7 and d[r - 3] == 0x44: return True                     # mov [esp+x], imm32
+    if d[r - 7] == 0xC7 and d[r - 6] == 0x84: return True                     # mov [esp+xxxx], imm32
+    if d[r - 3] == 0xC7 and 0x40 <= d[r - 2] < 0x48 and d[r - 2] != 0x44: return True   # mov [reg+x], imm32
+    return d[r - 6] == 0xC7 and (d[r - 5] == 5 or 0x80 <= d[r - 5] < 0x88 and d[r - 5] != 0x84)
+def cibles_internes(d, infos, base, text):
+    """{offset d'une chaine: plus petite distance visee par un autre pointeur a l'interieur de la chaine ou de son remplissage} : le compilateur
+    reutilise le zero final d'une chaine comme chaine vide ; un texte plus long ecrit sur place apparaitrait a cet endroit."""
+    vus = set(struct.unpack_from('<%dI' % ((TABLES[1] - TABLES[0]) // 4), d, TABLES[0]))
+    for m in re.finditer(rb'(?s)(?=[\x68\xb8-\xbf](....))', bytes(d[text['raw']:text['raw'] + text['rsz']])): vus.add(struct.unpack('<I', m.group(1))[0])
+    return {o: min(k for k in range(1, c['place'] + 1) if base + o + k in vus) for o, c in infos.items() if any(base + o + k in vus for k in range(1, c['place'] + 1))}
 
 OPCODES = {0x68, 0xB8, 0xB9, 0xBA, 0xBB, 0xBC, 0xBD, 0xBE, 0xBF}
 def ajouter_section(d, nom, taille):
@@ -98,10 +119,11 @@ def injecter(src, dst, traductions, codage='cp932', deplacer=True, refs_donnees=
     section .trad ajoutee, et les references (push / mov imm32 dans .text, pointeurs dans les donnees) sont corrigees."""
     d = bytearray(open(src, 'rb').read())
     infos = {c['off']: c for c in chaines(bytes(d)) if c['refs']}
+    base, secs, _, _ = pe(d); text = [s for s in secs if s['nom'] == '.text'][0]; internes = cibles_internes(d, infos, base, text)
     dehors = []
     for off, t in traductions.items():
         b = t.encode(codage); c = infos[off]
-        if len(b) <= c['place']:
+        if len(b) <= internes.get(off, c['place']):
             d[off:off + c['place'] + 1] = b + b'\0' * (c['place'] + 1 - len(b))
         else:
             dehors.append((c, b))
@@ -113,9 +135,10 @@ def injecter(src, dst, traductions, codage='cp932', deplacer=True, refs_donnees=
         p = 0
         for c, b in dehors:
             d[raw + p:raw + p + len(b)] = b
+            faites = rapport['refs']
             for r in c['refs']:
                 dans_code = text['raw'] <= r < text['raw'] + text['rsz']
-                if dans_code and d[r - 1] not in OPCODES and not (d[r - 2] == 0xC7):
+                if dans_code and not ref_code(d, r):
                     rapport['refs_douteuses'] += 1; continue
                 if not dans_code and (not refs_donnees or (callable(refs_donnees) and not refs_donnees(c['off'], r))):
                     rapport['refs_douteuses'] += 1; continue
@@ -124,6 +147,7 @@ def injecter(src, dst, traductions, codage='cp932', deplacer=True, refs_donnees=
                 if not dans_code and os.environ.get('ID8_DUMP'):
                     open(os.environ['ID8_DUMP'], 'a').write('%x\n' % r)
                 struct.pack_into('<I', d, r, va + p); rapport['refs'] += 1
+            if rapport['refs'] == faites: rapport.setdefault('sans_ref', []).append('%x' % c['off'])
             p += len(b) + 1
     open(dst, 'wb').write(d)
     return rapport

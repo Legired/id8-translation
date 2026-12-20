@@ -9,16 +9,16 @@ from PIL import Image
 R = commun.RACINE; J = commun.jeu()
 TEXCONV = os.path.join(os.path.dirname(R), 'texconv.exe')
 SORTIE = os.path.join(R, 'travail', 'images')
-def fichiers_jp():
-    """{chemin dans ACROBATA: (archive, entree)} ; PATCH prioritaire."""
+def fichiers_jp(ext=('.abr', '.efo')):
+    """{chemin dans ACROBATA: (archive, entree)} ; PATCH prioritaire. ext=('.abd',) : la structure des ecrans."""
     out = {}
     for a in ('ACROBATA', 'ACROBATA_PATCH'):
         p = os.path.join(J, 'data', a + '.xaf'); h, es = xaf.entrees(p); cs = xaf.chemins(es)
         for e in es:
-            if e['drap'] & 1 and cs[e['i']].lower().endswith(('.abr', '.efo')): out[cs[e['i']]] = (p, e)
+            if e['drap'] & 1 and cs[e['i']].lower().endswith(ext): out[cs[e['i']]] = (p, e)
     d = os.path.join(J, 'data', 'SPRITEBG')
     for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
-        if f.lower().endswith('.efo'):
+        if f.lower().endswith('.efo') and '.efo' in ext:
             o = os.path.join(R, 'travail', 'orig', 'data', 'SPRITEBG', f); out['SPRITEBG/' + f] = (o if os.path.exists(o) else os.path.join(d, f), None)
     return out
 def lire(p, e):
@@ -43,10 +43,11 @@ def png(dds, dest):
 def extraire():
     lignes = []
     for chemin, (p, e) in sorted(fichiers_jp().items()):
-        d = lire(p, e)
+        d = lire(p, e); vus = {}
         for k, t in enumerate(tex.textures(d)):
             if t['l'] < 16 or t['h'] < 16: continue
-            nom = (t['nom'][:-4] if t['nom'] else 'tex%02d' % k)
+            nom = (t['nom'][:-4] if t['nom'] else 'tex%02d' % k); bloc = d[t['pos']:t['pos'] + t['taille']]
+            if vus.setdefault(nom, bloc) != bloc: nom += '__%d' % k      # meme nom mais autre image (AT / MT) : png a part
             rel = os.path.join(chemin.replace('/', '_'), nom + '.png')
             dest = os.path.join(SORTIE, 'jp', rel); os.makedirs(os.path.dirname(dest), exist_ok=True)
             if not os.path.exists(dest):

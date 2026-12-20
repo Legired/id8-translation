@@ -1,0 +1,678 @@
+id	en	fr	statut	note
+f84c1e	%a %e %c %e %t	%a %e %c %e %t	fait	
+d78703	%a %e %c %t %t	%a %e %c %t %t	fait	
+26833b	%a %e %e <%c %r>	%a %e %e <%c %r>	fait	
+c7ac85	%a %e %t %m <%c>	%a %e %t %m <%c>	fait	
+6f26e2	%a %e %t <%c %r>	%a %e %t <%c %r>	fait	
+4567ee	%a %e %t <%c>	%a %e %t <%c>	fait	
+c8a88c	%a %e %t in %c	%a %e %t in %c	fait	
+671442	%c %e %t	%c %e %t	fait	
+fc9ed5	%c DE %s!	%c DE %s!	fait	
+d7272d	%c Pass %e %t	%c Col %e %t	fait	
+30da38	%c %e %t %s Campaign	%c %e %t %s Campagne	fait	
+130d16	%c %e %t %y %s Campaign	%c %e %t %y %s Campagne	fait	
+6d627d	%c %r %a %e %t	%c %r %a %e %t	fait	
+60260d	%c %r %e %t	%c %r %e %t	fait	
+026bbc	%c %r %s %a %t	%c %r %s %a %t	fait	
+acb6f6	%c %r %t	%c %r %t	fait	
+a0842d	%c %r %x %t	%c %r %x %t	fait	
+f4b132	%c %r %a %e %t	%c %r %a %e %t	fait	
+7c7009	%c %r %e %t	%c %r %e %t	fait	
+87d318	%c %x	%c %x	fait	
+3d124a	%c %x %t	%c %x %t	fait	
+8315e1	%c %x Battle Royal	%c %x Battle Royal	fait	
+287670	%e %t <%c>	%e %t <%c>	fait	
+b0b647	%f %e %t	%f %e %t	fait	
+6e58d3	%f %t	%f %t	fait	
+3128e4	%f %t %t	%f %t %t	fait	
+050ac1	%f %t <%c %r>	%f %t <%c %r>	fait	
+45114b	%f %t <%c>	%f %t <%c>	fait	
+b63d7d	%f Festa	%f Festa	fait	
+94958d	%f Meeting	%f Meeting	fait	
+b2e30e	%f Only %c %r %e %t	%f seul. %c %r %e %t	fait	
+264566	%f Only %c %r %t	%f seul. %c %r %t	fait	
+97d76e	%f Day %y in %c	%f Day %y in %c	fait	
+a0ae9f	%f Day in %c	%f Day in %c	fait	
+63bb0d	%f Festival	%f Festival	fait	
+219a5a	%f Festival %y	%f Festival %y	fait	
+ec1a33	%f Festival %y in %c	%f Festival %y in %c	fait	
+3818f0	%f Festival in %c	%f Festival in %c	fait	
+803e08	%f Only %c %e %t	%f seul. %c %e %t	fait	
+1a2f9a	%f Only %x %c %r %t	%f seul. %x %c %r %t	fait	
+0fbec2	%g %e %t	%g %e %t	fait	
+70c128	%g %t	%g %t	fait	
+4f2160	%g Only %c %r %e %t	%g seul. %c %r %e %t	fait	
+027fc8	%g Only %c %r %t	%g seul. %c %r %t	fait	
+cfc960	%g Only %t <%c %r>	%g seul. %t <%c %r>	fait	
+18d2c1	%g Only %t <%c>	%g seul. %t <%c>	fait	
+53e4da	%g Only %x %c %e %t	%g seul. %x %c %e %t	fait	
+ddfbfc	%g Festival	%g Festival	fait	
+60b488	%g Only %c %r %x %t	%g seul. %c %r %x %t	fait	
+18115f	%g Only %a %e %t	%g seul. %a %e %t	fait	
+aebd55	%g Only %a %e %t <%c>	%g seul. %a %e %t <%c>	fait	
+090071	%g Only %c %r %e	%g seul. %c %r %e	fait	
+59f278	%g Only %c Championship	%g seul. %c Championnat	fait	
+34601b	%g Only %x %c %r %t	%g seul. %x %c %r %t	fait	
+23d66b	%h %t	%h %t	fait	
+cf992f	%h %t %y	%h %t %y	fait	
+fe74ea	%h %t %t	%h %t %t	fait	
+27410a	%h Only %c %r %t	%h seul. %c %r %t	fait	
+f8a22d	%h Only %c %r %x %t	%h seul. %c %r %x %t	fait	
+1d1d45	%h Only %c %e %t	%h seul. %c %e %t	fait	
+35332c	%h Only %c %r %e %t	%h seul. %c %r %e %t	fait	
+7aca0a	%h Only %x %c %r %t	%h seul. %x %c %r %t	fait	
+8cc3b8	%j %e %t	%j %e %t	fait	
+12e02d	%j %t	%j %t	fait	
+506e8d	%j %t <%c %r>	%j %t <%c %r>	fait	
+686a70	%j %t <%c>	%j %t <%c>	fait	
+4b20cc	%n %a %e %t <%c>	%n %a %e %t <%c>	fait	
+2eaddd	%n %c Pass %e %t	%n %c Col %e %t	fait	
+1762bc	%n %c %r %e %t	%n %c %r %e %t	fait	
+c89857	%n %c %r %t	%n %c %r %t	fait	
+df06c0	%n %c %x %t	%n %c %x %t	fait	
+f0a56b	%n %f %t	%n %f %t	fait	
+2504c3	%n %s %c %e %t	%n %s %c %e %t	fait	
+a8b119	%n %s %c %r %t	%n %s %c %r %t	fait	
+f0fe7c	%n %s %c %t	%n %s %c %t	fait	
+0d0b87	%n %s %c %e %t	%n %s %c %e %t	fait	
+6b051c	%n %s %c %r %t	%n %s %c %r %t	fait	
+6ce367	%n %s %c %x %t	%n %s %c %x %t	fait	
+62e212	%n %x %t	%n %x %t	fait	
+8fdf82	%n %x %t <%c %r>	%n %x %t <%c %r>	fait	
+acb600	%n %x %t <%c>	%n %x %t <%c>	fait	
+6c75e5	%n <%c %r> %a %e	%n <%c %r> %a %e	fait	
+aefc63	%n <%c %r> %e %t	%n <%c %r> %e %t	fait	
+10f910	%n %x %t <%c %r>	%n %x %t <%c %r>	fait	
+7f0438	%s %c %e %t	%s %c %e %t	fait	
+13f6c4	%s %c %r %e %t	%s %c %r %e %t	fait	
+3ae7de	%s %c %r %t	%s %c %r %t	fait	
+e53a8b	%s %c %t %t	%s %c %t %t	fait	
+206cd1	%s %c %x Meister Championship	%s %c %x Championnat des Maitres	fait	
+f0e532	%s %c %e %t	%s %c %e %t	fait	
+28ecf8	%s %c %r %t	%s %c %r %t	fait	
+ada11d	%s %c %t	%s %c %t	fait	
+837dbd	%s %t <%c>	%s %t <%c>	fait	
+03b526	%s Special Event! %c %t	%s Evenement special ! %c %t	fait	
+13e435	%s Who Cares Night	%s On s'en fiche Night	fait	
+16c172	%s Who Cares Night %y	%s On s'en fiche Night %y	fait	
+407e4d	%s Who Cares Night Revenge	%s On s'en fiche Night Revanche	fait	
+d25b93	%s %a %e <%c %r>	%s %a %e <%c %r>	fait	
+8ee9af	%s %a %e %t <%c>	%s %a %e %t <%c>	fait	
+cf116b	%s %c %a %e %t	%s %c %a %e %t	fait	
+078732	%s %c %e %t	%s %c %e %t	fait	
+6478cb	%s %c %r %e %t	%s %c %r %e %t	fait	
+d0f744	%s %c %x %t	%s %c %x %t	fait	
+70caba	%s %e %t %y DAYS	%s %e %t %y DAYS	fait	
+3bc975	%s %e %t	%s %e %t	fait	
+005b45	%s %f %t <%c %r>	%s %f %t <%c %r>	fait	
+0dce98	%s %f %t <%c>	%s %f %t <%c>	fait	
+07bd90	%s %j %t	%s %j %t	fait	
+ab8790	%s %j %t <%c %r>	%s %j %t <%c %r>	fait	
+c03656	%s %j %t <%c>	%s %j %t <%c>	fait	
+d5dd8a	%x %e %t <%c>	%x %e %t <%c>	fait	
+4eb315	%x %m <%c> %e %t	%x %m <%c> %e %t	fait	
+6a032a	%x %c %a %e %t	%x %c %a %e %t	fait	
+a819d8	%x %c %e %t	%x %c %e %t	fait	
+e78456	%x %c %r %a %e	%x %c %r %a %e	fait	
+5c8afa	%x %c %r %t	%x %c %r %t	fait	
+6cdfbe	%x %c %t	%x %c %t	fait	
+748b04	Opening Challenge <%c %r>	Defi d'ouverture <%c %r>	fait	
+c6cfd8	Opening Challenge <%c>	Defi d'ouverture <%c>	fait	
+ca9115	Street Drama %y	Street Drama %y	fait	
+de4118	%a %e %e %r	%a %e %e %r	fait	
+706d17	%a %e %e %r %t	%a %e %e %r %t	fait	
+ee4d6a	Dummy	Dummy	fait	
+1035e7	Myogi	Myogi	fait	
+220ef2	Akagi	Akagi	fait	
+9d26fc	Akina	Akina	fait	
+53443b	Irohazaka	Irohazaka	fait	
+c3e2de	Tsukuba	Tsukuba	fait	
+80719a	Happogahara	Happogahara	fait	
+603714	Nagao	Nagao	fait	
+b1e4a4	Usui	Usui	fait	
+5113f9	Tsubaki Line	Tsubaki Line	fait	
+ffbb86	Sadamine	Sadamine	fait	
+fc0c3a	Tsuchisaka	Tsuchisaka	fait	
+505763	Akina (Snow)	Akina (neige)	fait	
+ecb334	Hakone	Hakone	fait	
+cdfd7f	Momiji Line	Momiji Line	fait	
+0b410d	Nanamagari	Nanamagari	fait	
+7e6d6b	Uphill	Montee	fait	
+188257	Downhill	Descente	fait	
+c0af22	CCW	Gauche	fait	
+aa9a62	CW	Droite	fait	
+3bfcb7	Reverse	Inverse	fait	
+58da52	Outbound	Aller	fait	
+8dc520	Inbound	Ret.	fait	
+ca97fe	Downhill	Downhill	fait	
+c5c8d3	Hill Climb	Hillclimb	fait	
+09aa15	All Routes	Tous sens	fait	
+749965	Random	Aleatoire	fait	
+059727	Conquest	Conquete	fait	
+d7acf4	Qualifier	Qualification	fait	
+29e6ea	Regional Qualifier	Qualif. regionale	fait	
+3ffb64	National Qualifier	Qualif. nationale	fait	
+76cbc7	Fastest	Vitesse	fait	
+d14491	Strongest	Puissance	fait	
+bcbf68	King	Roi	fait	
+d5795b	Summit	Sommet	fait	
+e1e587	Champion	Champion	fait	
+7a07b1	Ace	As	fait	
+f1e67e	Time	Temps	fait	
+206be1	Drift	Drift	fait	
+fecf0f	Drift Contest	Concours de drift	fait	
+ddbfb4	Time Attack	Time Attack	fait	
+a50232	Ranking	Classement	fait	
+2e4472	Top Speed	Grande vitesse	fait	
+e97220	High Speed	Haute vitesse	fait	
+74c926	Wild Run	Course folle	fait	
+1a1466	Drift King	Drift King	fait	
+d73d0c	Regional	Regional	fait	
+b6bd56	National	National	fait	
+c086b3	World	Mondial	fait	
+4916f1	Worldwide	Mondial	fait	
+eefe26	Japan No.1	No 1 du Japon	fait	
+9cc614	World No.1	No 1 mondial	fait	
+ed4508	Area	Zone	fait	
+55c05e	Asia	Asie	fait	
+d5ec54	World	World	fait	
+1f02f4	Earth	Terre	fait	
+7312d8	Solar System	Systeme solaire	fait	
+bbb5ac	Milky Way	Voie lactee	fait	
+348838	Space	Espace	fait	
+77c5e0	Galaxy	Galaxy	fait	
+0ee8e1	Universe	Univers	fait	
+d619cf	Battle	Duel	fait	
+caf6cc	Championship	Championnat	fait	
+048fff	Tournament	Tournoi	fait	
+68754d	Contest	Concours	fait	
+480154	Competition	Competition	fait	
+cd4f86	Cup	Coupe	fait	
+86296f	Cup	Coupe	fait	
+763dc8	Day	Jour	fait	
+69200d	Showdown	Finale	fait	
+a07555	Festival	Festival	fait	
+d591f7	King	King	fait	
+f3ee40	Trial	Trial	fait	
+8bf891	Challenge	Challenge	fait	
+660e83	Vol. 1	Vol. 1	fait	
+0c4dd2	Vol. 2	Vol. 2	fait	
+14e33f	Vol. 3	Vol. 3	fait	
+159c0e	Vol. 4	Vol. 4	fait	
+2f6434	Vol. 5	Vol. 5	fait	
+a239ba	Vol. 6	Vol. 6	fait	
+4859ff	Vol. 7	Vol. 7	fait	
+14f215	Vol. 8	Vol. 8	fait	
+8019dc	Vol. 9	Vol. 9	fait	
+b0d443	Vol. 10	Vol. 10	fait	
+f075d5	Vol. 11	Vol. 11	fait	
+306899	Vol. 12	Vol. 12	fait	
+cf00ec	Vol. 13	Vol. 13	fait	
+9a6a80	Vol. 14	Vol. 14	fait	
+ecf5f3	Vol. 15	Vol. 15	fait	
+7e3e66	No. 1	No 1	fait	
+4d025d	No. 2	No 2	fait	
+f1c637	No. 3	No 3	fait	
+0aa332	No. 4	No 4	fait	
+619046	No. 5	No 5	fait	
+a7c031	No. 6	No 6	fait	
+7f970b	No. 7	No 7	fait	
+6b1b0b	No. 8	No 8	fait	
+645cd4	No. 9	No 9	fait	
+7d2bc1	No. 10	No 10	fait	
+8f3408	No. 11	No 11	fait	
+58ca1b	No. 12	No 12	fait	
+ada14d	No. 13	No 13	fait	
+da22f8	No. 14	No 14	fait	
+8c7f7c	No. 15	No 15	fait	
+dd2019	Spring	Printemps	fait	
+d4b37c	Summer	Ete	fait	
+fdf31f	Autumn	Automne	fait	
+5d6e3b	Winter	Hiver	fait	
+9baf07	Golden Week	Golden Week	fait	
+4d00a5	Spring Break	Vacances de printemps	fait	
+bb1f32	Christmas	Noel	fait	
+bc1345	Year-End	Fin d'annee	fait	
+b58539	New Year's Eve	Reveillon	fait	
+5a3697	New Year	Nouvel an	fait	
+7c3319	Summer Break	Vacances d'ete	fait	
+5b9d74	Winter Break	Vacances d'hiver	fait	
+05291d	Valentine	Saint-Valentin	fait	
+7f3e1c	Rainy Season	Saison des pluies	fait	
+efbe79	AE86	AE86	fait	
+fc167a	Rotary	Rotary	fait	
+84d616	AE85	AE85	fait	
+478ac3	Lan Evo	Lan Evo	fait	
+5f8ebd	Seven	Seven	fait	
+559bf5	Impreza	Impreza	fait	
+a34e49	Cappuccino	Cappuccino	fait	
+141d57	Silvia	Silvia	fait	
+36c645	Civic	Civic	fait	
+ab85dc	Roadster	Roadster	fait	
+cd13aa	SilEighty	SilEighty	fait	
+5c5897	AE85 & AE86	AE85 & AE86	fait	
+a917ec	Sedan	Berline	fait	
+5ebb89	Convertible	Cabriolet	fait	
+596ec6	Turbo	Turbo	fait	
+5e3a41	FR & MR	FR & MR	fait	
+b5f49a	5-speed	5 vitesses	fait	
+707509	6-speed	6 vitesses	fait	
+292806	2-seater	2 places	fait	
+b83a46	Project D	Projet D	fait	
+7129a8	Comic Cars	Manga	fait	
+5c69ee	Non-Comic Cars	Hors manga	fait	
+dc487e	Trueno & Levin	Trueno & Levin	fait	
+1e8e57	High Power	Puissante	fait	
+6fb5f8	Silvia, 180 & SilEighty	Silvia, 180 & SilEighty	fait	
+9cc84f	4-door	4 portes	fait	
+bb6f5e	Toyota	Toyota	fait	
+533121	Nissan	Nissan	fait	
+5fc972	Honda	Honda	fait	
+f17543	Mitsubishi	Mitsubishi	fait	
+716755	Mazda	Mazda	fait	
+6b7071	Subaru	Subaru	fait	
+06afc5	Suzuki	Suzuki	fait	
+ac178b	Initial D	Initial D	fait	
+0f0d8f	Initial D	Initial D	fait	
+d14ce4	Initial D 8	Initial D 8	fait	
+443e50	Kodansha	Kodansha	fait	
+b68896	Young Mag	Young Mag	fait	
+4dd509	Young Magazine	Young Magazine	fait	
+edcb9a	Weekly Young Magazine	Weekly Young Magazine	fait	
+c82a6d	Shuichi Shigeno	Shuichi Shigeno	fait	
+6ccf28	Weekly Famitsu	Weekly Famitsu	fait	
+5da1fd	Sega	Sega	fait	
+2f005d	Lake Akina	Lake Akina	fait	
+bfb77a	Night	Night	fait	
+7345a6	Night	Nuit	fait	
+2dc9d4	One-Day	Un jour	fait	
+9d7404	Anniversary	Anniversaire	fait	
+d5ec5c	Hairpin	Lacets	fait	
+a6b3f2	One Chance	One Chance	fait	
+cc2bbe	Day	Jour	fait	
+edebcc	Double Ace	Double Ace	fait	
+b5bb12	One Day Only	Un jour seulement	fait	
+4fd7d5	Mirror Event	Evenement miroir	fait	
+bb9a51	Other World Event	Autre dimension	fait	
+e5ce31	The opening event is finally here!\nWho will win the very first event!?	L'evenement d'ouverture est enfin la !\nQui remportera le tout premier evenement !?	fait	
+904ab5	"""The fastest one on the pass is the coolest!""\nThe long-awaited event is here! Race for the top!"	"""Le plus rapide du col est le plus cool !""\nL'evenement attendu commence ! Visez le sommet !"	fait	
+03b03a	You asked for it, so here is the event!!\nWho will take the crown!? Give it everything!!	Vous l'avez demande, le voici !!\nA qui la couronne !? Donnez tout !!	fait	
+aa283f	The event you have been waiting for has finally begun...!!\nWho will grab the victory?	L'evenement tant attendu commence enfin... !!\nQui decrochera la victoire ?	fait	
+943e45	The second event begins! Can the last winner do it again?\nOr will a new champion be born? Challengers, gather here!!	Deuxieme edition ! Le dernier vainqueur fera-t-il le double ?\nOu un nouveau champion va-t-il naitre ? Challengers, par ici !!	fait	
+3c178c	Everyday training is what builds a racer's potential...\nAim for the top with your polished technique!	C'est l'entrainement quotidien qui forge un pilote...\nVisez le sommet avec votre technique affutee !	fait	
+126d96	"Never lose to the one in front of you: ""I'm the fast one!""\nBattles on the pass are decided by very simple things...!"	"Ne jamais perdre face a l'autre : ""Le rapide, c'est moi !""\nUn duel dans le col se joue a des choses tres simples... !"	fait	
+d6ed52	A snow event is no handicap, it's the best training partner!\nReach a new level of driving technique!!	La neige n'est pas un handicap : c'est le meilleur entrainement !\nAtteignez un nouveau niveau de pilotage !!	fait	
+ad6aff	Rule the winter and you rule the summer!\nIf you want true speed, win this event!!	Qui domine l'hiver domine l'ete !\nPour la vraie vitesse, gagnez cet evenement !!	fait	
+4c9a1e	dummy\n	dummy\n	fait	
+42495b	Usui Pass, home course of Impact Blue!!\nWho will be called the fastest and strongest of Usui!?	Le col d'Usui, fief d'Impact Blue !!\nQui sera le plus rapide et le plus fort d'Usui !?	fait	
+5b9dcf	Racers gather at Usui for the title of fastest and strongest!!\nPut all your daily training into this event!!	Les pilotes se retrouvent a Usui pour le titre supreme !!\nMettez-y tout votre entrainement !!	fait	
+449fa6	A battle of pride at Usui! If the other car can take that corner,\nwe can take it at the same speed! Give it all and win!	Duel d'honneur a Usui ! Si l'autre passe ce virage,\non le passe a la meme vitesse ! Donnez tout pour gagner !	fait	
+8f5218	Engines echo through the valley of Myogi!!\nBeat the record and become the fastest and strongest of Myogi!!	Les moteurs resonnent dans la vallee de Myogi !!\nBattez le record et devenez le plus rapide de Myogi !!	fait	
+a4bc31	A racer event to decide the top of the world!!\nMt. Myogi is more excited than ever before!!	Un evenement pour designer le meilleur du monde !!\nLe mont Myogi n'a jamais ete aussi anime !!	fait	
+ae9b62	A racer event on the intermediate course Myogi!!\nWide hairpins in a row: choosing your line is the key!!	Un evenement sur Myogi, parcours intermediaire !!\nDes lacets larges a la suite : tout se joue sur la trajectoire !!	fait	
+515a13	"For all racers who love Myogi, the event is finally here!!\n""The valley of Myogi is deep. You'd better take care of your life!!"""	"Pour tous les amoureux de Myogi, c'est enfin parti !!\n""La vallee de Myogi est profonde. Tiens donc a ta vie !!"""	fait	
+1f0e43	An event on the intermediate course Myogi is confirmed!!\nAn unfamiliar course is where a driver's skill really shows!!	Un evenement est confirme sur Myogi, parcours intermediaire !!\nC'est sur un parcours inconnu qu'on juge un pilote !!	fait	
+9ce5c5	Nobody is the strongest without this title!! Win the battles on Mt. Myogi,\none of Japan's three great rocky sights, and take the champion title!!	Pas de numero un sans ce titre !! Gagnez les duels du mont Myogi,\nl'un des trois grands sites rocheux du Japon, et soyez champion !!	fait	
+d877b9	"This event takes place on RedSuns home ground!\n""Who is the strongest at Akagi?"" Here is the answer!!"	"Cet evenement a lieu sur les terres des RedSuns !\n""Qui est le plus fort d'Akagi ?"" Voici la reponse !!"	fait	
+1e4ac3	Who is the fastest and strongest of Akagi? This event will tell!!\nPut all your daily training into this event!!	Qui est le plus rapide d'Akagi ? Cet evenement le dira !!\nMettez-y tout votre entrainement !!	fait	
+b9ce0a	"This racer event is held on the home course of the RedSuns!!\n""Who is the fastest at Akagi?"" Here is the answer!!"	"Cet evenement a lieu sur le parcours des RedSuns !!\n""Qui est le plus rapide d'Akagi ?"" Voici la reponse !!"	fait	
+44e640	Racers, gather to become the fastest of Akagi!! Blow away the cold\nAkagi wind with a hot heart and good pedal work!!	Pilotes, visez le titre d'Akagi !! Chassez le vent glacial\nd'Akagi avec un coeur brulant et un bon jeu de pedales !!	fait	
+609f4b	"The stage is Akina, the ""holy land"". In Initial D,\nthis title is something special. This is the decisive event!!"	"Le decor : Akina, la ""terre sacree"". Dans Initial D,\nce titre vaut plus que tout. C'est l'evenement decisif !!"	fait	
+ed6738	How many times have we driven this course...? An event at Akina,\neveryone's home course!! Only skill and spirit make the difference!!	Combien de fois a-t-on fait ce parcours... ? Un evenement a Akina,\nnotre fief a tous !! Seuls talent et volonte feront la difference !!	fait	
+414763	Who is the fastest and strongest of Akina? This event will tell!!\nPut all your daily training into this event!!	Qui est le plus rapide d'Akina ? Cet evenement le dira !!\nMettez-y tout votre entrainement !!	fait	
+37bdf1	A racer event at Akina, the holy land and symbol of Initial D!!\nWho will take the crown!? Show everything you can do!!	Un evenement a Akina, terre sacree et symbole d'Initial D !!\nA qui la couronne !? Montrez tout ce que vous savez faire !!	fait	
+452ab3	The best racers gather! The Akina racer event begins!\nShow your technique to your rivals!!	Les meilleurs pilotes se retrouvent ! L'evenement d'Akina commence !\nMontrez votre technique a vos rivaux !!	fait	
+e00607	Who is the fastest and strongest of Irohazaka? This event will tell!!\nPut all your daily training into this event!!	Qui est le plus rapide d'Irohazaka ? Cet evenement le dira !!\nMettez-y tout votre entrainement !!	fait	
+2f5f19	A roller coaster dive! The most dynamic downhill of North Kanto!\nDrift through the hairpins as fast as you can among the falling leaves!!	Un plongeon de montagnes russes ! La descente folle du Nord-Kanto !\nEnchainez les lacets en drift sous les feuilles mortes !!	fait	
+448151	Battle event at Irohazaka!!\nUnder the falling leaves, the fight for Irohazaka begins...!	Evenement duel a Irohazaka !!\nSous les feuilles mortes, la lutte pour Irohazaka commence... !	fait	
+1d5d41	The strongest racer in Japan is decided on the expert course Tsukuba...\nUse every technique to master these brutal corners lined with gutters!!	Le meilleur pilote du Japon se decide a Tsukuba, parcours expert...\nToute votre technique pour ces virages redoutables bordes de rigoles !!	fait	
+f233f4	Who is the fastest and strongest of Tsukuba? This event will tell!!\nPut all your daily training into this event!!	Qui est le plus rapide de Tsukuba ? Cet evenement le dira !!\nMettez-y tout votre entrainement !!	fait	
+6768a5	A racer event on the expert course Tsukuba!!\nRush through the corners with brilliant shift work!!	Un evenement a Tsukuba, parcours expert !!\nEnchainez les virages avec un passage de rapports parfait !!	fait	
+c1b87b	Tight corners in a row, breathtaking snake hairpins!\nBecome the fastest on the tough, dynamic course of Happogahara!!	Virages serres a la suite, lacets en serpent impressionnants !\nSoyez le plus rapide sur le difficile parcours d'Happogahara !!	fait	
+010813	Happogahara, one of the toughest courses ever. Its event is here!!\nPut all your daily training into this event!!	Happogahara, l'un des parcours les plus durs. Son evenement est la !!\nMettez-y tout votre entrainement !!	fait	
+7ecdeb	An event at Happogahara, home course of the Todo School!!\nClear the irregular slow corners and drift through the hairpins!!	Un evenement a Happogahara, fief de l'ecole Todo !!\nPassez les virages lents irreguliers et driftez dans les lacets !!	fait	
+66a9c6	Who is the fastest and strongest of Nagao? This event will tell!!\nPut all your daily training into this event!!	Qui est le plus rapide de Nagao ? Cet evenement le dira !!\nMettez-y tout votre entrainement !!	fait	
+5e1082	A racer event on the expert course Nagao!!\nRush through the slow corners with brilliant pedal work!!	Un evenement a Nagao, parcours expert !!\nEnchainez les virages lents avec un jeu de pedales parfait !!	fait	
+43ad7f	The stage is Nagao, with its view of sacred Mt. Fuji!!\nWin the champion title on this tough, twisty course!!	Le decor : Nagao et sa vue sur le mont Fuji sacre !!\nDevenez champion de ce parcours sinueux et difficile !!	fait	
+7c69c4	A racer event at Sadamine!\nBe faster than anyone and win the title of Sadamine's fastest!	Un evenement a Sadamine !\nSoyez le plus rapide et gagnez le titre de Sadamine !	fait	
+7169e0	A racer event at Sadamine! Master its famous bumpy road\nand win the title of the fastest! Use everything you have!!	Un evenement a Sadamine ! Domptez sa route bosselee\net gagnez le titre du plus rapide ! Donnez tout !!	fait	
+320be9	The famous winding road of East Chichibu! Wild bumps and turns!\nUse all your technique and take the crown of Sadamine!!	La celebre route sinueuse de l'est de Chichibu ! Bosses et virages !\nToute votre technique pour la couronne de Sadamine !!	fait	
+996663	A racer event at Tsuchisaka!\nThe layout changes completely at the tunnel. Who will master it!?	Un evenement a Tsuchisaka !\nLe trace change du tout au tout au tunnel. Qui le domptera !?	fait	
+d0b71f	A racer event at Tsuchisaka!\nBe faster than anyone and win the title of Tsuchisaka's fastest!	Un evenement a Tsuchisaka !\nSoyez le plus rapide et gagnez le titre de Tsuchisaka !	fait	
+64b983	An event on the new course Momiji Line!\nWhich racer will make a name here!? Create a new legend!!	Un evenement sur le nouveau parcours Momiji Line !\nQuel pilote s'y fera un nom !? Creez une nouvelle legende !!	fait	
+acb7ea	An event on the Tsubaki Line, where the aces of Kanagawa gather!\nYou can't rule Japan without this one! Win the title of fastest and strongest!!	Un evenement sur la Tsubaki Line, ou roulent les as de Kanagawa !\nIncontournable pour dominer le Japon ! Soyez le plus rapide et le plus fort !!	fait	
+c42b08	This time the stage is one of the longest courses of Initial D!\nCan you stay focused to the end!? Show your racer pride!!	Cette fois, l'un des plus longs parcours d'Initial D !\nSaurez-vous rester concentre !? Montrez votre fierte de pilote !!	fait	
+24e573	An event on the Momiji Line!\nAll kinds of corners are waiting for the racers!!	Un evenement sur la Momiji Line !\nDes virages en tout genre attendent les pilotes !!	fait	
+7c32ff	A racer event at Nanamagari!\nWhich racer will make a name here!? Create a new legend!!	Un evenement a Nanamagari !\nQuel pilote s'y fera un nom !? Creez une nouvelle legende !!	fait	
+c4b366	A racer event on the famous pass Nanamagari!\nYou can't rule Japan without this one! Win the title of fastest and strongest!!	Un evenement au celebre col de Nanamagari !\nIncontournable pour dominer le Japon ! Soyez le plus rapide et le plus fort !!	fait	
+5c9703	"Snow event at Akina!! Master the slippery road!!\nConquer snowy Akina and become the true ""fastest of Akina""!!"	"Akina sous la neige !! Domptez la route glissante !!\nConquerez Akina enneigee et soyez le vrai ""plus rapide d'Akina"" !!"	fait	
+472f2e	A racer event on the Momiji Line!\nBe faster than anyone and win the title of the Momiji Line!	Un evenement sur la Momiji Line !\nSoyez le plus rapide et gagnez le titre de la Momiji Line !	fait	
+96f81c	An unexpected collaboration!?\nAnd a racer event to go with it!!	Une collaboration inattendue !?\nAvec un evenement pour l'accompagner !!	fait	
+e90e07	The greatest of all racer events has finally begun!!\nWho is the strongest racer in the world!? Take the crown!!	Le plus grand de tous les evenements commence enfin !!\nQui est le meilleur pilote du monde !? A vous la couronne !!	fait	
+1a2a13	"The event battle fans have been waiting for!!\nLocal heroes, take the crown of ""strongest in the region""!!"	"L'evenement attendu par les fans de duels !!\nHeros locaux, a vous le titre de ""meilleur de la region"" !!"	fait	
+991ee0	Go wild with flashy drifts and leave your opponent behind!!\nCollect event score and become the strongest of your region!!	Lachez-vous en drift et semez votre adversaire !!\nCumulez le score et devenez le meilleur de la region !!	fait	
+2f236e	Time attack event to find the fastest in the world!!\nWill a record be set today that stands for years!?	Time attack pour designer le plus rapide du monde !!\nUn record imbattable va-t-il tomber aujourd'hui !?	fait	
+b4a4df	Who is the fastest racer in the world!? If you want that title,\nwin this event!! Show your skill and take the crown!!	Qui est le plus rapide du monde !? Pour ce titre,\ngagnez cet evenement !! Montrez votre talent !!	fait	
+ca5bde	Time attack event to find the fastest in the region!!\nWill a record be set today that stands for years!?	Time attack pour designer le plus rapide de la region !!\nUn record imbattable va-t-il tomber aujourd'hui !?	fait	
+51ee63	Who is the fastest racer in the region!? If you want that title,\nwin this event!! Show your skill and take the crown!!	Qui est le plus rapide de la region !? Pour ce titre,\ngagnez cet evenement !! Montrez votre talent !!	fait	
+9b58ae	You have only one try at this time attack!!\nTrain first!! No mistakes allowed, so keep calm!!	Un seul essai pour ce time attack !!\nEntrainez-vous avant !! Aucune erreur permise, restez calme !!	fait	
+2ac81f	You have only one try!! Doing your best run when it counts\nis what makes an ace driver!! Use all your technique!!	Un seul essai !! Reussir le meilleur run au bon moment,\nc'est ce qui fait un as !! Toute votre technique !!	fait	
+220d64	The One Chance Challenge is here!!\nCareful steering, pedal work and focus decide it all!!	Le One Chance Challenge est la !!\nVolant precis, jeu de pedales et concentration decident de tout !!	fait	
+b860c2	One Chance Challenge event! Just one single attack...\nKeep as calm as always, that is the trick to a good result!!	Evenement One Chance Challenge ! Une seule tentative...\nRester calme comme d'habitude, voila le secret !!	fait	
+1ed702	You have only one try at this time attack!!\nA tense moment with no room for error... Skill and nerves decide!!	Un seul essai pour ce time attack !!\nUn moment tendu sans droit a l'erreur... Talent et sang-froid !!	fait	
+c38cf8	The One Chance Challenge event finally begins!\nDon't underestimate an intermediate course!? Focus is everything!!	L'evenement One Chance Challenge commence enfin !\nNe sous-estimez pas un parcours intermediaire !? Concentration !!	fait	
+055cff	Even on a course you know well, a single-try time attack feels\ndifferent. Keep a safety margin and still cut your time!!	Meme sur un parcours connu, un time attack a un seul essai\nchange tout. Gardez une marge, mais gagnez du temps !!	fait	
+ee69d8	The third One Chance Challenge is here!\nDoing your best at any moment is the key!!	Troisieme One Chance Challenge !\nEtre au sommet a tout moment, voila la cle !!	fait	
+a7368e	A racer event at Hakone!\nBe faster than anyone and win the title of Hakone's fastest!	Un evenement a Hakone !\nSoyez le plus rapide et gagnez le titre d'Hakone !	fait	
+94ed84	An event on the new course Hakone!\nWhich racer will make a name here!? Create a new legend!!	Un evenement sur le nouveau parcours Hakone !\nQuel pilote s'y fera un nom !? Creez une nouvelle legende !!	fait	
+7c5106	Autumn deepens... A hot event to blow away the cold!!\nWho will take the crown!? Give it everything!!	L'automne s'installe... Un evenement brulant contre le froid !!\nA qui la couronne !? Donnez tout !!	fait	
+f1dc95	Winter is here: a hot event to blow away the cold!!\nWho will take the crown!? Give it everything!!	L'hiver est la : un evenement brulant contre le froid !!\nA qui la couronne !? Donnez tout !!	fait	
+b9a03e	The perfect event to end an eventful year!!\nWho will take the crown!? Give it everything!!	L'evenement ideal pour finir une annee mouvementee !!\nA qui la couronne !? Donnez tout !!	fait	
+33d771	Happy New Year!! An event to celebrate the new year!!\nWho will take the first crown of the year!?	Bonne annee !! Un evenement pour feter la nouvelle annee !!\nA qui la premiere couronne de l'annee !?	fait	
+9175c8	Winter gets harder... A hot event to blow away the cold!!\nWho will take the crown!? Give it everything!!	L'hiver se durcit... Un evenement brulant contre le froid !!\nA qui la couronne !? Donnez tout !!	fait	
+bdc71e	Spring is coming, and so is this event...\nWho will take the crown!? Give it everything!!	Le printemps arrive, et cet evenement avec lui...\nA qui la couronne !? Donnez tout !!	fait	
+7d2f35	A new season!! The first event under the cherry blossoms!!\nWho will take the crown!? Give it everything!!	Nouvelle saison !! Premier evenement sous les cerisiers !!\nA qui la couronne !? Donnez tout !!	fait	
+23143a	It's spring!! Blow the May blues away with this event!!\nWho will take the crown!? Give it everything!!	C'est le printemps !! Chassez le blues de mai !!\nA qui la couronne !? Donnez tout !!	fait	
+083a1a	Blow away that damp rainy mood!\nWho will take the crown!? Give it everything!!	Chassez cette humeur pluvieuse !\nA qui la couronne !? Donnez tout !!	fait	
+9ff6f7	Summer is getting hotter: catch fire at this event!!\nPut all your daily training into this event!!	L'ete se rechauffe : enflammez-vous ici !!\nMettez-y tout votre entrainement !!	fait	
+6b9998	The hottest event of the summer finally begins...\nWho is the fastest downhiller? Give it everything!!	L'evenement le plus chaud de l'ete commence enfin...\nQui est le plus rapide en descente ? Donnez tout !!	fait	
+5abe24	Back to school!! This is the big event of September!!\nWho will take the crown!? Give it everything!!	C'est la rentree !! Le grand evenement de septembre !!\nA qui la couronne !? Donnez tout !!	fait	
+fa35ef	Autumn leaves are here!! No traffic jams at the sights in Initial D 8!!\nDrift through the hairpins as fast as you can among the falling leaves!!	Les feuilles rougissent !! Aucun bouchon dans Initial D 8 !!\nEnchainez les lacets en drift sous les feuilles mortes !!	fait	
+e00091	Autumn for reading, art, sport and food. And now: autumn for drifting!!\nShow a wild drift!! Become the strongest star!!	Automne de la lecture, de l'art, du sport... et maintenant du drift !!\nOsez le drift !! Devenez la plus grande star !!	fait	
+896cb4	Pears, grapes, chestnuts, persimmons!! Autumn is fruit season!! Let's pick\nchestnuts on the pass... I mean, a nationwide trial for the fastest!!	Poires, raisins, chataignes, kakis !! C'est la saison des fruits !!\nAllons aux chataignes... euh, au grand trial national de vitesse !!	fait	
+c3bb21	Winter is still strong!! But so is the passion of the racers!!\nDon't give in to the cold, set your soul on fire!!	L'hiver tient bon !! Mais la passion des pilotes aussi !!\nNe cedez pas au froid, enflammez votre ame !!	fait	
+881a9b	The hottest fight of this winter: a nationwide time attack event!\nOnly one in the whole country reaches the top!! Show your pride!!	Le combat le plus chaud de l'hiver : time attack national !\nUn seul atteindra le sommet du pays !! Montrez votre fierte !!	fait	
+d24490	Keep your schedule free for this event!\nWe're all going to battle and have fun!! Right, Iketani!?	Gardez votre agenda libre pour cet evenement !\nOn va tous faire des duels et s'amuser !! Pas vrai, Iketani !?	fait	
+e38ba0	We're hardcore racers, we d-don't need girls... On February 14th,\nracers battle together, it's always been like that!! Right, Iketani!?	Nous, les vrais pilotes, on n'a pas b-besoin de filles... Le 14 fevrier,\non fait des duels, c'est la tradition !! Pas vrai, Iketani !?	fait	
+140454	The limit has moved up a step...! What racers need now\nis control of the car right on the edge!!	La limite vient de monter d'un cran... ! Ce qu'il faut desormais,\nc'est maitriser sa voiture au bord du gouffre !!	fait	
+21249a	Thanks for waiting!! An event limited by drivetrain!\nThis time only FF cars! So it's a Honda party!!	Merci d'avoir attendu !! Un evenement par transmission !\nCette fois, tractions seulement ! La fete des Honda !!	fait	
+aab5d3	Drifting is the pride of racers!! And for flashy drifts you need\nrear-wheel drive!? The FR and MR event at Nagao is here!!	Le drift, c'est la fierte des pilotes !! Et pour drifter,\nrien ne vaut la propulsion !? Evenement FR et MR a Nagao !!	fait	
+8af7a6	A limited event for MR drivers only!!\nA festival full of midship cars. No MR driver can miss this!	Un evenement reserve aux MR !!\nUn festival de moteurs centraux. Impossible de rater ca !	fait	
+afa4c3	A seriously hot event!! Only GT-R drivers can enter!!\nOwn a GT-R and you're in!! The new one counts too, of course!!	Un evenement brulant !! Reserve aux pilotes de GT-R !!\nAvec une GT-R, vous etes pris !! La nouvelle aussi, bien sur !!	fait	
+3f615e	A limited event for NA machines only!!\nWho handles an NA machine best!? Here is the answer!!	Un evenement reserve aux moteurs NA !!\nQui maitrise le mieux une NA !? Voici la reponse !!	fait	
+5a0ba5	The greatest festival for VTEC cars only!!\nAll Honda and VTEC fans, come join! Roar, VTEC!!	Le plus grand festival reserve aux VTEC !!\nFans de Honda et de VTEC, tous ici ! Rugis, VTEC !!	fait	
+920e39	A limited event just for Cappuccino drivers!!\nA festival for everyone who loves the Cappuccino!!	Un evenement rien que pour les pilotes de Cappuccino !!\nUn festival pour tous les fous de Cappuccino !!	fait	
+90d7d5	Who is the fastest and strongest: FR!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : FR !?\nL'evenement reserve tant attendu est la !!	fait	
+b184a1	Who is the fastest and strongest: 4WD!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : 4WD !?\nL'evenement reserve tant attendu est la !!	fait	
+975c9f	Who is the fastest and strongest: FF!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : FF !?\nL'evenement reserve tant attendu est la !!	fait	
+8e373d	If you love FF cars, master their special handling!\nThe long-awaited car-limited event is here!!	Si vous aimez les tractions, domptez leur comportement !\nL'evenement reserve tant attendu est la !!	fait	
+fa373a	Who is the fastest and strongest: MR!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : MR !?\nL'evenement reserve tant attendu est la !!	fait	
+2ac6ee	Who is the fastest and strongest: AE86!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : AE86 !?\nL'evenement reserve tant attendu est la !!	fait	
+d15d31	Who is the fastest and strongest: Trueno and Levin!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : Trueno et Levin !?\nL'evenement reserve tant attendu est la !!	fait	
+b7bcc2	Who is the fastest and strongest: Lan Evo!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : Lan Evo !?\nL'evenement reserve tant attendu est la !!	fait	
+3e7b8c	Who is the fastest and strongest: RX-7!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : RX-7 !?\nL'evenement reserve tant attendu est la !!	fait	
+7e6f6d	Who is the fastest and strongest: Roadster!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : Roadster !?\nL'evenement reserve tant attendu est la !!	fait	
+8e4724	Who is the fastest and strongest: GT-R!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : GT-R !?\nL'evenement reserve tant attendu est la !!	fait	
+1148e2	Who is the fastest and strongest: Impreza!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : Impreza !?\nL'evenement reserve tant attendu est la !!	fait	
+5d063a	Who is the fastest and strongest: TYPE R!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : TYPE R !?\nL'evenement reserve tant attendu est la !!	fait	
+9cde72	Who is the fastest and strongest: Civic!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : Civic !?\nL'evenement reserve tant attendu est la !!	fait	
+43c8b6	Who is the fastest and strongest: Silvia, 180 and SilEighty!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : Silvia, 180 et SilEighty !?\nL'evenement reserve tant attendu est la !!	fait	
+c78858	Who is the fastest and strongest: Silvia and 180!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : Silvia et 180 !?\nL'evenement reserve tant attendu est la !!	fait	
+b68f86	Who is the fastest and strongest: Silvia!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : Silvia !?\nL'evenement reserve tant attendu est la !!	fait	
+27f9d9	The car-limited event everyone is watching!!\nA fight on equal terms!! Only driver skill decides!!	L'evenement reserve que tout le monde attend !!\nUn combat a armes egales !! Seul le pilote fait la difference !!	fait	
+40f3e3	Who is the fastest and strongest: 5-speed cars!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : 5 vitesses !?\nL'evenement reserve tant attendu est la !!	fait	
+383c0f	Who is the fastest and strongest: 6-speed cars!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : 6 vitesses !?\nL'evenement reserve tant attendu est la !!	fait	
+e4b7a4	Who is the fastest and strongest: Toyota cars!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : Toyota !?\nL'evenement reserve tant attendu est la !!	fait	
+79b8e5	Who is the fastest and strongest: Nissan cars!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : Nissan !?\nL'evenement reserve tant attendu est la !!	fait	
+d7892d	Who is the fastest and strongest: Honda cars!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : Honda !?\nL'evenement reserve tant attendu est la !!	fait	
+6a9aee	Who is the fastest and strongest: Mazda cars!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : Mazda !?\nL'evenement reserve tant attendu est la !!	fait	
+0227d6	Who is the fastest and strongest: Subaru cars!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : Subaru !?\nL'evenement reserve tant attendu est la !!	fait	
+667be5	Who is the fastest and strongest: Mitsubishi cars!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : Mitsubishi !?\nL'evenement reserve tant attendu est la !!	fait	
+2e4ebd	Who is the fastest and strongest: Suzuki cars!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : Suzuki !?\nL'evenement reserve tant attendu est la !!	fait	
+6edb70	The Silvia, 180 and SilEighty event is finally here!!\nConfident racers, we are waiting for your entry!!	L'evenement Silvia, 180 et SilEighty est enfin la !!\nPilotes surs de vous, inscrivez-vous !!	fait	
+53f2cc	This racer event is for turbo cars only!! Which car will win!?\nTurbo masters, squeeze out every last bit of power!!	Evenement reserve aux turbos !! Quelle voiture gagnera !?\nMaitres du turbo, exploitez toute la puissance !!	fait	
+e1fd36	The fastest high-power car: Supra? GT-R? Or an Impreza or Evo?\nSqueeze every bit of power out of your machine!!	La plus rapide des puissantes : Supra ? GT-R ? Impreza ou Evo ?\nTirez toute la puissance de votre machine !!	fait	
+377949	"""High-power turbo plus 4WD: anything else is not a car!!""\nWhich 4WD is the strongest!? And who is driving it!?"	"""Gros turbo plus 4WD : le reste n'est pas une voiture !!""\nQuelle est la meilleure 4WD !? Et qui la conduit !?"	fait	
+2a8bf9	However much power you have, if you can't use all of it,\nyou don't have real speed. Show us your speed at this event!!	Toute cette puissance ne sert a rien si on ne l'exploite pas.\nMontrez-nous votre vraie vitesse ici !!	fait	
+30e6e8	August 5 and 6 are 85 and 86 days!!\nAn event only for AE85 and AE86 drivers!!	Les 5 et 6 aout, c'est la fete des 85 et 86 !!\nUn evenement reserve aux AE85 et AE86 !!	fait	
+4b27ef	August 5 and 6 are 85 and 86 days again this year!\nThe new 86 and the Trueno 2door can enter too, of course!	Les 5 et 6 aout, c'est encore la fete des 85 et 86 !\nLa nouvelle 86 et la Trueno 2door sont aussi de la partie !	fait	
+14f3a5	A racer event to go with the unlock campaign!\nShow off your newly unlocked car at the event!	Un evenement pour accompagner la campagne de deblocage !\nVenez montrer votre nouvelle voiture !	fait	
+eb0895	How good is the new car really...!?\nA racer event linked to the unlock campaign!!	Que vaut vraiment la nouvelle voiture... !?\nUn evenement lie a la campagne de deblocage !!	fait	
+1175f2	July 7 is Seven Day!! Rotary fans, come together!!\nA racer event for the RX-7 only!!	Le 7 juillet, c'est la fete des 7 !! Fans du rotatif, venez !!\nUn evenement reserve a la RX-7 !!	fait	
+933d3f	A limited event for automatic cars only!!\nNew to Initial D? Come and try it!	Un evenement reserve aux boites automatiques !!\nVous debutez dans Initial D ? Venez essayer !	fait	
+5d3b14	Who is the fastest and strongest: rotary!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : moteurs rotatifs !?\nL'evenement reserve tant attendu est la !!	fait	
+ccd681	Who is the fastest and strongest: VTEC!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : VTEC !?\nL'evenement reserve tant attendu est la !!	fait	
+74b791	Who is the fastest and strongest: NA cars!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : NA !?\nL'evenement reserve tant attendu est la !!	fait	
+78e33b	Who is the fastest and strongest: turbo cars!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : turbos !?\nL'evenement reserve tant attendu est la !!	fait	
+dfc06a	Who is the fastest and strongest: 4-door cars!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : 4 portes !?\nL'evenement reserve tant attendu est la !!	fait	
+cd122b	Who is the fastest and strongest: high-power cars!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : puissantes !?\nL'evenement reserve tant attendu est la !!	fait	
+e29efd	Who is the fastest and strongest: sedans!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : berlines !?\nL'evenement reserve tant attendu est la !!	fait	
+1d2c4f	4-door and 5-door sedans gather! Which one is the fastest!?\nThe long-awaited car-limited event is here!!	Les berlines 4 et 5 portes se retrouvent ! Laquelle est la reine !?\nL'evenement reserve tant attendu est la !!	fait	
+5011ac	Your driving evolves with your car...! To take that speed\neven higher, all you need is racer skill!!	Le pilotage evolue avec la voiture... ! Pour aller encore\nplus haut, il ne faut que du talent !!	fait	
+b7692d	The official Kodansha racer event is back!! The prize:\nthe Young Magazine sticker!! Get this rare sticker while you can!!	L'evenement officiel Kodansha est de retour !! A gagner :\nle sticker Young Magazine !! Un sticker rare a ne pas rater !!	fait	
+6369a5	Only Takumi's 86 Trueno and Keisuke's early FD can enter!\nWhich of them will come out on top!?	Reserve a la Trueno 86 de Takumi et a la FD phase 1 de Keisuke !\nLaquelle des deux l'emportera !?	fait	
+0fb3aa	A big year-end event to decide the strongest!\nWho will become the Meister!? This is serious!!	Un grand evenement de fin d'annee pour designer le meilleur !\nQui sera le Maitre !? On ne plaisante plus !!	fait	
+fc8aa7	Happy New Year! The first racer event of the year is here!\nWho will be lucky enough to reach the top first...?	Bonne annee ! Voici le premier evenement de l'annee !\nQuel pilote chanceux sera le premier au sommet... ?	fait	
+a60b0d	End the year with this event!\nWho will finish the year as champion...!?	Finissez l'annee avec cet evenement !\nQui terminera l'annee en champion... !?	fait	
+b9f352	The long-awaited opening event is finally here!\nWin the first event and earn the first honor!!	L'evenement d'ouverture tant attendu est enfin la !\nGagnez le premier evenement et le premier titre !!	fait	
+26bfad	Time to test the results of your training!\nFind out how fast you really are!!	L'heure de verifier votre entrainement est venue !\nDecouvrez votre vraie vitesse !!	fait	
+9e07d2	You only feel the fun of a racer event by joining in!!\nThe racer festival starts now!!	Pour sentir le plaisir d'un evenement, il faut y participer !!\nLa fete des pilotes commence !!	fait	
+51a423	The event that machines and drivers have been waiting for!\nBet everything and prove your speed!!	L'evenement attendu par les machines et les pilotes !\nMisez tout et prouvez votre vitesse !!	fait	
+216244	The bravest racers gather here and now!\nThe ultimate battle is finally beginning!!	Les plus braves des pilotes se retrouvent ici !\nLe duel ultime commence enfin !!	fait	
+3a4612	Only one can stand at the top of Japan! The national event is here!!\nWho will become the strongest in the world!?	Un seul au sommet du Japon ! Le tournoi national commence !!\nQui deviendra le meilleur du monde !?	fait	
+9376e4	Driving is not just about power!!\nGive everything to a battle without a single mistake!!	La puissance ne fait pas tout !!\nDonnez tout dans un duel sans la moindre erreur !!	fait	
+0c7c02	There is no battle here that is lost from the start!\nWith our pride as street specialists... we fight!!	Aucun duel n'est perdu d'avance ici !\nAvec notre fierte de specialistes de la route... on se bat !!	fait	
+03df17	Your enemy at this event is your own fear of mistakes!\nControl that fear to be one second faster!	L'ennemi ici, c'est votre propre peur de l'erreur !\nMaitrisez-la pour gagner une seconde !	fait	
+3fd127	I can hear it... the racers' hot heartbeat!\nThe event begins. Now is the time to prove your speed!	Je l'entends... le coeur brulant des pilotes !\nL'evenement commence. Prouvez votre vitesse !	fait	
+32d98b	There is no limit to driving!\nWhoever is even 0.1 seconds faster reaches the top!!	Il n'y a pas de limite au pilotage !\nUn dixieme de moins suffit pour atteindre le sommet !!	fait	
+50b6b7	Break the wall of time at this event!\nA sharp stage brings a racer's talent to bloom!!	Brisez le mur du temps ici !\nUn decor exigeant revele le talent des pilotes !!	fait	
+db4a16	Break open the wall of your limits!! Speed has no end.\nHard workers against hard workers, with body and soul!	Brisez le mur de vos limites !! La vitesse n'a pas de fin.\nDes bosseurs face a face, corps et ame !	fait	
+a2fa7f	Thanks for waiting! The battle event is here!\nThe fast survive. Win these no-nonsense battles!!	Merci d'avoir attendu ! L'evenement duel est la !\nLes rapides survivent. Gagnez ces duels sans pitie !!	fait	
+8994c3	Time attack on the super high-speed loop of Usui Pass!\nFind your own best line and pull off a fast, long drift!!	Time attack sur la boucle ultra-rapide du col d'Usui !\nTrouvez votre trajectoire et osez un long drift rapide !!	fait	
+0ce96a	Follow Mako & Sayuki! A hot event at Usui!\nWho will be called the fastest of Usui!	Suivez Mako et Sayuki ! Un evenement brulant a Usui !\nQui sera le plus rapide d'Usui !	fait	
+268a3c	Don't let anyone take the record of Usui!\nKnow how to attack it better than anyone and heat up the streets!	Ne cedez a personne le record d'Usui !\nConnaissez-le mieux que personne et enflammez la route !	fait	
+208e76	You are the one to surpass Impact Blue!\nWrite the speed legend of Usui Pass with your driving!!	C'est vous qui depasserez Impact Blue !\nEcrivez la legende du col d'Usui au volant !!	fait	
+d877ff	An event at Myogi, home course of the NightKids!\nHeat things up with dynamic driving!!	Un evenement a Myogi, fief des NightKids !\nEnflammez-vous avec un pilotage dynamique !!	fait	
+9dd65a	Keep your rivals away with wild high-speed drifts!!\nThe roar of the racers echoes through the valley of Myogi!!	Tenez vos rivaux a distance avec des drifts a haute vitesse !!\nLe cri des pilotes resonne dans la vallee de Myogi !!	fait	
+273d76	Are you ready to attack Myogi?\nA red-hot Myogi event for every racer!	Pret a attaquer Myogi ?\nUn evenement brulant a Myogi pour tous les pilotes !	fait	
+04b5b1	A little practice is not enough for this technical course!\nOnly the skill built up run after run counts!!	Un peu d'entrainement ne suffit pas sur ce parcours technique !\nSeul compte le talent acquis run apres run !!	fait	
+394f62	There is no greater honor than being the fastest here!\nBecome Akina's fastest ace driver!!	Pas de plus grand honneur que d'etre le plus rapide ici !\nDevenez l'as le plus rapide d'Akina !!	fait	
+2c65ef	On a narrow road there is hardly any chance to overtake!\nStrike at once when your rival leaves a gap!!	Sur une route etroite, les occasions de doubler sont rares !\nAttaquez des que l'autre laisse un trou !!	fait	
+2763ac	Happogahara, the impregnable super technical course!\nThis pass demands outstanding braking!!	Happogahara, le parcours ultra-technique imprenable !\nCe col exige un freinage hors pair !!	fait	
+b4d635	Scary gutters suddenly appear on the course! Stay sharp!\nUse even the gutters for your driving and amaze your rivals!!	Des rigoles surgissent sur le parcours ! Restez concentre !\nServez-vous en pour piloter et epatez vos rivaux !!	fait	
+791d8b	Resist the urge to hit the gas in the super slow corners!\nGo for the record with the nerve to stay calm!!	Resistez a l'envie d'accelerer dans les virages tres lents !\nVisez le record avec un mental d'acier !!	fait	
+4faf93	Does the median decide your fate!? The fourth line of defense: Tsubaki Line!!\nCan you handle its unpredictable, irregular lines!?	Le terre-plein central decidera-t-il de tout !? Voici la Tsubaki Line !!\nSaurez-vous gerer ses trajectoires imprevisibles !?	fait	
+1c6352	A tough course with tricky curves and a bumpy high-speed section!!\nThe 270-degree corner is the highlight of the event!!	Un parcours dur : courbes piegeuses et section rapide bosselee !!\nLe virage a 270 degres est le clou de l'evenement !!	fait	
+19e019	At Tsuchisaka, fast and very slow sections switch at the tunnel!!\nEnjoy this rare course layout!	A Tsuchisaka, le rapide et le tres lent se relaient au tunnel !!\nProfitez de ce trace rare !	fait	
+7628c3	Nanamagari: hairpins that are all different!! Steer with great care!\nFind the perfect drift for every corner!!	Nanamagari : des lacets tous differents !! Volant en finesse !\nTrouvez le drift parfait pour chaque virage !!	fait	
+450e14	A racer event at Nanamagari!\nDynamic hairpins awaken the racers' instinct!	Un evenement a Nanamagari !\nSes lacets reveillent l'instinct des pilotes !	fait	
+581598	A racer event on the Momiji Line!\nTrust your technique and the car you built!!	Un evenement sur la Momiji Line !\nCroyez en votre technique et en votre voiture !!	fait	
+c9b51f	This time the stage is the Momiji Line from Nikko to Shiobara...!\nFull throttle, cut across the gutters and attack!!	Cette fois, la Momiji Line entre Nikko et Shiobara... !\nPlein gaz, coupez par les rigoles et attaquez !!	fait	
+76d0e4	A racer event on the super high-speed stage Hakone!\nCan you dive into the corners without fear!? That is the key...!	Un evenement sur Hakone, ultra-rapide !\nOserez-vous plonger dans les virages !? Tout est la... !	fait	
+0693df	Hakone, the riskiest stage of the Kanagawa area...\nShow a duel of technique that sparkles like jewels!!	Hakone, le parcours le plus risque de Kanagawa...\nOffrez un duel de technique qui brille comme un joyau !!	fait	
+a9d539	Who is the fastest: COMPLETE CARS!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : COMPLETE CARS !?\nL'evenement reserve tant attendu est la !!	fait	
+553a72	"A dream match of ""complete cars"" built by makers and tuning shops,\nwith all their pride! Who will win...!?"	"Un match de reve entre les ""complete cars"" des marques\net des preparateurs ! Qui gagnera... !?"	fait	
+f0c89c	Until your mind goes blank,\ndrive, drive and drive!!	Jusqu'a en avoir la tete vide,\nroulez, roulez, roulez !!	fait	
+9dc2a7	Racers from all over Japan meet for a hot event at Usui!\nA fight without mercy! Become the fastest king!!	Les pilotes de tout le Japon se retrouvent a Usui !\nUn combat sans pitie ! Devenez le roi de la vitesse !!	fait	
+3442bb	Let's find out who is the fastest in this region!\nA racer festival for a limited time. Who will win it!?	Voyons qui est le plus rapide de la region !\nUne fete des pilotes a duree limitee. Qui gagnera !?	fait	
+5dd072	Aces of Japan, gather! The national event is finally here!\nFight amazing battles and reach the top of the country!!	As du Japon, rassemblement ! L'evenement national est la !\nLivrez des duels de folie et atteignez le sommet !!	fait	
+043e69	Locals, pride against pride! A regional event that heats up!\nBring out your full potential and become the best of the region!!	Fierte contre fierte entre locaux ! Un evenement regional brulant !\nDonnez votre plein potentiel et soyez le meilleur de la region !!	fait	
+3ad884	One mistake decides everything!? The nerve-racking One Chance event\nat Akina (Snow)! Use every nerve to reach the top!!	Une erreur decide de tout !? L'evenement One Chance\na Akina (neige) ! Tous vos sens en eveil !!	fait	
+5105c5	Another event to decide the top of the country!!\nA fight hotter than ever on Mt. Myogi!!	Encore un evenement pour le sommet du pays !!\nUn combat plus chaud que jamais au mont Myogi !!	fait	
+a2afdf	One Chance event! Avoiding mistakes is the key to victory!\nBecome one with the machine and save every 0.1 seconds!!	Evenement One Chance ! Eviter les erreurs, voila la cle !\nNe faites qu'un avec la machine, gagnez chaque dixieme !!	fait	
+de4ebd	For all hard-working racers: a regional event!\nThe stage is set... Go and grab the title of local fastest!!	Pour tous les pilotes assidus : un evenement regional !\nTout est pret... Decrochez le titre de plus rapide du coin !!	fait	
+88822e	The best racers of Japan gather! The national event begins!\nPut everything you saved up on the line!	Les meilleurs du Japon se retrouvent ! L'evenement national commence !\nMettez tout dans la bataille !	fait	
+7bab1d	For all hard-working racers: the regional event is finally here!\nThe stage is set... Go and grab the title of local fastest!!	Pour tous les pilotes assidus : l'evenement regional est enfin la !\nTout est pret... Decrochez le titre de plus rapide du coin !!	fait	
+1e7f1a	Racers who want to be the best at home: the regional event\nbegins! Use your proud technique to enter the ranking!!	Vous voulez etre le meilleur chez vous ? L'evenement regional\ncommence ! Entrez au classement grace a votre technique !!	fait	
+01eea1	TYPE R drivers, you want pure driving instead of comfort!\nWin this high-revving battle with your hardcore spirit!!	Pilotes de TYPE R, vous preferez la route au confort !\nGagnez ce duel a haut regime avec un esprit de fer !!	fait	
+c56403	July 7 means Seven Day. The long-awaited RX-7 event is here!\nThe Genki-7 is in too! Show us what rotary means!!	Le 7 juillet, c'est la fete des 7. L'evenement RX-7 est la !\nLa Genki-7 aussi ! Montrez-nous l'ame du rotatif !!	fait	
+e4db75	"Don't miss this chance!! The ""Seven Day"" event is back!\nLet the rotary sound thunder on the pass! Howl, 13B turbo!!"	"Ne ratez pas ca !! L'evenement ""Seven Day"" est de retour !\nQue le rotatif gronde dans le col ! Hurle, 13B turbo !!"	fait	
+c4114c	A racer event only for cars not seen in the Initial D comic!!\nWhich car will reach the top...!?	Un evenement reserve aux voitures absentes du manga Initial D !!\nLaquelle atteindra le sommet... !?	fait	
+24ef23	A racer event only for cars from the Initial D comic!!\nThe greatest cars gather!! Which will reach the top...!?	Un evenement reserve aux voitures du manga Initial D !!\nLes plus grandes sont la !! Laquelle gagnera... !?	fait	
+5ac52d	An amazing event on mirrored courses!!\nOnly those who adapt quickly can win!!	Un evenement etonnant sur parcours inverses !!\nSeuls gagnent ceux qui s'adaptent vite !!	fait	
+4a0a52	Mirror event!! The course returns as an impregnable fortress!\nEnjoy endless thrills!!	Evenement miroir !! Le parcours revient, imprenable !\nSavourez des sensations sans fin !!	fait	
+23f513	A mirror event on a super popular course!!\nA reborn course needs a new way of driving!!	Un evenement miroir sur un parcours tres populaire !!\nUn parcours transforme demande un nouveau pilotage !!	fait	
+0627b7	"The new mode ""Drift Contest"" comes to the racer events!\nSpeed is not everything... Charm the gallery with style!"	"Le nouveau mode ""Concours de drift"" arrive !\nLa vitesse ne fait pas tout... Charmez le public !"	fait	
+e80c26	"The ""Drift Contest"", a battle of style, is finally here!\nConquer the corners with brilliant technique!"	"Le ""Concours de drift"", un duel de style, est enfin la !\nDomptez les virages avec brio !"	fait	
+b07168	Amaze everyone around you with flashy driving!\nThe long-awaited event is here!	Epatez tout le monde avec un pilotage spectaculaire !\nL'evenement tant attendu est la !	fait	
+49f22e	Dynamic, acrobatic action...\nNot the car but the driver's skill decides!!	De l'action dynamique et acrobatique...\nCe n'est pas la voiture, mais le pilote qui decide !!	fait	
+be0d8e	Who will show the coolest drift...?\nShow off the technique you have trained!!	Qui fera le drift le plus cool... ?\nMontrez la technique que vous avez travaillee !!	fait	
+8dc03b	Drift Contest at Akina!!\nWho will charm us at the five hairpins...!?	Concours de drift a Akina !!\nQui nous charmera dans les cinq lacets... !?	fait	
+ec1eee	A racer event at Lake Akina!\nWho is the fastest and strongest!? Take the crown!!	Un evenement au lac Akina !\nQui est le plus rapide !? A vous la couronne !!	fait	
+7bda03	This event takes place on the Momiji Line!\nDrift through its endless corners with style!!	Cet evenement a lieu sur la Momiji Line !\nDriftez avec style dans ses innombrables virages !!	fait	
+4599e3	A dogfight for the history books of Nanamagari...\nUse everything you have ever learned in this battle!	Un duel qui restera dans l'histoire de Nanamagari...\nServez-vous de tout ce que vous avez appris !	fait	
+a63306	The new story goes on to Infinity...\nShow us an unforgettable run! The DREAM is not over yet!	La nouvelle histoire continue vers l'infini...\nOffrez un run inoubliable ! Le DREAM n'est pas fini !	fait	
+a7daff	National event at Lake Akina!\nWho will take the crown!? Give it everything!!	Evenement national : lac Akina !\nA qui la couronne !? Donnez tout !!	fait	
+e55605	National event at Usui!\nWho will take the crown!? Give it everything!!	Evenement national : Usui !\nA qui la couronne !? Donnez tout !!	fait	
+d0b0ab	National event at Myogi!\nWho will take the crown!? Give it everything!!	Evenement national : Myogi !\nA qui la couronne !? Donnez tout !!	fait	
+259234	National event at Akagi!\nWho will take the crown!? Give it everything!!	Evenement national : Akagi !\nA qui la couronne !? Donnez tout !!	fait	
+da89d2	National event at Akina!\nWho will take the crown!? Give it everything!!	Evenement national : Akina !\nA qui la couronne !? Donnez tout !!	fait	
+361b5f	National event at Irohazaka!\nWho will take the crown!? Give it everything!!	Evenement national : Irohazaka !\nA qui la couronne !? Donnez tout !!	fait	
+b9e704	National event at Happogahara!\nWho will take the crown!? Give it everything!!	Evenement national : Happogahara !\nA qui la couronne !? Donnez tout !!	fait	
+7032b2	National event at Tsukuba!\nWho will take the crown!? Give it everything!!	Evenement national : Tsukuba !\nA qui la couronne !? Donnez tout !!	fait	
+e6290a	National event at Nagao!\nWho will take the crown!? Give it everything!!	Evenement national : Nagao !\nA qui la couronne !? Donnez tout !!	fait	
+2d7c50	National event at Tsubaki Line!\nWho will take the crown!? Give it everything!!	Evenement national : Tsubaki Line !\nA qui la couronne !? Donnez tout !!	fait	
+bdcfb3	National event at Sadamine!\nWho will take the crown!? Give it everything!!	Evenement national : Sadamine !\nA qui la couronne !? Donnez tout !!	fait	
+16ca16	National event at Tsuchisaka!\nWho will take the crown!? Give it everything!!	Evenement national : Tsuchisaka !\nA qui la couronne !? Donnez tout !!	fait	
+651f8f	National event at Nanamagari!\nWho will take the crown!? Give it everything!!	Evenement national : Nanamagari !\nA qui la couronne !? Donnez tout !!	fait	
+f63576	National event at Akina (Snow)!\nWho will take the crown!? Give it everything!!	Evenement national : Akina (neige) !\nA qui la couronne !? Donnez tout !!	fait	
+891cdb	National event at Momiji Line!\nWho will take the crown!? Give it everything!!	Evenement national : Momiji Line !\nA qui la couronne !? Donnez tout !!	fait	
+e8f0bd	National event at Hakone!\nWho will take the crown!? Give it everything!!	Evenement national : Hakone !\nA qui la couronne !? Donnez tout !!	fait	
+eae2ec	Regional event at Lake Akina!\nShow what you have learned and carve your name into this event!	Evenement regional : lac Akina !\nDonnez tout et gravez votre nom dans cet evenement !	fait	
+830444	Regional event at Usui!\nShow what you have learned and carve your name into this event!	Evenement regional : Usui !\nDonnez tout et gravez votre nom dans cet evenement !	fait	
+55c795	Regional event at Myogi!\nShow what you have learned and carve your name into this event!	Evenement regional : Myogi !\nDonnez tout et gravez votre nom dans cet evenement !	fait	
+791c34	Regional event at Akagi!\nShow what you have learned and carve your name into this event!	Evenement regional : Akagi !\nDonnez tout et gravez votre nom dans cet evenement !	fait	
+a9054f	Regional event at Akina!\nShow what you have learned and carve your name into this event!	Evenement regional : Akina !\nDonnez tout et gravez votre nom dans cet evenement !	fait	
+1452ad	Regional event at Irohazaka!\nShow what you have learned and carve your name into this event!	Evenement regional : Irohazaka !\nDonnez tout et gravez votre nom dans cet evenement !	fait	
+1024f0	Regional event at Happogahara!\nShow what you have learned and carve your name into this event!	Evenement regional : Happogahara !\nDonnez tout et gravez votre nom dans cet evenement !	fait	
+e447f5	Regional event at Tsukuba!\nShow what you have learned and carve your name into this event!	Evenement regional : Tsukuba !\nDonnez tout et gravez votre nom dans cet evenement !	fait	
+60f1d7	Regional event at Nagao!\nShow what you have learned and carve your name into this event!	Evenement regional : Nagao !\nDonnez tout et gravez votre nom dans cet evenement !	fait	
+6f9d33	Regional event at Tsubaki Line!\nShow what you have learned and carve your name into this event!	Evenement regional : Tsubaki Line !\nDonnez tout et gravez votre nom dans cet evenement !	fait	
+cb6506	Regional event at Sadamine!\nShow what you have learned and carve your name into this event!	Evenement regional : Sadamine !\nDonnez tout et gravez votre nom dans cet evenement !	fait	
+be0211	Regional event at Tsuchisaka!\nShow what you have learned and carve your name into this event!	Evenement regional : Tsuchisaka !\nDonnez tout et gravez votre nom dans cet evenement !	fait	
+5c2cb4	Regional event at Nanamagari!\nShow what you have learned and carve your name into this event!	Evenement regional : Nanamagari !\nDonnez tout et gravez votre nom dans cet evenement !	fait	
+9d661c	Regional event at Akina (Snow)!\nShow what you have learned and carve your name into this event!	Evenement regional : Akina (neige) !\nDonnez tout et gravez votre nom dans cet evenement !	fait	
+8ced0f	Regional event at Momiji Line!\nShow what you have learned and carve your name into this event!	Evenement regional : Momiji Line !\nDonnez tout et gravez votre nom dans cet evenement !	fait	
+bed65d	Regional event at Hakone!\nShow what you have learned and carve your name into this event!	Evenement regional : Hakone !\nDonnez tout et gravez votre nom dans cet evenement !	fait	
+8731bc	All cars can enter.	Toutes les voitures sont admises.	fait	
+0d526a	All cars can enter.\nUp to 3 wins in a row per play.	Toutes les voitures sont admises.\n3 victoires d'affilee max par partie.	fait	
+022f2d	You can only try this event\nonce.	Vous ne pouvez tenter\ncet evenement qu'une fois.	fait	
+e51a18	Only qualified players can enter the final.	La finale est reservee aux qualifies.	fait	
+2a9fb5	Players compete by region. Your region\ndepends on the area.	Classement par region. Votre region\ndepend de la zone.	fait	
+51714b	See Initial D .NET for information\non racer events.	Les infos sur les evenements\nsont sur Initial D .NET.	fait	
+f31337	Win a prize if your event best is past\nthe prize line when the event ends.	Prix gagne si votre record depasse\nla barre des prix a la fin.	fait	
+5e9d50	Win a prize if your event best is past\nthe regional prize line at the end.	Prix gagne si votre record depasse\nla barre regionale a la fin.	fait	
+3161d2	Win a prize if your event score is past\nthe prize line when the event ends.	Prix gagne si votre score depasse\nla barre des prix a la fin.	fait	
+e27d1d	Win a prize if your event score is past\nthe regional prize line at the end.	Prix gagne si votre score depasse\nla barre regionale a la fin.	fait	
+0e0b64	Route, weather and time of day\nare random for each race.	Sens, meteo et heure sont tires\nau sort a chaque course.	fait	
+9fba83	Weather and time of day\nare random for each race.	Meteo et heure sont tirees\nau sort a chaque course.	fait	
+5050b7	Opponents are chosen\nby free matching.	Les adversaires sont choisis\nen matching libre.	fait	
+0f4de8	Enter the ranking\nto win a My Frame.	Entrez au classement\npour gagner un cadre.	fait	
+0cec70	The event matching class does not\naffect your National Battle class.	La classe de l'evenement ne change pas\nvotre classe en Duel national.	fait	
+dd20c0	Your event matching class is based\non your National Battle class.	La classe de l'evenement depend\nde votre classe en Duel national.	fait	
+679ec8	Battle events give more team points\nthan National Battle.	Les evenements duel donnent plus de\npoints d'equipe que le Duel national.	fait	
+53d358	Opponents are chosen by\nyour event record.	Les adversaires dependent\nde vos resultats.	fait	
+690447	The Drift Contest uses the total\nevent score of 5 races.	Le Concours de drift compte le score\ntotal de 5 courses.	fait	
+d6bf94	All cars can enter.\nYou can only try once.	Toutes les voitures sont admises.\nUn seul essai possible.	fait	
+bac6d9	Only qualified players can enter.	Reserve aux qualifies.	fait	
+0b8e16	All cars can enter.\nYour region depends on the area.	Toutes les voitures sont admises.\nVotre region depend de la zone.	fait	
+7c5e81	All cars can enter.\nPlayers compete by registered area.	Toutes les voitures sont admises.\nClassement par zone enregistree.	fait	
+626972	No entry fee.\nAll cars can enter.	Sans frais de participation.\nToutes les voitures sont admises.	fait	
+0ecb68	The region depends on the area.\nUp to 3 wins in a row per play.	La region depend de la zone.\n3 victoires d'affilee max par partie.	fait	
+fcb40f	No Driver's Points are used.\nUp to 3 wins in a row per play.	Aucun Driver's Point n'est utilise.\n3 victoires d'affilee max par partie.	fait	
+2e379d	The course is mirrored left to right.	Le parcours est inverse gauche-droite.	fait	
+316e83	Race on a mirrored course.\nYou can only try once.	Course sur un parcours inverse.\nUn seul essai possible.	fait	
+9418b7	Race on a mirrored course.\nUp to 3 wins in a row per play.	Course sur un parcours inverse.\n3 victoires d'affilee max par partie.	fait	
+64949e	Conditions are random.\nUp to 3 wins in a row per play.	Les conditions sont aleatoires.\n3 victoires d'affilee max par partie.	fait	
+400453	Weather and time of day are random.\nUp to 3 wins in a row per play.	Meteo et heure aleatoires.\n3 victoires d'affilee max par partie.	fait	
+097987	Opponents depend on your event record.\nUp to 3 wins in a row per play.	Adversaires selon vos resultats.\n3 victoires d'affilee max par partie.	fait	
+0db6cc	Opponents by free matching.\nUp to 3 wins in a row per play.	Adversaires en matching libre.\n3 victoires d'affilee max par partie.	fait	
+0a6067	Only certain cars can enter.	Reserve a certaines voitures.	fait	
+889204	Only AT cars can enter.	Reserve : AT.	fait	
+e3d2be	Only MT cars can enter.	Reserve : MT.	fait	
+a313b6	Only female characters can enter.	Reserve aux personnages feminins.	fait	
+33e40c	Only male characters can enter.	Reserve aux personnages masculins.	fait	
+c50605	Only AE86 can enter.	Reserve : AE86.	fait	
+9beefe	Only AE85 and AE86 can enter.	Reserve : AE85 et AE86.	fait	
+cb8fdd	Only Lan Evo can enter.	Reserve : Lan Evo.	fait	
+650b7f	Only RX-7 can enter.	Reserve : RX-7.	fait	
+ab5679	Only Roadster can enter.	Reserve : Roadster.	fait	
+a9c486	Only GT-R can enter.	Reserve : GT-R.	fait	
+41b856	Only Impreza can enter.	Reserve : Impreza.	fait	
+db1e42	Only TYPE R can enter.	Reserve : TYPE R.	fait	
+f431e0	Only Civic can enter.	Reserve : Civic.	fait	
+9ef446	Only Silvia, 180 and SilEighty can enter.	Reserve : Silvia, 180 et SilEighty.	fait	
+ff806e	Only Silvia and 180 can enter.	Reserve : Silvia et 180.	fait	
+02df66	Only FD can enter.	Reserve : FD.	fait	
+0e63cd	Only Silvia can enter.	Reserve : Silvia.	fait	
+1c336c	Only FR cars can enter.	Reserve : FR.	fait	
+030d0f	Only 4WD cars can enter.	Reserve : 4WD.	fait	
+d8edbf	Only FF cars can enter.	Reserve : FF.	fait	
+516fbe	Only MR cars can enter.	Reserve : MR.	fait	
+5ff8ff	Only FR and MR cars can enter.	Reserve : FR et MR.	fait	
+34d666	Only rotary cars can enter.	Reserve : moteurs rotatifs.	fait	
+8c37af	Only NA cars can enter.	Reserve : NA.	fait	
+67c76c	Only turbo cars can enter.	Reserve : turbos.	fait	
+5827f6	Only 4-door cars can enter.	Reserve : 4 portes.	fait	
+1539b8	Only 4WD, RX-7 and Supra can enter.	Reserve : 4WD, RX-7 et Supra.	fait	
+658be8	Only 4/5-door sedans can enter.	Reserve : berlines 4/5 portes.	fait	
+9dcce1	Only 2-seaters can enter.	Reserve : 2 places.	fait	
+47e23e	Only convertibles can enter.	Reserve : cabriolets.	fait	
+fc6c70	Only 5-speed cars can enter.	Reserve : 5 vitesses.	fait	
+5cf260	Only 6-speed cars can enter.	Reserve : 6 vitesses.	fait	
+4f8fc9	Only 86 Trueno and early FD3S can enter.	Reserve : Trueno 86 et FD3S phase 1.	fait	
+f1e6a5	Only Toyota cars can enter.	Reserve : Toyota.	fait	
+4c54d2	Only Nissan cars can enter.	Reserve : Nissan.	fait	
+e76c57	Only Honda cars can enter.	Reserve : Honda.	fait	
+3f4f1b	Only Mazda cars can enter.	Reserve : Mazda.	fait	
+25690b	Only Subaru cars can enter.	Reserve : Subaru.	fait	
+0c0d8f	Only Mitsubishi cars can enter.	Reserve : Mitsubishi.	fait	
+eaef47	Only Suzuki cars can enter.	Reserve : Suzuki.	fait	
+b88b28	Only CVT cars can enter.	Reserve : CVT.	fait	
+bd39e9	Only coupes can enter.	Reserve : coupes.	fait	
+a4a593	Only COMPLETE CAR can enter.	Reserve : COMPLETE CAR.	fait	
+242d21	Only cars from the\nInitial D comic can enter.	Reserve : voitures\ndu manga Initial D.	fait	
+010b8c	Only cars not in the\nInitial D comic can enter.	Reserve : voitures\nabsentes du manga Initial D.	fait	
+e723ee	One car only:\nTRUENO GT-APEX	Une seule voiture :\nTRUENO GT-APEX	fait	
+3e1e9a	One car only:\nLEVIN GT-APEX	Une seule voiture :\nLEVIN GT-APEX	fait	
+f1da91	One car only:\nLEVIN SR	Une seule voiture :\nLEVIN SR	fait	
+df3398	One car only:\nMR2 G-Limited	Une seule voiture :\nMR2 G-Limited	fait	
+0dd013	One car only:\nMR-S	Une seule voiture :\nMR-S	fait	
+a16147	One car only:\nALTEZZA RS200	Une seule voiture :\nALTEZZA RS200	fait	
+97b3b8	One car only:\nSUPRA RZ	Une seule voiture :\nSUPRA RZ	fait	
+bcd234	One car only:\nSKYLINE GT-R(R34)	Une seule voiture :\nSKYLINE GT-R(R34)	fait	
+c349b5	One car only:\nSKYLINE GT-R(R32)	Une seule voiture :\nSKYLINE GT-R(R32)	fait	
+bc1a5c	One car only:\nSILVIA K's	Une seule voiture :\nSILVIA K's	fait	
+6bb07f	One car only:\nSilvia Q's	Une seule voiture :\nSilvia Q's	fait	
+e9915f	One car only:\nSilvia spec-R	Une seule voiture :\nSilvia spec-R	fait	
+516159	One car only:\n180SX	Une seule voiture :\n180SX	fait	
+8a08d1	One car only:\nCivic	Une seule voiture :\nCivic	fait	
+8126e8	One car only:\nCIVIC TYPE R	Une seule voiture :\nCIVIC TYPE R	fait	
+b73616	One car only:\nINTEGRA TYPE R	Une seule voiture :\nINTEGRA TYPE R	fait	
+c2aa25	One car only:\nS2000	Une seule voiture :\nS2000	fait	
+0748f5	One car only:\nSAVANNA RX-7	Une seule voiture :\nSAVANNA RX-7	fait	
+936791	One car only:\nRX-7 (FC3S)	Une seule voiture :\nRX-7 (FC3S)	fait	
+4462b7	One car only:\nRX-7 Type R	Une seule voiture :\nRX-7 Type R	fait	
+1ea957	One car only:\nRX-7 Type R (FD3S)	Une seule voiture :\nRX-7 Type R (FD3S)	fait	
+b7eedb	One car only:\nRX-7 Type RS	Une seule voiture :\nRX-7 Type RS	fait	
+81886f	One car only:\nRX-7 Type RS (FD3S)	Une seule voiture :\nRX-7 Type RS (FD3S)	fait	
+a6deb4	One car only:\nRX-8 Type S	Une seule voiture :\nRX-8 Type S	fait	
+9f72fc	One car only:\nROADSTER	Une seule voiture :\nROADSTER	fait	
+5fe221	One car only:\nROADSTER RS	Une seule voiture :\nROADSTER RS	fait	
+31a8cf	One car only:\nIMPREZA (GC8)	Une seule voiture :\nIMPREZA (GC8)	fait	
+fd32bb	One car only:\nIMPREZA (GDBF)	Une seule voiture :\nIMPREZA (GDBF)	fait	
+adf2ee	One car only:\nLANCER Evolution 3	Une seule voiture :\nLANCER Evolution 3	fait	
+eb034b	One car only:\nLANCER EVOLUTION 4	Une seule voiture :\nLANCER EVOLUTION 4	fait	
+01741c	One car only:\nLANCER EVOLUTION 7	Une seule voiture :\nLANCER EVOLUTION 7	fait	
+a3882e	One car only:\nLANCER Evolution 9	Une seule voiture :\nLANCER Evolution 9	fait	
+42808f	One car only:\nCappuccino	Une seule voiture :\nCappuccino	fait	
+40f321	One car only:\nSILEIGHTY	Une seule voiture :\nSILEIGHTY	fait	
+39bc74	One car only:\n86 GT (ZN6)	Une seule voiture :\n86 GT (ZN6)	fait	
+acbcfb	One car only:\nPRIUS	Une seule voiture :\nPRIUS	fait	
+0f6f7e	One car only:\nGT-R NISMO (R35)	Une seule voiture :\nGT-R NISMO (R35)	fait	
+034c67	One car only:\nFAIRLADY Z(Z33)	Une seule voiture :\nFAIRLADY Z(Z33)	fait	
+2b7d2f	One car only:\nNSX(NA1)	Une seule voiture :\nNSX(NA1)	fait	
+68bd54	One car only:\nIMPREZA (GDBA)	Une seule voiture :\nIMPREZA (GDBA)	fait	
+729f1d	One car only:\nLANCER EVOLUTION X	Une seule voiture :\nLANCER EVOLUTION X	fait	
+4887bf	One car only:\nTRUENO 2door	Une seule voiture :\nTRUENO 2door	fait	
+3a42f5	One car only:\nSUPER G-FORCE SUPRA	Une seule voiture :\nSUPER G-FORCE SUPRA	fait	
+ecb76e	One car only:\nMONSTER CIVIC R	Une seule voiture :\nMONSTER CIVIC R	fait	
+986e5c	One car only:\nS2000 GT1	Une seule voiture :\nS2000 GT1	fait	
+003e18	One car only:\nNSX-RGT	Une seule voiture :\nNSX-RGT	fait	
+f6b9de	One car only:\nGenki-7	Une seule voiture :\nGenki-7	fait	
+0838d3	One car only:\nROADSTER C-SPEC	Une seule voiture :\nROADSTER C-SPEC	fait	
+f83b30	One car only:\nCELICA GT-FOUR	Une seule voiture :\nCELICA GT-FOUR	fait	
+455171	One car only:\nSKYLINE 25GT-TURBO	Une seule voiture :\nSKYLINE 25GT-TURBO	fait	
+8f2392	One car only:\nBRZ S(ZC6)	Une seule voiture :\nBRZ S(ZC6)	fait	
+a88376	One car only:\nLANCER EVOLUTION 5	Une seule voiture :\nLANCER EVOLUTION 5	fait	
+88e355	One car only:\nLANCER EVOLUTION 6	Une seule voiture :\nLANCER EVOLUTION 6	fait	

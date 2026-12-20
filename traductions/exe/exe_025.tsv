@@ -1,0 +1,152 @@
+id	en	fr	statut	note
+b2b4f8	x%2u	x%2u	fait	
+b2c270	to %02u.%02u	au %02u.%02u	fait	
+b2c2a0	%02u.%02u - %02u.%02u	%02u.%02u - %02u.%02u	fait	
+b2e49c	[%s]	[%s]	fait	
+b3109c	[%s]	[%s]	fait	
+b31138	[%s]	[%s]	fait	
+b31bf4	???	???	fait	
+b3298c	%4ld.%02ld.%02ld - %02ld.%02ld (%02ld:00 - %02ld:00)	%4ld.%02ld.%02ld - %02ld.%02ld (%02ld:00 - %02ld:00)	fait	
+b329c4	%4ld.%02ld.%02ld - %02ld.%02ld	%4ld.%02ld.%02ld - %02ld.%02ld	fait	
+b356e8	End	Fin	fait	
+b37b18	???	???	fait	
+b37b20	???	???	fait	
+b37d0c	x%d	x%d	fait	
+b39814	x%2u	x%2u	fait	
+b53b80	to %2d/%2d	au %2d/%2d	fait	
+b65648	W-well...	Eh bien...	fait	
+b656dc	...!!	... !!	fait	
+b65700	S-so...	P-pardon...	fait	
+b6617c	Heh...	Heh...	fait	
+b669e8	A bit of	Un peu	fait	
+b67560	Show	Show	fait	
+b6756c	time!!	time !!	fait	
+b67588	Come on	Come on	fait	
+b67598	baby	baby	fait	
+b675b0	Let's	Let's	fait	
+b675bc	party!!	party !!	fait	
+b675d8	Oh	Oh	fait	
+b675e0	my god...	my god...	fait	
+b67680	Huh...	Ha...	fait	
+b676e0	100%	100%	fait	
+b681c4	...but	...mais	fait	
+b68ab8	I-I'll...	J-je...	fait	
+b68ae4	C-can...	P-puis-je	fait	
+b69288	Get	Get	fait	
+b69290	ready!!	ready !!	fait	
+b692b0	Are you	Are you	fait	
+b692c0	okay?	okay ?	fait	
+b692dc	Good	Good	fait	
+b692e8	job!!	job !!	fait	
+b69304	Uncool...	Pas cool...	fait	
+b8da70	Rain	Pluie	fait	
+b8da74	Dry	Sec	fait	
+b96558	Day	Jour	fait	
+b9655c	Night	Nuit	fait	
+b9656c	Dry	Sec	fait	
+b96570	Rain	Pluie	fait	
+b965c8	Dry	Sec	fait	
+b965cc	Rain	Pluie	fait	
+b965dc	Day	Jour	fait	
+b965e0	Night	Nuit	fait	
+b966a8	Night	Nuit	fait	
+b966ac	Day	Jour	fait	
+b9765c	RIVAL 1	RIVAL 1	fait	
+b9766c	RIVAL 2	RIVAL 2	fait	
+b98ea0	Day	Jour	fait	
+b98ea4	Night	Nuit	fait	
+b98eb4	Dry	Sec	fait	
+b98eb8	Rain	Pluie	fait	
+b992e4	Dry	Sec	fait	
+b992e8	Rain	Pluie	fait	
+b992ec	Day	Jour	fait	
+b992f0	Night	Nuit	fait	
+b9bfc0	Dry	Sec	fait	
+b9bfc4	Rain	Pluie	fait	
+b9bfc8	Day	Jour	fait	
+b9bfcc	Night	Nuit	fait	
+b9c6f0	Dry	Sec	fait	
+b9c6f4	Rain	Pluie	fait	
+b9c790	Night	Nuit	fait	
+b9c794	Day	Jour	fait	
+b9d614	RIVAL 1	RIVAL 1	fait	
+b9d624	RIVAL 2	RIVAL 2	fait	
+b9eaf0	Day	Jour	fait	
+b9eaf4	Night	Nuit	fait	
+b9eb04	Dry	Sec	fait	
+b9eb08	Rain	Pluie	fait	
+b9f9a8	Day	Jour	fait	
+b9f9ac	Night	Nuit	fait	
+b9f9bc	Dry	Sec	fait	
+b9f9c0	Rain	Pluie	fait	
+b9fa58	Day	Jour	fait	
+b9fa5c	Night	Nuit	fait	
+b9fa6c	Dry	Sec	fait	
+b9fa70	Rain	Pluie	fait	
+ba05b8	CPU	CPU	fait	
+ba8c18	Dry	Sec	fait	
+ba8c1c	Rain	Pluie	fait	
+ba8c20	Day	Jour	fait	
+ba8c24	Night	Nuit	fait	
+ba999c	Man	Homme	fait	
+ba99a0	Woman	Femme	fait	
+ba99a4	Term %2d	Saison %2d	fait	
+ba9d38	Car	Auto	fait	
+ba9f5c	Dry	Sec	fait	
+ba9f60	Rain	Pluie	fait	
+ba9f64	Day	Jour	fait	
+ba9f68	Night	Nuit	fait	
+baefa0	%2d x	%2d x	fait	
+baefc4	%2d d	%2d j	fait	
+baf358	Dry	Sec	fait	
+baf35c	Rain	Pluie	fait	
+baf360	Day	Jour	fait	
+baf364	Night	Nuit	fait	
+baf398	Dry	Sec	fait	
+baf39c	Rain	Pluie	fait	
+baf3a0	Day	Jour	fait	
+baf3a4	Night	Nuit	fait	
+baf730	Man	Homme	fait	
+baf734	Woman	Femme	fait	
+bafab0	%02d - %02d	%02d - %02d	fait	
+bb02f4	Rain	Pluie	fait	
+bb0304	Night	Nuit	fait	
+bb0308	Day	Jour	fait	
+bb0508	 Outfit 	 Tenue 	fait	
+bb0510	 Eyes 	 Yeux 	fait	
+bb0518	 Mouth 	 Bouche 	fait	
+bcb760	EXIT	EXIT	fait	
+bccb9c	Dry	Sec	fait	
+bccba0	Rain	Pluie	fait	
+bccba4	Fwd	Nor	fait	
+bccba8	Rev	Inv	fait	
+be2904	%5ld x	%5ld x	fait	
+bf0ebc	Rain	Pluie	fait	
+bf0ed0	Day	Jour	fait	
+bf0ed4	Night	Nuit	fait	
+bf58a8	Kashiwa	Kashiwa	fait	
+bf5a00	Sakai	Sakai	fait	
+c4b774	B-E	B-E	fait	
+c4b78c	X1-X3	X1-X3	fait	
+c4b7b4	TOYOTA	TOYOTA	fait	
+c4b7c4	NISSAN	NISSAN	fait	
+c4b7d4	Honda	Honda	fait	
+c4b7e0	MAZDA	MAZDA	fait	
+c4b7ec	SUBARU	SUBARU	fait	
+c4b7fc	MITSUBISHI	MITSUBISHI	fait	
+c4b814	SUZUKI	SUZUKI	fait	
+c4b844	4WD	4WD	fait	
+c4b85c	GT-R	GT-R	fait	
+c4b884	FF	FF	fait	
+c4b88c	MR	MR	fait	
+c4b894	FR	FR	fait	
+c4bd3c	ACE KILLER	ACE KILLER	fait	
+c4cbb8	Top of Top	Top of Top	fait	
+c4ccb8	ACE DRIVER	ACE DRIVER	fait	
+c4d054	COMPLETE Love	COMPLETE Love	fait	
+c4d068	DREAM	DREAM	fait	
+c4d07c	I LOVE CAR.	I LOVE CAR.	fait	
+c4d0ac	ICE FIELDER	ICE FIELDER	fait	
+c4f068	Artisan	Artisan	fait	
+c4fe78	WING	WING	fait	
+b6b528	Street Legend	Leg. des routes	fait	

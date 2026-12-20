@@ -1,121 +1,121 @@
 texture	famille	statut	outil
-GARnewc010_bg_chara_01_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_02_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_03_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_04_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_05_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_06_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_07_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_08_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_09_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_10_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_11_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_12_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_13_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_14_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_15_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_16_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_17_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_18_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_19_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_20_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_21_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_22_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_23_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_24_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_25_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_26_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_27_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_28_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_29_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_30_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_31_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_32_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_33_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_34_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_35_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_36_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_37_n_D8	bg_chara_n_D	a faire	
-GARnewc010_bg_chara_38_n_D8	bg_chara_n_D	a faire	
-CNT_panel_01_a_D8	panel_a_D	a valider	famille_continuer.py
-CRSmain010_panel_13_a_D8	panel_a_D	a faire	
-GOVpass010_panel_01_a_D8	panel_a_D	a faire	
+GARnewc010_bg_chara_01_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_02_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_03_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_04_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_05_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_06_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_07_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_08_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_09_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_10_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_11_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_12_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_13_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_14_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_15_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_16_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_17_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_18_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_19_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_20_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_21_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_22_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_23_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_24_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_25_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_26_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_27_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_28_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_29_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_30_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_31_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_32_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_33_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_34_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_35_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_36_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_37_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+GARnewc010_bg_chara_38_n_D8	bg_chara_n_D	a valider	famille_voiture.py
+CNT_panel_01_a_D8	panel_a_D	a valider	famille_continuer2.py
+CRSmain010_panel_13_a_D8	panel_a_D	a valider	famille_boutons.py
+GOVpass010_panel_01_a_D8	panel_a_D	a valider	famille_boutons.py
 LIC_panel_02_a_D8	panel_a_D	a valider	famille_permis.py
 LICupdt010_panel_02_a_D8	panel_a_D	a valider	famille_permis.py
-MODmain010_panel_a_D8	panel_a_D	a faire	
-MODmain020_panel_01_a_D8	panel_a_D	a faire	
-TMLmain010_panel_02_a_D8	panel_a_D	a faire	
-TMLdnet010_panel_02_a_D8	panel_a_D	a faire	
-TMLmain010_panel_06_a_D8	panel_a_D	a faire	
-CNT_panel_02_a_D8	panel_a_D	a valider	famille_continuer.py
-CNT_panel_11_a_D8	panel_a_D	a valider	famille_continuer.py
-CNT_panel_12_a_D8	panel_a_D	a valider	famille_continuer.py
-CNT_panel_13_a_D8	panel_a_D	a valider	famille_continuer.py
-CNT_panel_21_a_D8	panel_a_D	a valider	famille_continuer.py
-CNT_panel_22_a_D8	panel_a_D	a valider	famille_continuer.py
-CNT_panel_31_a_D8	panel_a_D	a valider	famille_continuer.py
-CNT_panel_41_a_D8	panel_a_D	a valider	famille_continuer.py
-CNT_panel_51_a_D8	panel_a_D	a valider	famille_continuer.py
-CNT_panel_71_a_D8	panel_a_D	a valider	famille_continuer.py
-CRSmain010_panel_05_a_D8	panel_a_D	a faire	
-CRSmain010_panel_06_a_D8	panel_a_D	a faire	
-CRSmain020_panel_04_a_D8	panel_a_D	a faire	
-GOVpass010_panel_02_a_D8	panel_a_D	a faire	
+MODmain010_panel_a_D8	panel_a_D	a valider	famille_modes.py
+MODmain020_panel_01_a_D8	panel_a_D	a valider	famille_modes.py
+TMLmain010_panel_02_a_D8	panel_a_D	a valider	famille_boutons.py
+TMLdnet010_panel_02_a_D8	panel_a_D	a valider	famille_boutons.py
+TMLmain010_panel_06_a_D8	panel_a_D	a valider	famille_boutons.py
+CNT_panel_02_a_D8	panel_a_D	a valider	famille_continuer2.py
+CNT_panel_11_a_D8	panel_a_D	a valider	famille_continuer2.py
+CNT_panel_12_a_D8	panel_a_D	a valider	famille_continuer2.py
+CNT_panel_13_a_D8	panel_a_D	a valider	famille_continuer2.py
+CNT_panel_21_a_D8	panel_a_D	a valider	famille_continuer2.py
+CNT_panel_22_a_D8	panel_a_D	a valider	famille_continuer2.py
+CNT_panel_31_a_D8	panel_a_D	a valider	famille_continuer2.py
+CNT_panel_41_a_D8	panel_a_D	a valider	famille_continuer2.py
+CNT_panel_51_a_D8	panel_a_D	a valider	famille_continuer2.py
+CNT_panel_71_a_D8	panel_a_D	a valider	famille_continuer2.py
+CRSmain010_panel_05_a_D8	panel_a_D	a valider	famille_boutons.py
+CRSmain010_panel_06_a_D8	panel_a_D	a valider	famille_boutons.py
+CRSmain020_panel_04_a_D8	panel_a_D	a valider	famille_boutons.py
+GOVpass010_panel_02_a_D8	panel_a_D	a valider	famille_boutons.py
 LIC_panel_01_a_D8	panel_a_D	a valider	famille_permis.py
 LICupdt010_panel_01_a_D8	panel_a_D	a valider	famille_permis.py
-MODmain020_panel_03_a_D8	panel_a_D	a faire	
-MODmain020_panel_05_a_D8	panel_a_D	a faire	
-TMLcstm010_panel_03_a_D8	panel_a_D	a faire	
-TMLcstm010_panel_05_a_D8	panel_a_D	a faire	
-TMLmain010_panel_04_a_D8	panel_a_D	a faire	
-TMLmain010_panel_06_a_D8	panel_a_D	a faire	
-TMLmain010_panel_08_a_D8	panel_a_D	a faire	
-TMLmain010_panel_09_a_D8	panel_a_D	a faire	
-XRSmode070_panel_01_a_D8	panel_a_D	a faire	
-XRSmode070_panel_02_a_D8	panel_a_D	a faire	
-XRSmode070_panel_03_a_D8	panel_a_D	a faire	
-GARmain010_panel_n_D8	panel_n_D	a faire	
-MYCmain010_panel_n_D7	panel_n_D	a faire	
-RSLmain025_panel_n_D8	panel_n_D	a faire	
-XRKmain060_panel_n_D7	panel_n_D	a faire	
-XRSmode030_panel_04_n_D7	panel_n_D	a faire	
-XRSmain030_panel_n_D8	panel_n_D	a faire	
-ZENmain010_panel_01_n_D8	panel_n_D	a faire	
-XRKmain010_panel_01_n_D7	panel_n_D	a faire	
-XRKmain010_panel_05_n_D7	panel_n_D	a faire	
-XRKmain010_panel_07_n_D7	panel_n_D	a faire	
-XRKmain010_panel_08_n_D7	panel_n_D	a faire	
-XRKmain010_panel_10_n_D7	panel_n_D	a faire	
-XRKmain010_panel_12_n_D7	panel_n_D	a faire	
-XRKmain010_panel_14_n_D7	panel_n_D	a faire	
-XRKmain010_panel_15_n_D7	panel_n_D	a faire	
-XRSmode030_panel_01_n_D7	panel_n_D	a faire	
-XRSmode030_panel_02_n_D7	panel_n_D	a faire	
-XRSmode030_panel_03_n_D7	panel_n_D	a faire	
-ZENmain010_panel_00_n_D8	panel_n_D	a faire	
-ZENmain010_panel_04_n_D8	panel_n_D	a faire	
-ZENmain010_panel_06_n_D8	panel_n_D	a faire	
-ZENmain010_panel_07_n_D8	panel_n_D	a faire	
-ZENmain010_panel_13_n_D8	panel_n_D	a faire	
-ZENmain010_panel_16_n_D8	panel_n_D	a faire	
-RACload_K_advise_01_n_D8	K_advise_n_D	a faire	
-RACload_K_advise_02_n_D8	K_advise_n_D	a faire	
-RACload_K_advise_03_n_D8	K_advise_n_D	a faire	
-RACload_K_advise_04_n_D8	K_advise_n_D	a faire	
-RACload_K_advise_05_n_D8	K_advise_n_D	a faire	
-RACload_K_advise_06_n_D8	K_advise_n_D	a faire	
-RACload_K_advise_07_n_D8	K_advise_n_D	a faire	
-RACload_K_advise_08_n_D8	K_advise_n_D	a faire	
-RACload_K_advise_09_n_D8	K_advise_n_D	a faire	
-RACload_K_advise_10_n_D8	K_advise_n_D	a faire	
-RACload_K_advise_11_n_D8	K_advise_n_D	a faire	
-RACload_K_advise_12_n_D8	K_advise_n_D	a faire	
-RACload_K_advise_13_n_D8	K_advise_n_D	a faire	
-RACload_K_advise_14_n_D8	K_advise_n_D	a faire	
-RACload_K_advise_15_n_D8	K_advise_n_D	a faire	
-RACload_K_advise_16_n_D8	K_advise_n_D	a faire	
-RACload_K_advise_17_n_D8	K_advise_n_D	a faire	
-RACload_K_advise_18_n_D8	K_advise_n_D	a faire	
+MODmain020_panel_03_a_D8	panel_a_D	a valider	famille_modes.py
+MODmain020_panel_05_a_D8	panel_a_D	a valider	famille_modes.py
+TMLcstm010_panel_03_a_D8	panel_a_D	a valider	famille_boutons.py
+TMLcstm010_panel_05_a_D8	panel_a_D	a valider	famille_boutons.py
+TMLmain010_panel_04_a_D8	panel_a_D	a valider	famille_boutons.py
+TMLmain010_panel_06_a_D8	panel_a_D	a valider	famille_boutons.py
+TMLmain010_panel_08_a_D8	panel_a_D	a valider	famille_boutons.py
+TMLmain010_panel_09_a_D8	panel_a_D	a valider	famille_boutons.py
+XRSmode070_panel_01_a_D8	panel_a_D	a valider	famille_boutons.py
+XRSmode070_panel_02_a_D8	panel_a_D	a valider	famille_boutons.py
+XRSmode070_panel_03_a_D8	panel_a_D	a valider	famille_boutons.py
+GARmain010_panel_n_D8	panel_n_D	a valider	famille_voiture.py
+MYCmain010_panel_n_D7	panel_n_D	a valider	famille_panneaux.py
+RSLmain025_panel_n_D8	panel_n_D	a valider	famille_panneaux.py
+XRKmain060_panel_n_D7	panel_n_D	a valider	famille_panneaux.py
+XRSmode030_panel_04_n_D7	panel_n_D	a valider	famille_panneaux.py
+XRSmain030_panel_n_D8	panel_n_D	a valider	famille_panneaux.py
+ZENmain010_panel_01_n_D8	panel_n_D	a valider	famille_panneaux.py
+XRKmain010_panel_01_n_D7	panel_n_D	a valider	famille_reste4.py
+XRKmain010_panel_05_n_D7	panel_n_D	a valider	famille_reste4.py
+XRKmain010_panel_07_n_D7	panel_n_D	a valider	famille_reste4.py
+XRKmain010_panel_08_n_D7	panel_n_D	a valider	famille_reste4.py
+XRKmain010_panel_10_n_D7	panel_n_D	a valider	famille_reste4.py
+XRKmain010_panel_12_n_D7	panel_n_D	a valider	famille_reste4.py
+XRKmain010_panel_14_n_D7	panel_n_D	a valider	famille_reste4.py
+XRKmain010_panel_15_n_D7	panel_n_D	a valider	famille_reste4.py
+XRSmode030_panel_01_n_D7	panel_n_D	a valider	famille_reste4.py
+XRSmode030_panel_02_n_D7	panel_n_D	a valider	famille_reste4.py
+XRSmode030_panel_03_n_D7	panel_n_D	a valider	famille_reste4.py
+ZENmain010_panel_00_n_D8	panel_n_D	a valider	famille_panneaux.py
+ZENmain010_panel_04_n_D8	panel_n_D	a valider	famille_panneaux.py
+ZENmain010_panel_06_n_D8	panel_n_D	a valider	famille_panneaux.py
+ZENmain010_panel_07_n_D8	panel_n_D	a valider	famille_panneaux.py
+ZENmain010_panel_13_n_D8	panel_n_D	a valider	famille_panneaux.py
+ZENmain010_panel_16_n_D8	panel_n_D	a valider	famille_panneaux.py
+RACload_K_advise_01_n_D8	K_advise_n_D	a valider	famille_conseils.py
+RACload_K_advise_02_n_D8	K_advise_n_D	a valider	famille_conseils.py
+RACload_K_advise_03_n_D8	K_advise_n_D	a valider	famille_conseils.py
+RACload_K_advise_04_n_D8	K_advise_n_D	a valider	famille_conseils.py
+RACload_K_advise_05_n_D8	K_advise_n_D	a valider	famille_conseils.py
+RACload_K_advise_06_n_D8	K_advise_n_D	a valider	famille_conseils.py
+RACload_K_advise_07_n_D8	K_advise_n_D	a valider	famille_conseils.py
+RACload_K_advise_08_n_D8	K_advise_n_D	a valider	famille_conseils.py
+RACload_K_advise_09_n_D8	K_advise_n_D	a valider	famille_conseils.py
+RACload_K_advise_10_n_D8	K_advise_n_D	a valider	famille_conseils.py
+RACload_K_advise_11_n_D8	K_advise_n_D	a valider	famille_conseils.py
+RACload_K_advise_12_n_D8	K_advise_n_D	a valider	famille_conseils.py
+RACload_K_advise_13_n_D8	K_advise_n_D	a valider	famille_conseils.py
+RACload_K_advise_14_n_D8	K_advise_n_D	a valider	famille_conseils.py
+RACload_K_advise_15_n_D8	K_advise_n_D	a valider	famille_conseils.py
+RACload_K_advise_16_n_D8	K_advise_n_D	a valider	famille_conseils.py
+RACload_K_advise_17_n_D8	K_advise_n_D	a valider	famille_conseils.py
+RACload_K_advise_18_n_D8	K_advise_n_D	a valider	famille_conseils.py
 GARpart10_headline_n_D8	headline_n_D	a valider	famille_titres.py
 GARnewc010_headline_n_D8	headline_n_D	a valider	famille_titres.py
 GOVscsh010_headline_n_D8	headline_n_D	a valider	famille_titres.py
@@ -147,263 +147,263 @@ TMLdnet010_headline_a_D8	headline_a_D	a valider	famille_titres.py
 TMLmain010_headline_a_D8	headline_a_D	a valider	famille_titres.py
 TMLplad010_headline_a_D8	headline_a_D	a valider	famille_titres.py
 XRKmain010_headline_a_D8	headline_a_D	a valider	famille_titres.py
-HDEcmn000_mode_01_n_D8	mode_n_D	a faire	
-HDEcmn000_mode_03_n_D8	mode_n_D	a faire	
-HDEcmn000_mode_04_n_D8	mode_n_D	a faire	
-HDEcmn000_mode_07_n_D8	mode_n_D	a faire	
-RAChud_mode_01_n_D8	mode_n_D	a faire	
-RAChud_mode_03_n_D8	mode_n_D	a faire	
-RAChud_mode_04_n_D8	mode_n_D	a faire	
-RAChud_mode_05_n_D8	mode_n_D	a faire	
-RAChud_mode_07_n_D8	mode_n_D	a faire	
-RSLmain020_04_thum_01_D8	_thum_D	a faire	
-RSLmain020_04_thum_02_D8	_thum_D	a faire	
-RSLmain020_04_thum_03_D8	_thum_D	a faire	
-RSLmain020_04_thum_04_D8	_thum_D	a faire	
-RSLmain020_05_thum_02_D8	_thum_D	a faire	
-RSLmain020_05_thum_03_D8	_thum_D	a faire	
-RSLmain020_06_thum_04_D8	_thum_D	a faire	
-ADVcmn_inst_n_D8	inst_n_D	a faire	
-CMN_inst_n_D8	inst_n_D	a faire	
-ADVrank_inst_n_D7	inst_n_D	a faire	
-CMN_inst_n_D8	inst_n_D	a faire	
-CMN_inst_n_D7	inst_n_D	a faire	
-HDEprov010_base_n_D8	base_n_D	a faire	
-VSSmain050_base_n_D7	base_n_D	a faire	
-RSLmain070_base_n_D8	base_n_D	a faire	
-XRZmain040_base_n_D8	base_n_D	a faire	
-ZENmain060_base_n_D8	base_n_D	a faire	
-ADVload030_parts_n_D7	parts_n_D	a faire	
-XRVmain040_parts_n_D7	parts_n_D	a faire	
-ZENmain070_parts_n_D8	parts_n_D	a faire	
-ZENmain060_parts_n_D8	parts_n_D	a faire	
-RACopen010_main_a_D8	main_a_D	a faire	
-GOVpass010_main_a_D8	main_a_D	a faire	
-RACopen010_main_a_D8	main_a_D	a faire	
-XRKmain060_main_a_D8	main_a_D	a faire	
-RSLmain010_event_n_D8	event_n_D	a faire	
-LICload020_event_n_D7	event_n_D	a faire	
-LICload030_event_n_D7	event_n_D	a faire	
-RSLmain010_event_n_D8	event_n_D	a faire	
-KDSmain010_select_ep_02_n_D8	select_ep_n_D	a faire	
-KDSmain010_select_ep_07_n_D8	select_ep_n_D	a faire	
-KDSmain010_select_ep_08_n_D8	select_ep_n_D	a faire	
-KDSmain010_select_ep_15_n_D8	select_ep_n_D	a faire	
-GOVestc010_n_D7	n_D	a faire	
-HDEpair010_n_D8	n_D	a faire	
-HDEpair020_n_D7	n_D	a faire	
+HDEcmn000_mode_01_n_D8	mode_n_D	a valider	famille_modes.py
+HDEcmn000_mode_03_n_D8	mode_n_D	a valider	famille_modes.py
+HDEcmn000_mode_04_n_D8	mode_n_D	a valider	famille_modes.py
+HDEcmn000_mode_07_n_D8	mode_n_D	a valider	famille_modes.py
+RAChud_mode_01_n_D8	mode_n_D	a valider	famille_hud.py
+RAChud_mode_03_n_D8	mode_n_D	a valider	famille_hud.py
+RAChud_mode_04_n_D8	mode_n_D	a valider	famille_hud.py
+RAChud_mode_05_n_D8	mode_n_D	a valider	famille_hud.py
+RAChud_mode_07_n_D8	mode_n_D	a valider	famille_hud.py
+RSLmain020_04_thum_01_D8	_thum_D	a valider	famille_reste2.py
+RSLmain020_04_thum_02_D8	_thum_D	a valider	famille_reste2.py
+RSLmain020_04_thum_03_D8	_thum_D	a valider	famille_reste2.py
+RSLmain020_04_thum_04_D8	_thum_D	a valider	famille_reste2.py
+RSLmain020_05_thum_02_D8	_thum_D	a valider	famille_reste2.py
+RSLmain020_05_thum_03_D8	_thum_D	a valider	famille_reste2.py
+RSLmain020_06_thum_04_D8	_thum_D	a valider	famille_reste2.py
+ADVcmn_inst_n_D8	inst_n_D	a valider	famille_reste1.py
+CMN_inst_n_D8	inst_n_D	a valider	famille_perso.py
+ADVrank_inst_n_D7	inst_n_D	a valider	famille_reste4.py
+CMN_inst_n_D8	inst_n_D	a valider	famille_perso.py
+CMN_inst_n_D7	inst_n_D	a valider	famille_perso.py
+HDEprov010_base_n_D8	base_n_D	a valider	famille_voiture.py
+VSSmain050_base_n_D7	base_n_D	a valider	famille_duels.py
+RSLmain070_base_n_D8	base_n_D	a valider	famille_reste2.py
+XRZmain040_base_n_D8	base_n_D	a valider	famille_duels.py
+ZENmain060_base_n_D8	base_n_D	a valider	famille_duels.py
+ADVload030_parts_n_D7	parts_n_D	a valider	famille_duels.py
+XRVmain040_parts_n_D7	parts_n_D	a valider	famille_duels.py
+ZENmain070_parts_n_D8	parts_n_D	a valider	famille_duels.py
+ZENmain060_parts_n_D8	parts_n_D	a valider	famille_duels.py
+RACopen010_main_a_D8	main_a_D	a valider	famille_duels.py
+GOVpass010_main_a_D8	main_a_D	a valider	famille_duels.py
+RACopen010_main_a_D8	main_a_D	a valider	famille_duels.py
+XRKmain060_main_a_D8	main_a_D	a valider	famille_duels.py
+RSLmain010_event_n_D8	event_n_D	a valider	famille_duels.py
+LICload020_event_n_D7	event_n_D	a valider	famille_duels.py
+LICload030_event_n_D7	event_n_D	a valider	famille_duels.py
+RSLmain010_event_n_D8	event_n_D	a valider	famille_duels.py
+KDSmain010_select_ep_02_n_D8	select_ep_n_D	a valider	famille_story.py
+KDSmain010_select_ep_07_n_D8	select_ep_n_D	a valider	famille_story.py
+KDSmain010_select_ep_08_n_D8	select_ep_n_D	a valider	famille_story.py
+KDSmain010_select_ep_15_n_D8	select_ep_n_D	a valider	famille_story.py
+GOVestc010_n_D7	n_D	a valider	famille_duels.py
+HDEpair010_n_D8	n_D	a valider	famille_voiture.py
+HDEpair020_n_D7	n_D	a valider	famille_voiture.py
 LICrene010_panel_02	panel	a valider	famille_permis.py
 LICrene010_panel_01	panel	a valider	famille_permis.py
 LICrene010_panel_02	panel	a valider	famille_permis.py
-ADVload020_body_ET_n_D8	body_ET_n_D	a faire	
-ADVload030_body_ET_n_D8	body_ET_n_D	a faire	
-ADVload020_body_EV_n_D8	body_EV_n_D	a faire	
-ADVload030_body_EV_n_D8	body_EV_n_D	a faire	
-ADVload020_body_ED_n_D8	body_ED_n_D	a faire	
-ADVload030_body_ED_n_D8	body_ED_n_D	a faire	
-ADVrank_E_headline_a_D8	E_headline_a_D	a faire	
-ADVrank_E_headline02_a_D8	E_headline_a_D	a faire	
-CMN_point_n_D8	point_n_D	a faire	
-CMN_point_n_D8	point_n_D	a faire	
-CMN_select_panel_yes_n_D8	select_panel_yes_n_D	valide	famille_ouinon2.py
-CMN_select_panel_yes_n_D8	select_panel_yes_n_D	valide	famille_ouinon2.py
-CNTmain020_T_panel_02_a_D8	T_panel_a_D	valide	famille_ouinon2.py
-CNTmain020_T_panel_01_a_D8	T_panel_a_D	valide	famille_ouinon2.py
-CRSmain010_decision_body_n_D8	decision_body_n_D	a faire	
-CRSmain010_decision_body_n_D8	decision_body_n_D	a faire	
-CMN_makerLogo_M_n_D8	makerLogo_M_n_D	a faire	
-CMN_makerLogo_M_n_D7	makerLogo_M_n_D	a faire	
-KDSmain220_head2_n_D8	head_n_D	a faire	
-LICeve000_head_n_D7	head_n_D	a faire	
-DIA_main_n_D7	main_n_D	a faire	
-XRSmain030_main_n_D7	main_n_D	a faire	
-LICload020_E_day_a_D8	E_day_a_D	a faire	
-LICload030_E_day_a_D8	E_day_a_D	a faire	
+ADVload020_body_ET_n_D8	body_ET_n_D	a valider	famille_evenements.py
+ADVload030_body_ET_n_D8	body_ET_n_D	a valider	famille_evenements.py
+ADVload020_body_EV_n_D8	body_EV_n_D	a valider	famille_evenements.py
+ADVload030_body_EV_n_D8	body_EV_n_D	a valider	famille_evenements.py
+ADVload020_body_ED_n_D8	body_ED_n_D	a valider	famille_evenements.py
+ADVload030_body_ED_n_D8	body_ED_n_D	a valider	famille_evenements.py
+ADVrank_E_headline_a_D8	E_headline_a_D	a valider	famille_duels.py
+ADVrank_E_headline02_a_D8	E_headline_a_D	a valider	famille_hud.py
+CMN_point_n_D8	point_n_D	a valider	famille_perso.py
+CMN_point_n_D8	point_n_D	a valider	famille_perso.py
+CMN_select_panel_yes_n_D8	select_panel_yes_n_D	a valider	famille_ouinon3.py
+CMN_select_panel_yes_n_D8	select_panel_yes_n_D	a valider	famille_ouinon3.py
+CNTmain020_T_panel_02_a_D8	T_panel_a_D	a valider	famille_ouinon3.py
+CNTmain020_T_panel_01_a_D8	T_panel_a_D	a valider	famille_ouinon3.py
+CRSmain010_decision_body_n_D8	decision_body_n_D	a valider	famille_parcours.py
+CRSmain010_decision_body_n_D8	decision_body_n_D	a valider	famille_parcours.py
+CMN_makerLogo_M_n_D8	makerLogo_M_n_D	ignorer	photo, logo or legal notice
+CMN_makerLogo_M_n_D7	makerLogo_M_n_D	ignorer	photo, logo or legal notice
+KDSmain220_head2_n_D8	head_n_D	a valider	famille_bilans.py
+LICeve000_head_n_D7	head_n_D	a valider	famille_bilans.py
+DIA_main_n_D7	main_n_D	a valider	famille_duels.py
+XRSmain030_main_n_D7	main_n_D	a valider	famille_duels.py
+LICload020_E_day_a_D8	E_day_a_D	a valider	famille_accueil.py
+LICload030_E_day_a_D8	E_day_a_D	a valider	famille_accueil.py
 LICnewc_040_headline_a_D8	_headline_a_D	a valider	famille_titres.py
 LICnewc_050_headline_a_D8	_headline_a_D	a valider	famille_titres.py
-CMN_select_panel_no_n_D8	select_panel_no_n_D	valide	famille_ouinon2.py
-CMN_select_panel_no_n_D8	select_panel_no_n_D	valide	famille_ouinon2.py
-XRZmain040_base_load_n_D8	base_load_n_D	a faire	
-ZENmain060_base_load_n_D8	base_load_n_D	a faire	
-RSLmain010_time_n_D8	time_n_D	a faire	
-TMLcmn_time_n_D8	time_n_D	a faire	
-RSLmain010_bunta_head1_n_D8	bunta_head_n_D	a faire	
-RSLmain010_bunta_head2_n_D8	bunta_head_n_D	a faire	
+CMN_select_panel_no_n_D8	select_panel_no_n_D	a valider	famille_ouinon3.py
+CMN_select_panel_no_n_D8	select_panel_no_n_D	a valider	famille_ouinon3.py
+XRZmain040_base_load_n_D8	base_load_n_D	a valider	famille_duels.py
+ZENmain060_base_load_n_D8	base_load_n_D	a valider	famille_duels.py
+RSLmain010_time_n_D8	time_n_D	a valider	famille_duels.py
+TMLcmn_time_n_D8	time_n_D	a valider	famille_duels.py
+RSLmain010_bunta_head1_n_D8	bunta_head_n_D	a valider	famille_bilans.py
+RSLmain010_bunta_head2_n_D8	bunta_head_n_D	a valider	famille_bilans.py
 RSLmain023_Z_select_yes_n_D8	Z_select_yes_n_D	a valider	famille_zselect.py
 RSLmain023_Z_select_yes_n_D8	Z_select_yes_n_D	a valider	famille_zselect.py
-XRKmain030_clear_06_n_D7	clear_n_D	a faire	
-XRKmain030_clear_05_n_D7	clear_n_D	a faire	
-CMN_makerLogo_S_n_D8	makerLogo_S_n_D	a faire	
-ADVmain040_font_n_D7	font_n_D	a faire	
+XRKmain030_clear_06_n_D7	clear_n_D	a valider	famille_recompenses.py
+XRKmain030_clear_05_n_D7	clear_n_D	a valider	famille_recompenses.py
+CMN_makerLogo_S_n_D8	makerLogo_S_n_D	ignorer	photo, logo or legal notice
+ADVmain040_font_n_D7	font_n_D	a valider	famille_reste4.py
 ADVmain050_traffic_n_D7	traffic_n_D	a valider	famille_avertissements.py
-ADVrank_E_top01_a_D8	E_top_a_D	a faire	
-ADVrank_E_title_n_D7	E_title_n_D	a faire	
-ADVrank_E_panel_n_D7	E_panel_n_D	a faire	
-ADVrank_E_count_n_D7	E_count_n_D	a faire	
-ADVrank_T_list_title_a_D8	T_list_title_a_D	a faire	
-ADVrank_decision_body_a_D8	decision_body_a_D	a faire	
-ADVrank_decision_bodygrow_a_D8	decision_bodygrow_a_D	a faire	
-ADVrank_T_list_framea_a_D8	T_list_framea_a_D	a faire	
-ADVrank_T_list_frameb_a_D8	T_list_frameb_a_D	a faire	
-ADVlive020_wait_n_D8	wait_n_D	a faire	
-CMN_V_challenger_a_D8	V_challenger_a_D	a faire	
-CNT_ticketber_a_D8	ticketber_a_D	a faire	
-CMN_image_ticket_n_D8	image_ticket_n_D	a faire	
-CNTmain020_T_img_a_D8	T_img_a_D	a faire	
-RSLmain023_Z_select_add_n_D8	Z_select_add_n_D	a faire	
-CNTmain040_victories_n_D6	victories_n_D	a faire	
-CRSmain010_limit_a_D8	limit_a_D	a faire	
-CRSmain010_panel_courserank_a_D8	panel_courserank_a_D	a faire	
-CRSmain010_panel_barricade_a_D8	panel_barricade_a_D	a faire	
-CRSmain010_decision_last_n_D8	decision_last_n_D	a faire	
-CRSmain010_frame_a_D8	frame_a_D	a faire	
-RACopen010_V_count_a_D8	V_count_a_D	a faire	
-DIA_cmn_access_add_n_D8	cmn_access_add_n_D	a faire	
-GARmain010_tuning_n_D8	tuning_n_D	a faire	
-GARpart10_panel_01_supply_n_D8	panel_supply_n_D	a faire	
-GARnewc010_bg_carname_n_D8	bg_carname_n_D	a faire	
-GARnewc010_bg_data_n_D8	bg_data_n_D	a faire	
-GARnewc010_bg_note_n_D8	bg_note_n_D	a faire	
-GARnewc010_bg_location_n_D8	bg_location_n_D	a faire	
-GARnewc010_select_car_n_D8	select_car_n_D	a faire	
-GARnewc040_transmission_01_n_D8	transmission_n_D	a faire	
-Cnew060_plate_city_n_D6	plate_city_n_D	a faire	
-GOVestc010_a_D8	a_D	a faire	
-GOVmain030_gameover_info_a_D8	gameover_info_a_D	a faire	
-GOVmile010_signboard_n_D8	signboard_n_D	a faire	
-GOVmile010_mater_n_D8	mater_n_D	a faire	
-RSLmain030_mission_n_D8	mission_n_D	a faire	
-LICstar050_mission_panel_n_D8	mission_panel_n_D	a faire	
-GOVmiso010_reward_title_n_D8	reward_title_n_D	a faire	
-TMLdnet010_exchange_a_D8	exchange_a_D	a faire	
-TMLdnet010_exchange_a_D8A	exchange_a_DA	a faire	
-GOVstmp010_bonus_n_D8	bonus_n_D	a faire	
-HDEcmn000_data_base_n_D8	data_base_n_D	a faire	
-KAI010_update_info_headline_m	update_info_headline_m	a faire	
-KAI010_update_info_msg_m	update_info_msg_m	a faire	
-KDSmain010_bunta_n_D8	bunta_n_D	a faire	
-KDSmain010_select_st_base_n_D8	select_st_base_n_D	a faire	
-KDSmain010_select_st_num_n_D8	select_st_num_n_D	a faire	
-KDSmain220_dialog_n_D8	dialog_n_D	a faire	
-CMN_eventchart_parts_n_D7	eventchart_parts_n_D	a faire	
-RSLmain010_cmn_n_D7	cmn_n_D	a faire	
-LICeven020_prize_n_D8	prize_n_D	a faire	
-LICeven040_rankin_n_D8	rankin_n_D	a faire	
-LICload020_E_head_a_D8	E_head_a_D	a faire	
-LICnewc040_explanation_a_D8	explanation_a_D	a faire	
-LIC_panel_mychara_a_D8	panel_mychara_a_D	a faire	
-LICnewc050_key01_a_D8	key_a_D	a faire	
-LICnewc020_advertising_license_a_D8	advertising_license_a_D	a faire	
-LICstar030_hold_a_D8	hold_a_D	a faire	
-LICstar050_select_panel_n_D8	select_panel_n_D	a faire	
-LICupdt050_special_a_D8	special_a_D	a faire	
-LICupdt050_date_a_D8	date_a_D	a faire	
-LICupdt050_advertising_Dcoin_a_D8	advertising_Dcoin_a_D	a faire	
-Lnew010_menu_label_issue_m_D5	menu_label_issue_m_D	a faire	
-Lvup010_menu_label_verup_m_D5A	menu_label_verup_m_DA	a faire	
-Lupd010_instruction_title_m_D5A	instruction_title_m_DA	a faire	
-Lvup010_verup_instruction_m_D5A	verup_instruction_m_DA	a faire	
-MODmain020_mode_caption_a_D8	mode_caption_a_D	a faire	
-MODmain020_mode_notice_a_D8	mode_notice_a_D	a faire	
-MODmain020_mode_a_D8	mode_a_D	a faire	
-MYCmain010_mychara_base_n_D7	mychara_base_n_D	a faire	
+ADVrank_E_top01_a_D8	E_top_a_D	a valider	famille_reste1.py
+ADVrank_E_title_n_D7	E_title_n_D	a valider	famille_reste4.py
+ADVrank_E_panel_n_D7	E_panel_n_D	a valider	famille_reste4.py
+ADVrank_E_count_n_D7	E_count_n_D	a valider	famille_reste4.py
+ADVrank_T_list_title_a_D8	T_list_title_a_D	a valider	famille_reste1.py
+ADVrank_decision_body_a_D8	decision_body_a_D	a valider	famille_parcours.py
+ADVrank_decision_bodygrow_a_D8	decision_bodygrow_a_D	a valider	famille_parcours.py
+ADVrank_T_list_framea_a_D8	T_list_framea_a_D	a valider	famille_reste1.py
+ADVrank_T_list_frameb_a_D8	T_list_frameb_a_D	a valider	famille_reste1.py
+ADVlive020_wait_n_D8	wait_n_D	a valider	famille_reste1.py
+CMN_V_challenger_a_D8	V_challenger_a_D	a valider	famille_bilans.py
+CNT_ticketber_a_D8	ticketber_a_D	a valider	famille_reste1.py
+CMN_image_ticket_n_D8	image_ticket_n_D	a valider	famille_perso.py
+CNTmain020_T_img_a_D8	T_img_a_D	a valider	famille_reste2.py
+RSLmain023_Z_select_add_n_D8	Z_select_add_n_D	a valider	famille_reste1.py
+CNTmain040_victories_n_D6	victories_n_D	a valider	famille_reste2.py
+CRSmain010_limit_a_D8	limit_a_D	a valider	famille_reste1.py
+CRSmain010_panel_courserank_a_D8	panel_courserank_a_D	a valider	famille_reste2.py
+CRSmain010_panel_barricade_a_D8	panel_barricade_a_D	a valider	famille_reste1.py
+CRSmain010_decision_last_n_D8	decision_last_n_D	a valider	famille_parcours.py
+CRSmain010_frame_a_D8	frame_a_D	a valider	famille_reste1.py
+RACopen010_V_count_a_D8	V_count_a_D	a valider	famille_reste2.py
+DIA_cmn_access_add_n_D8	cmn_access_add_n_D	a valider	famille_reste1.py
+GARmain010_tuning_n_D8	tuning_n_D	a valider	famille_reste1.py
+GARpart10_panel_01_supply_n_D8	panel_supply_n_D	a valider	famille_boutons.py
+GARnewc010_bg_carname_n_D8	bg_carname_n_D	ignorer	photo, logo or legal notice
+GARnewc010_bg_data_n_D8	bg_data_n_D	a valider	famille_voiture.py
+GARnewc010_bg_note_n_D8	bg_note_n_D	a valider	famille_voiture.py
+GARnewc010_bg_location_n_D8	bg_location_n_D	a valider	famille_voiture.py
+GARnewc010_select_car_n_D8	select_car_n_D	a valider	famille_reste1.py
+GARnewc040_transmission_01_n_D8	transmission_n_D	a valider	famille_voiture.py
+Cnew060_plate_city_n_D6	plate_city_n_D	ignorer	photo, logo or legal notice
+GOVestc010_a_D8	a_D	a valider	famille_duels.py
+GOVmain030_gameover_info_a_D8	gameover_info_a_D	a valider	famille_reste1.py
+GOVmile010_signboard_n_D8	signboard_n_D	a valider	famille_reste1.py
+GOVmile010_mater_n_D8	mater_n_D	a valider	famille_reste1.py
+RSLmain030_mission_n_D8	mission_n_D	a valider	famille_reste1.py
+LICstar050_mission_panel_n_D8	mission_panel_n_D	a valider	famille_reste1.py
+GOVmiso010_reward_title_n_D8	reward_title_n_D	a valider	famille_bilans.py
+TMLdnet010_exchange_a_D8	exchange_a_D	a valider	famille_reste2.py
+TMLdnet010_exchange_a_D8A	exchange_a_DA	ignorer	old version, replaced by the D8 file
+GOVstmp010_bonus_n_D8	bonus_n_D	a valider	famille_reste1.py
+HDEcmn000_data_base_n_D8	data_base_n_D	a valider	famille_reste1.py
+KAI010_update_info_headline_m	update_info_headline_m	a valider	famille_reste1.py
+KAI010_update_info_msg_m	update_info_msg_m	a valider	famille_reste1.py
+KDSmain010_bunta_n_D8	bunta_n_D	a valider	famille_bilans.py
+KDSmain010_select_st_base_n_D8	select_st_base_n_D	a valider	famille_story.py
+KDSmain010_select_st_num_n_D8	select_st_num_n_D	a valider	famille_story.py
+KDSmain220_dialog_n_D8	dialog_n_D	a valider	famille_reste1.py
+CMN_eventchart_parts_n_D7	eventchart_parts_n_D	a valider	famille_reste1.py
+RSLmain010_cmn_n_D7	cmn_n_D	a valider	famille_reste4.py
+LICeven020_prize_n_D8	prize_n_D	a valider	famille_bilans.py
+LICeven040_rankin_n_D8	rankin_n_D	a valider	famille_bilans.py
+LICload020_E_head_a_D8	E_head_a_D	a valider	famille_accueil.py
+LICnewc040_explanation_a_D8	explanation_a_D	a valider	famille_perso.py
+LIC_panel_mychara_a_D8	panel_mychara_a_D	a valider	famille_perso.py
+LICnewc050_key01_a_D8	key_a_D	a valider	famille_reste2.py
+LICnewc020_advertising_license_a_D8	advertising_license_a_D	a valider	famille_perso.py
+LICstar030_hold_a_D8	hold_a_D	a valider	famille_accueil.py
+LICstar050_select_panel_n_D8	select_panel_n_D	a valider	famille_reste2.py
+LICupdt050_special_a_D8	special_a_D	a valider	famille_reste1.py
+LICupdt050_date_a_D8	date_a_D	a valider	famille_reste2.py
+LICupdt050_advertising_Dcoin_a_D8	advertising_Dcoin_a_D	a valider	famille_reste1.py
+Lnew010_menu_label_issue_m_D5	menu_label_issue_m_D	a valider	famille_reste1.py
+Lvup010_menu_label_verup_m_D5A	menu_label_verup_m_DA	a valider	famille_reste1.py
+Lupd010_instruction_title_m_D5A	instruction_title_m_DA	a valider	famille_reste1.py
+Lvup010_verup_instruction_m_D5A	verup_instruction_m_DA	a valider	famille_reste2.py
+MODmain020_mode_caption_a_D8	mode_caption_a_D	a valider	famille_modes.py
+MODmain020_mode_notice_a_D8	mode_notice_a_D	a valider	famille_modes.py
+MODmain020_mode_a_D8	mode_a_D	a valider	famille_modes.py
+MYCmain010_mychara_base_n_D7	mychara_base_n_D	a valider	famille_reste1.py
 PRTmain010_parts_headline_n_D8	parts_headline_n_D	a valider	famille_titres.py
-P_parts_main_n_D6	parts_main_n_D	a faire	
-P_aero_main_n_D6	aero_main_n_D	a faire	
+P_parts_main_n_D6	parts_main_n_D	a valider	famille_reste1.py
+P_aero_main_n_D6	aero_main_n_D	a valider	famille_reste1.py
 PRTmain010_aero_headline_n_D8	aero_headline_n_D	a valider	famille_titres.py
-RACfins030_best_a_D8	best_a_D	a faire	
-RAChud_advantage_ghost_bg_n_D8	advantage_ghost_bg_n_D	a faire	
-RAChud_mode_sub_n_D8	mode_sub_n_D	a faire	
-RAChud_time_bg_n_D8	time_bg_n_D	a faire	
-RACmain_navi_crs_n_D8	navi_crs_n_D	a faire	
-RAChud_advantage_bg_n_D8	advantage_bg_n_D	a faire	
-RAChud_mode_Ksub_base_n_D8	mode_Ksub_base_n_D	a faire	
-RAChud_mode_Ksub_text_n_D8	mode_Ksub_text_n_D	a faire	
-RAChud_sectiontime_n_D8	sectiontime_n_D	a faire	
-E000_event_load_n_D6	event_load_n_D	a faire	
-CRSmain010_decision_n_D7	decision_n_D	a faire	
-XRKmain010_bg_area_a_D8	bg_area_a_D	a faire	
-XRKmain010_title_course_a_D8	title_course_a_D	a faire	
-XRKmain010_circuit_a_D8	circuit_a_D	a faire	
-RACload010_XK_rule_a_D8	XK_rule_a_D	a faire	
-XRKmain010_plate_n_D7	plate_n_D	a faire	
-RACload010_XK_rule_n_D7	XK_rule_n_D	a faire	
-RACload010_XK_dialog_a_D8	XK_dialog_a_D	a faire	
-RACload010_XK_dialog_n_D7	XK_dialog_n_D	a faire	
-XRVmain040_base_DDH_n_D7	base_DDH_n_D	a faire	
-RSLmain010_event_ED_n_D8	event_ED_n_D	a faire	
-RACmain020_start_accel_a_D8	start_accel_a_D	a faire	
-RACopen010_course_body_n_D7	course_body_n_D	a faire	
-CRSmain010_decision_grow_n_D8	decision_grow_n_D	a faire	
-RACopen010_status_a_D8	status_a_D	a faire	
-RSLmain010_dpoint_n_D8	dpoint_n_D	a faire	
-RSLmain010_event_EZ_n_D8	event_EZ_n_D	a faire	
-RSLmain010_time_rankin_n_D8	time_rankin_n_D	a faire	
-RSLmain010_win_fame_n_D8	win_fame_n_D	a faire	
-RSLmain010_screenshot_n_D8	screenshot_n_D	a faire	
-RSLmain010_rivalside_head2_n_D8	rivalside_head_n_D	a faire	
-RSLmain020_type_02_n_D8	type_n_D	a faire	
-RSLmain021_pride_base_n_D8	pride_base_n_D	a faire	
-RSLmain022_Z_promote_n_D8	Z_promote_n_D	a faire	
-RSLmain023_Z_pro_succeed_n_D8	Z_pro_succeed_n_D	a faire	
-RSLmain023_Z_pro_fail_n_D8	Z_pro_fail_n_D	a faire	
-RSLmain023_Z_dem_succeed_n_D8	Z_dem_succeed_n_D	a faire	
-RSLmain023_Z_dem_fail_n_D8	Z_dem_fail_n_D	a faire	
-RSLmain070_mychara_gauge_n_D7	mychara_gauge_n_D	a faire	
-TMLdnet010_info_a_D8	info_a_D	a faire	
+RACfins030_best_a_D8	best_a_D	a valider	famille_reste1.py
+RAChud_advantage_ghost_bg_n_D8	advantage_ghost_bg_n_D	a valider	famille_hud.py
+RAChud_mode_sub_n_D8	mode_sub_n_D	a valider	famille_hud.py
+RAChud_time_bg_n_D8	time_bg_n_D	a valider	famille_hud.py
+RACmain_navi_crs_n_D8	navi_crs_n_D	a valider	famille_hud.py
+RAChud_advantage_bg_n_D8	advantage_bg_n_D	a valider	famille_hud.py
+RAChud_mode_Ksub_base_n_D8	mode_Ksub_base_n_D	a valider	famille_hud.py
+RAChud_mode_Ksub_text_n_D8	mode_Ksub_text_n_D	a valider	famille_reste1.py
+RAChud_sectiontime_n_D8	sectiontime_n_D	a valider	famille_reste1.py
+E000_event_load_n_D6	event_load_n_D	a valider	famille_reste1.py
+CRSmain010_decision_n_D7	decision_n_D	a valider	famille_parcours.py
+XRKmain010_bg_area_a_D8	bg_area_a_D	a valider	famille_recompenses.py
+XRKmain010_title_course_a_D8	title_course_a_D	a valider	famille_parcours.py
+XRKmain010_circuit_a_D8	circuit_a_D	a valider	famille_reste2.py
+RACload010_XK_rule_a_D8	XK_rule_a_D	a valider	famille_reste2.py
+XRKmain010_plate_n_D7	plate_n_D	a valider	famille_reste2.py
+RACload010_XK_rule_n_D7	XK_rule_n_D	a valider	famille_reste4.py
+RACload010_XK_dialog_a_D8	XK_dialog_a_D	a valider	famille_reste2.py
+RACload010_XK_dialog_n_D7	XK_dialog_n_D	a valider	famille_reste4.py
+XRVmain040_base_DDH_n_D7	base_DDH_n_D	a valider	famille_reste2.py
+RSLmain010_event_ED_n_D8	event_ED_n_D	a valider	famille_reste2.py
+RACmain020_start_accel_a_D8	start_accel_a_D	a valider	famille_reste2.py
+RACopen010_course_body_n_D7	course_body_n_D	a valider	famille_parcours.py
+CRSmain010_decision_grow_n_D8	decision_grow_n_D	a valider	famille_parcours.py
+RACopen010_status_a_D8	status_a_D	a valider	famille_bilans.py
+RSLmain010_dpoint_n_D8	dpoint_n_D	a valider	famille_reste2.py
+RSLmain010_event_EZ_n_D8	event_EZ_n_D	a valider	famille_reste2.py
+RSLmain010_time_rankin_n_D8	time_rankin_n_D	a valider	famille_reste2.py
+RSLmain010_win_fame_n_D8	win_fame_n_D	a valider	famille_bilans.py
+RSLmain010_screenshot_n_D8	screenshot_n_D	a valider	famille_reste2.py
+RSLmain010_rivalside_head2_n_D8	rivalside_head_n_D	a valider	famille_bilans.py
+RSLmain020_type_02_n_D8	type_n_D	a valider	famille_recompenses.py
+RSLmain021_pride_base_n_D8	pride_base_n_D	a valider	famille_reste2.py
+RSLmain022_Z_promote_n_D8	Z_promote_n_D	a valider	famille_bilans.py
+RSLmain023_Z_pro_succeed_n_D8	Z_pro_succeed_n_D	a valider	famille_bilans.py
+RSLmain023_Z_pro_fail_n_D8	Z_pro_fail_n_D	a valider	famille_bilans.py
+RSLmain023_Z_dem_succeed_n_D8	Z_dem_succeed_n_D	a valider	famille_bilans.py
+RSLmain023_Z_dem_fail_n_D8	Z_dem_fail_n_D	a valider	famille_bilans.py
+RSLmain070_mychara_gauge_n_D7	mychara_gauge_n_D	a valider	famille_reste2.py
+TMLdnet010_info_a_D8	info_a_D	a valider	famille_reste2.py
 TMLslot010_headline_mych_n_D8	headline_mych_n_D	a valider	famille_titres.py
-TMLslot010_icon_mych_n_D8	icon_mych_n_D	a faire	
-TMLslot020_stock_n_D8	stock_n_D	a faire	
-TMLslot010_cmn_notice_n_D8	cmn_notice_n_D	a faire	
+TMLslot010_icon_mych_n_D8	icon_mych_n_D	a valider	famille_reste2.py
+TMLslot020_stock_n_D8	stock_n_D	a valider	famille_reste2.py
+TMLslot010_cmn_notice_n_D8	cmn_notice_n_D	a valider	famille_reste2.py
 TMLslot010_headline_myfm_n_D8	headline_myfm_n_D	a valider	famille_titres.py
-TMLplad010_other_a_D8	other_a_D	a faire	
-TMLplad010_cnt_plofile_a_D8	cnt_plofile_a_D	a faire	
-TMLplad010_episode_a_D8	episode_a_D	a faire	
-TMLplad010_cnt_M_a_D8	cnt_M_a_D	a faire	
-TMLplad010_frame_T_a_D8	frame_T_a_D	a faire	
-TMLplad010_frame_Z_a_D8	frame_Z_a_D	a faire	
-TMLplad010_frame_XV_a_D8	frame_XV_a_D	a faire	
-TMLplad010_frame_ZX_a_D8	frame_ZX_a_D	a faire	
-TMLplad010_cnt_L_a_D8	cnt_L_a_D	a faire	
-TMLplad010_frame_E_a_D8	frame_E_a_D	a faire	
-TMLplad010_rankin_cnt_a_D8	rankin_cnt_a_D	a faire	
-TUNmain010_change_n_D8	change_n_D	a faire	
-TUNmain010_select_n_D8	select_n_D	a faire	
-XRKmain010_course_n_D7	course_n_D	a faire	
-XRKmain050_progress_n_D7	progress_n_D	a faire	
-XRKmain050_succeeded_n_D7	succeeded_n_D	a faire	
-XRKmain060_wording_a_D8	wording_a_D	a faire	
-XRKmain010_bg_name_a_D8	bg_name_a_D	a faire	
-XRSmain030_title_n_D7	title_n_D	a faire	
-XRSmode070_notice_a_D8	notice_a_D	a faire	
-XRVmain070_gauge_body_n_D7	gauge_body_n_D	a faire	
-XRZmain040_bg_n_D8	bg_n_D	a faire	
-ZENmain060_indicate_parts_n_D8	indicate_parts_n_D	a faire	
-ZENmain070_record_n_D8	record_n_D	a faire	
-ZENmain020_search_text_n_D8	search_text_n_D	a faire	
-ZENmain060_bg_V_n_D8	bg_V_n_D	a faire	
-ZENmain060_bg_E_n_D8	bg_E_n_D	a faire	
-ZENmain080_boost_parts_n_D8	boost_parts_n_D	a faire	
-ZENmain060_vs_ace_n_D8	vs_ace_n_D	a faire	
-RSL010_ET_best_n_D6	ET_best_n_D	a faire	
-kex01001_extra_bannar_rival_s_D6	extra_bannar_rival_s_D	a faire	
-kex01001_extra_bannar_rival_light_s_D6	extra_bannar_rival_light_s_D	a faire	
-kex01001_extra_bannar_extra_s_D6	extra_bannar_extra_s_D	a faire	
-kex01001_extra_bannar_extra_light_s_D6	extra_bannar_extra_light_s_D	a faire	
-tex19		a faire	
-PRTload_04_stepup_n_D8	_stepup_n_D	a faire	
+TMLplad010_other_a_D8	other_a_D	a valider	famille_reste2.py
+TMLplad010_cnt_plofile_a_D8	cnt_plofile_a_D	a valider	famille_reste2.py
+TMLplad010_episode_a_D8	episode_a_D	a valider	famille_reste2.py
+TMLplad010_cnt_M_a_D8	cnt_M_a_D	a valider	famille_reste2.py
+TMLplad010_frame_T_a_D8	frame_T_a_D	a valider	famille_reste2.py
+TMLplad010_frame_Z_a_D8	frame_Z_a_D	a valider	famille_reste2.py
+TMLplad010_frame_XV_a_D8	frame_XV_a_D	a valider	famille_reste2.py
+TMLplad010_frame_ZX_a_D8	frame_ZX_a_D	a valider	famille_reste2.py
+TMLplad010_cnt_L_a_D8	cnt_L_a_D	a valider	famille_reste2.py
+TMLplad010_frame_E_a_D8	frame_E_a_D	a valider	famille_reste2.py
+TMLplad010_rankin_cnt_a_D8	rankin_cnt_a_D	a valider	famille_reste2.py
+TUNmain010_change_n_D8	change_n_D	a valider	famille_reste2.py
+TUNmain010_select_n_D8	select_n_D	a valider	famille_reste2.py
+XRKmain010_course_n_D7	course_n_D	a valider	famille_reste2.py
+XRKmain050_progress_n_D7	progress_n_D	a valider	famille_reste2.py
+XRKmain050_succeeded_n_D7	succeeded_n_D	a valider	famille_reste2.py
+XRKmain060_wording_a_D8	wording_a_D	a valider	famille_reste2.py
+XRKmain010_bg_name_a_D8	bg_name_a_D	a valider	famille_reste2.py
+XRSmain030_title_n_D7	title_n_D	a valider	famille_reste2.py
+XRSmode070_notice_a_D8	notice_a_D	a valider	famille_reste2.py
+XRVmain070_gauge_body_n_D7	gauge_body_n_D	a valider	famille_reste2.py
+XRZmain040_bg_n_D8	bg_n_D	ignorer	photo, logo or legal notice
+ZENmain060_indicate_parts_n_D8	indicate_parts_n_D	a valider	famille_reste2.py
+ZENmain070_record_n_D8	record_n_D	a valider	famille_reste2.py
+ZENmain020_search_text_n_D8	search_text_n_D	a valider	famille_reste2.py
+ZENmain060_bg_V_n_D8	bg_V_n_D	ignorer	photo, logo or legal notice
+ZENmain060_bg_E_n_D8	bg_E_n_D	ignorer	photo, logo or legal notice
+ZENmain080_boost_parts_n_D8	boost_parts_n_D	a valider	famille_reste2.py
+ZENmain060_vs_ace_n_D8	vs_ace_n_D	a valider	famille_reste2.py
+RSL010_ET_best_n_D6	ET_best_n_D	a valider	famille_reste2.py
+kex01001_extra_bannar_rival_s_D6	extra_bannar_rival_s_D	a valider	famille_reste2.py
+kex01001_extra_bannar_rival_light_s_D6	extra_bannar_rival_light_s_D	a valider	famille_reste2.py
+kex01001_extra_bannar_extra_s_D6	extra_bannar_extra_s_D	a valider	famille_reste2.py
+kex01001_extra_bannar_extra_light_s_D6	extra_bannar_extra_light_s_D	a valider	famille_reste2.py
+tex19		ignorer	photo, logo or legal notice
+PRTload_04_stepup_n_D8	_stepup_n_D	a valider	famille_reste2.py
 RSLmain023_Z_select_no_n_D8	Z_select_no_n_D	a valider	famille_zselect.py
-XRKmain030_image_05_n_D7	image_n_D	a faire	
-XRKmain030_image_05_a_D8	image_a_D	a faire	
-XRKmain010_bg_character_03_a_D8	bg_character_a_D	a faire	
+XRKmain030_image_05_n_D7	image_n_D	ignorer	old version, replaced by the D8 file
+XRKmain030_image_05_a_D8	image_a_D	ignorer	photo, logo or legal notice
+XRKmain010_bg_character_03_a_D8	bg_character_a_D	ignorer	photo, logo or legal notice
 adv_cardempty	avertissements	a valider	famille_avertissements.py
 adv_cardnouse	avertissements	a valider	famille_avertissements.py
 adv_cardnoresponse	avertissements	a valider	famille_avertissements.py
 adv_close0	avertissements	a valider	famille_avertissements.py
 adv_close1	avertissements	a valider	famille_avertissements.py
 insertcleaner	avertissements	a valider	famille_avertissements.py
-Common_inst_dialog_temp_m	inst_dialog_temp_m	a faire	
-RAC000_wait_sync_m	wait_sync_m	a faire
+Common_inst_dialog_temp_m	inst_dialog_temp_m	a valider	famille_reste2.py
+RAC000_wait_sync_m	wait_sync_m	a valider	famille_reste2.py
 CNT_headline_a_D8	headline	a valider	famille_titres.py
 CNTmain020_T_headline_a_D8	headline	a valider	famille_titres.py
 CRS_headline_a_D8	headline	a valider	famille_titres.py
@@ -413,3 +413,204 @@ LICnewc_060_headline_a_D8	headline	a valider	famille_titres.py
 RSLmain021_headline_XZ_n_D8	headline	a valider	famille_titres.py
 TMLcnfg010_headline_a_D8	headline	a valider	famille_titres.py
 TMLslot010_headline_000_n_D8	headline	a valider	famille_titres.py
+LICload020_E_type_a_D8	accueil	a valider	famille_accueil.py
+ADVload030_lastday_n_D8	accueil	a valider	famille_accueil.py
+CMN_allnet_n_D7	accueil	a valider	famille_accueil.py
+GARnewc040_transmission_02_n_D8	voiture	a valider	famille_voiture.py
+HDEcmn000_mode_02_n_D8	modes	a valider	famille_modes.py
+HDEcmn000_mode_05_n_D8	modes	a valider	famille_modes.py
+HDEcmn000_mode_06_n_D8	modes	a valider	famille_modes.py
+MODmain020_panel_02_a_D8	modes	a valider	famille_modes.py
+MODmain020_panel_04_a_D8	modes	a valider	famille_modes.py
+MODmain020_panel_06_a_D8	modes	a valider	famille_modes.py
+MODmain020_panel_07_a_D8	modes	a valider	famille_modes.py
+ADVlive020_style_n_D8	AD	a valider	famille_reste3.py
+ADVload020_icon_n_D7	AD	a valider	famille_reste3.py
+ADVload020_parts_n_D7	AD	a valider	famille_reste3.py
+ADVrank_E_mode_a_D8	AD	a valider	famille_recompenses.py
+ADVrank_E_rank_top10_a_D8	AD	a valider	famille_reste3.py
+ADVrank_E_rank_top_a_D8	AD	a valider	famille_bilans.py
+ADVrank_E_type_a_D8	AD	a valider	famille_recompenses.py
+ADVrank_T_list_icons_a_D8	AD	a valider	famille_reste3.py
+CINmain010_cnt_a_D8	CINmain010_cnt_a_D	a valider	famille_reste3.py
+CINmain010_select_a_D8	CINmain010_select_a_D	a valider	famille_reste3.py
+CMN_X_partner_font_a_D8	CMN_X_partner_font_a_D	a valider	famille_recompenses.py
+CRSmain010_decision_glow_n_D8	CRSmain010_decision_glow_n_D	a valider	famille_parcours.py
+CRSmain010_frame_dnet_a_D8	CRSmain010_frame_dnet_a_D	a valider	famille_reste3.py
+CRSmain010_panel_01_a_D8	CRSmain010_panel_01_a_D	a valider	famille_boutons.py
+CRSmain010_panel_02_a_D8	CRSmain010_panel_02_a_D	a valider	famille_boutons.py
+CRSmain010_panel_03_a_D8	CRSmain010_panel_03_a_D	a valider	famille_boutons.py
+CRSmain010_panel_04_a_D8	CRSmain010_panel_04_a_D	a valider	famille_boutons.py
+CRSmain010_panel_07_a_D8	CRSmain010_panel_07_a_D	a valider	famille_boutons.py
+CRSmain010_panel_08_a_D8	CRSmain010_panel_08_a_D	a valider	famille_boutons.py
+CRSmain010_panel_09_a_D8	CRSmain010_panel_09_a_D	a valider	famille_boutons.py
+CRSmain010_panel_10_a_D8	CRSmain010_panel_10_a_D	a valider	famille_boutons.py
+CRSmain010_panel_11_a_D8	CRSmain010_panel_11_a_D	a valider	famille_boutons.py
+CRSmain010_panel_12_a_D8	CRSmain010_panel_12_a_D	a valider	famille_boutons.py
+CRSmain010_panel_14_a_D8	CRSmain010_panel_14_a_D	a valider	famille_boutons.py
+CRSmain010_panel_15_a_D8	CRSmain010_panel_15_a_D	a valider	famille_boutons.py
+CRSmain010_panel_16_a_D8	CRSmain010_panel_16_a_D	a valider	famille_boutons.py
+CRSmain010_panel_17_a_D8	CRSmain010_panel_17_a_D	a valider	famille_boutons.py
+CRSmain010_subheadline_a_D8	CRSmain010_subheadline_a_D	a valider	famille_recompenses.py
+CRSmain020_panel_01_a_D8	CRSmain020_panel_01_a_D	a valider	famille_boutons.py
+CRSmain020_panel_02_a_D8	CRSmain020_panel_02_a_D	a valider	famille_boutons.py
+CRSmain020_panel_03_a_D8	CRSmain020_panel_03_a_D	a valider	famille_boutons.py
+CRSmain020_panel_05_a_D8	CRSmain020_panel_05_a_D	a valider	famille_boutons.py
+CRSmain020_panel_06_a_D8	CRSmain020_panel_06_a_D	a valider	famille_boutons.py
+CRSmain020_panel_07_a_D8	CRSmain020_panel_07_a_D	a valider	famille_boutons.py
+CRSmain030_panel_01_a_D8	CRSmain030_panel_01_a_D	a valider	famille_boutons.py
+CRSmain030_panel_02_a_D8	CRSmain030_panel_02_a_D	a valider	famille_boutons.py
+CRSmain030_panel_04_a_D8	CRSmain030_panel_04_a_D	a valider	famille_boutons.py
+CRSmain040_panel_01_a_D8	CRSmain040_panel_01_a_D	a valider	famille_boutons.py
+DIA_cmn_dcoin_n_D8	D	a valider	famille_bilans.py
+E000_event_graph_graphlabel_m_D5	E000_event_graph_graphlabel_m_D	a valider	famille_reste3.py
+GARnewc040_transmission_03_n_D8	GARnewc040_transmission_03_n_D	a valider	famille_reste3.py
+GARpart10_panel_02_aero_n_D8	GARpart10_panel_02_aero_n_D	a valider	famille_boutons.py
+GARpart10_panel_03_tuning_n_D8	GARpart10_panel_03_tuning_n_D	a valider	famille_boutons.py
+GARpart10_panel_04_stepup_n_D8	GARpart10_panel_04_stepup_n_D	a valider	famille_boutons.py
+GOVestc010_title_n_D7	GOVestc010_title_n_D	a valider	famille_bilans.py
+GOVmain010_teampoint_cnt_n_D8	GOVmain010_teampoint_cnt_n_D	a valider	famille_reste3.py
+GOVmile050_title_base_n_D8	GOVmile050_title_base_n_D	a valider	famille_recompenses.py
+HDEcmn000_mode_TML_n_D8	HD	a valider	famille_reste2.py
+KDSmain010_bg_taskframe_n_D8	KD	a valider	famille_recompenses.py
+KDSmain010_headline_01_n_D8	KD	a valider	famille_recompenses.py
+KDSmain010_headline_02_n_D8	KD	a valider	famille_recompenses.py
+KDSmain010_headline_03_n_D8	KD	a valider	famille_recompenses.py
+KDSmain010_headline_04_n_D8	KD	a valider	famille_recompenses.py
+KDSmain010_select_ep_01_n_D8	KD	a valider	famille_story.py
+KDSmain010_select_ep_03_n_D8	KD	a valider	famille_story.py
+KDSmain010_select_ep_04_n_D8	KD	a valider	famille_story.py
+KDSmain010_select_ep_05_n_D8	KD	a valider	famille_story.py
+KDSmain010_select_ep_06_n_D8	KD	a valider	famille_story.py
+KDSmain010_select_ep_09_n_D8	KD	a valider	famille_story.py
+KDSmain010_select_ep_10_n_D8	KD	a valider	famille_story.py
+KDSmain010_select_ep_11_n_D8	KD	a valider	famille_story.py
+KDSmain010_select_ep_12_n_D8	KD	a valider	famille_story.py
+KDSmain010_select_ep_13_n_D8	KD	a valider	famille_story.py
+KDSmain010_select_ep_14_n_D8	KD	a valider	famille_story.py
+KDSmain010_select_ep_16_n_D8	KD	a valider	famille_story.py
+KDSmain010_select_ep_icon_n_D8	KD	a valider	famille_story.py
+KDSmain010_select_st_rank_n_D8	KD	a valider	famille_story.py
+KDSmain220_head1_n_D8	KD	a valider	famille_bilans.py
+Kmain100_buttonhelp_n_D6	Kmain100_buttonhelp_n_D	a valider	famille_reste3.py
+LICeven020_bg_head1_n_D8	LICeven020_bg_head1_n_D	a valider	famille_bilans.py
+LICeven020_bg_head2_n_D8	LICeven020_bg_head2_n_D	a valider	famille_bilans.py
+LICeven030_unprize_n_D8	LICeven030_unprize_n_D	a valider	famille_reste3.py
+LICeven040_rankin_cnt_n_D8	LICeven040_rankin_cnt_n_D	a valider	famille_reste3.py
+LICeven040_rankin_top10_n_D8	LICeven040_rankin_top10_n_D	a valider	famille_reste3.py
+LICeven070_sub_n_D8	LICeven070_sub_n_D	a valider	famille_recompenses.py
+LICeven080_sub_n_D8	LICeven080_sub_n_D	a valider	famille_recompenses.py
+LICload020_event_icon_n_D7	LICload020_event_icon_n_D	a valider	famille_reste3.py
+LICnewc050_key02_a_D8	LICnewc050_key02_a_D	a valider	famille_reste2.py
+LICnewc050_key03_a_D8	LICnewc050_key03_a_D	a valider	famille_reste2.py
+LICnewc050_window_n_D7	LICnewc050_window_n_D	a valider	famille_reste3.py
+LICstar050_release_parts_n_D8	LICstar050_release_parts_n_D	a valider	famille_recompenses.py
+PRTload_01_parts_n_D8	PRTload_01_parts_n_D	a valider	famille_reste3.py
+PRTload_02_aero_n_D8	PRTload_02_aero_n_D	a valider	famille_reste3.py
+PRTload_03_tuning_n_D8	PRTload_03_tuning_n_D	a valider	famille_reste3.py
+RAChud_face_X_main_comment_n_D8	RAChud_face_X_main_comment_n_D	a valider	famille_reste3.py
+RAChud_mode_02_n_D8	RAChud_mode_02_n_D	a valider	famille_hud.py
+RAChud_mode_06_n_D8	RAChud_mode_06_n_D	a valider	famille_hud.py
+RAChud_mode_06_opt_n_D8	RAChud_mode_06_opt_n_D	a valider	famille_hud.py
+RACload010_XK_area_n_D7	RACload010_XK_area_n_D	a valider	famille_recompenses.py
+RACmain025_X_face_n_D7	RACmain025_X_face_n_D	a valider	famille_reste3.py
+RACmain040_final_lap_main_n_D8	RACmain040_final_lap_main_n_D	a valider	famille_reste3.py
+RACmain050_notice_wrongway_n_D7	RACmain050_notice_wrongway_n_D	a valider	famille_bilans.py
+RACopen010_event_a_D8	RACopen010_event_a_D	a valider	famille_recompenses.py
+RACpre010Z1_world_text_a_D8	RACpre010Z1_world_text_a_D	a valider	famille_recompenses.py
+RSLmain010_drivetech_n_D8	RSLmain010_drivetech_n_D	a valider	famille_recompenses.py
+RSLmain010_infinityrank_n_D8	RSLmain010_infinityrank_n_D	a valider	famille_reste3.py
+RSLmain010_kodo_result_n_D8	RSLmain010_kodo_result_n_D	a valider	famille_reste3.py
+RSLmain010_rivalside_head1_n_D8	RSLmain010_rivalside_head1_n_D	a valider	famille_bilans.py
+RSLmain020_05_thum_01_D8	RSLmain020_05_thum_01_D	a valider	famille_reste3.py
+RSLmain020_06_thum_01_D8	RSLmain020_06_thum_01_D	a valider	famille_reste3.py
+RSLmain020_06_thum_02_D8	RSLmain020_06_thum_02_D	a valider	famille_reste3.py
+RSLmain020_06_thum_03_D8	RSLmain020_06_thum_03_D	a valider	famille_reste3.py
+RSLmain020_06_thum_05_D8	RSLmain020_06_thum_05_D	a valider	famille_reste3.py
+RSLmain020_06_thum_06_D8	RSLmain020_06_thum_06_D	a valider	famille_reste3.py
+RSLmain020_06_thum_07_D8	RSLmain020_06_thum_07_D	a valider	famille_reste3.py
+RSLmain020_06_thum_08_D8	RSLmain020_06_thum_08_D	a valider	famille_reste3.py
+RSLmain020_06_thum_09_D8	RSLmain020_06_thum_09_D	a valider	famille_reste3.py
+RSLmain020_06_thum_10_D8	RSLmain020_06_thum_10_D	a valider	famille_reste3.py
+RSLmain020_07_thum_01_D8	RSLmain020_07_thum_01_D	a valider	famille_reste3.py
+RSLmain020_07_thum_02_D8	RSLmain020_07_thum_02_D	a valider	famille_reste3.py
+RSLmain020_07_thum_03_D8	RSLmain020_07_thum_03_D	a valider	famille_reste3.py
+RSLmain020_07_thum_04_D8	RSLmain020_07_thum_04_D	a valider	famille_reste3.py
+RSLmain020_07_thum_05_D8	RSLmain020_07_thum_05_D	a valider	famille_reste3.py
+RSLmain020_07_thum_06_D8	RSLmain020_07_thum_06_D	a valider	famille_reste3.py
+RSLmain020_07_thum_07_D8	RSLmain020_07_thum_07_D	a valider	famille_reste3.py
+RSLmain020_type_01_n_D8	RSLmain020_type_01_n_D	a valider	famille_recompenses.py
+RSLmain020_type_03_n_D8	RSLmain020_type_03_n_D	a valider	famille_recompenses.py
+RSLmain020_type_04_n_D8	RSLmain020_type_04_n_D	a valider	famille_recompenses.py
+RSLmain020_type_05_n_D8	RSLmain020_type_05_n_D	a valider	famille_recompenses.py
+RSLmain020_type_06_n_D8	RSLmain020_type_06_n_D	a valider	famille_recompenses.py
+RSLmain020_type_07_n_D8	RSLmain020_type_07_n_D	a valider	famille_recompenses.py
+RSLmain021_bg_panel_n_D8	RSLmain021_bg_panel_n_D	a valider	famille_reste3.py
+RSLmain022_Z_demote_n_D8	RSLmain022_Z_demote_n_D	a valider	famille_bilans.py
+RSLmain040_base_n_D8	RSLmain040_base_n_D	a valider	famille_recompenses.py
+TMLcstm010_dcoin_count_a_D8	TMLcstm010_dcoin_count_a_D	a valider	famille_reste3.py
+TMLcstm010_no_dcoin_a_D8	TMLcstm010_no_dcoin_a_D	a valider	famille_boutons.py
+TMLcstm010_panel_01_a_D8	TMLcstm010_panel_01_a_D	a valider	famille_boutons.py
+TMLcstm010_panel_02_a_D8	TMLcstm010_panel_02_a_D	a valider	famille_boutons.py
+TMLcstm010_panel_06_a_D8	TMLcstm010_panel_06_a_D	a valider	famille_boutons.py
+TMLcstm010_panel_07_a_D8	TMLcstm010_panel_07_a_D	a valider	famille_boutons.py
+TMLdnet010_other_a_D8	TMLdnet010_other_a_D	a valider	famille_reste3.py
+TMLdnet010_panel_01_a_D8	TMLdnet010_panel_01_a_D	a valider	famille_boutons.py
+TMLmain010_panel_01_a_D8	TMLmain010_panel_01_a_D	a valider	famille_boutons.py
+TMLmain010_panel_05_a_D8	TMLmain010_panel_05_a_D	a valider	famille_boutons.py
+TMLmain010_panel_07_a_D8	TMLmain010_panel_07_a_D	a valider	famille_boutons.py
+TMLmain010_panel_10_a_D8	TMLmain010_panel_10_a_D	a valider	famille_boutons.py
+TMLplad010_event_base_a_D8	TMLplad010_event_base_a_D	a valider	famille_recompenses.py
+TMLplad010_frame_K_a_D8	TMLplad010_frame_K_a_D	a valider	famille_reste3.py
+TMLplad010_plate_a_D8	TMLplad010_plate_a_D	a valider	famille_reste3.py
+TMLplad010_plate_scale_a_D8	TMLplad010_plate_scale_a_D	a valider	famille_recompenses.py
+TUNmain010_select_cnt_02_n_D8	TUNmain010_select_cnt_02_n_D	a valider	famille_reste3.py
+VSSmain040_indicate_n_D7	VSSmain040_indicate_n_D	a valider	famille_reste3.py
+X000_cmn_panel_n_D6	X000_cmn_panel_n_D	a valider	famille_reste3.py
+XRKmain010_panel_01_a_D8	XRKmain010_panel_01_a_D	a valider	famille_panneaux.py
+XRKmain010_panel_02_a_D8	XRKmain010_panel_02_a_D	a valider	famille_panneaux.py
+XRKmain010_panel_03_a_D8	XRKmain010_panel_03_a_D	a valider	famille_panneaux.py
+XRKmain010_panel_04_a_D8	XRKmain010_panel_04_a_D	a valider	famille_panneaux.py
+XRKmain010_panel_05_a_D8	XRKmain010_panel_05_a_D	a valider	famille_panneaux.py
+XRKmain010_panel_06_a_D8	XRKmain010_panel_06_a_D	a valider	famille_panneaux.py
+XRKmain010_panel_07_a_D8	XRKmain010_panel_07_a_D	a valider	famille_panneaux.py
+XRKmain010_panel_08_a_D8	XRKmain010_panel_08_a_D	a valider	famille_panneaux.py
+XRKmain010_panel_09_a_D8	XRKmain010_panel_09_a_D	a valider	famille_panneaux.py
+XRKmain010_panel_10_a_D8	XRKmain010_panel_10_a_D	a valider	famille_panneaux.py
+XRKmain010_panel_11_a_D8	XRKmain010_panel_11_a_D	a valider	famille_panneaux.py
+XRKmain010_panel_12_a_D8	XRKmain010_panel_12_a_D	a valider	famille_panneaux.py
+XRKmain010_panel_13_a_D8	XRKmain010_panel_13_a_D	a valider	famille_panneaux.py
+XRKmain010_panel_14_a_D8	XRKmain010_panel_14_a_D	a valider	famille_panneaux.py
+XRKmain010_panel_15_a_D8	XRKmain010_panel_15_a_D	a valider	famille_panneaux.py
+XRKmain010_panel_16_a_D8	XRKmain010_panel_16_a_D	a valider	famille_panneaux.py
+XRKmain010_panel_17_a_D8	XRKmain010_panel_17_a_D	a valider	famille_panneaux.py
+XRKmain010_panel_18_a_D8	XRKmain010_panel_18_a_D	a valider	famille_panneaux.py
+XRKmain010_panel_19_a_D8	XRKmain010_panel_19_a_D	a valider	famille_panneaux.py
+XRKmain030_clear_01_n_D7	XRKmain030_clear_01_n_D	a valider	famille_recompenses.py
+XRKmain030_clear_02_n_D7	XRKmain030_clear_02_n_D	a valider	famille_recompenses.py
+XRKmain030_clear_03_n_D7	XRKmain030_clear_03_n_D	a valider	famille_recompenses.py
+XRKmain030_clear_04_n_D7	XRKmain030_clear_04_n_D	a valider	famille_recompenses.py
+XRKmain030_clear_cmn_n_D7	XRKmain030_clear_cmn_n_D	a valider	famille_bilans.py
+XRKmain060_bonus_a_D8	XRKmain060_bonus_a_D	a valider	famille_reste3.py
+XRSmain040_head_n_D8	XRSmain040_head_n_D	a valider	famille_bilans.py
+XRSmode070_panel_04_a_D8	XRSmode070_panel_04_a_D	a valider	famille_boutons.py
+XRZmain040_parts_n_D8	XRZmain040_parts_n_D	a valider	famille_reste3.py
+ZENmain010_bg_shutter_n_D8	ZENmain010_bg_shutter_n_D	a valider	famille_reste3.py
+ZENmain010_panel_02_n_D8	ZENmain010_panel_02_n_D	a valider	famille_panneaux.py
+ZENmain010_panel_03_n_D8	ZENmain010_panel_03_n_D	a valider	famille_panneaux.py
+ZENmain010_panel_05_n_D8	ZENmain010_panel_05_n_D	a valider	famille_panneaux.py
+ZENmain010_panel_08_n_D8	ZENmain010_panel_08_n_D	a valider	famille_panneaux.py
+ZENmain010_panel_09_n_D8	ZENmain010_panel_09_n_D	a valider	famille_panneaux.py
+ZENmain010_panel_10_n_D8	ZENmain010_panel_10_n_D	a valider	famille_panneaux.py
+ZENmain010_panel_11_n_D8	ZENmain010_panel_11_n_D	a valider	famille_panneaux.py
+ZENmain010_panel_12_n_D8	ZENmain010_panel_12_n_D	a valider	famille_panneaux.py
+ZENmain010_panel_14_n_D8	ZENmain010_panel_14_n_D	a valider	famille_panneaux.py
+ZENmain010_panel_15_n_D8	ZENmain010_panel_15_n_D	a valider	famille_panneaux.py
+ZENmain010_panel_parts_n_D8	ZENmain010_panel_parts_n_D	a valider	famille_panneaux.py
+kex01001_extra_bannar_extra_red_s_D6	kex01001_extra_bannar_extra_red_s_D	a valider	famille_reste3.py
+ADVrank_E_top02_a_D8	AD	a valider	famille_reste2.py
+CRSmain040_panel_02_a_D8	CRSmain040_panel_02_a_D	a valider	famille_boutons.py
+GARnewc010_bg_main_n_D8	GARnewc010_bg_main_n_D	a valider	famille_reste2.py
+TMLcnfg010_frame_a_D8	TMLcnfg010_frame_a_D	a valider	famille_reste1.py
+XRSmain030_base_n_D8	XRSmain030_base_n_D	a valider	famille_reste2.py
+ZENmain080_appeal_n_D8	ZENmain080_appeal_n_D	a valider	famille_reste2.py

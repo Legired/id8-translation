@@ -22,7 +22,8 @@ Everything here is written from scratch. No code or translation is taken from ot
 | `CLAUDE.md` | Rules and workflow for Claude (read it first) |
 | `lots.md` | Who works on which batch. Claim a batch before starting. |
 | `glossaire.tsv` | Shared glossary: names, places, game terms, what stays untranslated |
-| `traductions/exe/exe_NNN.tsv` | Texts stored in the game executable, 25 batches of 250 |
+| `traductions/exe/exe_NNN.tsv` | Texts stored in the game executable, 26 batches |
+| `traductions/exe16/`, `traductions/abr/`, `traductions/donnees/` | UTF-16 texts of the exe, texts inside the screens, loose data files (parts, missions, rivals, events...) |
 | `traductions/monologues/<CHARACTER>.tsv` | In-race monologues, one file per character (43) |
 | `outils/` | Tools (Python) |
 | `extraits/` | Japanese source text, generated locally, **not committed** |
@@ -37,6 +38,15 @@ Translation files are TSV (tab-separated, UTF-8) with columns `id | en | fr | st
 | `tex.py` | DDS textures inside `.abr` / `.efo` (YABX streams), replaced in place at the same size | 3,495 textures located, sizes 100% predictable |
 | `exe.py` | Shift-JIS texts in the executable: extraction (only strings referenced by code or data) and injection (in place, or moved to a new `.trad` section with references fixed) | tested in game: the game boots and shows injected text |
 | `extraire.py` | Builds `extraits/` and the translation files (always reads the original exe saved in `travail/orig/`) | |
+| `textes_abr.py` | UTF-8 text tables inside `.abr` screens: extraction, and injection by `injecter_images.py` (block size unchanged) | 173/173 tables rebuilt byte-identical, tested in game |
+| `exe16.py` | UTF-16 texts of the exe: extraction, and injection by `construire.py` | see `lots.md` |
+| `donnees.py` | Courses, colours, parts, tuning, missions, rivals, events and makers in the loose data files (`poser --langue en`, `retirer`) | see `lots.md` |
+| `bulles.py` | Speech bubbles of the story scenes (`poser --langue en`, `retirer`, `planche`); needs the exe built by `construire.py` | tested in game |
+| `decoupes.py` | Lists the sprite cut-outs of an `.abd` (x y w h): shows how far a word may go | |
+| `pages.py` | Review page of all textures (`travail/pages/index.html`: Japanese, English, French side by side, by family, verdict and comment for each, exported as `.tsv`); template `pages.html`. Private: game pictures inside | |
+| `tableur.py` | Shared review table (`travail/id8_review.xlsx`, after `pages.py`): opened as a private Google Sheet, both translators write verdicts and comments in it; needs XlsxWriter | used for the first review round |
+| `lettrage.py` | Image lettering engine: reads the metal, rims and glow of the Japanese letters and lays them on ours; all `famille_*.py` since `bilans` use it | |
+| `verifier_coupes.py` | Finds lettering cut off at the edge of a sprite or texture (some false alarms) | |
 | `construire.py` | Applies translations to the game copy (`--langue en` or `fr`, `--restaurer`). Same Japanese text gets the same translation everywhere in the exe | tested in game |
 | `debogage.py` | Marks debug strings (never seen by players) as `ignorer` | |
 | `brouillon_gemma.py` | Local first draft (EN + FR) with Gemma 4 26B-A4B in LM Studio; lines get `statut` = `brouillon`, `note` = `gemma` | |
@@ -44,9 +54,18 @@ Translation files are TSV (tab-separated, UTF-8) with columns `id | en | fr | st
 | `remplir.py` | Fill a batch from a numbered `n\|en\|fr\|statut\|note` input, with checks | |
 | `reperage.py` | Debug test on a game **copy**: replaces every exe text with `#number`, every monologue with `M<file>.<n>`, and marks the warning screen, to see where each on-screen text comes from | |
 
+## Build everything (game closed)
+```
+python outils/construire.py --langue en --monologues fait
+python outils/bulles.py poser --langue en
+python outils/donnees.py poser --langue en
+python outils/injecter_images.py --langue en --essai
+```
+Same with `fr`. `--essai` takes the image drafts of `travail/images/a-valider` (run the `famille_*.py` scripts first: pictures are not in git). Undo: `construire.py --restaurer`, `bulles.py retirer`, `donnees.py retirer`, `injecter_images.py --retirer`.
+
 ## Numbers (Japanese source)
 - Executable: 6,197 texts (4,601 unique, ~42,000 characters). Some are debug strings: mark them `ignorer`.
-- Monologues: 9,772 lines (8,971 unique, ~205,000 characters). Still to confirm in game that they are displayed and not voice-only.
+- Monologues: 9,772 lines (8,971 unique, ~205,000 characters). **The game does not display them** (seen in game, 2026-12-19): only the voice is played, see `STATUS.md`.
 - UI images: ~3,900 textures in `ACROBATA` (`.abr`, `.efo`), 397 unique ones carry Japanese text. See the image pipeline below.
 
 ## Images: where the Japanese originals are
@@ -64,7 +83,7 @@ Images are rebuilt **from the game's own layers**, never by AI inpainting or mir
 3. `outils/brouillon_gemma.py images`: local EN/FR drafts of the OCR'd text into `traductions/images/images.tsv`.
 4. One script per family renders `travail/images/a-valider/{en,fr}/` and a `planche_<family>.png`:
    - `outils/famille_ouinon2.py`: YES/NO buttons (validated);
-   - `outils/famille_continuer.py`: continue screen (photo buttons; texts in `traductions/images/continuer.tsv`), to validate.
+   - `outils/famille_continuer.py`: continue screen (photo buttons; texts in `traductions/images/continuer.tsv`), to validate; `outils/famille_continuer2.py`: same buttons without LaMa.
    Shared helpers: `outils/style.py` (fonts, metal gradients, outlines, shadows), `outils/fonds.py` (finding layers in other textures).
 5. Validated renders are moved to `travail/images/valide/{en,fr}/`; `outils/injecter_images.py --langue en|fr` converts them to DDS at the exact same size/format and writes loose `.abr`/`.efo` to `data/ACROBATA/` (existing loose files backed up; `--retirer` puts them back).
 

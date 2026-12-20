@@ -9,77 +9,78 @@ Statuses: `libre` (free), `en cours` (in progress), `fait` (done, en+fr), `relu`
 | exe_000 | Legired (Claude) | en cours | 2026-12-17 |
 | exe_001 | Legired (Claude) | en cours | 2026-12-17 |
 | exe_002 | Legired (Claude) | en cours | 2026-12-17 |
-| exe_003 | | libre | |
-| exe_004 | | libre | |
-| exe_005 | | libre | |
-| exe_006 | | libre | |
-| exe_007 | | libre | |
-| exe_008 | | libre | |
-| exe_009 | | libre | |
-| exe_010 | | libre | |
-| exe_011 | | libre | |
-| exe_012 | | libre | |
-| exe_013 | | libre | |
-| exe_014 | | libre | |
-| exe_015 | | libre | |
-| exe_016 | | libre | |
-| exe_017 | | libre | |
-| exe_018 | | libre | |
-| exe_019 | | libre | |
-| exe_020 | | libre | |
-| exe_021 | | libre | |
-| exe_022 | | libre | |
-| exe_023 | | libre | |
-| exe_024 | | libre | |
+| exe_003 | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| exe_004 | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| exe_005 | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| exe_006 | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| exe_007 | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| exe_008 | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| exe_009 | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| exe_010 | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| exe_011 | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| exe_012 | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| exe_013 | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| exe_014 | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| exe_015 | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| exe_016 | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| exe_017 | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| exe_018 | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| exe_019 | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| exe_020 | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| exe_021 | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| exe_022 | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| exe_023 | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| exe_024 | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| exe_025 (new: texts the extraction had missed) | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
 
 ## Monologues (`traductions/monologues/`)
-To confirm in game first: are they displayed on screen?
+Put in by `construire.py --monologues fait`. All 43 files are translated from the Japanese (9,747 lines `fait`, 15 `ignorer`), 2026-12-19. Some lines have an unsure meaning, see the open points.
 
 | Character | Who | Status | Date |
 |---|---|---|---|
-| BUNTA | | libre | |
-| DAIKI | | libre | |
-| DEBU | | libre | |
-| EVO5MAN | | libre | |
-| EVO6MAN | | libre | |
-| GOU | | libre | |
-| HOSHINO | | libre | |
-| IKEDA | | libre | |
-| IKETANI | | libre | |
-| ITSUKI | | libre | |
-| JOSHIMA | | libre | |
-| KAI | | libre | |
-| KAWAI | | libre | |
-| KEISUKE | | libre | |
-| KENJI | | libre | |
-| KENTA | | libre | |
-| KOBA | | libre | |
-| KUBO | | libre | |
-| KYOICHI | | libre | |
-| KYOKO | | libre | |
-| MAKO | | libre | |
-| MEGANE | | libre | |
-| MIKI | | libre | |
-| MINAGAWA | | libre | |
-| NAKAZATO | | libre | |
-| NISEK | | libre | |
-| NISET | | libre | |
-| NOBU | | libre | |
-| OKUYAMA | | libre | |
-| OMIYA | | libre | |
-| RIN | | libre | |
-| RYOSUKE | | libre | |
-| SAKAI | | libre | |
-| SAKAMOTO | | libre | |
-| SAYUKI | | libre | |
-| SEIJI | | libre | |
-| SHINGO | | libre | |
-| SHINIGAMI | | libre | |
-| SHINJI | | libre | |
-| TAKUMI | | libre | |
-| TOMO | | libre | |
-| TORU | | libre | |
-| WATARU | | libre | |
+| BUNTA | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| DAIKI | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| DEBU | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| EVO5MAN | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| EVO6MAN | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| GOU | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| HOSHINO | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| IKEDA | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| IKETANI | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| ITSUKI | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| JOSHIMA | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| KAI | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| KAWAI | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| KEISUKE | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| KENJI | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| KENTA | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| KOBA | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| KUBO | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| KYOICHI | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| KYOKO | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| MAKO | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| MEGANE | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| MIKI | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| MINAGAWA | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| NAKAZATO | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| NISEK | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| NISET | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| NOBU | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| OKUYAMA | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| OMIYA | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| RIN | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| RYOSUKE | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| SAKAI | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| SAKAMOTO | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| SAYUKI | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| SEIJI | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| SHINGO | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| SHINIGAMI | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| SHINJI | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| TAKUMI | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| TOMO | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| TORU | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| WATARU | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
 
 ## Images (`traductions/images/textures.tsv`, method in `docs/images.md`)
 | Family | Who | Status | Date |
@@ -88,27 +89,77 @@ To confirm in game first: are they displayed on screen?
 | images/titres (46 silver screen titles, `*_headline_*`) | Endprodukt (Claude) | a valider (first draft, Legired to review) | 2026-12-19 |
 | images/permis (license buttons: create / renew / transfer, yes and no) | Endprodukt (Claude) | a valider (first draft, Legired to review) | 2026-12-19 |
 | images/avertissements (start-up warnings: 5 card errors, cleaning card, traffic notice) | Endprodukt (Claude) | a valider (first draft, Legired to review) | 2026-12-19 |
+| images/accueil (license screen LICENSE / NO LICENSE, event headings, types and countdowns, LAST DAY!, network icons) | Endprodukt (Claude) | a valider (first draft, Legired to review) | 2026-12-19 |
+| images/modes (mode select: 1 PLAYER / CO-OP / VERSUS, LEGEND / TIME / ONLINE / EVENT, captions, mode names in the header) | Endprodukt (Claude) | a valider (first draft, Legired to review) | 2026-12-19 |
+| images/perso (license advert, continue ticket, BOY / GIRL, help panel, key bar of all menus) | Endprodukt (Claude) | a valider (first draft, Legired to review) | 2026-12-19 |
+| images/voiture (38 driver cards, AT / MT, gears, notes, pass table, team-up and store battle panels) | Endprodukt (Claude) | a valider (first draft, Legired to review) | 2026-12-19 |
+| images/bilans (result banners: promotion, prizes, ranked in, OPEN! / ADDED) | Endprodukt (Claude) | a valider (first draft, Legired to review) | 2026-12-19 |
+| images/boutons (octagon buttons: courses, directions, weather, shops, factory, D.NET, pass) | Endprodukt (Claude) | a valider (first draft, Legired to review) | 2026-12-19 |
+| images/conseils (the 18 driving tips before the story races) | Endprodukt (Claude) | a valider (first draft, Legired to review) | 2026-12-19 |
+| images/duels (match screens (national, tag, store), race opening, event results, stickers) | Endprodukt (Claude) | a valider (first draft, Legired to review) | 2026-12-19 |
+| images/evenements (racer event pages of the attract mode) | Endprodukt (Claude) | a valider (first draft, Legired to review) | 2026-12-19 |
+| images/hud (racing display: modes, gaps, comments, course names) | Endprodukt (Claude) | a valider (first draft, Legired to review) | 2026-12-19 |
+| images/panneaux (Kanto Project files, tall course panels) | Endprodukt (Claude) | a valider (first draft, Legired to review) | 2026-12-19 |
+| images/parcours (course, direction, time and weather plates with their glow copies) | Endprodukt (Claude) | a valider (first draft, Legired to review) | 2026-12-19 |
+| images/recompenses (titles of the reward, story and event screens) | Endprodukt (Claude) | a valider (first draft, Legired to review) | 2026-12-19 |
+| images/story (story mode: episode panels, chapter numbers, rank badges) | Endprodukt (Claude) | a valider (first draft, Legired to review) | 2026-12-19 |
+| images/reste1 (small labels: license, missions, rankings, continue screens, garage) | Endprodukt (Claude) | a valider (first draft, Legired to review) | 2026-12-19 |
+| images/reste2 (Kanto lists and letter tiles, player data, results, boost, member pages) | Endprodukt (Claude) | a valider (first draft, Legired to review) | 2026-12-19 |
+| images/continuer2 (continue screen, 11 buttons, redrawn without LaMa) | Endprodukt (Claude) | a valider (first draft, Legired to review) | 2026-12-19 |
+| images/reste3 (textures missing from the list: places, auras, meters, shop loading screens, rank dragons) | Endprodukt (Claude) | a valider (first draft, Legired to review) | 2026-12-19 |
+| images/reste4 (19 old Kanto, pass and crossing screens that were still Japanese in the sheet) | Endprodukt (Claude) | a valider (first draft, Legired to review) | 2026-12-19 |
+
+## Text layers that were missing from the project (found 2026-12-19)
+| Batch | What | Who | Status |
+|---|---|---|---|
+| `traductions/abr/textes.tsv` | texts inside the `.abr` screens (UTF-8), put in by `injecter_images.py` | Endprodukt (Claude) | fait, Legired to review |
+| `traductions/exe16/exe16.tsv` | 3,185 UTF-16 texts of the exe (error codes, tips, events, shop, driver parts...), put in by `construire.py` | Endprodukt (Claude) | fait, Legired to review |
+| `traductions/donnees/couleurs.tsv` | 256 car colours and "X's car" labels of `data/CAR/info_csv`, put in by `donnees.py` | Endprodukt (Claude) | fait, Legired to review |
+| `traductions/donnees/missions.tsv`, `reglages.tsv` | Project D missions (50), tuning parts and their effects (143), put in by `donnees.py` | Endprodukt (Claude) | fait, Legired to review |
+| `traductions/donnees/pieces.tsv`, `rivaux.tsv`, `evenements.tsv`, `marques.tsv`, `fins_zone.tsv` | car parts, rivals, event names, makers and area endings, put in by `donnees.py` | Endprodukt (Claude) | fait, Legired to review |
+| `traductions/bulles/bulles.tsv` | 488 speech bubbles of the story scenes (`data/DEMO/*/*.bln`), put in by `bulles.py`. The Japanese is written in columns: `construire.py` now replaces the routine of the exe that places the letters, so the bubbles read in lines | Endprodukt (Claude) | fait, Legired to review |
+| `traductions/donnees/parcours.tsv` | course names and directions (`data/COURSE`), put in by `donnees.py`, which now also writes the Shift-JIS twin of each file | Endprodukt (Claude) | fait, Legired to review |
+| `DNET_USER_POLICY.txt`, `RIVAL_CHALLENGE.ini`, staff roll, `utf8_cn_*` | left in Japanese on purpose: legal text, not shown, names, Chinese version | | to confirm |
 
 ## Open points (remove a line when it is settled)
 | Point | Who | Status |
 |---|---|---|
+| Shared Google Sheet, first round of comments (63 rows) done on 2026-12-19: 120 rows set to `fixed`, what changed in column F, new picture in column G. Please look at them and set `ok` or `to fix` again | both | open |
+| Shared Google Sheet, second round done on 2026-12-20: Legired's 4 wishes (frame of LOW D COINS, black ground of NEW EVENT BEST!, JAUGE DU PERSO twice) and 16 more textures with the same kind of fault found by checking (rests of Japanese, smeared frames, grain); all 20 set to `fixed` with the new picture in column G. No `to fix` left; please set `ok` or `to fix` on the `fixed` rows | Legired | open |
+| French wording from Legired applied to pictures and texts: TAG = DUO / DUEL EN DUO (NATIONAL), My Chara = MON PERSO, My Frame = MON CADRE. Only left: one line of `exe_000.tsv` ("Pieces My Chara, My Frame"), your batch | Legired | open |
+| YOU / PARTNER / RIVAL and the MYCHARA GAUGE logo are English in the Japanese game and stay so in French, except where you asked for TOI / PARTENAIRE | Legired | to confirm |
+| All image families: accept the sheets (`planche_<family>.png`, sent by Discord) and the wording | Legired | open |
+| A few pictures have no clean layer in the game (rank dragons, aura and D.NET advert pictures, win bonus star, driver tips photos...): only the pixels under the old letters are filled, with OpenCV inpaint and a soft blur. Exception to the layer rule, please say if it is OK. Scripts: boutons, conseils, panneaux, reste2, reste3, voiture | Legired | open |
+| `exe.py` wrote wrong pointers for some moved texts: fixed. Please look over it, it is your tool | Legired | open |
+| Split words (two or more sprites for two kanji, e.g. OPEN!, PRIZE!): drawn as one word across the sprites. Still to see moving in game | Endprodukt | open |
+| `bulles.py` and the bubble routine in the exe go together: never ship the `.bln` files without our exe, or our exe without them | both | to know |
+| Continue screen: drafts of `famille_continuer.py` exist only on Legired's computer and use LaMa. `famille_continuer2.py` redraws the 11 buttons without it (texts from `continuer.tsv`, long titles shortened: MODES, STAGES / ÉTAPES, NEXT / SUIVANT, AWAY / AILLEURS). Choose which one stays | Legired | open |
+| YES / NO buttons: centred in `famille_ouinon3.py` (your drawing from `famille_ouinon2.py`, only the place of word and small mask changes; your script not touched) | Legired | to confirm |
+| Glow and mask copies checked against their letters on 2026-12-19: several were too small (RANK UP! / AT RISK!, PRIZE WON!, FACE BUNTA!!, GAS ON!, 3 WINS IN A ROW!, PROMOTION / RELEGATION), now at the Japanese scale; soft masks are blurred like the Japanese ones. Sheets bilans, duels, recompenses, reste1 to reste3 sent again | Legired | open |
+| exe_000: `b31494` says "ton statut", all the other French menus say "votre" | Legired | open |
+| Seen in game in both languages: start-up, license, car select, missions, mode select, factory, shop, config, story episode 1, time attack, results, tuning, continue. Not seen: later episodes, monologues during a battle, Kanto Project, tag, national and store battles, events, ranking (most need a network or a card) | both | open |
+| Monologue lines with an unsure meaning: KENJI_BEHIND:65, KENJI_LEADER:61, MAKO_LEADER:101, SHINGO_BEHIND:25/58, NAKAZATO_LEADER:31, GOU_BEHIND:82, MINAGAWA_BEHIND:18, KAWAI_LEADER:0, KAWAI_TAKEN:9, HOSHINO_BEHIND:30, DEBU_STRIDE:12, TAKUMI_BEHIND:172/177, TORU_SCOREBEHINDMERGE:3, RYOSUKE_PASSLEADER:2/5, SHINJI_PASSBEHIND:0, IKETANI_BEHIND:25, MIKI_STRIDE:12, KAI_BEHIND:91, DAIKI_STRIDE:8, OKUYAMA_TAKEN:5, KEISUKE_LEADER:19, KEISUKE_BEHIND:35, TOMO_TAKEN:8 | Legired | open |
+| Left in Japanese in the pictures on purpose: logos, photos, number plates, manga sounds, tea cup, the kana keys of the name entry (they type kana) | Legired | to confirm |
+| Texts wider than their box: every data text (`traductions/donnees/`) was measured against the widest Japanese text of the same kind of box (NewRodin widths, 10 % tolerance, calibrated on the result bubble and the mission tiles seen in game) and about 150 were shortened in en and fr (area endings, tuning effects, part and shop labels, missions, Infinity titles). Not done: exe, exe16 and `.abr` texts, where the box is not known (titles of exe_021 to 024 and scenery names of exe_010 are the likeliest), rival and course names (proper names) | both | open |
+| Name entry: the page keys かな / カナ are now HIRA / KATA, and ABC is dim on its own page as in the original. Please check the wording | Legired | open |
 | Z_select: accept the sheet and the wording (TRY IT / NOT NOW, J'Y VAIS / PLUS TARD) | Legired | open |
 | Z_select: see it in game (injected in Endprodukt's test copy with `injecter_images.py --langue en --essai`) | Endprodukt | open |
 | Start-up warnings: accept the sheet and the wording | Legired | open |
 | Start-up warnings: see them in game, above all the gap where the game writes the minutes (`adv_close0`) | Endprodukt | open |
 | Titles and license buttons: accept the sheets and the wording. Please check: transfer = KEEP / GARDER (TRANSFER does not fit at the Japanese size), renew in French = OUI / NON (RENOUVELER does not fit), "no" = SKIP / PASSER | Legired | open |
-| Titles and license buttons: see them in game (some titles are wider than the Japanese ones) | Endprodukt | open |
-| Titles still in Japanese, other style: `KDSmain010_headline_01..04` (brush captions), `ADVrank_E_headline*`, `KAI010_update_info_headline_m`, `CRSmain010_subheadline` | | libre |
-| `data/SPRITEBG/*.efo` is outside the archives, so it was missing from the list: run `images.py extraire` again (11 more textures). Still to do there: `Common_inst_dialog_temp_m`, `RAC000_wait_sync_m` | | libre |
+| Accueil: accept the sheet and the wording. Please check: icons SHOP / NAT / TAG / EVT (French DUO, LOC), `LAST DAY!` = CLÔTURE ! (DERNIER JOUR does not fit), countdown DAYS LEFT + number / FIN DANS + number + J | Legired | open |
+| `construire.py` now also puts in the UTF-16 texts, new option `--sans-brouillons` (reviewed lines only); `exe16.py` moves long texts to a `.trad16` section. Please look over it, it is your tool | Legired | open |
+| Modes / perso / voiture: accept the sheets and the wording. Please check: SOLO / COOP / DUEL, LUI / ELLE, PERMIS = PLUS DE FUN ! | Legired | open |
+| Driver cards: no clean card exists in the game, so the small label (only its letters) is filled from the pixels around it (OpenCV inpaint). Exception to the layer rule, please say if it is OK | Legired | open |
+| A loose `.abr` without its `.abd` crashes the game: `injecter_images.py` now writes both. Never ship one alone | both | to know |
+| `exe16.py` cannot tell words written only in kanji from the Chinese texts: 238 were added by hand to `exe16.tsv`, and `extraire` keeps every id of that file. Add more the same way when seen in game | | libre |
+| A few lines of `traductions/exe/` have their columns shifted (status `gemma` or `ID circuit=%d"`) | | libre |
 | `ADVmain010_warning` (already English) and `ADVmain040_font` (font trademarks) are legal notices: left as they are | Legired | to confirm |
-| 2 PNGs named `CMN_cnt_time_S_n_D8` (`CRSmain_a`, `RACload_T_n`) stand for several different textures: only the first one is extracted, `injecter_images.py` warns and leaves the others | | libre |
-| Monologues: our two game copies have different `data/MONOLOGUE` files, so the ids differ. Endprodukt does not touch `traductions/monologues/` until we decide | both | open |
 | Hardcoded `H:/outils-trad/...` paths in `fonds.py`, `famille_ouinon.py`, `efface_images.py`, `tri_images.py`, `style.py` (LaMa) | | libre |
+| Monologues are voice-only in the original game: the race code loads the text with the voice but nothing draws it. Showing them as subtitles needs an addition to the exe (or an overlay window); the translations are ready | both | to decide |
 
 ## Tools still to build
 | Tool | Who | Status |
 |---|---|---|
-| Build script: apply translations to a game copy (exe + monologues) | | libre |
-| Image pipeline: extract textures, erase text (LaMa), render EN/FR, comparison sheets | | libre |
 | Font: check glyphs, accents via remapping (optional) | | libre |
 | In-game check of monologues | | libre |

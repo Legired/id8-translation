@@ -1,18 +1,18 @@
 id	en	fr	statut	note
 KEISUKE_BEHIND.mlg:0	You're certainly not slow, but you're not as fast as you think you are.	C'est vrai que tu n'es pas lent, mais tu n'es pas aussi rapide que tu le penses.	fait	
-KEISUKE_BEHIND.mlg:1	If I push it to the limit, there's NO WAY I'll lose to anyone!!	Si je pousse mes limites au maximum, je ne perdrai JAMAIS personne !!	fait	
-KEISUKE_BEHIND.mlg:2	Not bad... That high-speed drift was breathtaking.	Pas mal... C'est une dérive à haute vitesse qui laisse sans voix.	fait	
+KEISUKE_BEHIND.mlg:1	If I push it to the limit, there's NO WAY I'll lose to anyone!!	Si je pousse mes limites au maximum, je ne perdrai JAMAIS contre personne !!	fait	
+KEISUKE_BEHIND.mlg:2	Not bad... That high-speed drift was breathtaking.	Pas mal... Un drift à haute vitesse qui laisse sans voix.	fait	
 KEISUKE_BEHIND.mlg:3	I can't afford to relax... If I let my guard down for even a second, I'll be left behind...	Je n'ai aucune marge de manoeuvre... Si je baisse la garde ne serait-ce qu'un instant, il va me laisser derrière...	fait	
 KEISUKE_BEHIND.mlg:4	I can't afford to fall behind another 13B.	Je ne peux pas me laisser distancer par un autre 13B.	fait	
 KEISUKE_BEHIND.mlg:5	That tacky rear wing... it pisses me off!!	Cet aileron vulgaire... ça me fout les boules !!	fait	
-KEISUKE_BEHIND.mlg:6	Heh, not bad... You're controlling it well even on the slippery road.	Hé, tu te débrouilles pas mal... Tu arrives a bien contrôler la voiture sur cette route glissante.	fait	
+KEISUKE_BEHIND.mlg:6	Heh, not bad... You're controlling it well even on the slippery road.	Hé, tu te débrouilles pas mal... Tu arrives à bien contrôler la voiture sur cette route glissante.	fait	
 KEISUKE_BEHIND.mlg:7	I'll admit, you're pretty damn good... but I'm not losing to you.	C'est vrai, t'es super fort... mais je ne compte pas perdre.	fait	
 KEISUKE_BEHIND.mlg:8	Now then... what should I do...	Bon... qu'est-ce que je vais bien pouvoir faire...	fait	
 KEISUKE_BEHIND.mlg:9	I'll just hold back and follow for now... I've gotta find an opening somewhere...	Je dois patienter et rester à sa hauteur pour l'instant... Il faudra que je trouve une ouverture quelque part...	fait	
-KEISUKE_BEHIND.mlg:10	The key is how you use your tires... Anyone who leads without knowing that is bound to lose!!	Tout se joue sur l'utilisation des pneus... Celui qui ne le sait pas et tente de me dépasser perdra !!	fait	
+KEISUKE_BEHIND.mlg:10	The key is how you use your tires... Anyone who leads without knowing that is bound to lose!!	Tout se joue sur l'utilisation des pneus... Celui qui ne le sait pas et prend la tête perdra !!	fait	
 KEISUKE_BEHIND.mlg:11	A perfect super drift... it's enough to piss me off! Just who the hell are you!?	Un super drift tellement parfait que ça en devient rageant... C'est qui ce type !?	fait	
 KEISUKE_BEHIND.mlg:12	It's similar... Your driving is just like how I used to be. An aggressive style, with nothing but pure fighting spirit.	C'est frappant... Ta conduite ressemble trait pour trait à la mienne, à l'époque. Un style agressif, avec une combativité pure.	fait	
-KEISUKE_BEHIND.mlg:13	Damn, I thought you were just some girl and underestimated you, but I was dead wrong.	Tch, j'ai dû te sous-estimer parce que tu es une fille, mais je me suis complètement trompé !	fait	
+KEISUKE_BEHIND.mlg:13	Damn, I thought you were just some girl and underestimated you, but I was dead wrong.	Tch, je t'ai sous-estimée parce que t'es une fille, mais je me suis complètement trompé !	fait	
 KEISUKE_BEHIND.mlg:14	Tch, he's hard to follow.	Tch, pas facile de rouler comme ça.	fait	
 KEISUKE_BEHIND.mlg:15	This is tough, brother... What am I gonna do!!	C'est un sacré morceau, Aniki... Qu'est-ce que je vais faire !!	fait	
 KEISUKE_BEHIND.mlg:16	I won't let you get away!! I'm definitely catching up!!	Je ne te laisserai pas filer !! Je vais absolument te rattraper !!	fait	
@@ -23,19 +23,19 @@ KEISUKE_BEHIND.mlg:20	I can still do this... I'm gonna catch up!!	Je peux encore
 KEISUKE_BEHIND.mlg:21	I'm finally starting to get it... his rhythm...	Je commence enfin à capter son rythme...	fait	
 KEISUKE_BEHIND.mlg:22	He doesn't even flinch under pressure... He's used to battling.	Même avec la pression, il ne bronche pas... Il a l'habitude des combats.	fait	
 KEISUKE_BEHIND.mlg:23	Are you trying to pull away by picking up the pace!!	Tu comptes accélérer pour me semer !!	fait	
-KEISUKE_BEHIND.mlg:24	Their movements have been getting a bit shaky for a while now. They're starting to tire out...!!	Ses mouvements deviennent de plus en plus suspects depuis tout à l'heure... Il commence à fatiguer lui aussi... !!	fait	
-KEISUKE_BEHIND.mlg:25	He's incredibly fast and skilled...!!	C'est d'un autre niveau... il est trop rapide et trop doué..!!	fait	
+KEISUKE_BEHIND.mlg:24	Their movements have been getting a bit shaky for a while now. They're starting to tire out...!!	Ses mouvements deviennent hésitants depuis tout à l'heure... Il commence à fatiguer lui aussi... !!	fait	
+KEISUKE_BEHIND.mlg:25	He's incredibly fast and skilled...!!	C'est d'un autre niveau... il est trop rapide et trop doué... !!	fait	
 KEISUKE_BEHIND.mlg:26	It might be a good car, for sure... but front-wheel drive cars will run out of tire grip first!!	C'est peut-être une bonne voiture, mais... les pneus d'une traction vont finir par lâcher en premier !!	fait	
-KEISUKE_BEHIND.mlg:27	So fast...!! Can an FF really get this much traction on an uphill?	C'est rapide... !! Même en traction, il arrive à garder autant d'adhérence en montée ?	fait	
-KEISUKE_BEHIND.mlg:28	If this keeps up, I'm in trouble...!!	Si ça continue comme ça, je suis mal barre... !!	fait	
-KEISUKE_BEHIND.mlg:29	He's taking the shortest line possible, scraping right against the guardrail...!! He's fast...!!	Il prend la trajectoire la plus courte, comme s'il frôlait la glissiere de sécurité... !! Il est rapide... !!	fait	
+KEISUKE_BEHIND.mlg:27	So fast...!! Can an FF really get this much traction on an uphill?	Ça va vite... !! Même en traction, il arrive à avoir autant de motricité en montée ?	fait	
+KEISUKE_BEHIND.mlg:28	If this keeps up, I'm in trouble...!!	Si ça continue comme ça, je suis mal barré... !!	fait	
+KEISUKE_BEHIND.mlg:29	He's taking the shortest line possible, scraping right against the guardrail...!! He's fast...!!	Il prend la trajectoire la plus courte, comme s'il frottait la glissière de sécurité... !! Il est rapide... !!	fait	
 KEISUKE_BEHIND.mlg:30	If I don't push deep into the danger zone, I'm done for.	Si je ne m'aventure pas à fond dans la zone critique, je suis foutu.	fait	
 KEISUKE_BEHIND.mlg:31	My pride is in tatters.	Mon orgueil est en lambeaux.	fait	
 KEISUKE_BEHIND.mlg:32	Damn, he's fast!! What a freak!!	Il est rapide !! C'est quoi ce malade !!	fait	
 KEISUKE_BEHIND.mlg:33	That guy's fast as hell... like a damn demon!!	C'est un type d'une rapidité démoniaque !!	fait	
 KEISUKE_BEHIND.mlg:34	Damn it... are you kidding me!!	Merde... C'est pas vrai !!	fait	
 KEISUKE_BEHIND.mlg:35	Something's off... I'm already maxed out...!?	C'est bizarre... je suis déjà au max... !?	fait	
-KEISUKE_BEHIND.mlg:36	I don't get this... Am I just not in the zone, or is my setup messed up?	Je n'y comprends rien... Soit je ne suis pas assez concentré, soit c'est un problème de réglage...	fait	
+KEISUKE_BEHIND.mlg:36	I don't get this... Am I just not in the zone, or is my setup messed up?	Je n'y comprends rien... Soit je pilote vraiment mal, soit c'est un problème de réglage...	fait	
 KEISUKE_BEHIND.mlg:37	I can't do a thing against him...!?	Moi, je ne peux rien faire contre lui... !?	fait	
 KEISUKE_BEHIND.mlg:38	That car... just what the hell is it doing...?	Cette voiture... qu'est-ce qu'elle fabrique !?	fait	
 KEISUKE_BEHIND.mlg:39	I guess there really are geniuses out there who can shatter all common sense...	Il y a des génies dans ce monde qui arrivent à briser toutes les conventions...	fait	
@@ -56,15 +56,15 @@ KEISUKE_BEHIND.mlg:53	That's on a whole different level! How the hell does he co
 KEISUKE_BEHIND.mlg:54	He's finally getting serious and razor sharp, that bastard.	Ça y est, il se met à fond et il devient tranchant, ce type.	fait	
 KEISUKE_BEHIND.mlg:55	You've gotta be kidding me, damn it!!	Tu te fous de moi, bordel !!	fait	
 KEISUKE_BEHIND.mlg:56	I'm the number two of the Akagi RedSuns!!	Je suis le numéro 2 des Akagi RedSuns, bordel !!	fait	
-KEISUKE_BEHIND.mlg:57	Give me a break, this is pure madness.	Laisse-moi tranquille, c'est de la pure folie !	fait	
+KEISUKE_BEHIND.mlg:57	Give me a break, this is pure madness.	Pitié, c'est de la pure folie !	fait	
 KEISUKE_BEHIND.mlg:58	This is getting terrifying... just how far will he accelerate...?	Ça devient flippant... Jusqu'où il va accélérer... ?	fait	
 KEISUKE_BEHIND.mlg:59	Don't rush... don't lose your temper... just stay cool!!	Ne panique pas... Ne t'énerve pas... Reste calme, quoi qu'il arrive !!	fait	
 KEISUKE_BEHIND.mlg:60	This is my first time trying such delicate throttle control. I wonder how long I can keep this level of focus...	C'est la première fois que j'essaie un travail d'accélérateur aussi délicat... Je me demande jusqu'où je pourrai tenir la concentration...	fait	
 KEISUKE_BEHIND.mlg:61	Don't get fired up... You can't win on raw spirit alone with the throttle...!!	Ne t'échauffe pas... Foncer à l'instinct sur l'accélérateur ne suffira pas... !!	fait	
 KEISUKE_BEHIND.mlg:62	I thought I was ready since I've been boosting my strength, but I was too naive...	Je pensais être au top en augmentant ma puissance de combat, mais j'ai été trop optimiste...	fait	
 KEISUKE_BEHIND.mlg:63	It feels strange... without even realizing it, I'm being pulled along by the guy in front of me...	C'est une sensation étrange... sans m'en rendre compte, je me laisse entraîner par celui qui est devant moi...	fait	
-KEISUKE_BEHIND.mlg:64	Good top speed on the straights. The engine's been worked on... real horsepower!! The question is how much of it you can use!?	Bonne pointe en ligne droite. Moteur bien prépare, il a de la puissance !! Reste à savoir si tu sais l'exploiter !?	fait	
-KEISUKE_BEHIND.mlg:65	Still, he's damn good... This is gonna be a struggle. I can't wrap this up quickly!!	Quoi qu'il en soit, il est vraiment doué... Ça va être difficile. Je ne pourrai pas en finir aussi vite que prévu !!	fait	
+KEISUKE_BEHIND.mlg:64	Good top speed on the straights. The engine's been worked on... real horsepower!! The question is how much of it you can use!?	Bonne pointe en ligne droite. Moteur bien préparé, il a de la puissance !! Reste à savoir si tu sais l'exploiter !?	fait	
+KEISUKE_BEHIND.mlg:65	Still, he's damn good... This is gonna be a struggle. I can't wrap this up quickly!!	En tout cas, il a vraiment progressé... Ça va être difficile. Je ne pourrai pas en finir vite !!	fait	
 KEISUKE_BEHIND.mlg:66	Time for me to make a move... I'll pressure him and shake him up.	À moi d'attaquer... Je vais lui mettre la pression et le faire craquer.	fait	
 KEISUKE_BEHIND.mlg:67	I'm not afraid of any opponent... I'm gonna push it hard in every corner!	Peu importe l'adversaire, je n'ai pas peur... Je vais tout donner dans chaque virage !	fait	
 KEISUKE_BEHIND.mlg:68	Your cornering is so sloppy... This driving is no fun at all. Way too plain.	Tes virages sont tout mous... Ta conduite n'a aucun intérêt. C'est beaucoup trop fade !	fait	
@@ -74,8 +74,8 @@ KEISUKE_BEHIND.mlg:71	It looks like you actually know the logic behind shaving t
 KEISUKE_BEHIND.mlg:72	Just a little more... just a little more... I'll catch you no matter what!!	Encore un peu... Encore un peu... Je te rattraperai quoi qu'il en coûte !!	fait	
 KEISUKE_BEHIND.mlg:73	Even when I get on the throttle at the same spot, he goes smooth while I get useless slides...?	J'ouvre les gaz au même endroit, mais lui passe en douceur et moi je pars en glisse inutile... ?	fait	
 KEISUKE_BEHIND.mlg:74	Just hang in there!! The chance will definitely come.	Tiens bon, quoi qu'il arrive !! L'opportunité finira par arriver.	fait	
-KEISUKE_BEHIND.mlg:75	I'll save my tires in the first half... I've got no choice but to make up this gap in the second half!!	Je vais économiser mes pneus en première partie... il ne me reste plus qu'à combler l'écart dans la seconde !!	fait	
-KEISUKE_BEHIND.mlg:76	Not bad... I can't believe you managed to pull that far ahead of me!!	T'es pas mal... réussir à creuser un tel écart avec moi maintenant !!	fait	
+KEISUKE_BEHIND.mlg:75	I'll save my tires in the first half... I've got no choice but to make up this gap in the second half!!	Je dois économiser mes pneus en première partie... et renverser la situation dans la seconde !!	fait	
+KEISUKE_BEHIND.mlg:76	Not bad... I can't believe you managed to pull that far ahead of me!!	T'es fort... creuser un tel écart avec moi, au niveau où j'en suis !!	fait	
 KEISUKE_BEHIND.mlg:77	Not being able to see my opponent is putting a lot of pressure on me...	Le fait de ne pas pouvoir voir mon adversaire met la pression...	fait	
 KEISUKE_BEHIND.mlg:78	I have to hold back for now... If I lose my rhythm, it'll be the end of me!!	Je dois tenir bon... Si je perds mon rythme, c'est fini pour moi !!	fait	
 KEISUKE_BEHIND.mlg:79	Tch... what the hell is going on...!?	Tch... mais qu'est-ce qui se passe... !?	fait	
@@ -84,17 +84,17 @@ KEISUKE_BEHIND.mlg:81	I'm not giving up!!	Je n'abandonnerai pas !!	fait
 KEISUKE_BEHIND.mlg:82	I won't let my guard down until the very end... I'm going all out!!	Je ne baisserai pas la garde jusqu'au bout... Je vais tout donner !!	fait	
 KEISUKE_BEHIND.mlg:83	I've been getting stronger since joining Project D too... I can't let it end like this!!	Moi aussi, j'ai progressé depuis que j'ai rejoint le Projet D... Je ne peux pas rester sur un échec comme ça !!	fait	
 KEISUKE_BEHIND.mlg:84	Even if it's 99 percent hopeless, I've got to bet on the last one percent and try something...!!	Même si c'est perdu à 99 pour cent, je dois miser sur le dernier pour cent et tenter quelque chose... !!	fait	
-KEISUKE_BEHIND.mlg:85	As expected, the GT-R's traction is a total monster.	C'est clair, la GT-R à une traction de monstre.	fait	
+KEISUKE_BEHIND.mlg:85	As expected, the GT-R's traction is a total monster.	C'est clair, la GT-R a une traction de monstre.	fait	
 KEISUKE_BEHIND.mlg:86	Hmph... what a cocky brat.	Hmpf... Quel insolent.	fait	
 KEISUKE_BEHIND.mlg:87	It's not even that he's good... it's more like... this guy is incredible...	C'est pas juste qu'il soit doué... il est carrément incroyable, ce type...	fait	
-KEISUKE_BEHIND.mlg:88	If it weren't for the training Aniki came up with... I'd be in deep trouble by now...	Sans l'entraînement qu'Aniki à prévu... je serais dans de beaux draps...	fait	
-KEISUKE_BEHIND.mlg:89	I guess it makes sense, seeing as you know this course inside and out.	On ne peut pas le nier, il connaît vraiment ce circuit par coeur.	fait	
-KEISUKE_BEHIND.mlg:90	It's not that he's not pushing it... It's just that there's no wasted movement in his throttle control...	Ce n'est pas qu'il ne prend pas de risques... c'est juste que son contrôle de l'accélérateur est sans aucune perte...	fait	
-KEISUKE_BEHIND.mlg:91	Don't pull away like that... I can't even read your distance. Honestly, it's making me nervous.	Ne crée pas un tel écart entre nous... Honnêtement, ça me stresse.	fait	
+KEISUKE_BEHIND.mlg:88	If it weren't for the training Aniki came up with... I'd be in deep trouble by now...	Sans l'entraînement qu'Aniki a prévu... je serais dans de beaux draps...	fait	
+KEISUKE_BEHIND.mlg:89	I guess it makes sense, seeing as you know this course inside and out.	On ne peut pas le nier, il connaît vraiment ce parcours par cœur.	fait	
+KEISUKE_BEHIND.mlg:90	It's not that he's not pushing it... It's just that there's no wasted movement in his throttle control...	Ce n'est pas qu'il n'attaque pas... c'est que son travail de l'accélérateur ne gaspille rien...	fait	
+KEISUKE_BEHIND.mlg:91	Don't pull away like that... I can't even read your distance. Honestly, it's making me nervous.	Il creuse l'écart d'une façon que je ne comprends pas... Honnêtement, ça me stresse.	fait	
 KEISUKE_BEHIND.mlg:92	I'm definitely losing in horsepower... but in this battle, that doesn't really matter much...	C'est vrai, je suis à la traîne niveau puissance... Mais dans cette bataille, ça n'a pas vraiment d'importance...	fait	
 KEISUKE_BEHIND.mlg:93	It's happening...!! It's going exactly the way Aniki predicted...!!	Ça y est... !! Ça se passe exactement comme Aniki l'avait prévu... !!	fait	
 KEISUKE_BEHIND.mlg:94	The chance to attack came sooner than I thought... I won't let that split second slip away!!	L'occasion de l'attaquer arrive plus vite que prévu... Je ne laisserai pas passer cette chance, c'est certain !!	fait	
-KEISUKE_BEHIND.mlg:95	The deciding moment is the final section... though we both know that all too well!!	Le moment décisif, c'est la dernière section... On le sait tous les deux, à en avoir mal !	fait	
+KEISUKE_BEHIND.mlg:95	The deciding moment is the final section... though we both know that all too well!!	Le moment décisif, c'est la dernière section... On le sait tous les deux, et pas qu'un peu !	fait	
 KEISUKE_BEHIND.mlg:96	There is only one thing that has clearly changed...	Il y a une seule chose qui a clairement changé...	fait	
 KEISUKE_BEHIND.mlg:97	That guy in front is holding back, waiting for the right moment to burst ahead... I'm not letting him get away!!	Ce type qui me précède attend le bon moment pour lancer son accélération... Je ne le laisserai pas s'échapper, c'est certain !!	fait	
 KEISUKE_BEHIND.mlg:98	This guy is a real pain in the ass...!!	C'est un adversaire terriblement coriace... !!	fait	
@@ -111,32 +111,32 @@ KEISUKE_BEHIND.mlg:108	What a technician... He's picking up the pace even in the
 KEISUKE_BEHIND.mlg:109	Can you really maintain this pace with such terrible visibility!?	Comment est-ce possible de tenir une telle allure avec une visibilité aussi mauvaise !?	fait	
 KEISUKE_BEHIND.mlg:110	This visibility is scary even for me... But the leader setting the pace will wear out faster.	Même pour moi, cette visibilité est terrifiante... Mais celui qui mène la course et impose le rythme s'épuisera plus vite.	fait	
 KEISUKE_BEHIND.mlg:111	He's got some nerve, really flooring it like that...	Il a du culot, il met vraiment les gaz à fond...	fait	
-KEISUKE_BEHIND.mlg:112	Something's not right... This feeling of being out of focus. What is he thinking...?	C'est pas net... J'ai l'impression que tout est flou. À quoi il pense...	fait	
+KEISUKE_BEHIND.mlg:112	Something's not right... This feeling of being out of focus. What is he thinking...?	C'est pas net... ce côté flou, comme s'il visait rien. À quoi il pense...	fait	
 KEISUKE_BEHIND.mlg:113	No need to hug the inside that hard... I'm not going to make a move here...	Pas besoin de coller autant à la corde... Je ne vais pas attaquer ici...	fait	
 KEISUKE_BEHIND.mlg:114	I can see... you're hesitating!!	Je vois de l'hésitation dans ton dos !!	fait	
 KEISUKE_BEHIND.mlg:115	The worst thing would be trailing along at this pace... I won't let that happen!!	Le pire, c'est de traîner à ce rythme... Je ne vais pas laisser faire ça !!	fait	
-KEISUKE_BEHIND.mlg:116	Things are getting pretty crazy... Aniki.	Ça devient vraiment n'importe quoi... Aniki.	fait	
+KEISUKE_BEHIND.mlg:116	Things are getting pretty crazy... Aniki.	Ça tourne mal, Aniki...	fait	
 KEISUKE_BEHIND.mlg:117	The incline is steeper than I thought... the balance is leaning too much toward the rear.	La pente est plus raide que ce que je pensais... l'équilibre penche trop vers l'arrière...	fait	
 KEISUKE_BEHIND.mlg:118	This feeling... it's a bit like him. If I hadn't been mentally prepared... I probably would've panicked...	Cette sensation me rappelle un peu ce type... Si je n'avais pas été préparé mentalement... j'aurais sûrement paniqué...	fait	
 KEISUKE_BEHIND.mlg:119	No matter how I look at it, I'm putting more strain on my tires... At this rate, I'm gonna lose because of them!!	Quoi qu'il en soit, je sollicite plus mes pneus que lui... À ce rythme, je vais perdre à cause de ça !!	fait	
-KEISUKE_BEHIND.mlg:120	Bring it on! Petty battles like this aren't my style...!!	T'es pas mal, toi... mais les petits combats de bas étage, c'est pas mon truc... !!	fait	
+KEISUKE_BEHIND.mlg:120	Bring it on! Petty battles like this aren't my style...!!	Très bien, toi... Les combats mesquins, c'est pas mon truc... !!	fait	
 KEISUKE_BEHIND.mlg:121	The real battle... isn't happening here...!!	Le vrai combat... ne se passe pas ici... !!	fait	
-KEISUKE_BEHIND.mlg:122	Is there... no chance to overtake him again, Aniki...?	Est-ce que j'ai encore... une chance de te doubler, Aniki... ?	fait	
+KEISUKE_BEHIND.mlg:122	Is there... no chance to overtake him again, Aniki...?	Est-ce que j'aurai encore... une chance de le repasser, Aniki... ?	fait	
 KEISUKE_BEHIND.mlg:123	He's getting sharper... This rhythm... It feels bad... Even though I didn't make a mistake, the gap is just widening...	Il est devenu plus vif... ce rythme... c'est mauvais signe... Je n'ai même pas fait d'erreur et l'écart se creuse d'un coup...	fait	
 KEISUKE_BEHIND.mlg:124	I'm blown away!! You're fast...!!	Je suis bluffé !! T'es rapide, toi... !!	fait	
 KEISUKE_BEHIND.mlg:125	I need to make a clever decision on what to do next...!! If I do that, I should be able to find a breakthrough...!!	Je dois décider intelligemment de la prochaine étape à franchir... !! Si je fais ça, je devrais trouver une solution... !!	fait	
-KEISUKE_BEHIND.mlg:126	The tires won't be able to take much more after this... I'm counting on you, FD... Hang in there...!!	À partir de maintenant, les pneus ne vont plus tenir... Allez, FD... Fais tout ce que tu peux... !!	fait	
+KEISUKE_BEHIND.mlg:126	The tires won't be able to take much more after this... I'm counting on you, FD... Hang in there...!!	À partir de maintenant, je ne peux plus ménager les pneus... Je compte sur toi, FD... Tiens bon... !!	fait	
 KEISUKE_BEHIND.mlg:127	No matter how I look at it, I'm the one struggling to open the throttle... Am I really that bad? I can't accept this, Aniki...	Quoi qu'il en soit, c'est moi qui galère le plus à ouvrir les gaz... Je suis si nul que ça ? J'arrive pas à l'accepter, Aniki...	fait	
 KEISUKE_BEHIND.mlg:128	Damn... This is humiliating... I've completely lost my motivation...	Merde... C'est humiliant... Ça me casse complètement le moral...	fait	
 KEISUKE_BEHIND.mlg:129	I've managed the tires... now is where the real battle begins...!!	Je gère mes pneus... C'est maintenant que la vraie bataille commence... !!	fait	
-KEISUKE_BEHIND.mlg:130	If you're gonna push me here, then I'm going all out to take you down...!!	Si tu comptes attaquer ici, je vais m'y donner de toutes mes forces pour ne pas te laisser filer... !!	fait	
+KEISUKE_BEHIND.mlg:130	If you're gonna push me here, then I'm going all out to take you down...!!	Si tu comptes attaquer ici, je vais m'accrocher à toi de toutes mes forces... !!	fait	
 KEISUKE_BEHIND.mlg:131	Such intense determination to push ahead, no matter how aggressive...!! Whether or not the pass succeeds is decided right there...!!	Une détermination farouche de passer devant, peu importe la méthode... !! Tout se joue là : le succès ou l'échec du dépassement... !!	fait	
 KEISUKE_BEHIND.mlg:132	The real battle starts now. I'm not gonna just sit here and take this!	La vraie bataille commence maintenant. Je ne vais pas me laisser faire sans réagir, ça me fout les boules.	fait	
-KEISUKE_BEHIND.mlg:133	Aniki told me... in times like this, tear down the limits you take for common sense...!!	Aniki m'a dit que dans ces moments, il faut abattre les limites qu'on croit être le bon sens... !!	fait	
-KEISUKE_BEHIND.mlg:134	I won't break over something like this... My spirit won't...!!	Ce n'est pas ça qui va me briser... Pas mon moral... !!	fait	
-KEISUKE_LEADER.mlg:0	This guy's got serious skills. I can tell...!!	Ce type à un sacré niveau. Je le sens... !!	fait	
+KEISUKE_BEHIND.mlg:133	Aniki told me... in times like this, tear down the limits you take for common sense...!!	Aniki m'a dit que dans ces moments-là, il faut faire sauter les limites qu'on prend pour du bon sens... !!	fait	
+KEISUKE_BEHIND.mlg:134	I won't break over something like this... My spirit won't...!!	Ce n'est pas ça qui va me briser... Pas ma volonté... !!	fait	
+KEISUKE_LEADER.mlg:0	This guy's got serious skills. I can tell...!!	Ce type a un sacré niveau. Je le sens... !!	fait	
 KEISUKE_LEADER.mlg:1	I'm gonna snap that shitty, cocky little nose of yours!	Je vais te briser cette sale petite arrogance !	fait	
-KEISUKE_LEADER.mlg:2	Rain isn't forgiving... One little mistake and it's game over.	La pluie ne fait pas de cadeaux... la moindre erreur et c'est le crash assure.	fait	
+KEISUKE_LEADER.mlg:2	Rain isn't forgiving... One little mistake and it's game over.	La pluie ne fait pas de cadeaux... la moindre erreur et c'est le crash assuré.	fait	
 KEISUKE_LEADER.mlg:3	That loud-ass backfire... it's not normal... I get it, it's a misfiring system...!!	Ces détonations de backfire sont vraiment pas normales... Je vois, c'est le système de misfiring... !!	fait	
 KEISUKE_LEADER.mlg:4	I'm gonna blow right past that GT-R!!	Je vais laisser la GT-R loin derrière !!	fait	
 KEISUKE_LEADER.mlg:5	Here we go! Let my 13B turbo roar!!	C'est parti ! Mon 13B Turbo, hurle de toutes tes forces !!	fait	
@@ -144,9 +144,9 @@ KEISUKE_LEADER.mlg:6	Don't get cocky just because you managed to keep up a littl
 KEISUKE_LEADER.mlg:7	I hate pulling away on the straight, but I'm not holding back.	Je n'aime pas te laisser derrière dans la ligne droite, mais je ne vais pas me retenir.	fait	
 KEISUKE_LEADER.mlg:8	I'm going all out!!	Je vais tout donner !!	fait	
 KEISUKE_LEADER.mlg:9	I'm not gonna hold anything back...	Je ne vais pas me retenir...	fait	
-KEISUKE_LEADER.mlg:10	It'll be bad if I keep dragging this out.	Ça va devenir problématique si ça continue comme ça.	fait	
+KEISUKE_LEADER.mlg:10	It'll be bad if I keep dragging this out.	Faut pas que ça traîne trop.	fait	
 KEISUKE_LEADER.mlg:11	Things are about to get intense from here on out. Let's see if you can keep up!	On entre dans une zone dangereuse, là. Voyons jusqu'où tu peux me suivre !	fait	
-KEISUKE_LEADER.mlg:12	He's closing the gap on the high-speed corner...!?	Il me colle à la carrosserie dans les virages rapides... !?	fait	
+KEISUKE_LEADER.mlg:12	He's closing the gap on the high-speed corner...!?	Il réduit l'écart dans les virages rapides... !?	fait	
 KEISUKE_LEADER.mlg:13	Can you even keep up with me out of the corner...!?	Tu crois vraiment que tu pourras me suivre en sortie de virage... !?	fait	
 KEISUKE_LEADER.mlg:14	Damn it...!! You might be trying to pressure me, but I'm not falling for that...	Merde... !! Tu crois que tu peux me mettre la pression, mais je ne tomberai pas dans ton piège...	fait	
 KEISUKE_LEADER.mlg:15	The pace is faster than before.	Le rythme s'est accéléré par rapport à tout à l'heure.	fait	
@@ -155,24 +155,24 @@ KEISUKE_LEADER.mlg:17	It's obvious that I'm going to win... So then, what is thi
 KEISUKE_LEADER.mlg:18	The finish line is right there! Drive like your life depends on it!!	La ligne d'arrivée est juste là, fonce comme si ta vie en dépendait !!	fait	
 KEISUKE_LEADER.mlg:19	Not a blown bulb...!! This guy uses the same trick as Fujiwara!!	Ce n'est pas une ampoule grillée... !! Lui aussi utilise le même truc que Fujiwara !!	fait	
 KEISUKE_LEADER.mlg:20	Your racing line is all wrong. You don't have a clue.	Ta trajectoire est n'importe quoi, tu n'y connais rien.	fait	
-KEISUKE_LEADER.mlg:21	What a complete letdown. I was totally wide of the mark.	C'est une sacrée erreur, je suis déçu.	fait	
+KEISUKE_LEADER.mlg:21	What a complete letdown. I was totally wide of the mark.	Je me suis complètement trompé sur lui, quelle déception.	fait	
 KEISUKE_LEADER.mlg:22	Sloppy... pure understeer.	Nul... du sous-virage à l'état pur.	fait	
-KEISUKE_LEADER.mlg:23	I'm disappointed... What a letdown...	Je suis déçu... C'est quoi ce délire...	fait	
-KEISUKE_LEADER.mlg:24	They really take me for a pushover, huh...	On me prend vraiment pour une proie facile, hein...	fait	
+KEISUKE_LEADER.mlg:23	I'm disappointed... What a letdown...	Je suis déçu... franchement...	fait	
+KEISUKE_LEADER.mlg:24	They really take me for a pushover, huh...	On me sous-estime drôlement, moi aussi...	fait	
 KEISUKE_LEADER.mlg:25	I knew it... I can't trust the skills of someone driving a GT-R.	Je savais bien qu'on ne pouvait pas faire confiance au talent de celui qui conduit une GT-R...	fait	
 KEISUKE_LEADER.mlg:26	Don't let me down... Keep up!!	Me déçois pas... essaie de me suivre !!	fait	
-KEISUKE_LEADER.mlg:27	I don't want you facing me in a battle with such a half-hearted attitude.	Je ne veux pas que tu te lances dans un combat avec une telle légèreté.	fait	
+KEISUKE_LEADER.mlg:27	I don't want you facing me in a battle with such a half-hearted attitude.	Je ne veux pas d'un adversaire qui fait la course avec aussi peu de sérieux.	fait	
 KEISUKE_LEADER.mlg:28	I'm not holding back! You won't see me in your rearview mirror ever again!!	Je ne vais pas me retenir, tu ne me reverras plus jamais dans ton rétroviseur !!	fait	
-KEISUKE_LEADER.mlg:29	I was just getting a little serious...	Je me suis juste un peu donne à fond...	fait	
+KEISUKE_LEADER.mlg:29	I was just getting a little serious...	Je me suis juste un peu donné à fond...	fait	
 KEISUKE_LEADER.mlg:30	If I really start driving, you won't be able to keep up!	Si je me mets vraiment à foncer, tu ne pourras pas me suivre !	fait	
 KEISUKE_LEADER.mlg:31	There's no way you can keep up with me...	Tu ne pourras jamais me suivre...	fait	
 KEISUKE_LEADER.mlg:32	Is it really going to end like this...?	C'est comme ça que ça se termine... ?	fait	
 KEISUKE_LEADER.mlg:33	You might not want to believe it, but you won't make any progress unless you face reality...	Tu ne veux peut-être pas y croire, mais sans accepter la réalité, tu ne progresseras jamais...	fait	
-KEISUKE_LEADER.mlg:34	If you think you can win without even properly maintaining your machine, then I'm seriously insulted...	Si tu crois pouvoir gagner sans même entretenir ta machine, ça me déçoit vraiment...	fait	
+KEISUKE_LEADER.mlg:34	If you think you can win without even properly maintaining your machine, then I'm seriously insulted...	Si tu crois pouvoir me battre sans même entretenir correctement ta machine, je le prends mal...	fait	
 KEISUKE_LEADER.mlg:35	Looks like you're not even using your car's full potential.	On dirait que tu n'exploites pas tout le potentiel de ta voiture.	fait	
 KEISUKE_LEADER.mlg:36	You're useless. You're not even worth practicing against.	T'es vraiment nul... Tu sers même pas d'entraînement.	fait	
 KEISUKE_LEADER.mlg:37	It's not the car. It's the difference in technique between you and me.	Ce n'est pas la faute de la voiture, c'est juste une question de technique entre toi et moi.	fait	
-KEISUKE_LEADER.mlg:38	Driving techniques learned purely by trial and error have their limits... That's the decisive difference between you and me!!	La technique de conduite que tu as apprise tout seul à ses limites... C'est ça, la différence décisive entre toi et moi !!	fait	
+KEISUKE_LEADER.mlg:38	Driving techniques learned purely by trial and error have their limits... That's the decisive difference between you and me!!	La technique de conduite que tu as apprise tout seul a ses limites... C'est ça, la différence décisive entre toi et moi !!	fait	
 KEISUKE_LEADER.mlg:39	Hmph...	Hmpf...	fait	
 KEISUKE_LEADER.mlg:40	Alright...	Allez...	fait	
 KEISUKE_LEADER.mlg:41	Alright!	Allez !	fait	
@@ -186,23 +186,23 @@ KEISUKE_LEADER.mlg:48	I can't shake him...	Je n'arrive pas à m'en défaire...	f
 KEISUKE_LEADER.mlg:49	I'll shake you off!!	Je vais te semer !!	fait	
 KEISUKE_LEADER.mlg:50	He's something else.	C'est un sacré pilote.	fait	
 KEISUKE_LEADER.mlg:51	I'm not Aniki... I don't know all the details, but this guy is the real deal...!!	Je suis pas Aniki... Je connais pas tous les détails, mais ce type assure grave... !!	fait	
-KEISUKE_LEADER.mlg:52	Bring it on!! Two corners from now, you'll be gone from my rearview mirror!!	Vas-y, viens !! Dans deux virages, t'auras disparu de mon rétro !!	fait	
+KEISUKE_LEADER.mlg:52	Bring it on!! Two corners from now, you'll be gone from my rearview mirror!!	Pas mal du tout !! Encore deux virages et tu auras disparu de mon rétro !!	fait	
 KEISUKE_LEADER.mlg:53	Damn... I feel like I'm being seriously pressured...	Merde... j'ai l'impression qu'on me met grave la pression...	fait	
 KEISUKE_LEADER.mlg:54	I still have some grip left in these tires...!! I gotta keep pushing here!!	Il y a encore de l'adhérence dans les pneus... !! On fonce, on ne lâche rien !!	fait	
 KEISUKE_LEADER.mlg:55	Good grief... every single one of these Hachi-Roku drivers...	Sérieux... tous ces types qui pilotent une Hachi-Roku sont vraiment...	fait	
 KEISUKE_LEADER.mlg:56	Even though you're driving a GT-R... there are way too many guys who lack any real spirit.	Même avec une GT-R... y'en a trop qui manquent de cran.	fait	
-KEISUKE_LEADER.mlg:57	A Lancer Evo is nothing but trash!	T'es qu'une merde, cette Lancer Evo...	fait	
+KEISUKE_LEADER.mlg:57	A Lancer Evo is nothing but trash!	C'est de la merde, les Lancer Evo...	fait	
 KEISUKE_LEADER.mlg:58	This isn't even me going full throttle!	Ce n'est pas encore moi à plein régime !	fait	
-KEISUKE_LEADER.mlg:59	He's stuck to me like a damn ghost.	Il me colle comme un fantome.	fait	
-KEISUKE_LEADER.mlg:60	I thought I had pulled away... but he won't let me go...!!	Je pensais l'avoir distance... mais il ne me lâche pas d'une semelle... !!	fait	
+KEISUKE_LEADER.mlg:59	He's stuck to me like a damn ghost.	Il me colle comme un fantôme.	fait	
+KEISUKE_LEADER.mlg:60	I thought I had pulled away... but he won't let me go...!!	Je pensais l'avoir distancé... mais il ne me lâche pas d'une semelle... !!	fait	
 KEISUKE_LEADER.mlg:61	I've pulled ahead, but... he's still right on my tail...!!	Il y a de la distance, mais... il me colle toujours aux basques... !!	fait	
-KEISUKE_LEADER.mlg:62	I'm faster on the straights!! If you're still sticking to my bumper, does that mean I'm losing you in the corners!!	Je suis plus rapide en ligne droite !! Si tu me colles quand même, ça veut dire que je perds sur la technique en virage !!	fait	
+KEISUKE_LEADER.mlg:62	I'm faster on the straights!! If you're still sticking to my bumper, does that mean I'm losing you in the corners!!	Je suis plus rapide en ligne droite !! S'il me colle quand même, ça veut dire que je perds sur la technique en virage !!	fait	
 KEISUKE_LEADER.mlg:63	He's getting closer...!? That can't be right. I must be imagining it...	Il s'approche... !? C'est impossible, je me fais des idées...	fait	
 KEISUKE_LEADER.mlg:64	I can't shake him... Is this a bad dream or what?	Impossible de le semer... C'est un mauvais rêve ou quoi ?	fait	
 KEISUKE_LEADER.mlg:65	The gap is closing...!? He's gaining on me!?	L'écart se réduit... !? Sa voiture me rattrape !?	fait	
 KEISUKE_LEADER.mlg:66	Damn... I'm losing control... My focus... is about to snap...!!	C'est pas possible... Je commence à perdre le contrôle... Ma concentration... Est-ce que je suis en train de craquer... !!	fait	
 KEISUKE_LEADER.mlg:67	It's getting harder and harder to breathe... What the hell is this feeling!?	Ça devient de plus en plus étouffant... C'est quoi cette sensation !?	fait	
-KEISUKE_LEADER.mlg:68	This is why local battles just don't get me fired up.	C'est pour ça que les battles locaux ne me motivent pas du tout.	fait	
+KEISUKE_LEADER.mlg:68	This is why local battles just don't get me fired up.	C'est pour ça que les batailles à domicile ne me motivent pas du tout.	fait	
 KEISUKE_LEADER.mlg:69	No matter how hard I push, it's just not satisfying!!	Peu importe à quel point je pousse, ça ne me procure aucune satisfaction !!	fait	
 KEISUKE_LEADER.mlg:70	As expected, you're keeping up... The old me might have lost his temper, but... the extra practice I've been putting into my throttle control is actually paying off.	Je savais que tu me suivrais... L'ancien moi se serait peut-être mis en rogne, mais mon entraînement intensif sur le travail de l'accélérateur porte ses fruits.	fait	
 KEISUKE_LEADER.mlg:71	The top speed on the straight depends heavily on how you exit the previous corner; it makes a huge difference.	La vitesse de pointe en ligne droite dépend énormément de la façon dont tu sors du virage précédent, ça fait une sacrée différence.	fait	
@@ -214,41 +214,41 @@ KEISUKE_LEADER.mlg:76	No matter how much they pressure me, I just can't let them
 KEISUKE_LEADER.mlg:77	No way!! I don't know how much power you've got, but there's no way I'm letting you pass me here!!	C'est impossible !! Je ne sais pas quelle puissance tu as, mais je ne te laisserai jamais passer dans un endroit pareil !!	fait	
 KEISUKE_LEADER.mlg:78	If that's what you want... I'll humor your stupidity!!	Si c'est ce que tu veux... je vais jouer à ton jeu stupide !!	fait	
 KEISUKE_LEADER.mlg:79	I have to give it everything I've got and focus entirely on my right foot...	Je dois me donner à fond et me concentrer sur le mouvement de mon pied droit...	fait	
-KEISUKE_LEADER.mlg:80	For the sake of my pride... don't let me down, FD!!	Même si c'est pour mon honneur... réponds-moi avec détermination... FD !!	fait	
+KEISUKE_LEADER.mlg:80	For the sake of my pride... don't let me down, FD!!	Pour mon honneur... réponds-moi franchement... FD !!	fait	
 KEISUKE_LEADER.mlg:81	The FD is feeling good today.	La FD est en pleine forme aujourd'hui.	fait	
 KEISUKE_LEADER.mlg:82	I'll show you a perfect performance, even with so little time...!!	Je vais accomplir un travail parfait, malgré le peu de temps qu'il me reste... !!	fait	
-KEISUKE_LEADER.mlg:83	You're hopeless... With that sense of the car's size...	Pas la peine de discuter... Avec un sens des dimensions aussi mauvais...	fait	
+KEISUKE_LEADER.mlg:83	You're hopeless... With that sense of the car's size...	C'est pas sérieux... Avec un sens du gabarit aussi mauvais...	fait	
 KEISUKE_LEADER.mlg:84	Don't drive so slow! You're making the Lancer Evo look bad!!	Arrête de rouler comme un naze, tu fais pleurer la Lancer Evo !!	fait	
 KEISUKE_LEADER.mlg:85	What a letdown.	Je suis déçu.	fait	
 KEISUKE_LEADER.mlg:86	I can do this... I've got this battle!!	J'y arrive... Je l'ai, ce combat... !!	fait	
 KEISUKE_LEADER.mlg:87	I'm ending this... I'm done messing around with you!!	Je vais en finir... J'en ai marre de perdre mon temps avec toi !!	fait	
 KEISUKE_LEADER.mlg:88	He's definitely fast when he's driving clean... but once that rhythm breaks, he starts to show how fragile he really is.	C'est vrai qu'il est rapide quand il conduit proprement... mais dès que ça déraille, il devient bien fragile.	fait	
-KEISUKE_LEADER.mlg:89	Getting overtaken in a corner by a car with less power... That's the ultimate humiliation for a street racer!!	Se faire dépasser en virage par une voiture qui manque de puissance... C'est l'humiliation ultime pour un pilote de rue !!	fait	
+KEISUKE_LEADER.mlg:89	Getting overtaken in a corner by a car with less power... That's the ultimate humiliation for a street racer!!	Se faire coincer en virage par une voiture moins puissante... C'est l'humiliation ultime pour un pilote de rue !!	fait	
 KEISUKE_LEADER.mlg:90	So you're telling me to take the lead... Got it. Think you can keep up with me?	Ça veut dire que je dois prendre la tête... Compris. Tu vas réussir à me suivre ?	fait	
 KEISUKE_LEADER.mlg:91	Just watch me, Aniki... I'm finally starting to get it.	Regarde bien, Aniki... Je commence enfin à comprendre.	fait	
 KEISUKE_LEADER.mlg:92	The more demanding the throttle control, the more... exciting it gets.	Plus le contrôle de l'accélérateur est délicat, plus... ça m'excite.	fait	
-KEISUKE_LEADER.mlg:93	Looks like you're not going to let me win that easily...	Je ne vais pas te laisser gagner si facilement...	fait	
+KEISUKE_LEADER.mlg:93	Looks like you're not going to let me win that easily...	Il ne va pas me laisser gagner si facilement...	fait	
 KEISUKE_LEADER.mlg:94	Don't let your emotions take over; use your head to press the accelerator... Control it by being precise with every movement of the pedal...	Ne t'emporte pas, garde la raison en écrasant l'accélérateur... Contrôle ta conduite en dosant précisément la pression sur la pédale...	fait	
 KEISUKE_LEADER.mlg:95	Controlling your speed exactly how you want it... is much harder than just driving as fast as you can...!!	Contrôler sa vitesse comme on le veut... c'est bien plus difficile que de rouler à toute allure... !!	fait	
 KEISUKE_LEADER.mlg:96	He's so relaxed it's creepy...	Il est tellement détendu que c'en est flippant...	fait	
 KEISUKE_LEADER.mlg:97	Such a heavy, stable presence... This type is hard to deal with...	Une stabilité impressionnante... ce type de conduite est difficile à gérer...	fait	
 KEISUKE_LEADER.mlg:98	He doesn't fall back... and he doesn't close in either... Damn creepy!!	Il ne décroche pas... et il ne se rapproche pas non plus... C'est super désagréable !!	fait	
-KEISUKE_LEADER.mlg:99	It's not my imagination...!! They're closing in on me...!!	Ce n'est pas une impression... !! Il me colle aux basques... !!	fait	
+KEISUKE_LEADER.mlg:99	It's not my imagination...!! They're closing in on me...!!	Ce n'est pas une impression... !! Il se rapproche petit à petit... !!	fait	
 KEISUKE_LEADER.mlg:100	The gap I fought so hard to hold... is starting to close, bit by bit...!!	L'écart que j'avais gardé à grand-peine... commence à fondre petit à petit... !!	fait	
-KEISUKE_LEADER.mlg:101	This is terrifying, Aniki... It's this guy behind me that's...!	C'est terrifiant, Aniki... Ce type qui me colle aux basques est... !!	fait	
+KEISUKE_LEADER.mlg:101	This is terrifying, Aniki... It's this guy behind me that's...!	J'ai peur, Aniki... de ce type qui arrive derrière... !!	fait	
 KEISUKE_LEADER.mlg:102	Even at this point, he's got another gear left...!?	On en est déjà là... et il a encore un cran de plus à passer... !?	fait	
-KEISUKE_LEADER.mlg:103	From here on, it's a battle against fear. Extra emotions will take over your driving whether you like it or not!!	À partir de maintenant, c'est un combat contre la peur. Une émotion supplémentaire va dominer ta conduite, quoi qu'il arrive !!	fait	
+KEISUKE_LEADER.mlg:103	From here on, it's a battle against fear. Extra emotions will take over your driving whether you like it or not!!	À partir de maintenant, c'est un combat contre la peur. Une émotion en plus va forcément dominer la conduite !!	fait	
 KEISUKE_LEADER.mlg:104	Go... go for it...!	Allez... fonce...	fait	
 KEISUKE_LEADER.mlg:105	Both of our tires should be struggling the same way.	Les pneus doivent être dans le même état pour nous deux.	fait	
 KEISUKE_LEADER.mlg:106	What do you mean you can pick up the pace here!?	Comment ça se fait que tu puisses accélérer comme ça !?	fait	
-KEISUKE_LEADER.mlg:107	Whose speed ends up being greater in the end... that's all that matters!!	C'est la vitesse de l'un ou de l'autre qui finira par dépasser celle de l'adversaire... C'est ça qui détermine tout a la fin !!	fait	
+KEISUKE_LEADER.mlg:107	Whose speed ends up being greater in the end... that's all that matters!!	C'est la vitesse de l'un ou de l'autre qui finira par dépasser celle de l'adversaire... C'est ça qui détermine tout à la fin !!	fait	
 KEISUKE_LEADER.mlg:108	If you ask me... the outcome of this race was decided before it even started.	Pour moi... l'issue de ce combat est déjà décidée avant même qu'il ne commence.	fait	
-KEISUKE_LEADER.mlg:109	If anything, I prefer it when my condition is bad.	Pour être honnête, je préfère quand mes conditions ne sont pas au top.	fait	
+KEISUKE_LEADER.mlg:109	If anything, I prefer it when my condition is bad.	Pour tout dire, je préfère quand les conditions sont mauvaises.	fait	
 KEISUKE_LEADER.mlg:110	There's some haze here and there... but not enough to block my view...	Il y a de la brume par endroits... mais pas assez pour gêner ma vue...	fait	
 KEISUKE_LEADER.mlg:111	The worse the conditions get, the more it comes down to the driver, 100 percent.	Plus les conditions empirent, plus c'est le pilote qui fait la différence, à 100 pour cent.	fait	
 KEISUKE_LEADER.mlg:112	The C-pattern suspension setup was a success.	La suspension en configuration C était le bon choix.	fait	
 KEISUKE_LEADER.mlg:113	If I let him set the pace, I'm playing right into his hands... I won't let that happen...	Si je le laisse imposer le rythme, je joue son jeu... Pas question...	fait	
-KEISUKE_LEADER.mlg:114	I won't let Fujiwara take all the glory...	Je ne peux pas laisser Takumi Fujiwara tout rafler...	fait	
+KEISUKE_LEADER.mlg:114	I won't let Fujiwara take all the glory...	Je ne peux pas laisser Fujiwara tout rafler...	fait	
 KEISUKE_LEADER.mlg:115	Practice is done... I can go full throttle now...!!	L'entraînement est fait... Je peux y aller à fond... !!	fait	
 KEISUKE_LEADER.mlg:116	The vibe here is intense... my instincts as a street racer are never wrong.	L'ambiance est vraiment tendue... Mon instinct de pilote de rue ne me trompe jamais.	fait	
 KEISUKE_LEADER.mlg:117	No matter how heated it looks, this is still just a light exchange of jabs...	Même si ça a l'air de chauffer, ce ne sont encore que de petits coups d'essai...	fait	
@@ -269,66 +269,66 @@ KEISUKE_LEADER.mlg:131	This feels great... I can tell the FD is driving at its a
 KEISUKE_LEADER.mlg:132	Hmph... So you're planning to overtake me from here!?	Hmph... Tu comptes essayer de me doubler à partir d'ici, c'est ça !?	fait	
 KEISUKE_LEADER.mlg:133	Something's about to happen... This isn't about logic. It's my gut, honed through countless battles...!!	Quelque chose va se passer... Ce n'est pas une question de logique. C'est mon instinct, celui d'un pilote qui a survécu à mille combats... !!	fait	
 KEISUKE_LEADER.mlg:134	This is the feeling!! I'm starting to understand what Aniki was talking about...!!	C'est cette sensation !! Je commence à comprendre ce que disait Aniki... !!	fait	
-KEISUKE_SCOREBEHIND.mlg:0	I've pretty much got the hang of it... There's no way Takumi is just going to stay quiet forever...	J'ai bien saisi l'ambiance... Takumi ne va pas rester sans rien faire éternellement...	fait	
+KEISUKE_SCOREBEHIND.mlg:0	I've pretty much got the hang of it... There's no way Takumi is just going to stay quiet forever...	J'ai bien saisi l'ambiance... Fujiwara ne va pas rester sans rien faire éternellement...	fait	
 KEISUKE_SCOREBEHIND.mlg:1	Let's see how far you can run from here... Try me...!!	Voyons jusqu'où tu peux m'échapper... Essaie un peu contre moi... !!	fait	
 KEISUKE_SCOREBEHIND.mlg:2	Damn it... how am I supposed to close this gap...?	Merde... comment je vais faire pour combler cet écart...	fait	
-KEISUKE_SCOREBEHIND.mlg:3	No use struggling... I've made up my mind...!!	Ça ne sert a rien de s'agiter... J'ai pris ma décision... !!	fait	
-KEISUKE_SCOREBEHIND.mlg:4	This guy... he might be an opponent we can't handle on our own...	Lui... c'est peut-être un adversaire qu'on ne pourra pas gérer sans nous...	fait	
+KEISUKE_SCOREBEHIND.mlg:3	No use struggling... I've made up my mind...!!	Ça ne sert à rien de s'agiter... J'ai pris ma décision... !!	fait	
+KEISUKE_SCOREBEHIND.mlg:4	This guy... he might be an opponent we can't handle on our own...	Lui... c'est peut-être un adversaire que seuls nous pouvons gérer...	fait	
 KEISUKE_SCOREBEHIND.mlg:5	This is no fun...!! I'll catch up to you in no time!!	C'est pas drôle... !! Je vais te rattraper, c'est promis !!	fait	
 KEISUKE_SCOREBEHIND.mlg:6	Aniki... this is getting way more intense than anything we've faced before...!!	Aniki... la situation devient plus tendue que jamais... !!	fait	
-KEISUKE_SCOREBEHIND.mlg:7	No way... I didn't expect a game like this...!!	C'est pas possible... Je n'avais pas prévu un jeu pareil... !!	fait	
+KEISUKE_SCOREBEHIND.mlg:7	No way... I didn't expect a game like this...!!	C'est pas possible... Je n'avais pas prévu une partie pareille... !!	fait	
 KEISUKE_SCOREBEHINDMERGE.mlg:0	Hmph... Cheap provocation... It's not time to go full throttle yet...	Hum... Quelle provocation médiocre... Ce n'est pas encore le moment de tout donner...	fait	
 KEISUKE_SCOREBEHINDMERGE.mlg:1	Your cornering is sharp, but... not enough to make me panic...	Tes trajectoires sont précises, mais... pas de quoi me faire paniquer...	fait	
-KEISUKE_SCOREBEHINDMERGE.mlg:2	Not bad... but things are about to get scary for you, once me and Fujiwara really start!!	C'est pas mal... Mais le vrai cauchemar pour toi, ça commence maintenant, avec moi et Fujiwara !!	fait	
+KEISUKE_SCOREBEHINDMERGE.mlg:2	Not bad... but things are about to get scary for you, once me and Fujiwara really start!!	C'est pas mal... Mais le vrai danger, avec Fujiwara et moi, c'est à partir de maintenant !!	fait	
 KEISUKE_SCOREBEHINDMERGE.mlg:3	There are all sorts of guys in this world... Things are finally starting to get interesting.	Il y a vraiment de toutes sortes de types dans ce monde... Ça commence à devenir un peu plus amusant.	fait	
 KEISUKE_SCOREBEHINDMERGE.mlg:4	Now that it's come to this, there's no way I'm losing...!!	Dans ce cas, je ne peux pas me permettre de perdre, peu importe le prix... !!	fait	
 KEISUKE_SCOREBEHINDMERGE.mlg:5	If you believe in yourself and don't give up... a chance will surely come...!!	Si tu crois en toi et que tu n'abandonnes pas... la chance finira par arriver... !!	fait	
 KEISUKE_SCOREBEHINDMERGE.mlg:6	I can't find my rhythm... This is bad...!!	Je n'arrive pas à tenir la cadence... cette situation est grave... !!	fait	
-KEISUKE_SCOREBEHINDMERGE.mlg:7	Damn it... what is this result...? You're telling me we're being pushed back...?!	Merde... c'est quoi ce résultat... On se fait pousser !?	fait	
+KEISUKE_SCOREBEHINDMERGE.mlg:7	Damn it... what is this result...? You're telling me we're being pushed back...?!	Merde... c'est quoi ce résultat... On se fait dominer !?	fait	
 KEISUKE_SCOREBEHINDMERGE.mlg:8	Where did these guys... learn techniques like this...!?	Où est-ce qu'ils ont bien pu apprendre de telles techniques... ces types... !?	fait	
 KEISUKE_SCOREBEHINDMERGE.mlg:9	Unbelievable... Aniki and I are clearly struggling...!!	C'est pas possible... Aniki et moi, on galère clairement... !!	fait	
-KEISUKE_SCOREBEHINDMERGE.mlg:10	I can't afford to panic just because I'm trailing behind a bit... Hey, Takumi!!	Même si j'ai un peu de retard, je ne peux pas me permettre de paniquer... Dis-moi, Takumi Fujiwara !!	fait	
-KEISUKE_SCOREEVEN.mlg:0	I'm not worried about Fujiwara... Aniki has probably given him his orders.	Je ne m'inquiète pas pour Fujiwara... Aniki lui à sûrement donné ses instructions.	fait	
+KEISUKE_SCOREBEHINDMERGE.mlg:10	I can't afford to panic just because I'm trailing behind a bit... Hey, Takumi!!	Même s'ils ont un peu d'avance, on ne doit pas paniquer... Hein, Fujiwara !!	fait	
+KEISUKE_SCOREEVEN.mlg:0	I'm not worried about Fujiwara... Aniki has probably given him his orders.	Je ne m'inquiète pas pour Fujiwara... Aniki lui a sûrement donné ses instructions.	fait	
 KEISUKE_SCOREEVEN.mlg:1	You think you can challenge my style?	Tu comptes vraiment défier mon talent ?	fait	
 KEISUKE_SCOREEVEN.mlg:2	Not bad... I guess this isn't going to be an easy battle after all...	Pas mal... Je ne vais pas gagner ce combat si facilement...	fait	
 KEISUKE_SCOREEVEN.mlg:3	I've gotta... flip the switch in my head...	Là... il faut que je change de mode pour passer à la vitesse supérieure...	fait	
-KEISUKE_SCOREEVEN.mlg:4	I can't keep dragging this out forever... I'm diving into the danger zone!	Je ne peux pas continuer à traîner comme ça... Je m'apprête à entrer dans une zone dangereuse.	fait	
+KEISUKE_SCOREEVEN.mlg:4	I can't keep dragging this out forever... I'm diving into the danger zone!	Je ne peux pas faire traîner ça... Je fonce dans la zone dangereuse.	fait	
 KEISUKE_SCOREEVEN.mlg:5	Hmph... I'm just gonna drive my own race...	Hmpf... Je vais juste conduire à ma façon...	fait	
-KEISUKE_SCOREEVEN.mlg:6	Tch... He's even lost the breath to talk...!!	Tch... il n'a même plus assez de souffle pour parler... !!	fait	
-KEISUKE_SCOREEVEN.mlg:7	I never thought it would be such a close race... This is a real battle at the limit...!!	Je n'aurais jamais cru à un combat aussi serre... C'est un vrai combat à la limite... !!	fait	
-KEISUKE_SCOREEVEN.mlg:8	Tch...!! I'm not even handling the FD properly in these conditions...!?	Tch... !! Dans ces conditions, je n'arrive pas a bien maîtriser la FD... !?	fait	
-KEISUKE_SCOREEVENMERGE.mlg:0	Hmph... I don't have time to be struggling against guys like this.	Pff... Je ne vais pas rester la à galérer contre des types pareils.	fait	
+KEISUKE_SCOREEVEN.mlg:6	Tch... He's even lost the breath to talk...!!	Tch... je n'ai même plus le temps de parler... !!	fait	
+KEISUKE_SCOREEVEN.mlg:7	I never thought it would be such a close race... This is a real battle at the limit...!!	Je n'aurais jamais cru à un combat aussi serré... C'est un vrai combat à la limite... !!	fait	
+KEISUKE_SCOREEVEN.mlg:8	Tch...!! I'm not even handling the FD properly in these conditions...!?	Tch... !! Dans ces conditions, je n'arrive pas à bien maîtriser la FD... !?	fait	
+KEISUKE_SCOREEVENMERGE.mlg:0	Hmph... I don't have time to be struggling against guys like this.	Pff... Je ne vais pas rester là à galérer contre des types pareils.	fait	
 KEISUKE_SCOREEVENMERGE.mlg:1	I guess I'll just wait and see...	Je vais rester sur la réserve pour l'instant...	fait	
 KEISUKE_SCOREEVENMERGE.mlg:2	These guys are better than I thought...	Ils se débrouillent mieux que je ne le pensais... ces types.	fait	
-KEISUKE_SCOREEVENMERGE.mlg:3	Don't get cocky... Don't go thinking you're on our level just because of this!!	Ne te crois pas arrive... Ne fais pas l'erreur de croire que tu es à notre niveau avec si peu !!	fait	
+KEISUKE_SCOREEVENMERGE.mlg:3	Don't get cocky... Don't go thinking you're on our level just because of this!!	Trop naïf... Ne crois pas être à notre niveau avec si peu !!	fait	
 KEISUKE_SCOREEVENMERGE.mlg:4	Yeah, I'm starting to get the hang of this too... Aniki.	Ouais, je commence à piger le truc moi aussi... Aniki.	fait	
 KEISUKE_SCOREEVENMERGE.mlg:5	Tell me about it... The opponents Aniki picks are always tough guys...!!	Tu l'as dit... Les adversaires que tu choisis sont toujours coriaces, Aniki... !!	fait	
 KEISUKE_SCOREEVENMERGE.mlg:6	That's right... we're racing to prove we're the fastest in Kanto...!!	C'est vrai... on roule avec l'ambition d'être les plus rapides du Kanto... !!	fait	
-KEISUKE_SCOREEVENMERGE.mlg:7	Let's give it everything we've got! We can't afford to let a stain touch Project D's racing record...!!	On va y mettre toute notre détermination, on ne peut pas laisser une tâche sur l'historique du Projet D... !!	fait	
-KEISUKE_SCOREEVENMERGE.mlg:8	I can't accept this... these guys... they aren't your average street racers...	C'est pas possible... ces types... c'est pas des pilotes de rue ordinaires...	fait	
+KEISUKE_SCOREEVENMERGE.mlg:7	Let's give it everything we've got! We can't afford to let a stain touch Project D's racing record...!!	On va y mettre toute notre détermination, on ne peut pas laisser une tache sur le palmarès du Projet D... !!	fait	
+KEISUKE_SCOREEVENMERGE.mlg:8	I can't accept this... these guys... they aren't your average street racers...	J'ai du mal à l'admettre, mais... ces types... c'est pas des pilotes de rue ordinaires...	fait	
 KEISUKE_SCOREEVENMERGE.mlg:9	I gotta admit, it's incredible... It's something most people could never even imagine...!!	Je dois bien l'admettre, c'est incroyable... C'est un truc qu'on ne peut pas imaginer normalement... !!	fait	
 KEISUKE_SCOREEVENMERGE.mlg:10	Heh... So even Fujiwara thinks that much of you... This is getting interesting...!!	Tiens... même Fujiwara pense la même chose de lui... C'est intéressant... !!	fait	
 KEISUKE_SCOREEVENMERGE.mlg:11	This is trouble... He's sticking right to me even with zero visibility...!!	C'est galère... Il s'accroche même avec une visibilité pareille... !!	fait	
 KEISUKE_SCOREEVENMERGE.mlg:12	Not bad... I guess the snow doesn't matter to these guys...!!	Pas mal... On dirait que la neige ne les dérange absolument pas... !!	fait	
-KEISUKE_SCORELEADER.mlg:0	I've gotta get results that match Fujiwara's...	Je dois obtenir des résultats à la hauteur de Fujiwara...	fait	
+KEISUKE_SCORELEADER.mlg:0	I've gotta get results that match Fujiwara's...	Je dois faire un résultat qui n'a rien à envier à celui de Fujiwara...	fait	
 KEISUKE_SCORELEADER.mlg:1	I won't be fooled... these guys' true strength can't be this low...	Je ne me laisserai pas duper... leur véritable niveau ne doit pas s'arrêter là...	fait	
 KEISUKE_SCORELEADER.mlg:2	It was the right call to use throttle control that didn't put so much strain on my tires up to this point...!!	C'était la bonne décision de gérer l'accélérateur sans trop solliciter les pneus jusqu'ici... !!	fait	
 KEISUKE_SCORELEADER.mlg:3	A battle like this is nothing more than a stepping stone for Project D... I'm taking this win...!!	Une bataille pareille n'est qu'une étape pour le Projet D... Je vais l'emporter... !!	fait	
 KEISUKE_SCORELEADER.mlg:4	Don't screw with me... You think someone like this is a match for me?	Tu te fous de moi ? C'est ça, mon adversaire... ?	fait	
-KEISUKE_SCORELEADER.mlg:5	You can't handle this course, can you? It's obvious you're just acting tough...	T'arrives pas à suivre le rythme du circuit, c'est ça... Je vois clair dans ton jeu, tu fais juste le fier.	fait	
+KEISUKE_SCORELEADER.mlg:5	You can't handle this course, can you? It's obvious you're just acting tough...	T'arrives pas à t'adapter au parcours, c'est ça... Je vois clair dans ton jeu, tu fais juste le fier.	fait	
 KEISUKE_SCORELEADER.mlg:6	Man, Aniki's skill never stops amazing me...	Aniki ne cessera jamais de m'épater...	fait	
 KEISUKE_SCORELEADER.mlg:7	This is the Akagi RedSuns...!! You'd better come back when you're ready...	C'est ça, les Akagi RedSuns... !! Reviens quand tu seras prêt...	fait	
 KEISUKE_SCORELEADER.mlg:8	This is it... this is the feeling...!! I'm finally starting to figure out how to drive on snow roads!!	C'est ça... c'est ce feeling... !! Je commence à comprendre comment conduire sur route enneigée, moi aussi !!	fait	
-KEISUKE_SCORELEADERMERGE.mlg:0	I'm ready too... I'm gonna push you to the absolute limit!!	C'est bon pour moi aussi... Je vais te foncer dessus sans aucune retenue !!	fait	
+KEISUKE_SCORELEADERMERGE.mlg:0	I'm ready too... I'm gonna push you to the absolute limit!!	C'est bon pour moi aussi... Je vais attaquer à fond !!	fait	
 KEISUKE_SCORELEADERMERGE.mlg:1	Hey... what's this? I'm not even getting serious, you know?	Hé... c'est quoi ce délire ? Je ne suis même pas sérieux là !	fait	
 KEISUKE_SCORELEADERMERGE.mlg:2	Not bad... this pace is exactly where it needs to be.	Pas mal... ce rythme est le bon.	fait	
 KEISUKE_SCORELEADERMERGE.mlg:3	I knew it... This is all you've got. Couldn't we have just sent our B-team to deal with this?	C'est bien ce que je pensais... On aurait pu envoyer nos seconds couteaux pour s'occuper de lui, non ?	fait	
 KEISUKE_SCORELEADERMERGE.mlg:4	I'm ready whenever you are... So bring it on!!	Je suis prêt quand tu veux... Viens quand tu veux, bordel !!	fait	
-KEISUKE_SCORELEADERMERGE.mlg:5	I'll show you the culmination of Project D... Takumi!!	Je vais te montrer l'aboutissement du Projet D... Takumi !!	fait	
+KEISUKE_SCORELEADERMERGE.mlg:5	I'll show you the culmination of Project D... Takumi!!	Montrons-leur l'aboutissement du Projet D... Fujiwara !!	fait	
 KEISUKE_SCORELEADERMERGE.mlg:6	Heh... I'll show you that I'm the one truly worthy of being an ace!	Heh... Je vais te montrer que c'est moi qui mérite d'être l'as.	fait	
 KEISUKE_SCORELEADERMERGE.mlg:7	I'm not holding anything back... Let's push even harder!!	Je ne vais pas me retenir... On va attaquer encore plus fort !!	fait	
-KEISUKE_SCORELEADERMERGE.mlg:8	I heard they battled on Akagi... It's obvious it's going to end up like this...	On m'a dit qu'il y a eu une bataille à Akagi... On voit venir le résultat d'ici...	fait	
-KEISUKE_SCORELEADERMERGE.mlg:9	I'm gonna crush you so hard... that you'll never dare challenge the Red Suns again!!	Je vais te démolir si violemment... que tu n'oseras plus jamais défier les Red Suns !!	fait	
+KEISUKE_SCORELEADERMERGE.mlg:8	I heard they battled on Akagi... It's obvious it's going to end up like this...	Même si on avait couru à Akagi... on voyait bien comment ça allait finir...	fait	
+KEISUKE_SCORELEADERMERGE.mlg:9	I'm gonna crush you so hard... that you'll never dare challenge the Red Suns again!!	Je vais te démolir si violemment... que tu n'oseras plus jamais défier les RedSuns !!	fait	
 KEISUKE_SCORELEADERMERGE.mlg:10	Don't you dare let your guard down before the finish line!!	Ne baisse pas ta garde avant la ligne d'arrivée !!	fait	
 KEISUKE_SCORELEADERMERGE.mlg:11	That's right... but don't get it twisted... I'm the ace here!!	C'est exact... Mais ne te méprends pas... ? L'as, c'est moi !!	fait	
 KEISUKE_START.mlg:0	I'm gonna blast past you with full adrenaline and max boost!!	Je vais te laisser sur place avec un boost maximum, l'adrénaline à fond !!	fait	
@@ -338,31 +338,31 @@ KEISUKE_START.mlg:3	I'm going my own way!! I'm the ace of Project D!!	Je vais fa
 KEISUKE_START.mlg:4	I'm just gonna show you the true essence of turbo driving.	De mon côté, je vais juste te montrer l'essence même de la puissance du turbo.	fait	
 KEISUKE_START.mlg:5	I'm resolved!! All I have to do now is let my right foot do its best work!!	Ma décision est prise !! Je n'ai qu'à laisser mon pied droit faire son meilleur boulot !!	fait	
 KEISUKE_START.mlg:6	I don't know who you are, but you showed up at the perfect time... I was just looking for someone to battle!!	Je ne sais pas qui tu es, mais tu tombes à pic... J'avais justement envie d'un adversaire pour un combat !!	fait	
-KEISUKE_START.mlg:7	Good grief... why is it always 4WD drivers I have to deal with? I'm gonna gag.	Fait chier... Pourquoi je tombe toujours sur des 4WD... Ça me donne envie de gerber.	fait	
+KEISUKE_START.mlg:7	Good grief... why is it always 4WD drivers I have to deal with? I'm gonna gag.	Pfff... Pourquoi je tombe toujours sur des 4WD... J'en ai jusque-là.	fait	
 KEISUKE_START.mlg:8	It's our style to challenge them right in their own territory, even if the odds are against us.	C'est notre style : on choisit de faire la course sur le terrain de l'adversaire, même si ça nous désavantage.	fait	
 KEISUKE_START.mlg:9	I'm gonna show you that I'm on a whole different level than before...!!	Je vais te montrer que je suis bien différent de celui que tu as affronté avant... !!	fait	
-KEISUKE_START.mlg:10	I didn't think I'd be facing you in a rematch... But I'm winning this battle and moving on!!	Je ne pensais pas devoir affronter à nouveau un tel adversaire... Je vais gagner ce combat et passer à la suite !!	fait	
+KEISUKE_START.mlg:10	I didn't think I'd be facing you in a rematch... But I'm winning this battle and moving on!!	Je ne pensais pas devoir t'affronter à nouveau... Je vais gagner ce combat et passer à la suite !!	fait	
 KEISUKE_START.mlg:11	I'm not holding anything back... I'm going all out to win!!	Je ne vais pas te ménager... Je vais tout donner pour gagner !!	fait	
 KEISUKE_START.mlg:12	Watch closely... the true skill of Project D's ace.	Regarde bien de quoi est capable l'as du Projet D...	fait	
 KEISUKE_START.mlg:13	This is the perfect chance to see just how far my skills can go...!!	C'est l'occasion idéale pour tester jusqu'où mon talent peut aller... !!	fait	
-KEISUKE_START.mlg:14	Another Hachi-Roku... I really am destined to cross paths with it...	Encore le Hachi-Roku... On a vraiment un lien tous les deux, on dirait...	fait	
+KEISUKE_START.mlg:14	Another Hachi-Roku... I really am destined to cross paths with it...	Encore une Hachi-Roku... Faut croire que j'ai un lien avec elles...	fait	
 KEISUKE_START.mlg:15	Sorry, but you're gonna be my training partner!!	Désolé, mais tu vas me servir de partenaire d'entraînement !!	fait	
-KEISUKE_START.mlg:16	You're giving off a real big-shot vibe... I'm itching to take you on.	Tu dégages une vraie aura de gros bras, toi... J'ai hâte de me mesurer à toi.	fait	
+KEISUKE_START.mlg:16	You're giving off a real big-shot vibe... I'm itching to take you on.	Tu dégages une vraie aura de pointure, toi... J'ai hâte de me mesurer à toi.	fait	
 KEISUKE_START.mlg:17	Since I've got the chance, I'm gonna use every bit of the skills I've been training...!!	Puisque j'en ai l'occasion, je vais utiliser toute la technique que j'ai perfectionnée à l'entraînement... !!	fait	
 KEISUKE_START.mlg:18	I'm counting on you, FD... Your grit is everything to me...!!	Je compte sur toi, FD... Ta détermination, c'est tout ce qui m'importe... !!	fait	
 KEISUKE_START.mlg:19	I'm gonna beat you and become a pro... so get ready!!	Je vais te battre et devenir un pro... Prépare-toi !!	fait	
 KEISUKE_START.mlg:20	The legend of Project D, the strongest and fastest in Kanto... I'll be the one to create it!!	La légende du Projet D, le plus fort et le plus rapide de Kanto... c'est moi qui l'écrirai !!	fait	
 KEISUKE_START.mlg:21	This battle... it means something special to me. I'm definitely winning!!	Ce combat... il a une signification spéciale pour moi. Je vais absolument gagner !!	fait	
 KEISUKE_START.mlg:22	Let's see what you've really got... Don't disappoint me, okay...?	Voyons ce que tu as vraiment dans le ventre... Ne me déçois pas, hein... ?	fait	
-KEISUKE_START.mlg:23	I want to push the course as soon as possible... I'm already sick of all this mental training...!!	Je veux attaquer la course au plus vite... J'en ai marre de faire de l'entraînement mental... !!	fait	
+KEISUKE_START.mlg:23	I want to push the course as soon as possible... I'm already sick of all this mental training...!!	Je veux attaquer le parcours au plus vite... J'en ai marre de faire de l'entraînement mental... !!	fait	
 KEISUKE_START.mlg:24	I can feel it deep in my bones... I think I'm happier now than ever since Project D started.	Je sens l'excitation monter... Depuis le début du Projet D, c'est peut-être le moment où je suis le plus heureux.	fait	
 KEISUKE_START.mlg:25	I'll let you get a good look at it... the style of North Kanto's strongest, Project D!	Regarde bien le style du Projet D, le plus fort du Nord de Kanto.	fait	
-KEISUKE_START.mlg:26	Just as I thought... plenty of horsepower, and the suspension has no quirks... Thanks... That's a great FD, Kyoko!!	C'est ce que je pensais... la puissance est la et la suspension n'a aucun défaut... Merci... C'est une sacrée FD, Kyoko !!	fait	
+KEISUKE_START.mlg:26	Just as I thought... plenty of horsepower, and the suspension has no quirks... Thanks... That's a great FD, Kyoko!!	C'est ce que je pensais... la puissance est là et la suspension n'a aucun défaut... Merci... C'est une sacrée FD, Kyoko !!	fait	
 KEISUKE_START.mlg:27	I'm gonna settle this once and for all... to see which one of us is truly faster!!	On va régler ça une bonne fois pour toutes... on va voir qui est le plus rapide entre toi et moi... !!	fait	
 KEISUKE_START.mlg:28	A racer's instinct is to always settle who's the better one!!	L'instinct d'un pilote, c'est de toujours savoir qui est le meilleur !!	fait	
 KEISUKE_STRIDE.mlg:0	I got it!!	Je l'ai eu !!	fait	
 KEISUKE_STRIDE.mlg:1	Why, you!!	Espèce de... !!	fait	
-KEISUKE_STRIDE.mlg:2	You idiot... stop being so stubborn...!!	Quel idiot, il fait l'entêté... !!	fait	
+KEISUKE_STRIDE.mlg:2	You idiot... stop being so stubborn...!!	Quel idiot, il bloque bêtement... !!	fait	
 KEISUKE_STRIDE.mlg:3	You're wide open!!	Trop facile !!	fait	
 KEISUKE_STRIDE.mlg:4	I'm not gonna let you do whatever you want!!	Je ne te laisserai pas faire ce que tu veux !!	fait	
 KEISUKE_STRIDE.mlg:5	You're too slow!!	T'es trop lent !!	fait	
@@ -370,19 +370,19 @@ KEISUKE_STRIDE.mlg:6	Alright...!!	Allez, c'est parti... !!	fait
 KEISUKE_STRIDE.mlg:7	I'm not done yet!	Ce n'est pas encore fini !	fait	
 KEISUKE_STRIDE.mlg:8	Try and keep up if you can!!	Essaie de me suivre si tu en es capable !!	fait	
 KEISUKE_STRIDE.mlg:9	It's finally starting to feel right...	Ça commence enfin à prendre forme...	fait	
-KEISUKE_STRIDE.mlg:10	Alright! I passed him!!	C'est ça, je t'ai doublé !!	fait	
+KEISUKE_STRIDE.mlg:10	Alright! I passed him!!	Ouais, je l'ai doublé !!	fait	
 KEISUKE_STRIDE.mlg:11	It's over...!!	C'est fini... !!	fait	
 KEISUKE_STRIDE.mlg:12	Hell yeah!!	Ouais !!	fait	
 KEISUKE_STRIDE.mlg:13	This settles it.	Ça, c'est réglé.	fait	
 KEISUKE_STRIDE.mlg:14	There's no chance for you to overtake me again. This is my win!	Tu n'auras plus jamais l'occasion de me repasser. C'est moi qui gagne !	fait	
-KEISUKE_STRIDE.mlg:15	I could feel it! I knew I could do this!!	Je sentais que ça allait être serré, je savais qu'on pouvait y arriver !!	fait	
+KEISUKE_STRIDE.mlg:15	I could feel it! I knew I could do this!!	Je le sentais bien, je savais que ça passerait !!	fait	
 KEISUKE_STRIDE.mlg:16	I absolutely hate GT-Rs!!	Je déteste les GT-R !!	fait	
 KEISUKE_STRIDE.mlg:17	Alright... I pulled off the overtake!!	Bien... le dépassement est réussi !!	fait	
 KEISUKE_STRIDE.mlg:18	This is it!! I'm taking this line precisely!!	C'est ici !! Je vais viser pile-poil !!	fait	
 KEISUKE_STRIDE.mlg:19	Alright, here I go!!	Allez, c'est parti !!	fait	
 KEISUKE_STRIDE.mlg:20	I'll win this, even if it kills me!!	Je vais me battre jusqu'au bout pour gagner !!	fait	
 KEISUKE_STRIDE.mlg:21	You read it perfectly, Aniki!!	Ta lecture est pile dans le mille, Aniki !!	fait	
-KEISUKE_STRIDE.mlg:22	Incoming call... No oncoming traffic in the target area...!! Nice, Kenta... Just timing!!	Appel reçu... Pas de voiture en sens inverse dans la zone cible... !! Bien joue Kenta... Juste à temps !!	fait	
+KEISUKE_STRIDE.mlg:22	Incoming call... No oncoming traffic in the target area...!! Nice, Kenta... Just timing!!	Appel reçu... Pas de voiture en sens inverse dans la zone cible... !! Bien joué Kenta... Juste à temps !!	fait	
 KEISUKE_STRIDE.mlg:23	Alright! It worked, Kenta!!	Ouais ! Ça a marché, Kenta !!	fait	
 KEISUKE_STRIDE.mlg:24	Don't you dare hold back!	Ne te relâche pas !	fait	
 KEISUKE_STRIDE.mlg:25	Hey, what the hell?	Hé, c'est quoi ce délire ?	fait	
@@ -391,7 +391,7 @@ KEISUKE_STRIDE.mlg:27	I... I was just born this way...	C'est... inné, tu vois..
 KEISUKE_STRIDE.mlg:28	You... you just don't get it.	T'as rien compris...	fait	
 KEISUKE_TAGSTART.mlg:0	Hmph... You guys look tough... But neither he nor I are going to let you win that easily...	Hum... vous avez l'air coriaces... Mais lui et moi, on ne va pas vous laisser gagner si facilement...	fait	
 KEISUKE_TAGSTART.mlg:1	The two of us are Project D's double aces... I accept this battle!!	Nous sommes les deux as du Projet D... J'accepte ce défi !!	fait	
-KEISUKE_TAGSTART.mlg:2	Your partner... I wonder how far you can go against Aniki...	Ton partenaire... je me demande jusqu'où tu iras face à Aniki...	fait	
+KEISUKE_TAGSTART.mlg:2	Your partner... I wonder how far you can go against Aniki...	Ton partenaire... je me demande jusqu'où il ira face à Aniki...	fait	
 KEISUKE_TAGSTART.mlg:3	This is the battle Aniki chose... I'm just here to do the job I've been given.	Ce combat, c'est Aniki qui l'a choisi... Je n'ai qu'à faire mon boulot.	fait	
 KEISUKE_TAGSTART.mlg:4	You're unlucky to have challenged the Takahashi brothers... You'd better give it everything you've got.	Tu as eu bien de la malchance de défier les frères Takahashi... Fais de ton mieux, au moins.	fait	
 KEISUKE_TAGSTART.mlg:5	We've got the perfect snow conditions... There's... no reason to turn down this battle!!	Avec ces conditions de neige... je n'ai aucune raison... de refuser ce combat !!	fait	
@@ -400,13 +400,13 @@ KEISUKE_TAGSTARTMERGE.mlg:1	Let's show them the true strength of Project D's ace
 KEISUKE_TAGSTARTMERGE.mlg:2	You're really setting the mood... but we're the ones who are gonna win.	L'ambiance est pas mal, je dois l'admettre... mais c'est nous qui allons gagner.	fait	
 KEISUKE_TAGSTARTMERGE.mlg:3	With me and Aniki together, no one can stand against us...!!	Avec Aniki et moi ensemble, personne ne peut nous tenir tête... !!	fait	
 KEISUKE_TAGSTARTMERGE.mlg:4	This battle... is the perfect chance to test Aniki's theory of speed!!	Ce combat... c'est l'occasion idéale de tester la théorie de la vitesse d'Aniki !!	fait	
-KEISUKE_TAGSTARTMERGE.mlg:5	I'm counting on you... the fastest downhill street racer in North Kanto...!!	Je compte sur toi, le pilote de rue le plus rapide du Nord Kanto... !!	fait	
+KEISUKE_TAGSTARTMERGE.mlg:5	I'm counting on you... the fastest downhill street racer in North Kanto...!!	Je compte sur toi, le meilleur descendeur du Nord du Kanto... !!	fait	
 KEISUKE_TAGSTARTMERGE.mlg:6	Alright... This is my first time teaming up with you... Let's do this!!	Allez... c'est la première fois que je fais équipe avec toi... Je compte sur toi... !!	fait	
-KEISUKE_TAKEN.mlg:0	I see... That's more like it...	Je vois... C'est comme ça qu'on fait...	fait	
+KEISUKE_TAKEN.mlg:0	I see... That's more like it...	Je vois... Voilà qui est mieux...	fait	
 KEISUKE_TAKEN.mlg:1	Tch, not bad...	Tch, pas mal...	fait	
 KEISUKE_TAKEN.mlg:2	I'm not holding anything back either!!	Je ne vais pas non plus te ménager !!	fait	
 KEISUKE_TAKEN.mlg:3	What the...!! How is that even possible...!?	C'est quoi ça... !! Comment c'est possible... !?	fait	
-KEISUKE_TAKEN.mlg:4	He made it look like he was heading this way, then crossed the line while full braking!!	Il a fait semblant de prendre ce virage pour croiser sa trajectoire en plein freinage !!	fait	
+KEISUKE_TAKEN.mlg:4	He made it look like he was heading this way, then crossed the line while full braking!!	Il a fait mine d'aller d'un côté, puis il a croisé sa trajectoire en plein freinage !!	fait	
 KEISUKE_TAKEN.mlg:5	Since when!?	Depuis quand ?!	fait	
 KEISUKE_TAKEN.mlg:6	He passed me...!?	Il m'a dépassé... ?!	fait	
 KEISUKE_TAKEN.mlg:7	What...!?	Quoi... ?!	fait	
@@ -416,21 +416,21 @@ KEISUKE_TAKEN.mlg:10	He's catching up...!?	Il m'a rattrapé... !?	fait
 KEISUKE_TAKEN.mlg:11	Impossible... That can't be...!!	C'est pas possible... ça ne peut pas être ça... !!	fait	
 KEISUKE_TAKEN.mlg:12	Wha- What was that?!	Qu... Quoi !? C'était quoi, ça !!	fait	
 KEISUKE_TAKEN.mlg:13	What the hell...!?	C'est pas vrai... !?	fait	
-KEISUKE_TAKEN.mlg:14	Don't you fuck with me!!	Me fais pas chier, espèce de connard !!	fait	
+KEISUKE_TAKEN.mlg:14	Don't you fuck with me!!	Tu te fous de moi, enfoiré !!	fait	
 KEISUKE_TAKEN.mlg:15	This can't be... there's no way this is happening!!	C'est impossible... ça ne peut pas être vrai !!	fait	
 KEISUKE_TAKEN.mlg:16	Damn, so fast...!!	Merde, c'est trop rapide... !!	fait	
 KEISUKE_TAKEN.mlg:17	Damn it!!	Merde !!	fait	
 KEISUKE_TAKEN.mlg:18	Wh... what...!?	Quoi... quoi... !?	fait	
-KEISUKE_TAKEN.mlg:19	It was supposed to be a one-shot deal with everything on the line... but he's actually doing it!!	C'était censé être un coup de poker avec un risque énorme... mais il va assurer !!	fait	
+KEISUKE_TAKEN.mlg:19	It was supposed to be a one-shot deal with everything on the line... but he's actually doing it!!	C'était censé être un coup de poker avec un risque énorme... mais il l'a fait !!	fait	
 KEISUKE_TAKEN.mlg:20	You've gotta be kidding me!?	C'est pas vrai !?	fait	
 KEISUKE_TAKEN.mlg:21	This isn't a joke!!	C'est pas drôle !!	fait	
 KEISUKE_TAKEN.mlg:22	D...ammit...!!	Merde... !!	fait	
 KEISUKE_TAKEN.mlg:23	That chilled me to the bone!!	J'en ai eu une peur bleue !!	fait	
 KEISUKE_TAKEN.mlg:24	That's incredible... It's terrifying, it's freaking me out...!!	C'est incroyable... ça me donne des frissons de terreur... !!	fait	
 KEISUKE_TAKEN.mlg:25	Huh...? You've gotta be kidding me.	Hein... ? C'est pas vrai...	fait	
-KEISUKE_TAKEN.mlg:26	This guy... he's like a ghost...	Ce type... c'est comme un fantome...	fait	
+KEISUKE_TAKEN.mlg:26	This guy... he's like a ghost...	Ce type... c'est comme un fantôme...	fait	
 KEISUKE_TAKEN.mlg:27	Damn it... Don't screw with me...!!	Merde... Tu te fous de moi... !!	fait	
-KEISUKE_TAKEN.mlg:28	Grrr... Not yet... Don't underestimate the true power of me and the FD...!!	Grrr... Pas encore... Ne sous-estime pas la véritable puissance de moi et de la FD... !!	fait	
+KEISUKE_TAKEN.mlg:28	Grrr... Not yet... Don't underestimate the true power of me and the FD...!!	Grrr... Pas encore... Ne sous-estime pas la vraie force de la FD et moi... !!	fait	
 KEISUKE_TAKEN.mlg:29	You've gotta be kidding me... Not here!?	C'est pas vrai... Pas ici !?	fait	
-KEISUKE_TAKEN.mlg:30	And to think I actually let you pass...!!	Et dire que j'ai même fait un effort pour te laisser passer... !!	fait	
+KEISUKE_TAKEN.mlg:30	And to think I actually let you pass...!!	Et dire que c'est moi qui t'ai laissé passer... !!	fait	
 KEISUKE_TAKEN.mlg:31	Why, you!!	Espèce de... !!	fait	

@@ -47,6 +47,8 @@ Translation files are TSV (tab-separated, UTF-8) with columns `id | en | fr | st
 | `tableur.py` | Shared review table (`travail/id8_review.xlsx`, after `pages.py`): opened as a private Google Sheet, both translators write verdicts and comments in it; needs XlsxWriter | used for the first review round |
 | `lettrage.py` | Image lettering engine: reads the metal, rims and glow of the Japanese letters and lays them on ours; all `famille_*.py` since `bilans` use it | |
 | `verifier_coupes.py` | Finds lettering cut off at the edge of a sprite or texture (some false alarms) | |
+| `sous_titres.py` | Accented letters in the race subtitles: draws them into `id8sub.fnt` (`poser`, `retirer`, `planche`); `construire.py` also makes the exe load `id8sub.dll` when it is in the game copy | |
+| `accents.py` | Puts the accents back into French monologues written without them (`--essai` to preview), with the word list `accents_fr.txt` | to read again after |
 | `construire.py` | Applies translations to the game copy (`--langue en` or `fr`, `--restaurer`). Same Japanese text gets the same translation everywhere in the exe | tested in game |
 | `debogage.py` | Marks debug strings (never seen by players) as `ignorer` | |
 | `brouillon_gemma.py` | Local first draft (EN + FR) with Gemma 4 26B-A4B in LM Studio; lines get `statut` = `brouillon`, `note` = `gemma` | |
@@ -94,6 +96,7 @@ Images are rebuilt **from the game's own layers**, never by AI inpainting or mir
 - Always load one model at a time (the scripts unload everything before and after).
 
 ## Known constraints
-- Texts in the exe and monologues are **Shift-JIS**: no accented letters. French is written **without accents** there, unless we later remap unused glyphs in the font.
+- Texts in the exe are **Shift-JIS**: no accented letters. French is written **without accents** there.
+- Monologues are shown as race subtitles by `id8sub.dll`, which only takes ASCII bytes. Their French is written **with accents**: `outils/sous_titres.py poser` draws the accented letters into `id8sub.fnt` on the unused codes 1-31, and `construire.py` writes those codes (without that font, the accents are dropped).
 - Exe texts have a byte budget (`octets` column). Longer texts are moved automatically, but shorter is safer.
 - Keep printf codes (`%d`, `%s`, `%5d`…) and line breaks exactly as in the Japanese.

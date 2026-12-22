@@ -34,9 +34,11 @@ for p in sorted(glob.glob(os.path.join(R, 'traductions', 'exe', '*.tsv'))):
 # un texte japonais identique recoit la meme traduction partout dans l'exe (sauf lignes « ignorer »)
 src = original(cfg['exe'])
 par_jp, ignores = {}, set()
-for p in sorted(glob.glob(os.path.join(R, 'extraits', 'exe', '*.tsv'))):
-    t = os.path.join(R, 'traductions', 'exe', os.path.basename(p))
-    for e, l in zip(csv.DictReader(open(p, encoding='utf-8'), delimiter='\t'), csv.DictReader(open(t, encoding='utf-8'), delimiter='\t')):
+E = {e['id']: e for p in glob.glob(os.path.join(R, 'extraits', 'exe', '*.tsv')) for e in csv.DictReader(open(p, encoding='utf-8'), delimiter='\t')}
+for t in sorted(glob.glob(os.path.join(R, 'traductions', 'exe', '*.tsv'))):      # par id : les lots ne suivent pas forcement l'extraction ligne a ligne
+    for l in csv.DictReader(open(t, encoding='utf-8'), delimiter='\t'):
+        e = E.get(l['id'])
+        if e is None: continue
         if l['statut'] == 'ignorer': ignores.add(int(e['id'], 16))
         elif l['statut'] in STATUTS and l[args.langue]: par_jp.setdefault(e['japonais'].strip(), l[args.langue])
 avant = len(trad)
@@ -58,14 +60,31 @@ def filtre_refs():
 print('exe :', len(trad), 'textes', exe.injecter(src, os.path.join(J, cfg['exe']), trad, deplacer=not args.sans_deplacement, refs_donnees=filtre_refs()))
 print('exe, UTF-16 :', exe16.injecter(os.path.join(J, cfg['exe']), args.langue, STATUTS))
 print('exe, bulles :', bulles.patch_exe(os.path.join(J, cfg['exe'])))      # et outils/bulles.py poser pour les textes
+def brancher_sous_titres(chemin):
+    """Charge id8sub.dll (sous-titres des monologues) au demarrage : petit appel a LoadLibraryA avant le point d'entree d'origine."""
+    if not os.path.exists(os.path.join(J, 'id8sub.dll')): return 'id8sub.dll absent de la copie du jeu : pas de sous-titres'
+    import struct
+    with open(chemin, 'r+b') as f:
+        b = f.read(); pe = struct.unpack_from('<I', b, 0x3c)[0]; ep = struct.unpack_from('<I', b, pe + 0x28)[0]
+        STUB, CHAINE, ENTREE, LOADLIB = 0xA76740, 0xA76760, 0x9883B5, 0xF29180      # bourrage 0xCC en fin de .text ; IAT de LoadLibraryA
+        if ep == STUB: return 'deja branches'
+        if ep != ENTREE or b[STUB:STUB + 0x40] != b'\xcc' * 0x40: raise SystemExit('id8sub : autre version de l\'exe ?')
+        code = b'\x68' + struct.pack('<I', 0x400000 + CHAINE) + b'\xff\x15' + struct.pack('<I', LOADLIB) + b'\xe9' + struct.pack('<i', ENTREE - (STUB + 16))
+        f.seek(STUB); f.write(code); f.seek(CHAINE); f.write(b'id8sub.dll\0'); f.seek(pe + 0x28); f.write(struct.pack('<I', STUB))
+    return 'id8sub.dll charge au demarrage'
+print('exe, sous-titres :', brancher_sous_titres(os.path.join(J, cfg['exe'])))
 if args.monologues:
-    import mlg
+    import mlg, sous_titres
+    accents = sous_titres.present()
+    print('monologues :', 'accents par id8sub.fnt' if accents else 'sans accents (lancer outils/sous_titres.py poser pour les avoir)')
     etats = ('fait', 'doute', 'relu') + (('brouillon',) if args.monologues == 'brouillon' else ()); tr = {}
     for p in glob.glob(os.path.join(R, 'traductions', 'monologues', '*.tsv')):
         for l in csv.DictReader(open(p, encoding='utf-8'), delimiter='\t'):
             if l['statut'] in etats and l[args.langue].strip():
-                if not l[args.langue].isascii(): raise SystemExit(l['id'] + ' : caractere non ASCII')
-                f, k = l['id'].split(':'); tr.setdefault(f, {})[int(k)] = l[args.langue].replace('\r', '')
+                t = l[args.langue].replace('\r', '')
+                t = sous_titres.coder(t) if accents else sous_titres.sans_accents(t)       # accents : codes 1-31 de id8sub.fnt
+                if not t.isascii(): raise SystemExit(l['id'] + ' : caractere non ASCII')
+                f, k = l['id'].split(':'); tr.setdefault(f, {})[int(k)] = t
     n = 0
     for f in sorted(os.listdir(os.path.join(J, 'data', 'MONOLOGUE'))):
         rel = os.path.join('data', 'MONOLOGUE', f); rep = mlg.lire(original(rel))

@@ -13,7 +13,8 @@ Read `README.md` first. Then read `lots.md` and `glossaire.tsv` before translati
 - Translate from the **Japanese** source (`extraits/`), into **both** `en` and `fr` in the same pass (read the Japanese once).
 - Keep: logos, proper names (characters, teams, cars), place names in romaji (Akina, Usui, Myogi…), song titles, rank names. When unsure, check `glossaire.tsv` and add new terms there.
 - Keep printf codes (`%d`, `%s`, `%5d`…) in the same order, and keep line breaks (`\n`) where the layout needs them.
-- **Exe and monologues are Shift-JIS**: no accents. Write French without accents (e → e, a → a, c → c, oe → oe). English is plain ASCII.
+- **The exe is Shift-JIS**: no accents there. Write French without accents (é → e, à → a, ç → c, œ → oe). English is plain ASCII.
+- **Monologues**: write French **with** accents (é è à ù ê â î ô û ë ï ç, capitals É È À Ê Ç Â Î Ô Û). `construire.py` turns them into the codes that `id8sub.fnt` draws (`outils/sous_titres.py`), or drops them if the game copy has no such font. `outils/accents.py` puts accents back into French written without them (read the result again).
 - Respect the byte budget in `extraits/exe/*.tsv` (`octets`): 1 byte per ASCII character. Longer is allowed (the tool relocates it) but keep UI labels short.
 - Style: arcade game, short and punchy menus. Dialogue matches the character's voice (Bunta laconic, Keisuke cocky…), casual like the manga.
 - Debug strings (C-like, `getActor`, `->`, file names…): leave `en`/`fr` empty and put `ignorer` in `statut`.

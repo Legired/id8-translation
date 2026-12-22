@@ -1,5 +1,5 @@
 id	en	fr	statut	note
-NISEK_BEHIND.mlg:0	K-Keisuke... I'm gonna push it a little harder...	K... Keisuke... je vais pousser encore un peu...	fait	
+NISEK_BEHIND.mlg:0	K-Keisuke... I'm gonna push it a little harder...	K... Keisuke... Je vais pousser encore un peu...	fait	
 NISEK_BEHIND.mlg:0.2	O-okay.	O-ouais.	fait	seconde voix, Claude (Legired) 2026-12-22
 NISEK_BEHIND.mlg:1	D... Do you think I can drift like that too...?	Dis... tu crois que je pourrai déraper comme ça, moi aussi... ?	fait	
 NISEK_BEHIND.mlg:1.2	Forget it... You'd just crash anyway.	Laisse tomber... Tu finirais dans le décor.	fait	seconde voix, Claude (Legired) 2026-12-22
@@ -13,7 +13,7 @@ NISEK_BEHIND.mlg:6.2	I know, but... it won't go any faster!!	Je sais, mais... el
 NISEK_BEHIND.mlg:7	Don't you think we need to push it right to the edge of the course too?	On ne devrait pas attaquer nous aussi jusqu'au bord de la route ?	fait	
 NISEK_BEHIND.mlg:7.2	D-don't be stupid, easy for you to say!! There's no way I can pull off a miracle like that!!	T-tu te fous de moi, c'est facile à dire !! Je peux pas faire des miracles pareils !!	fait	seconde voix, Claude (Legired) 2026-12-22
 NISEK_BEHIND.mlg:8	At this rate, I'm gonna lose...	On... on va finir par perdre comme ça !	fait	
-NISEK_BEHIND.mlg:9	It's all over!!	C'est fini pour moi !!	fait	
+NISEK_BEHIND.mlg:9	It's all over!!	C'est fini !!	fait	
 NISEK_BEHIND.mlg:10	We're... at the end of the line!	On est... fichus !	fait	
 NISEK_BEHIND.mlg:11	Hey, what's going to happen to us now?	Hé, on va devenir quoi, nous ?	fait	
 NISEK_BEHIND.mlg:11.2	H-how should I know...!!	Q-qu'est-ce que j'en sais, moi... !!	fait	seconde voix, Claude (Legired) 2026-12-22
@@ -25,7 +25,7 @@ NISEK_BEHIND.mlg:15	That's so damn cool...	C'est d'un style mortel...	fait
 NISEK_BEHIND.mlg:16	Hmm...	Hmm...	fait	
 NISEK_BEHIND.mlg:17	Eeeek!	Waaaaah !	fait	
 NISEK_BEHIND.mlg:18	Scary!!	J'ai peur !!	fait	
-NISEK_BEHIND.mlg:19	There's no way he can turn at that speed...!?	Ah... il est impossible de prendre un virage à une telle vitesse... !?	fait	
+NISEK_BEHIND.mlg:19	There's no way he can turn at that speed...!?	Ah... c'est impossible de prendre un virage à une telle vitesse... !?	fait	
 NISEK_BEHIND.mlg:20	Gah...! What was that corner exit...!?	Gaah... c'est quoi cette sortie de virage... !?	fait	
 NISEK_BEHIND.mlg:21	That technique is insane...!! Who the hell is this guy...!?	Quelle technique incroyable... !! C'est qui ce type... !?	fait	
 NISEK_BEHIND.mlg:22	It's about time to call it quits... this fake business, too.	C'est l'heure de s'arrêter... ce métier d'imposteur.	fait	
@@ -39,7 +39,7 @@ NISEK_LEADER.mlg:3	At this pace, I might actually pull it off.	À ce rythme, on 
 NISEK_LEADER.mlg:4	Doesn't look like anyone's coming for now.	Pour l'instant, il n'a pas l'air de vouloir venir.	fait	
 NISEK_LEADER.mlg:5	Don't push yourself too hard...	Ne force pas trop...	fait	
 NISEK_LEADER.mlg:6	Don't you think... you should hurry up a bit more?	Tu ne devrais pas... te dépêcher un peu plus ?	fait	
-NISEK_LEADER.mlg:7	This is bad... he's getting closer!?	C'est pas vrai... il se rapproche de plus en plus !?	fait	
+NISEK_LEADER.mlg:7	This is bad... he's getting closer!?	C'est pas bon... il se rapproche de plus en plus !?	fait	
 NISEK_LEADER.mlg:7.2	Damn it! I'm flooring it, so why is he catching up!!	Merde ! J'ai le pied au plancher, pourquoi il me rattrape !!	fait	seconde voix, Claude (Legired) 2026-12-22
 NISEK_LEADER.mlg:8	Don't you think we look pretty cool...?	On n'est pas un peu stylés, tous les deux... ?	fait	
 NISEK_LEADER.mlg:8.2	Of course... We're Project D, after all.	Évidemment... On est le Projet D, quand même.	fait	seconde voix, Claude (Legired) 2026-12-22
@@ -55,9 +55,9 @@ NISEK_LEADER.mlg:15	Looking good.	Ça roule.	fait
 NISEK_LEADER.mlg:16	I might be able to do this!!	Je peux y arriver !!	fait	
 NISEK_LEADER.mlg:17	Huh? That guy is surprisingly slow...!	Hein ? Il est plus lent que prévu... !?	fait	
 NISEK_LEADER.mlg:18	Holy crap... we look way too cool...!!	C'est dingue... On est trop stylés... !!	fait	
-NISEK_PASSBEHIND.mlg:0	This is tough... This is definitely the most dangerous zone I've faced so far.	C'est coriace... C'est sans aucun doute la zone la plus dangereuse jusqu'ici.	fait	
+NISEK_PASSBEHIND.mlg:0	This is tough... This is definitely the most dangerous zone I've faced so far.	C'est coriace... c'est sans aucun doute la zone la plus dangereuse jusqu'ici.	fait	
 NISEK_PASSBEHIND.mlg:0.2	Push too hard and you'll get hurt... not that you're listening.	Si tu forces trop, tu vas te blesser... Bon, il ne m'écoute pas.	fait	seconde voix, Claude (Legired) 2026-12-22
-NISEK_PASSLEADER.mlg:0	Damn it! I won't let him catch up like this... Time to pull out... THAT...!!	Merde ! Je ne le laisserai pas me rattraper comme ça... Allez... on sort le truc... !!	fait	
+NISEK_PASSLEADER.mlg:0	Damn it! I won't let him catch up like this... Time to pull out... THAT...!!	Merde ! Je ne vais pas le laisser me rattraper comme ça... Allez... on sort le truc... !!	fait	
 NISEK_PASSLEADER.mlg:0.2	Huh!? What's THAT?	Hein !? Quel truc ?	fait	seconde voix, Claude (Legired) 2026-12-22
 NISEK_START.mlg:0	I don't feel like giving in... This is getting exciting!	Pas envie de céder, hein... Ça commence à devenir palpitant !	fait	
 NISEK_START.mlg:0.2	Whoa... he's totally playing the real thing.	Ouah... il se prend vraiment pour le vrai.	fait	seconde voix, Claude (Legired) 2026-12-22
@@ -75,12 +75,12 @@ NISEK_START.mlg:6	A... Anyway, escaping is the top priority!!	Quoi qu'il en soit
 NISEK_START.mlg:6.2	Uh-oh, it turned into a battle...	Aïe, ça tourne au duel...	fait	seconde voix, Claude (Legired) 2026-12-22
 NISEK_STRIDE.mlg:0	Now! Run for it!!	Maintenant, on file !!	fait	
 NISEK_STRIDE.mlg:1	That settles it...	C'est plié...	fait	
-NISEK_STRIDE.mlg:2	The difference in experience is showing.	L'écart d'expérience s'est fait sentir.	fait	
+NISEK_STRIDE.mlg:2	The difference in experience is showing.	L'expérience a fait la différence.	fait	
 NISEK_STRIDE.mlg:3	...How was I able to pull that off just now...?	... Pourquoi j'ai réussi à passer, là... ?	fait	
 NISEK_TAKEN.mlg:0	Eek!? You scared me!	Hiii ! Tu m'as fait peur !	fait	
 NISEK_TAKEN.mlg:1	He... he's too fast...!?	C'est... trop rapide... !?	fait	
 NISEK_TAKEN.mlg:2	I won't do it ever again! Please forgive me!	Je ne le ferai plus jamaiiis ! Pardonnez-moiii !	fait	
 NISEK_TAKEN.mlg:3	What!?	Quoi !?	fait	
 NISEK_TAKEN.mlg:3.2	No waaay!?	C'est pas vraiii !?	fait	seconde voix, Claude (Legired) 2026-12-22
-NISEK_TAKEN.mlg:4	...He just passed me so easily...	...Je me suis fait doubler sans aucune résistance...	fait	
-NISEK_TAKEN.mlg:5	Hieee! What kind of reckless move was that?!	Hiii ! C'est quoi cette attaque !?	fait	
+NISEK_TAKEN.mlg:4	...He just passed me so easily...	... Je me suis fait doubler sans aucune résistance...	fait	
+NISEK_TAKEN.mlg:5	Hieee! What kind of reckless move was that?!	Hiii ! C'est quoi cette entrée en virage !?	fait	

@@ -44,7 +44,7 @@ NISET_BEHIND.mlg:39	Crap... I'm being left behind!	C'est pas bon... il a pris la
 NISET_BEHIND.mlg:40	This is bad... If we try to win with technique, there's no way we can beat them...	C'est pas bon... Si on se bat sur la technique, on ne pourra jamais gagner...	fait	
 NISET_BEHIND.mlg:41	Can't we... do something about this?	Y'a pas... un moyen ?	fait	
 NISET_BEHIND.mlg:41.2	Well... I'd love to, but...	Ben... j'aimerais bien, mais...	fait	seconde voix, Claude (Legired) 2026-12-22
-NISET_BEHIND.mlg:42	That guy might be really fast...	Il est peut-être vraiment rapide...	fait	
+NISET_BEHIND.mlg:42	That guy might be really fast...	Ce type est peut-être super rapide...	fait	
 NISET_BEHIND.mlg:43	This is bad... I'm losing ground fast!?	C'est pas bon... il creuse l'écart de plus en plus !?	fait	
 NISET_BEHIND.mlg:43.2	I know, but... it won't go any faster!!	Je sais, mais... elle ne va pas plus vite !!	fait	seconde voix, Claude (Legired) 2026-12-22
 NISET_BEHIND.mlg:44	Don't you think we need to push it right to the edge of the course too?	On ne devrait pas attaquer nous aussi jusqu'au bord de la route ?	fait	
@@ -97,7 +97,7 @@ NISET_LEADER.mlg:26	Oh, for some reason the opponent is pulling away.	Oh, l'adve
 NISET_LEADER.mlg:27	Come on, where'd all that momentum go?	Allez, allez ! Elle est passée où, toute cette assurance que tu avais il y a un instant ?	fait	
 NISET_LEADER.mlg:28	It's not like we're winning these battles just because of our cars' combat power.	On ne gagne pas nos duels uniquement grâce à la puissance de nos voitures.	fait	
 NISET_LEADER.mlg:28.2	Yeah, yeah... It's technique, technique...	Ouais, ouais... C'est la technique, la technique...	fait	seconde voix, Claude (Legired) 2026-12-22
-NISET_LEADER.mlg:29	Keisuke... looks like that guy is a total amateur.	Keisuke... on dirait que de l'autre côté, c'est un vrai amateur.	fait	
+NISET_LEADER.mlg:29	Keisuke... looks like that guy is a total amateur.	Keisuke... on dirait que de l'autre côté, c'est un vrai débutant.	fait	
 NISET_LEADER.mlg:29.2	Yeah, the difference in technique really shows.	Ouais, la différence de technique saute aux yeux.	fait	seconde voix, Claude (Legired) 2026-12-22
 NISET_LEADER.mlg:30	That's too bad... I really wanted to show you more of my driving technique, but... I went and left you behind.	C'est dommage... J'aurais voulu te montrer davantage ma technique de conduite, mais je t'ai déjà distancé.	fait	
 NISET_LEADER.mlg:31	This is way too easy... You must be seriously pathetic.	C'est trop facile... T'es vraiment un nul.	fait	
@@ -131,7 +131,7 @@ NISET_LEADER.mlg:55	Aren't we... actually pretty fast?	On est... pas plutôt rap
 NISET_LEADER.mlg:55.2	Heh, of course... No ordinary street racer can match this speed.	Hé hé, évidemment... Aucun simple pilote de rue ne peut suivre ce rythme.	fait	seconde voix, Claude (Legired) 2026-12-22
 NISET_LEADER.mlg:56	You're underestimating Project D way too much.	Tu sous-estimes trop le Projet D.	fait	
 NISET_LEADER.mlg:57	Hmm...	Hmm...	fait	
-NISET_LEADER.mlg:58	You're on a roll.	Tu te débrouilles bien.	fait	
+NISET_LEADER.mlg:58	You're on a roll.	Ça roule.	fait	
 NISET_LEADER.mlg:59	I might be able to do this!!	Je peux y arriver !!	fait	
 NISET_LEADER.mlg:60	Huh? That guy's slower than I thought...!	Hein ? Il est plus lent que prévu... !?	fait	
 NISET_LEADER.mlg:61	Holy crap... we look way too cool...!!	C'est dingue... On est trop stylés... !!	fait	
@@ -139,7 +139,7 @@ NISET_PASSBEHIND.mlg:0	Tough... This is definitely the most dangerous zone I've 
 NISET_PASSBEHIND.mlg:0.2	Push too hard and you'll get hurt... not that you're listening.	Si tu forces trop, tu vas te blesser... Bon, il ne m'écoute pas.	fait	seconde voix, Claude (Legired) 2026-12-22
 NISET_PASSLEADER.mlg:0	Damn it! I won't let him catch up like this... Should I try... THAT...!!	Merde ! Je ne vais pas le laisser me rattraper comme ça... Allez... on sort le truc... !!	fait	
 NISET_PASSLEADER.mlg:0.2	Huh!? What's THAT?	Hein !? Quel truc ?	fait	seconde voix, Claude (Legired) 2026-12-22
-NISET_START.mlg:0	I'm not in the mood to give in... This is getting exciting!	Pas envie de céder... ça commence à devenir palpitant !	fait	
+NISET_START.mlg:0	I'm not in the mood to give in... This is getting exciting!	Pas envie de céder, hein... Ça commence à devenir palpitant !	fait	
 NISET_START.mlg:0.2	Whoa... he's totally playing the real thing.	Ouah... il se prend vraiment pour le vrai.	fait	seconde voix, Claude (Legired) 2026-12-22
 NISET_START.mlg:1	It can't be helped... I'll show you the true skill of Project D's ace!!	Je n'ai pas le choix... Je vais te montrer la véritable force de l'as du Projet D !!	fait	
 NISET_START.mlg:1.2	...even though we're fakes.	... même si on n'est que des imposteurs.	fait	seconde voix, Claude (Legired) 2026-12-22

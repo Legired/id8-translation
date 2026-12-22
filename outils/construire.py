@@ -84,10 +84,12 @@ if args.monologues:
                 t = l[args.langue].replace('\r', '')
                 t = sous_titres.coder(t) if accents else sous_titres.sans_accents(t)       # accents : codes 1-31 de id8sub.fnt
                 if not t.isascii(): raise SystemExit(l['id'] + ' : caractere non ASCII')
-                f, k = l['id'].split(':'); tr.setdefault(f, {})[int(k)] = t
+                f, k = l['id'].split(':'); k, _, b = k.partition('.')   # 'n' ou 'n.2' (seconde voix)
+                tr.setdefault(f, {})[(int(k), int(b or 1) - 1)] = t
     n = 0
     for f in sorted(os.listdir(os.path.join(J, 'data', 'MONOLOGUE'))):
         rel = os.path.join('data', 'MONOLOGUE', f); rep = mlg.lire(original(rel))
-        for k, t in tr.get(f, {}).items(): rep[k]['texte'] = t; n += 1
+        for (k, b), t in tr.get(f, {}).items():
+            (rep[k] if b == 0 else rep[k]['suite'][b - 1])['texte'] = t; n += 1
         mlg.ecrire(os.path.join(J, rel), rep)
     print('monologues :', n, 'repliques')

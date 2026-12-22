@@ -10,6 +10,7 @@ EVO5MAN_BEHIND.mlg:7	I'm gonna blast right past you with the power of this Evo!	
 EVO5MAN_BEHIND.mlg:8	Heh heh... I'm gonna have plenty of fun with you...!!	Hehe... Je vais bien m'amuser avec toi... !!	fait	
 EVO5MAN_BEHIND.mlg:9	Hey, hey! Stop wiggling your ass and playing around...!!	Allez, allez ! Arrête de te dandiner pour t'amuser... !!	fait	
 EVO5MAN_BEHIND.mlg:10	To be honest, I'm not really feeling this... Sorry, but...	Pour être honnête, ça me saoule. Désolé...	fait	
+EVO5MAN_BEHIND.mlg:10.2				
 EVO5MAN_BEHIND.mlg:11	You really want to win that badly, even bringing out a car like that...? You're acting way too high and mighty.	Tu veux gagner au point de sortir une caisse pareille... Tu te prends pour l'élite ou quoi ?	fait	
 EVO5MAN_BEHIND.mlg:12	The gap has become this huge... I'm gonna give them a piece of my mind when I get back.	Il y a une telle différence... Je vais devoir lui dire ses quatre vérités en rentrant.	fait	
 EVO5MAN_BEHIND.mlg:13	It's not like I have any reason to go out of my way to keep up with you... Heh.	De toute façon, je n'ai aucune raison de me donner du mal pour te suivre... Hehe.	fait	
@@ -81,6 +82,7 @@ EVO5MAN_LEADER.mlg:22	It's useless... I'm going to close off every single gap...
 EVO5MAN_LEADER.mlg:23	No matter how good you think you are, you can't beat my Evo...!!	Tu as beau avoir du talent, tu ne pourras jamais battre mon Evo... !!	fait	
 EVO5MAN_LEADER.mlg:24	What...? Was that all the energy you had?	C'est quoi ça... ? T'es plein de fougue seulement au début, ou quoi... ?	fait	
 EVO5MAN_LEADER.mlg:25	Some journalist wrote about it in a car magazine...	Un journaliste l'a écrit dans un magazine auto, je crois...	fait	
+EVO5MAN_LEADER.mlg:25.2				
 EVO5MAN_LEADER.mlg:26	What a complete coward.	Quelle mauviette, c'est pas possible !	fait	
 EVO5MAN_LEADER.mlg:27	That's pathetic...	C'est vraiment pathétique...	fait	
 EVO5MAN_LEADER.mlg:28	I'm gonna call you nothing but a pathetic loser...	Je vais t'appeler « la mauviette »...	fait	
@@ -114,7 +116,9 @@ EVO5MAN_LEADER.mlg:55	Heh heh heh...	Hi hi hi !	fait
 EVO5MAN_LEADER.mlg:56	Wheee!	Youhou !	fait	
 EVO5MAN_LEADER.mlg:57	Hyahhahaha!	Hyahhahaha !	fait	
 EVO5MAN_PASSBEHIND.mlg:0	You bastard... don't screw with me!! Is that your way of doing things!? Forcing such a reckless overtake...	Espèce de... tu te fous de moi !! C'est ça ta façon de conduire !? À me tasser comme un malade...	fait	
+EVO5MAN_PASSBEHIND.mlg:0.2				
 EVO5MAN_PASSLEADER.mlg:0	You idiot... don't you know who I am...!!	Espèce d'idiot... Tu ne sais pas qui je suis... !!	fait	
+EVO5MAN_PASSLEADER.mlg:0.2				
 EVO5MAN_SCOREBEHIND.mlg:0	What the hell is this... I hate this...	C'est quoi ce bordel... Ça me dégoûte...	fait	
 EVO5MAN_SCOREBEHIND.mlg:1	Am I the only one actually racing here...? That guy's all talk, too...	Je suis le seul à prendre ce combat au sérieux... Lui aussi, il ne fait que parler...	fait	
 EVO5MAN_SCOREBEHIND.mlg:2	Grrr...!! If I let him be, he just gets too cocky!!	Grrr... !! Je reste sage, et ils en profitent pour faire les malins !!	fait	

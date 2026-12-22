@@ -80,6 +80,7 @@ KYOICHI_LEADER.mlg:1	I was getting bored back home since there was no one left t
 KYOICHI_LEADER.mlg:2	Even against a Hachi-Roku, I'm going all out.	Même face à une Hachi-Roku, je roule à fond.	fait	
 KYOICHI_LEADER.mlg:3	I wouldn't go so far as to call it a long straight... but it's more than enough to pull away!!	Ce n'est pas ce qu'on appelle une longue ligne droite, mais... c'est largement assez pour s'échapper !!	fait	
 KYOICHI_LEADER.mlg:4	If you're obsessed with speed, in the end, all that matters is motorsport technique.	Si tu ne te concentres que sur la vitesse, au bout du compte, il n'y a que la technique du sport automobile qui compte.	fait	
+KYOICHI_LEADER.mlg:4.2				
 KYOICHI_LEADER.mlg:5	I won't hold back...	Je ne vais pas te ménager...	fait	
 KYOICHI_LEADER.mlg:6	Don't think you can overtake me that easily...	Ne crois pas que tu vas me dépasser si facilement...	fait	
 KYOICHI_LEADER.mlg:7	You're a little better than I thought...?	Tu sembles t'en sortir un peu... ?	fait	
@@ -161,6 +162,7 @@ KYOICHI_LEADER.mlg:82	Shall I explain it to you? The decisive difference between
 KYOICHI_PASSBEHIND.mlg:0	From here on, you'll need real power!! I'll show you, Kyoichi Sudo style-the formula for victory!!	À partir de maintenant, il faut de la vraie puissance !! Je vais te montrer l'équation de la victoire de Kyoichi Sudo !!	fait	
 KYOICHI_PASSLEADER.mlg:0	No matter how much you tune it, a Hachi-Roku is still just a Hachi-Roku!! I've got 350 horsepower over here!!	Peu importe tes tunings, au final, une Hachi-Roku reste une Hachi-Roku !! Moi, j'ai 350 chevaux !!	fait	
 KYOICHI_PASSLEADER.mlg:1	Exit the next corner and go full throttle!!	Sortie de virage, plein gaz !!	fait	
+KYOICHI_PASSLEADER.mlg:1.2				
 KYOICHI_SCOREBEHIND.mlg:0	This is my home turf... If I didn't give you a little handicap, it wouldn't even be a contest.	C'est mon terrain ici... Si je ne te donne pas un peu d'avance, la course ne va même pas valoir le coup.	fait	
 KYOICHI_SCOREBEHIND.mlg:1	This is no mere illusion... Now that I know for sure, I can go all out!!	Ce n'est plus une simple impression... Maintenant que je le sais, je vais y aller à fond !!	fait	
 KYOICHI_SCOREBEHIND.mlg:2	The one who's most pissed off at how this race is going... is ME...!!	C'est moi... qui suis le plus furieux de ce déroulement de course... !!	fait	

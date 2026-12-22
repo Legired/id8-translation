@@ -13,11 +13,14 @@ KOBA_BEHIND.mlg:10	In this section, I have enough breathing room to size up my o
 KOBA_BEHIND.mlg:11	Keep the distance... not too close, but not too far...	Garder une distance ni trop proche, ni trop loin...	fait	
 KOBA_BEHIND.mlg:12	I can tell you're hesitating just by watching from behind.	En te regardant par l'arrière, je vois bien que tu hésites.	fait	
 KOBA_BEHIND.mlg:13	Most cars flaunt their power with those tail-swinging dances... but...	La plupart des voitures croient étaler leur puissance en se dandinant de l'arrière... mais...	fait	
+KOBA_BEHIND.mlg:13.2				
 KOBA_BEHIND.mlg:14	It's nothing special... Not with technique like that.	C'est vraiment dérisoire... avec une technique pareille.	fait	
 KOBA_BEHIND.mlg:15	Whoa... you don't see a hill climb this sharp very often...	Ho... On ne voit pas souvent une montée aussi tranchante que ça...	fait	
 KOBA_BEHIND.mlg:16	I guess you're as good as they say...	Comme on pouvait s'y attendre... on dirait.	fait	
+KOBA_BEHIND.mlg:16.2				
 KOBA_BEHIND.mlg:17	What is this feeling...? Something's missing...!!	C'est quoi ce sentiment... ? Il manque quelque chose... !!	fait	
 KOBA_BEHIND.mlg:18	It's true that the more refined your driving becomes, the more understated it gets...	C'est vrai qu'une conduite, plus elle devient raffinée, plus elle en devient sobre...	fait	
+KOBA_BEHIND.mlg:18.2				
 KOBA_BEHIND.mlg:19	You're definitely fast, but you're boring as hell!!	C'est vrai que tu es rapide, mais c'est d'un ennui !	fait	
 KOBA_BEHIND.mlg:20	You're so clever it's anticlimactic!!	Tu es trop malin... ça en devient décevant !!	fait	
 KOBA_BEHIND.mlg:21	It's time to settle this.	C'est l'heure de passer aux choses sérieuses.	fait	
@@ -89,6 +92,7 @@ KOBA_LEADER.mlg:11	If it's just a repetitive cycle of letting the car drift and 
 KOBA_LEADER.mlg:12	If it's a battle of horsepower, there's no way the Lan Evo could lose.	Si c'est une question de puissance, il n'y a aucune chance que la Lan Evo perde.	fait	
 KOBA_LEADER.mlg:13	You're slow... Are you hiding your true strength?	T'es lent... Tu caches ton vrai niveau ?	fait	
 KOBA_LEADER.mlg:14	I think you're a good driver, but...	Je pense que tu es un bon pilote, mais...	fait	
+KOBA_LEADER.mlg:14.2				
 KOBA_LEADER.mlg:15	There's no way I can lose... Besides, I'm in an Evo!!	Je ne peux pas me permettre de perdre... surtout que j'ai une Lan Evo !	fait	
 KOBA_LEADER.mlg:16	I've already seen through your level...	J'ai déjà percé ton niveau...	fait	
 KOBA_LEADER.mlg:17	In a series of tight corners, the traction of 4WD is overwhelmingly superior.	Dans une succession de virages serrés, la motricité d'une 4WD est un énorme avantage.	fait	
@@ -111,12 +115,14 @@ KOBA_LEADER.mlg:33	They've reached their limit... In that case, I'm going all ou
 KOBA_LEADER.mlg:34	I never thought I'd be pushed this far.	Je ne pensais pas être acculé à ce point.	fait	
 KOBA_LEADER.mlg:35	He disappeared!? Did he do something...? Well, I'm not gonna let you get away with that!!	Il a disparu !? Il prépare un coup... Mais je ne le laisserai pas faire !!	fait	
 KOBA_LEADER.mlg:36	You're telling me you've made it this far with just this?	C'est donc avec ça que tu as réussi à gagner jusqu'ici ?	fait	
+KOBA_LEADER.mlg:36.2				
 KOBA_LEADER.mlg:37	Now you know your place...	Maintenant, tu connais tes limites...	fait	
 KOBA_LEADER.mlg:38	You're more fragile than I thought.	Tu es plus fragile que prévu.	fait	
 KOBA_LEADER.mlg:39	Tch, this battle's gone totally dead.	Tch, la course est devenue franchement ennuyeuse.	fait	
 KOBA_LEADER.mlg:40	I didn't even need to try that hard.	Je n'avais même pas besoin de me donner à fond.	fait	
 KOBA_LEADER.mlg:41	Idiot. With skills like that, it's not even worth talking about.	Imbécile, avec un niveau pareil, tu ne fais pas le poids.	fait	
 KOBA_LEADER.mlg:42	I don't feel anything extra from you...	Je ne ressens rien de plus chez toi...	fait	
+KOBA_LEADER.mlg:42.2				
 KOBA_LEADER.mlg:43	Let's get this over with...	On va en finir rapidement...	fait	
 KOBA_LEADER.mlg:44	This area isn't a place for country bumpkins.	Ce coin n'est pas fait pour les campagnards.	fait	
 KOBA_LEADER.mlg:45	Looks like you've finally realized just how amazing 246 is.	On dirait que tu as enfin compris à quel point le 246 est redoutable.	fait	

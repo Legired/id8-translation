@@ -22,6 +22,7 @@ OMIYA_BEHIND.mlg:19	You might think you've won, but I wouldn't be so sure. Downh
 OMIYA_BEHIND.mlg:20	I've let you have your moment... from here on, I'm serious.	Je t'ai laissé briller assez longtemps... maintenant, je passe aux choses sérieuses.	fait	
 OMIYA_BEHIND.mlg:21	I'm going to push it to the limit, shaving my margin down to the absolute edge!	Je vais attaquer la limite en réduisant ma marge au strict minimum !	fait	
 OMIYA_BEHIND.mlg:22	If I can get into the zone, it'll be fine, but if I mess up... it's all over.	Si j'arrive à entrer dans la zone, ça ira, mais si je me loupe, c'est fini pour moi...	fait	
+OMIYA_BEHIND.mlg:22.2				
 OMIYA_BEHIND.mlg:23	You probably won't ever feel this... this electric thrill... on a circuit race.	On ne doit pas connaître ça en course sur circuit... cette sensation électrisante...	fait	
 OMIYA_BEHIND.mlg:24	I'm glad I finally get a real fight.	Je suis ravi de pouvoir enfin faire une vraie course.	fait	
 OMIYA_BEHIND.mlg:25	So fast... damn it!!	Il est trop rapide... Merde !!	fait	
@@ -30,6 +31,7 @@ OMIYA_BEHIND.mlg:27	I underestimated you a little too much...!!	Je t'ai un peu s
 OMIYA_BEHIND.mlg:28	It doesn't look like I'll be able to pull ahead anytime soon...	Ça ne va pas être si facile de te dépasser...	fait	
 OMIYA_BEHIND.mlg:29	I can't let this drag on... I'm definitely ending this!!	Je ne peux pas laisser traîner ça... Je vais absolument en finir !!	fait	
 OMIYA_BEHIND.mlg:30	Team 246 has a certain pride...	La Team 246 a sa fierté...	fait	
+OMIYA_BEHIND.mlg:30.2				
 OMIYA_BEHIND.mlg:31	The finish line is close!! But it's not over yet, we're just getting started!!	La ligne d'arrivée est proche !! Mais c'est pas fini, tout se joue maintenant !!	fait	
 OMIYA_BEHIND.mlg:32	I'll just push past the limit with pure willpower...!!	Il suffit de repousser ses limites avec la rage au ventre... !!	fait	
 OMIYA_BEHIND.mlg:33	Born a man, a life without competition is as good as being dead!!	Quand on est né homme, une vie sans duel, c'est comme être mort !!	fait	
@@ -60,6 +62,7 @@ OMIYA_BEHIND.mlg:57	I've got no choice but to bet it all on this last chance!!	J
 OMIYA_BEHIND.mlg:58	Faster than I thought...	Tu es plus rapide que je ne le pensais...	fait	
 OMIYA_BEHIND.mlg:59	He's accelerating even more!? This smells totally fishy...!!	Il accélère encore !? Ça sent la triche à plein nez... !!	fait	
 OMIYA_BEHIND.mlg:60	The car is swaying strangely...	La voiture oscille bizarrement...	fait	
+OMIYA_BEHIND.mlg:60.2				
 OMIYA_BEHIND.mlg:61	So you're planning to win with cornering speed... I guess your driving style relies entirely on concentration and reflexes...	Il compte donc gagner sur la vitesse en virage... Un style de conduite fondé sur la concentration et les réflexes, je vois...	fait	
 OMIYA_BEHIND.mlg:62	He seems to have such a stubborn, fixed style, but in reality, he's colorless and flexible... There's an incredible intensity to this driving!!	On dirait qu'il a un style bien à lui, presque obstiné, mais en réalité, il est neutre et d'une souplesse totale... Cette conduite fait froid dans le dos !!	fait	
 OMIYA_BEHIND.mlg:63	It's bound to turn into a sprint... That guy in the lead is definitely going to make a burst at some point...!!	Ça va forcément se jouer au sprint... Celui qui est devant va forcément accélérer à un moment donné... !!	fait	
@@ -67,6 +70,7 @@ OMIYA_BEHIND.mlg:64	Something is happening beneath the surface... something...!!
 OMIYA_BEHIND.mlg:65	A one in five chance of winning, huh... You never know until you take the gamble...!!	Mes chances de gagner sont d'environ une sur cinq... On ne sait jamais avant d'avoir tenté le coup... !!	fait	
 OMIYA_BEHIND.mlg:66	It's hard to put him into words... It's like a black hole... He has this vast space that just greedily swallows everything up...!!	Il est difficile à décrire... On dirait un trou noir... Il a une telle envergure qu'il engloutit tout avec avidité... !!	fait	
 OMIYA_BEHIND.mlg:67	It's like a black hole... A space so vast it greedily absorbs everything... Transparent and colorless, flowing like water... so flexible...!!	C'est comme un trou noir... une telle capacité à tout absorber avec avidité... Il est neutre et souple comme l'eau qui coule... !!	fait	
+OMIYA_BEHIND.mlg:67.2				
 OMIYA_LEADER.mlg:0	I can't underestimate you... I felt something the moment I saw you.	Je ne peux pas te sous-estimer... Dès le premier regard, j'ai senti quelque chose.	fait	
 OMIYA_LEADER.mlg:1	I'll show you that your style won't work here in Kanagawa!!	Je vais te montrer que ça ne marche pas comme ça ici, à Kanagawa !!	fait	
 OMIYA_LEADER.mlg:2	Alright! I'm gonna give it everything I've got!!	Allez, on se donne à fond !!	fait	
@@ -75,6 +79,7 @@ OMIYA_LEADER.mlg:4	I'll show you just how good I really am...!!	Je vais voir ce 
 OMIYA_LEADER.mlg:5	Even if you make up for the difference in our cars, this course gives me the advantage.	Même en tenant compte de la différence de voitures, ce parcours est à mon avantage.	fait	
 OMIYA_LEADER.mlg:6	If you're watching your opponent, it means you haven't mastered your own pace...	Regarder l'adversaire, ça veut dire qu'on n'arrive pas à imposer son propre rythme...	fait	
 OMIYA_LEADER.mlg:7	That car... I have a feeling it's dangerous to keep staring at it...	Cette voiture... J'ai l'impression que c'est dangereux de rester à l'observer...	fait	
+OMIYA_LEADER.mlg:7.2				
 OMIYA_LEADER.mlg:8	I'm taking the lead here!!	Je vais prendre la tête ici !!	fait	
 OMIYA_LEADER.mlg:9	Think you can keep up!!	Tu vas pouvoir suivre !?	fait	
 OMIYA_LEADER.mlg:10	So he's watching from behind...	Il attend derrière pour voir...	fait	
@@ -141,6 +146,7 @@ OMIYA_LEADER.mlg:70	Are you syncing with your opponent's faster pace to push you
 OMIYA_LEADER.mlg:71	I can feel that the car behind me is barely keeping up... they're pushing themselves to the absolute limit.	Je sens bien que la voiture derrière moi essaie de me suivre de justesse, mais qu'elle est déjà à ses limites...	fait	
 OMIYA_LEADER.mlg:72	He's clearly pushed to his absolute limit, yet somehow... he's accelerating...!?	Il est clairement à bout de forces, et pourtant, je ne sais pas pourquoi, il accélère... !?	fait	
 OMIYA_PASSLEADER.mlg:0	From here on, I won't need the rearview mirror.	À partir d'ici, plus besoin du rétro.	fait	
+OMIYA_PASSLEADER.mlg:0.2				
 OMIYA_SCOREBEHIND.mlg:0	He's pretty tough, but not at a level I can't exploit...	C'est coriace, mais pas au point que je ne puisse pas en profiter...	fait	
 OMIYA_SCOREBEHIND.mlg:1	It's dangerous if things keep going like this... at least, that's my gut feeling.	Si ça continue comme ça, ça va devenir dangereux... C'est mon intuition, en tout cas...	fait	
 OMIYA_SCOREBEHIND.mlg:2	Tch... I can't even find my own rhythm...!!	Tch... Je n'arrive pas à imposer mon rythme... !!	fait	
@@ -174,6 +180,7 @@ OMIYA_SCORELEADERMERGE.mlg:5	Phew... I guess the difference in experience really
 OMIYA_START.mlg:0	It doesn't matter what the opponent's level is... I'm just going to drive my own way!!	Le niveau de l'adversaire n'a aucune importance... Je vais juste conduire à ma façon !!	fait	
 OMIYA_START.mlg:1	Don't think you can beat me like you did Kobayakawa...!!	Ne crois pas que tu pourras me battre comme tu as battu Kobayakawa... !!	fait	
 OMIYA_START.mlg:2	With all these opponents right in front of me...	Avec un adversaire pareil devant moi...	fait	
+OMIYA_START.mlg:2.2				
 OMIYA_START.mlg:3	I'm gonna bring out the best performance of my entire career today!	Aujourd'hui, je vais sortir la meilleure performance de toute ma carrière !	fait	
 OMIYA_START.mlg:4	This is a battle we absolutely cannot lose, for the sake of Team 246's pride!!	C'est un combat que je ne peux absolument pas perdre, pour l'honneur de la Team 246 !!	fait	
 OMIYA_START.mlg:5	I like your style... Team 246 will take you on without any tricks!!	Tu me plais bien... La Team 246 accepte le défi, sans artifices !!	fait	

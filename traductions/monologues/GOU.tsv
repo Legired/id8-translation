@@ -61,11 +61,13 @@ GOU_BEHIND.mlg:58	Don't get the wrong idea... I've still got plenty of throttle 
 GOU_BEHIND.mlg:59	He got the better of me... Is it even possible to recover from this...!?	Il m'a eu... Est-ce que je peux encore remonter la pente... !?	fait	
 GOU_BEHIND.mlg:60	Is there really such a thing as a car advantage...? Or is it just my own problem...? I'm starting to doubt everything...!!	Est-ce que la voiture a vraiment un avantage... ou est-ce que le problème vient de moi... Je commence sérieusement à douter de tout... !!	fait	
 GOU_BEHIND.mlg:61	Even so... what a smooth, effortless way that car drives...!!	Quoi qu'il en soit... quelle voiture... elle a l'air de rouler avec un tel plaisir... !!	fait	
+GOU_BEHIND.mlg:61.2				
 GOU_BEHIND.mlg:62	Right now, I just focus on my job without any extra stress... Right, Kubo!!	Pour l'instant, je me concentre sur mon boulot sans stress inutile... Pas vrai, Kubo !!	fait	
 GOU_BEHIND.mlg:63	It's frustrating... but now is not the time to push for a spurt...!!	C'est frustrant... mais ce n'est pas encore le moment de passer à la vitesse supérieure... !!	fait	
 GOU_BEHIND.mlg:64	I can feel it... I'm not losing. I'm just a little thrown off...	Je sens que je peux le faire... Je n'ai pas encore perdu. Je patine juste un peu...	fait	
 GOU_BEHIND.mlg:65	If it ends like this, then what... what have I been doing all this time...!!	Si ça s'arrête comme ça, je... pour quoi est-ce que j'ai fait tout ça jusqu'à présent... !!	fait	
 GOU_BEHIND.mlg:66	No choice but to face it... If this guy's better than me... flailing won't help.	Pas le choix, il faut assumer... Si ce type est meilleur que moi... se débattre ne sert à rien.	fait	
+GOU_BEHIND.mlg:66.2				
 GOU_BEHIND.mlg:67	The car is in great condition. Based on my feel, I should be able to set a really good time...	La voiture est en parfait état. D'après ce que je ressens, je devrais pouvoir sortir un très bon chrono...	fait	
 GOU_BEHIND.mlg:68	Aniki... If I only care about winning... is that not enough...!?	Aniki... Si je ne pense qu'à la victoire... ça ne suffit pas... !?	fait	
 GOU_BEHIND.mlg:69	If the NSX and I can't hold on against this full-throttle combat mode... then in that instant, this battle is over...	Si la NSX et moi ne tenons pas le coup face à son attaque à fond en mode combat... la bataille sera finie à cet instant...	fait	
@@ -77,6 +79,7 @@ GOU_BEHIND.mlg:74	I'll catch them completely off guard!! The other side must be 
 GOU_BEHIND.mlg:75	Not bad at all... That kid has his own unique sense and technique...!!	C'est du lourd... Ce gars a une sensibilité et une technique uniques... !!	fait	
 GOU_BEHIND.mlg:76	Keep going... I can't lose even a tenth of a second...!!	Avance... Je ne peux pas perdre un seul dixième de seconde... !!	fait	
 GOU_BEHIND.mlg:77	It's hard to drive behind this guy... anyone's rhythm would get thrown off...	C'est dur de rouler derrière lui... n'importe qui perdrait son rythme...	fait	
+GOU_BEHIND.mlg:77.2				
 GOU_BEHIND.mlg:78	I have to hold back for now... once he gets focused, there's no stopping him...	Je dois patienter pour l'instant... Quand il est concentré, on ne peut plus rien faire contre lui...	fait	
 GOU_BEHIND.mlg:79	This guy... is a far more terrifying opponent than I imagined...!!	Ce type... c'est un adversaire bien plus terrifiant que ce que j'imaginais... !!	fait	
 GOU_BEHIND.mlg:80	Heh heh... This is good. A masterpiece... Don't tell me... you actually intend to become a hero...?	Hé hé... ça, c'est fort, du grand art... Tu comptes vraiment... jouer les héros... ?	fait	
@@ -91,8 +94,11 @@ GOU_BEHIND.mlg:88	Even if it's just a tenth of a second at a time... keep gather
 GOU_BEHIND.mlg:89	If I don't push it... I'll fall behind...!! I have to push... it!!	Si je n'attaque pas... il va s'éloigner... !! Si je n'attaque... pas !!	fait	
 GOU_BEHIND.mlg:90	Maybe I've been unconsciously influenced by your values...	Je finis peut-être par être influencé par tes valeurs sans même m'en rendre compte...	fait	
 GOU_BEHIND.mlg:91	It's frustrating, but... it feels good too...	C'est frustrant, mais... c'est aussi un plaisir...	fait	
+GOU_BEHIND.mlg:91.2				
 GOU_BEHIND.mlg:92	This is... fun... It's not about logic...	C'est... génial... Ça ne s'explique pas...	fait	
+GOU_BEHIND.mlg:92.2				
 GOU_BEHIND.mlg:93	Past this corner... I'll make it up... One sure battle at a time...	Après ce virage... je reprends du temps... Un duel après l'autre, sans faute...	fait	
+GOU_BEHIND.mlg:93.2				
 GOU_BEHIND.mlg:94	It must be the same... for him too...	Ce doit être pareil... pour lui aussi...	fait	
 GOU_BEHIND.mlg:95	Heh heh... I wonder if Kubo is sulking right about now...	Hehe... Je me demande si Kubo est en train de bouder...	fait	
 GOU_BEHIND.mlg:96	No driver has ever looked down on the chief driver of Sidewinder like this... until now.	Personne ne s'était encore autant moqué du pilote en chef de Sidewinder...	fait	
@@ -174,8 +180,11 @@ GOU_LEADER.mlg:73	This is the ultimate stage. It would be such a waste to let it
 GOU_LEADER.mlg:74	Just express yourself however you want... freely... just enjoy the drive...!!	Exprime-toi comme tu veux... Libère-toi... Contente-toi de profiter de la course... !!	fait	
 GOU_LEADER.mlg:75	My blood is boiling...!!	Mon sang bout de l'excitation... !!	fait	
 GOU_LEADER.mlg:76	I feel like... while racing, I'm engaged in an incredibly intense exchange of communication with this guy...	J'ai l'impression... d'avoir une communication incroyablement intense avec lui... tout en pilotant.	fait	
+GOU_LEADER.mlg:76.2				
 GOU_LEADER.mlg:77	It's a good sign... If you only care about winning the battle... You don't need to see anything or know anything...	C'est une bonne tendance... Si le but est juste de gagner la bataille... Il n'y a pas besoin de regarder quoi que ce soit, ni de rien savoir...	fait	
+GOU_LEADER.mlg:77.2				
 GOU_LEADER.mlg:78	You might not realize it yourself... but deep inside, you have a powerful passion for racing...!!	Tu ne t'en rends peut-être pas compte toi-même... mais tu as une passion dévorante pour la course au fond de ton cœur... !!	fait	
+GOU_LEADER.mlg:78.2				
 GOU_LEADER.mlg:79	Your lack of understanding is both your strength and your limit.	Le fait que tu ne comprennes rien est ta force, mais c'est aussi ta limite.	fait	
 GOU_LEADER.mlg:80	I won't let my guard down... Even if I momentarily lose confidence and feel weak... there's no way a driver with that kind of speed could be weak.	Je ne baisserai pas ma garde... Même s'il a perdu confiance un moment et qu'il doute... un pilote aussi rapide ne peut pas être faible.	fait	
 GOU_SCOREBEHIND.mlg:0	I haven't lost... I'm just a little slow getting going... I'll turn it around from here.	Je n'ai pas perdu... Je suis juste un peu en retard... Je vais me reprendre.	fait	

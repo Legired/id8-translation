@@ -1,19 +1,26 @@
 id	en	fr	statut	note
 NISEK_BEHIND.mlg:0	K-Keisuke... I'm gonna push it a little harder...	K... Keisuke... je vais pousser encore un peu...	fait	
+NISEK_BEHIND.mlg:0.2				
 NISEK_BEHIND.mlg:1	D... Do you think I can drift like that too...?	Dis... tu crois que je pourrai déraper comme ça, moi aussi... ?	fait	
+NISEK_BEHIND.mlg:1.2				
 NISEK_BEHIND.mlg:2	This is bad... I'm being left behind!	C'est pas bon... il a pris la tête.	fait	
 NISEK_BEHIND.mlg:3	This is bad... If we try to win with technique, there's no way we can beat them...	C'est pas bon... Si on se bat sur la technique, on ne pourra jamais gagner...	fait	
 NISEK_BEHIND.mlg:4	Is there... no way to do something about this?	Y'a pas... un moyen ?	fait	
+NISEK_BEHIND.mlg:4.2				
 NISEK_BEHIND.mlg:5	That guy might be really fast...	Ce type est peut-être super rapide...	fait	
 NISEK_BEHIND.mlg:6	This is bad... I'm falling behind!	C'est pas bon... il creuse l'écart de plus en plus !?	fait	
+NISEK_BEHIND.mlg:6.2				
 NISEK_BEHIND.mlg:7	Don't you think we need to push it right to the edge of the course too?	On ne devrait pas attaquer nous aussi jusqu'au bord de la route ?	fait	
+NISEK_BEHIND.mlg:7.2				
 NISEK_BEHIND.mlg:8	At this rate, I'm gonna lose...	On... on va finir par perdre comme ça !	fait	
 NISEK_BEHIND.mlg:9	It's all over!!	C'est fini pour moi !!	fait	
 NISEK_BEHIND.mlg:10	We're... at the end of the line!	On est... fichus !	fait	
 NISEK_BEHIND.mlg:11	Hey, what's going to happen to us now?	Hé, on va devenir quoi, nous ?	fait	
+NISEK_BEHIND.mlg:11.2				
 NISEK_BEHIND.mlg:12	This is no good...	Ça, c'est pas bon...	fait	
 NISEK_BEHIND.mlg:13	I knew it would end up like this...	Je m'en doutais...	fait	
 NISEK_BEHIND.mlg:14	No way... is it the real deal?	Ce serait... le vrai ?	fait	
+NISEK_BEHIND.mlg:14.2				
 NISEK_BEHIND.mlg:15	That's so damn cool...	C'est d'un style mortel...	fait	
 NISEK_BEHIND.mlg:16	Hmm...	Hmm...	fait	
 NISEK_BEHIND.mlg:17	Eeeek!	Waaaaah !	fait	
@@ -23,18 +30,25 @@ NISEK_BEHIND.mlg:20	Gah...! What was that corner exit...!?	Gaah... c'est quoi ce
 NISEK_BEHIND.mlg:21	That technique is insane...!! Who the hell is this guy...!?	Quelle technique incroyable... !! C'est qui ce type... !?	fait	
 NISEK_BEHIND.mlg:22	It's about time to call it quits... this fake business, too.	C'est l'heure de s'arrêter... ce métier d'imposteur.	fait	
 NISEK_LEADER.mlg:0	Hey... is that car behind me still following me?	Hé... la voiture derrière nous colle encore ?	fait	
+NISEK_LEADER.mlg:0.2				
 NISEK_LEADER.mlg:1	It's not just the car's power that keeps us winning these battles.	On ne gagne pas nos duels uniquement grâce à la puissance de nos voitures.	fait	
+NISEK_LEADER.mlg:1.2				
 NISEK_LEADER.mlg:2	Keisuke... looks like that guy over there is a total amateur.	Keisuke... on dirait que de l'autre côté, c'est un vrai débutant.	fait	
+NISEK_LEADER.mlg:2.2				
 NISEK_LEADER.mlg:3	At this pace, I might actually pull it off.	À ce rythme, on pourrait bien s'en sortir.	fait	
 NISEK_LEADER.mlg:4	Doesn't look like anyone's coming for now.	Pour l'instant, il n'a pas l'air de vouloir venir.	fait	
 NISEK_LEADER.mlg:5	Don't push yourself too hard...	Ne force pas trop...	fait	
 NISEK_LEADER.mlg:6	Don't you think... you should hurry up a bit more?	Tu ne devrais pas... te dépêcher un peu plus ?	fait	
 NISEK_LEADER.mlg:7	This is bad... he's getting closer!?	C'est pas vrai... il se rapproche de plus en plus !?	fait	
+NISEK_LEADER.mlg:7.2				
 NISEK_LEADER.mlg:8	Don't you think we look pretty cool...?	On n'est pas un peu stylés, tous les deux... ?	fait	
+NISEK_LEADER.mlg:8.2				
 NISEK_LEADER.mlg:9	You've got some decent technique... but from our perspective, you're still amateurish.	Tu as pas mal de technique, mais... à nos yeux, tu manques encore de maturité.	fait	
 NISEK_LEADER.mlg:10	A... Alright, the finish line is almost here!!	Allez... l'arrivée est proche !!	fait	
+NISEK_LEADER.mlg:10.2				
 NISEK_LEADER.mlg:11	That was an easy win...	C'était trop facile...	fait	
 NISEK_LEADER.mlg:12	Aren't we... actually pretty fast?	On est... pas plutôt rapides, nous ?	fait	
+NISEK_LEADER.mlg:12.2				
 NISEK_LEADER.mlg:13	You're underestimating Project D way too much.	Tu sous-estimes trop le Projet D.	fait	
 NISEK_LEADER.mlg:14	Hmm...	Hmm...	fait	
 NISEK_LEADER.mlg:15	Looking good.	Ça roule.	fait	
@@ -42,14 +56,23 @@ NISEK_LEADER.mlg:16	I might be able to do this!!	Je peux y arriver !!	fait
 NISEK_LEADER.mlg:17	Huh? That guy is surprisingly slow...!	Hein ? Il est plus lent que prévu... !?	fait	
 NISEK_LEADER.mlg:18	Holy crap... we look way too cool...!!	C'est dingue... On est trop stylés... !!	fait	
 NISEK_PASSBEHIND.mlg:0	This is tough... This is definitely the most dangerous zone I've faced so far.	C'est coriace... C'est sans aucun doute la zone la plus dangereuse jusqu'ici.	fait	
+NISEK_PASSBEHIND.mlg:0.2				
 NISEK_PASSLEADER.mlg:0	Damn it! I won't let him catch up like this... Time to pull out... THAT...!!	Merde ! Je ne le laisserai pas me rattraper comme ça... Allez... on sort ça... !!	fait	
+NISEK_PASSLEADER.mlg:0.2				
 NISEK_START.mlg:0	I don't feel like giving in... This is getting exciting!	Pas envie de céder, hein... Ça commence à devenir palpitant !	fait	
+NISEK_START.mlg:0.2				
 NISEK_START.mlg:1	It can't be helped... I'll show you the true skill of Project D's ace!!	Je n'ai pas le choix... Je vais te montrer la véritable force de l'as du Projet D !!	fait	
+NISEK_START.mlg:1.2				
 NISEK_START.mlg:2	Damn it, no choice now, I'm going all out!!	Merde, tant pis, j'y vais à fond... !!	fait	
+NISEK_START.mlg:2.2				
 NISEK_START.mlg:3	Eek! He really did follow me!!	Hiii ! Je savais bien qu'il allait nous poursuivre !	fait	
+NISEK_START.mlg:3.2				
 NISEK_START.mlg:4	H-Hey!? That guy... he's totally fired up!	Hé... Hé ! Lui, il est à fond !	fait	
+NISEK_START.mlg:4.2				
 NISEK_START.mlg:5	He's chasing me again!!	Il nous poursuit encore !!	fait	
+NISEK_START.mlg:5.2				
 NISEK_START.mlg:6	A... Anyway, escaping is the top priority!!	Quoi qu'il en soit, la priorité c'est de s'enfuir !!	fait	
+NISEK_START.mlg:6.2				
 NISEK_STRIDE.mlg:0	Now! Run for it!!	Maintenant, on file !!	fait	
 NISEK_STRIDE.mlg:1	That settles it...	C'est plié...	fait	
 NISEK_STRIDE.mlg:2	The difference in experience is showing.	L'écart d'expérience s'est fait sentir.	fait	
@@ -58,5 +81,6 @@ NISEK_TAKEN.mlg:0	Eek!? You scared me!	Hiii ! Tu m'as fait peur !	fait
 NISEK_TAKEN.mlg:1	He... he's too fast...!?	C'est... trop rapide... !?	fait	
 NISEK_TAKEN.mlg:2	I won't do it ever again! Please forgive me!	Je ne le ferai plus jamaiiis ! Pardonnez-moiii !	fait	
 NISEK_TAKEN.mlg:3	What!?	Quoi !?	fait	
+NISEK_TAKEN.mlg:3.2				
 NISEK_TAKEN.mlg:4	...He just passed me so easily...	...Je me suis fait doubler sans aucune résistance...	fait	
 NISEK_TAKEN.mlg:5	Hieee! What kind of reckless move was that?!	Hiii ! C'est quoi cette attaque !?	fait	

@@ -21,7 +21,7 @@ accule acculé
 accules acculés
 accumule accumule|accumulé
 accumulee accumulée
-acharne acharné
+acharne acharne|acharné
 acharnee acharnée
 achete achète|acheté
 acquerir acquérir
@@ -470,7 +470,7 @@ egaler égaler
 egales égales
 egalite égalité
 ejecter éjecter
-elabore élaboré
+elabore élabore|élaboré
 elan élan
 elance élance|élancé
 elargie élargie
@@ -646,7 +646,7 @@ exterieur extérieur
 exterieure extérieure
 extreme extrême
 extremement extrêmement
-fache fâché
+fache fâche|fâché
 facilite facilité
 facon façon
 fatigue fatigue|fatigué
@@ -683,7 +683,7 @@ freres frères
 frolait frôlait
 frole frôle|frôlé
 froler frôler
-frustre frustré
+frustre frustre|frustré
 frustree frustrée
 fumee fumée
 fusee fusée
@@ -819,7 +819,6 @@ leger léger
 legere légère
 legerement légèrement
 legerete légèreté
-lethal létal
 libere libère|libéré
 lie lie|lié
 litteralement littéralement
@@ -933,7 +932,6 @@ paniques paniques|paniqués
 paraitre paraître
 paralyse paralyse|paralysé
 pardonne pardonne|pardonné
-pare paré
 parle parle|parlé
 particularite particularité
 particularites particularités
@@ -1325,7 +1323,7 @@ transforme transforme|transformé
 travaille travaille|travaillé
 travaillee travaillée
 trebucher trébucher
-trempe trempé
+trempe trempe|trempé
 tres très
 trompe trompe|trompé
 trompes trompes|trompés
@@ -1333,7 +1331,7 @@ trouve trouve|trouvé
 trouves trouves|trouvés
 truquee truquée
 unilaterale unilatérale
-use usé
+use use|usé
 uses usés
 utilise utilise|utilisé
 utilisee utilisée
@@ -1356,7 +1354,7 @@ viscerale viscérale
 visee visée
 visibilite visibilité
 voila voilà
-volatilise volatilisé
+volatilise volatilise|volatilisé
 vole vole|volé
 volonte volonté
 volontes volontés

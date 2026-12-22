@@ -1,34 +1,34 @@
 id	en	fr	statut	note
-SHINIGAMI_BEHIND.mlg:0	You've certainly got spirit.	Tu as de l'audace, c'est tout.	fait	
-SHINIGAMI_BEHIND.mlg:1	What a sore loser...	Quel acharné...	fait	
+SHINIGAMI_BEHIND.mlg:0	You've certainly got spirit.	Tu n'as que de l'audace.	fait	
+SHINIGAMI_BEHIND.mlg:1	What a sore loser...	Tu ne sais pas quand abandonner...	fait	
 SHINIGAMI_BEHIND.mlg:2	Hmph.	Hmpf.	fait	
 SHINIGAMI_BEHIND.mlg:3	Hmm...	Hmm...	fait	
 SHINIGAMI_BEHIND.mlg:4	I see...	Je vois...	fait	
 SHINIGAMI_BEHIND.mlg:5	Is that all you've got?	C'est tout ce que tu as ?	fait	
 SHINIGAMI_BEHIND.mlg:6	You're too slow.	Trop lent.	fait	
-SHINIGAMI_BEHIND.mlg:7	That's more like it...	C'est comme ça qu'il faut être...	fait	
-SHINIGAMI_BEHIND.mlg:8	One more... the next one's gonna be tough.	Encore un effort... le prochain va être dur.	fait	
+SHINIGAMI_BEHIND.mlg:7	That's more like it...	Voilà qui est mieux...	fait	
+SHINIGAMI_BEHIND.mlg:8	One more... the next one's gonna be tough.	Encore un coup... le prochain va faire mal.	fait	
 SHINIGAMI_BEHIND.mlg:9	That's it... keep it up...	C'est bien... Continue comme ça...	fait	
-SHINIGAMI_LEADER.mlg:0	How humble...	C'est touchant...	fait	
-SHINIGAMI_LEADER.mlg:1	It's not just this, is it?	Tu ne comptes pas t'arrêter là, si ?	fait	
+SHINIGAMI_LEADER.mlg:0	How humble...	Admirable...	fait	
+SHINIGAMI_LEADER.mlg:1	It's not just this, is it?	C'est pas tout ce que tu as dans le ventre, non ?	fait	
 SHINIGAMI_LEADER.mlg:2	Good grief...	Bon, bon...	fait	
 SHINIGAMI_LEADER.mlg:3	Are you afraid...?	Tu as peur... ?	fait	
-SHINIGAMI_LEADER.mlg:4	You're no fun...	Tu n'es pas marrant...	fait	
-SHINIGAMI_LEADER.mlg:5	Whoa, whoa...	Hé, he...	fait	
+SHINIGAMI_LEADER.mlg:4	You're no fun...	Tu ne joues pas le jeu...	fait	
+SHINIGAMI_LEADER.mlg:5	Whoa, whoa...	Hé, hé...	fait	
 SHINIGAMI_LEADER.mlg:6	Are you getting cold feet...?	Tu as pris peur... ?	fait	
-SHINIGAMI_LEADER.mlg:7	Pathetic...	Inutile...	fait	
+SHINIGAMI_LEADER.mlg:7	Pathetic...	Nul...	fait	
 SHINIGAMI_LEADER.mlg:8	Heh.	Pff.	fait	
-SHINIGAMI_LEADER.mlg:9	Ho...	Ho...	fait	
+SHINIGAMI_LEADER.mlg:9	Ho...	Tiens donc...	fait	
 SHINIGAMI_START.mlg:0	This is just the perfect warm-up.	C'est parfait pour s'échauffer.	fait	
 SHINIGAMI_START.mlg:1	That's more like it... otherwise, it wouldn't be any fun.	C'est comme ça que ça devient intéressant...	fait	
 SHINIGAMI_START.mlg:2	I'm not letting you off easy...	Je ne te laisserai pas repartir comme ça...	fait	
-SHINIGAMI_STRIDE.mlg:0	This is just a warm-up...!!	Ceci n'est qu'un simple échauffement... !!	fait	
+SHINIGAMI_STRIDE.mlg:0	This is just a warm-up...!!	Ce n'est qu'un petit bonjour... !!	fait	
 SHINIGAMI_STRIDE.mlg:1	No time to be looking away.	T'as pas le temps de regarder ailleurs.	fait	
 SHINIGAMI_STRIDE.mlg:2	You piece of trash!!	Espèce de déchet !!	fait	
 SHINIGAMI_STRIDE.mlg:3	Too bad, but this is goodbye!!	C'est dommage, mais c'est l'heure des adieux !!	fait	
 SHINIGAMI_STRIDE.mlg:4	You were unlucky.	Tu n'as pas eu de chance.	fait	
 SHINIGAMI_TAKEN.mlg:0	Do you really think you can escape...?	Tu crois vraiment que tu vas pouvoir t'échapper... ?	fait	
-SHINIGAMI_TAKEN.mlg:1	You've really done it now.	Tu as osé faire ça !	fait	
-SHINIGAMI_TAKEN.mlg:2	I've been given the cold shoulder, huh...	On m'a rejeté si froidement...	fait	
-SHINIGAMI_TAKEN.mlg:3	So, you thought that would work?	Tu pensais vraiment réussir ton coup avec ça ?	fait	
-SHINIGAMI_TAKEN.mlg:4	That's right... try running for your life!!	C'est vrai... essaie de t'enfuir de toutes tes forces !!	fait	
+SHINIGAMI_TAKEN.mlg:1	You've really done it now.	Comment oses-tu me faire ça !	fait	
+SHINIGAMI_TAKEN.mlg:2	I've been given the cold shoulder, huh...	On m'a repoussé sans ménagement...	fait	
+SHINIGAMI_TAKEN.mlg:3	So, you thought that would work?	C'est ça que tu appelles viser ?	fait	
+SHINIGAMI_TAKEN.mlg:4	That's right... try running for your life!!	C'est ça... essaie de fuir de toutes tes forces !!	fait	

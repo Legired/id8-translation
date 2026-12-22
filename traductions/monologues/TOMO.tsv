@@ -14,9 +14,9 @@ TOMO_BEHIND.mlg:11	Looks like you've got nothing but guts...	On dirait que tu n'
 TOMO_BEHIND.mlg:12	So, you've got no fear, huh... I used to be the same way, but you can't win races with just that...	Un vrai casse-cou, hein... J'étais pareil autrefois, mais ça ne suffit pas pour gagner une course...	fait	
 TOMO_BEHIND.mlg:13	You're too naive, thinking you can win with driving that mediocre... way too naive...	Tu crois vraiment pouvoir me battre avec une conduite pareille... C'est trop naïf... Trop naïf...	fait	
 TOMO_BEHIND.mlg:14	To be honest, I have no idea what the President is thinking...	Pour être honnête, je ne comprends pas trop ce que le patron a en tête...	fait	
-TOMO_BEHIND.mlg:14.2				
+TOMO_BEHIND.mlg:14.2	He probably knows I'm stuck in a rut and is trying to give me a change of pace...	Il sait sans doute que je tourne en rond, et il essaie de me changer les idées...	fait	seconde voix, Claude (Legired) 2026-12-22
 TOMO_BEHIND.mlg:15	The ability to set up a car from scratch... precise tire management... and driving without putting too much strain on the car just to finish the race...	La capacité de préparer une voiture à partir de zéro... une gestion rigoureuse des pneus... et une conduite qui n'épuise pas la machine pour finir la course...	fait	
-TOMO_BEHIND.mlg:15.2				
+TOMO_BEHIND.mlg:15.2	It's all experience. Becoming a racer taught me a lot.	Tout vient de l'expérience. En devenant pilote de course, j'ai appris énormément.	fait	seconde voix, Claude (Legired) 2026-12-22
 TOMO_BEHIND.mlg:16	Your suspension is well-tuned, but you can't hide how much you're struggling...	La suspension est bien préparée, mais tu n'arrives pas à cacher tes difficultés...	fait	
 TOMO_BEHIND.mlg:17	Your corner entry is pretty good... but you're still clearly just an amateur.	L'entrée en virage est plutôt bonne... mais tu ne sors pas encore du niveau amateur.	fait	
 TOMO_BEHIND.mlg:18	You're fast, but... that's about it.	C'est rapide, c'est vrai... mais ça s'arrête là.	fait	
@@ -115,7 +115,7 @@ TOMO_LEADER.mlg:31	I won't hold back until the very end... I'm going to leave yo
 TOMO_LEADER.mlg:32	If I'm in front, the gap will be crystal clear. I know exactly what your car is capable of!!	Si je suis devant, l'écart sera évident. Je connais à 100 % le potentiel de ta voiture !!	fait	
 TOMO_LEADER.mlg:33	The pace is faster than I thought... But I can easily shave off another 2 seconds!!	Le rythme est plus rapide que prévu... Mais moi, je peux facilement gagner encore 2 secondes !!	fait	
 TOMO_LEADER.mlg:34	The car behind me has better gear transitions...	La voiture derrière moi a de meilleurs enchaînements de rapports...	fait	
-TOMO_LEADER.mlg:34.2				
+TOMO_LEADER.mlg:34.2	The corners I take in second... he's taking in first...	Les virages que je prends en deuxième... lui les prend en première...	fait	seconde voix, Claude (Legired) 2026-12-22
 TOMO_LEADER.mlg:35	Once we enter this narrow section... there won't be any more points to overtake!! This is my win!!	Une fois passé dans cette section étroite... il n'y aura plus aucun point de dépassement !! C'est ma victoire !!	fait	
 TOMO_LEADER.mlg:36	I won, but... I didn't expect it to be such a close race...	J'ai gagné, c'est vrai... mais je ne pensais pas que la victoire serait aussi serrée...	fait	
 TOMO_LEADER.mlg:37	Just a little more until the finish line!! I'm not letting my guard down, I'm gonna get this job done!!	Encore un petit effort avant l'arrivée !! Je vais faire mon travail sans me relâcher !!	fait	
@@ -143,7 +143,7 @@ TOMO_LEADER.mlg:58	I knew I would win from the very beginning... This is only na
 TOMO_LEADER.mlg:59	If you're frustrated by a loss... then thinking about why it happened and using that to reach the next level-that is the true spirit of Todo School.	Si tu trouves ça frustrant de perdre... réfléchir à la raison de ta défaite et s'en servir pour passer au niveau supérieur, c'est ça le véritable esprit du Todo Juku.	fait	
 TOMO_LEADER.mlg:60	From here on, it's more about instinct... or maybe just a matter of personal taste.	À partir de là, ça devient une question d'instinct... ou peut-être juste une question de goût personnel.	fait	
 TOMO_LEADER.mlg:61	If he were the President... if he were the President, I guess he'd say something like this...	Le patron... le patron dirait sans doute quelque chose comme ça...	fait	
-TOMO_LEADER.mlg:61.2				
+TOMO_LEADER.mlg:61.2	"""Quit being such a spoiled brat""... like that..."	« Arrête de faire l'enfant gâté »... un truc comme ça...	fait	seconde voix, Claude (Legired) 2026-12-22
 TOMO_LEADER.mlg:62	Take this as your chance to graduate from the mountain passes and come to the circuit... You've got something special...	Profite de cette occasion pour quitter les cols et viens sur circuit... Tu as un vrai potentiel...	fait	
 TOMO_LEADER.mlg:63	You have no idea what reality is like. The struggle at my level isn't as easy as you think!!	Tu ne comprends rien à la réalité. Ce que j'endure à mon niveau n'a rien d'aussi facile que tu l'imagines !!	fait	
 TOMO_LEADER.mlg:64	To be honest, speed on the pass is decided by the car... Up until now, you were just along for the ride.	Pour être honnête, la vitesse dans les cols se décide avec la voiture... Jusqu'ici, tu ne faisais que te laisser porter par elle...	fait	
@@ -200,7 +200,7 @@ TOMO_TAKEN.mlg:8	He pulled a reverse play here!? That was deliberate... that guy
 TOMO_TAKEN.mlg:9	Wh-at...!?	Quoi... ?!	fait	
 TOMO_TAKEN.mlg:10	Ugh... I can't believe I'm getting overtaken here...	Argh... Je n'arrive pas à croire que tu me dépasses juste ici...	fait	
 TOMO_TAKEN.mlg:11	Following me on this pitch-black road with the headlights turned off...!! You got me. I've never seen or heard of anything like this before!	Me suivre sur cette route plongée dans le noir complet en éteignant ses phares... !! Je me suis fait avoir. C'est du jamais vu, je n'ai jamais rien entendu de tel !	fait	
-TOMO_TAKEN.mlg:11.2				
+TOMO_TAKEN.mlg:11.2	It's an outlandish ninja tactic you could only pull off on the street.	C'est une tactique de ninja complètement folle, possible seulement sur route.	fait	seconde voix, Claude (Legired) 2026-12-22
 TOMO_TAKEN.mlg:12	What?! Dammit!!	Quoi !? Merde !!	fait	
 TOMO_TAKEN.mlg:13	What!?	Quoi !?	fait	
 TOMO_TAKEN.mlg:14	What!?	Quoi !?	fait	

@@ -35,7 +35,7 @@ DAIKI_BEHIND.mlg:32	This makes it look like I'm the one struggling...	On dirait 
 DAIKI_BEHIND.mlg:33	This level is enough to hold his own in a Todo School battle!! Just who the hell is this guy!?	Il a le niveau pour participer aux combats du Todo Juku sans problème !! C'est qui ce type, bordel !?	fait	
 DAIKI_BEHIND.mlg:34	I'm pretty shaken up... Has anyone outside Todo School ever reached this level!?	Ça me fait un sacré choc... Y a-t-il déjà eu quelqu'un, en dehors du Todo Juku, capable d'atteindre ce niveau !?	fait	
 DAIKI_BEHIND.mlg:35	Even so...!? That guy's got some serious mental strength.	Quand même... ! Quel mental d'acier.	fait	
-DAIKI_BEHIND.mlg:35.2				
+DAIKI_BEHIND.mlg:35.2	No matter how much pressure I put on, I get nothing back.	J'ai beau mettre la pression, ça ne donne rien.	fait	seconde voix, Claude (Legired) 2026-12-22
 DAIKI_BEHIND.mlg:36	Was he hiding his hand on purpose...!? No, that shouldn't be possible.	Il cachait son jeu exprès... !? Non, ce n'est pas possible.	fait	
 DAIKI_BEHIND.mlg:37	Oh no!! I might have... just made a mistake I can never take back...!!	C'est pas vrai !! Je crois que... j'ai fait une erreur irréparable... !!	fait	
 DAIKI_BEHIND.mlg:38	!! I forced that impossible line way too hard!	!! J'ai trop forcé sur une trajectoire impossible !	fait	
@@ -82,11 +82,11 @@ DAIKI_BEHIND.mlg:78	The brake release point... is terrifyingly perfect...!!	Le p
 DAIKI_BEHIND.mlg:79	The point where you start braking is deeper than mine, and your heel-and-toe engine braking is pro-level!!	Le point de freinage est plus loin que le mien, et ta maîtrise du heel-and-toe est digne d'un pro !!	fait	
 DAIKI_LEADER.mlg:0	So, the FD is my opponent... This might actually be a little fun.	Une FD en face... Je pourrais bien m'amuser un peu.	fait	
 DAIKI_LEADER.mlg:1	Putting me in front... are you serious?	Me mettre devant... Tu es sérieux ?	fait	
-DAIKI_LEADER.mlg:1.2				
+DAIKI_LEADER.mlg:1.2	Even without that, I've got the home advantage here... You're pretty sure of yourself!!	Même sans ça, c'est moi qui joue à domicile... T'as une sacrée confiance en toi !!	fait	seconde voix, Claude (Legired) 2026-12-22
 DAIKI_LEADER.mlg:2	Of all things, a Hachi-Roku... There's no way that junk engine can keep up with me.	Une Hachi-Roku, en plus... Avec un moteur de pacotille pareil, tu ne pourras jamais me suivre.	fait	
 DAIKI_LEADER.mlg:3	I'll show you what Todo School is really capable of!!	Je vais te montrer ce que vaut vraiment le Todo Juku !!	fait	
 DAIKI_LEADER.mlg:4	Something's not right... This was way too easy.	Il y a quelque chose qui cloche... C'est beaucoup trop facile.	fait	
-DAIKI_LEADER.mlg:4.2				
+DAIKI_LEADER.mlg:4.2	He shouldn't be that much of a pushover...	Il ne devrait pas être aussi facile que ça...	fait	seconde voix, Claude (Legired) 2026-12-22
 DAIKI_LEADER.mlg:5	I can't stand that flashy, shallow attitude...	Je ne supporte pas ce genre d'attitude superficielle...	fait	
 DAIKI_LEADER.mlg:6	Thinking normally, there's no way I could ever be overtaken.	Logiquement, il est impossible que tu me doubles.	fait	
 DAIKI_LEADER.mlg:7	I'll have to show them what real speed is all about...	Je vais devoir lui montrer ce que signifie la vraie vitesse, sans aucune retenue...	fait	
@@ -105,10 +105,10 @@ DAIKI_LEADER.mlg:19	I'm gonna cross the finish line just like this!!	Je vais fra
 DAIKI_LEADER.mlg:20	I can't shake him...!! Unbelievable... Is he evolving miraculously, pulled along by my driving!?	Je n'arrive pas à le semer... !! C'est pas vrai... Il progresse comme par miracle en suivant ma conduite !?	fait	
 DAIKI_LEADER.mlg:21	What the hell...!? He's keeping up with this pace, which is several levels faster than before...!!	C'est quoi ce délire... !? Il arrive à me suivre avec un rythme bien plus rapide qu'avant... !!	fait	
 DAIKI_LEADER.mlg:22	I should have already figured out the limit of this guy's speed in the early stages...	J'avais pourtant cerné sa vitesse maximale dès le début...	fait	
-DAIKI_LEADER.mlg:22.2				
+DAIKI_LEADER.mlg:22.2	I'm definitely going faster than that right now... There's no way he can keep up... So why is he still there!?	Là, je roule forcément plus vite que ça... Il ne peut pas suivre... Alors pourquoi il est encore là !?	fait	seconde voix, Claude (Legired) 2026-12-22
 DAIKI_LEADER.mlg:23	Wasn't he already at his limit!? Now I'm the one being pushed!!	Il était pas censé être à fond !? C'est moi qui me retrouve acculé !!	fait	
 DAIKI_LEADER.mlg:24	I don't know what's got you so hyped... but don't even think about trying to overtake me.	Je ne sais pas ce qui te donne autant d'énergie... mais ne rêve même pas de me dépasser.	fait	
-DAIKI_LEADER.mlg:24.2				
+DAIKI_LEADER.mlg:24.2	Talk about arrogance!!	Quelle prétention !!	fait	seconde voix, Claude (Legired) 2026-12-22
 DAIKI_LEADER.mlg:25	Me getting overtaken... even if the heavens and earth were turned upside down, it would never happen!!	Que je me fasse doubler... même si le monde s'écroulait, c'est impossible !!	fait	
 DAIKI_LEADER.mlg:26	Am I being cornered...!? Me!?	Je suis en train de me faire acculer, moi... !?	fait	
 DAIKI_LEADER.mlg:27	I can't tell how much more power they have... By all rights, this race should have been decided a long time ago!!	Je n'arrive pas à voir la limite de son talent... Normalement, le combat aurait déjà dû être terminé !!	fait	
@@ -156,7 +156,7 @@ DAIKI_LEADER.mlg:68	I'm not so easy to beat with half-assed skills.	On ne me bat
 DAIKI_LEADER.mlg:69	How do you predict this battle will go...	Comment va tourner ce duel...	fait	
 DAIKI_LEADER.mlg:70	With a gap this big... it feels like I'm just bullying someone weak. It's a bad feeling...	Avec un tel écart... j'ai l'impression de m'en prendre à quelqu'un de faible, c'est vraiment désagréable...	fait	
 DAIKI_PASSBEHIND.mlg:0	I've seen enough... both the car's power and your skill as a driver!!	J'ai pu voir ce que ça valait... tant la puissance de ta voiture que ton talent de pilote !!	fait	
-DAIKI_PASSBEHIND.mlg:0.2				
+DAIKI_PASSBEHIND.mlg:0.2	Knowing all that, I'll still say it: I'm the faster one!!	Et en sachant tout ça, je le dis quand même : c'est moi le plus rapide !!	fait	seconde voix, Claude (Legired) 2026-12-22
 DAIKI_SCOREBEHIND.mlg:0	Hmph... I didn't expect to be left in the dust.	Hum... Je ne m'attendais pas à me faire distancer.	fait	
 DAIKI_SCOREBEHIND.mlg:1	I won't allow any more of this arrogance...	Je ne te permettrai pas d'être aussi arrogant...	fait	
 DAIKI_SCOREBEHIND.mlg:2	Me losing...? Even if the world turned upside down, it would be impossible!!	Que je puisse perdre... même si le monde s'écroulait, ce serait impossible !!	fait	
@@ -193,7 +193,7 @@ DAIKI_START.mlg:2	My Civic is the ultimate Type R.	Ma Civic est la plus puissant
 DAIKI_START.mlg:3	The suspension on my EK is Todo Special spec... It's tuned to be unbeatable, no matter who I'm racing.	La suspension de mon EK est en version spéciale Todo... Elle est réglée pour ne perdre face à personne.	fait	
 DAIKI_START.mlg:4	To be honest, I don't even need to try... because it was obvious from the start that I'd win.	Honnêtement, j'arrive pas à me motiver... Je sais déjà que c'est moi qui vais gagner.	fait	
 DAIKI_START.mlg:5	If I know my opponent is high level, I can adjust my driving accordingly...	Si je sais que le niveau de l'adversaire est élevé, je peux m'adapter en conséquence...	fait	
-DAIKI_START.mlg:5.2				
+DAIKI_START.mlg:5.2	I'll prove it right now...!!	Je vais te le prouver tout de suite... !!	fait	seconde voix, Claude (Legired) 2026-12-22
 DAIKI_START.mlg:6	The biggest reason I lost was because I let my guard down... I'm going all out until the very end!!	La seule raison de ma défaite, c'était de baisser ma garde... Cette fois, j'y vais à fond jusqu'au bout !!	fait	
 DAIKI_START.mlg:7	I won't let them look down on Todo School any longer... I will definitely win!!	Je ne laisserai plus personne sous-estimer le Todo Juku... Je vais absolument gagner !!	fait	
 DAIKI_START.mlg:8	Let's get started. First, show me your driving technique... shaking you off comes after that.	On commence. D'abord, montre-moi ta technique de conduite... Te semer, ça viendra après.	fait	

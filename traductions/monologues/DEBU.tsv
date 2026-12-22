@@ -34,7 +34,7 @@ DEBU_BEHIND.mlg:31	There's no doubt the engine is acting up!	C'est clair que le 
 DEBU_BEHIND.mlg:32	Huh? Th-this isn't how it was supposed to be...	Hein ? Ce... ce n'est pas censé se passer comme ça...	fait	
 DEBU_BEHIND.mlg:33	How did it end up like this?	Pourquoi ça a fini comme ça...	fait	
 DEBU_BEHIND.mlg:34	Hii-! No way, I'm losing my cool!	Hiii ! C'est mort, j'ai perdu mes moyens...	fait	
-DEBU_BEHIND.mlg:34.2				
+DEBU_BEHIND.mlg:34.2	Ugh, how uncool.	Ouh, la honte.	fait	seconde voix, Claude (Legired) 2026-12-22
 DEBU_BEHIND.mlg:35	Th-this can't be true!	C'est... c'est pas possible !	fait	
 DEBU_BEHIND.mlg:36	What's wrong with me...? I feel like I'm getting tired...	Qu'est-ce qui m'arrive... J'ai l'impression d'être un peu fatigué.	fait	
 DEBU_BEHIND.mlg:37	That's strange... I don't seem to be in the zone today.	C'est bizarre... on dirait que je ne suis pas dans mon assiette aujourd'hui.	fait	
@@ -59,16 +59,16 @@ DEBU_BEHIND.mlg:55	Whoa!	Oh la là !	fait
 DEBU_BEHIND.mlg:56	He... He's driving way too fast...!?	T-trop rapide... !?	fait	
 DEBU_BEHIND.mlg:57	I'm gonna overtake you... on the straightaway past this corner...!!	Je vais te doubler... dans la ligne droite après ce virage... !!	fait	
 DEBU_BEHIND.mlg:58	Haha, so fast... Are you really going to try and keep up with that?	T-trop rapide... Je dois suivre ça ?	fait	
-DEBU_BEHIND.mlg:58.2				
+DEBU_BEHIND.mlg:58.2	No need to panic... I-it's only just started.	Pas de panique... Ç-ça ne fait que commencer.	fait	seconde voix, Claude (Legired) 2026-12-22
 DEBU_BEHIND.mlg:59	From the looks of it, you don't seem very fast.	À première vue, tu n'as pas l'air si rapide que ça.	fait	
 DEBU_BEHIND.mlg:60	Looks like my opponent's got some skill too.	On dirait que l'adversaire se débrouille pas mal non plus.	fait	
 DEBU_BEHIND.mlg:61	You're only good at blocking... pfft.	T'es doué pour bloquer, au moins... pffft.	fait	
 DEBU_BEHIND.mlg:62	Ah... didn't you brake a little too early?	Ah... t'as pas freiné un peu trop tôt ?	fait	
-DEBU_BEHIND.mlg:62.2				
+DEBU_BEHIND.mlg:62.2	N-no... I was just focusing on the corner exit.	N-non... Je privilégiais juste la sortie de virage.	fait	seconde voix, Claude (Legired) 2026-12-22
 DEBU_BEHIND.mlg:63	It's only for now... I'm gonna overtake you later.	C'est juste pour l'instant... Je vais te doubler plus tard, hein ?	fait	
 DEBU_BEHIND.mlg:64	Wait... is this getting bad?	Dis-moi... ça sent mauvais, non ?	fait	
 DEBU_BEHIND.mlg:65	The finish line is getting close, but...	L'arrivée approche, mais...	fait	
-DEBU_BEHIND.mlg:65.2				
+DEBU_BEHIND.mlg:65.2	Can you be quiet!? I still have to hold back here!!	Tu peux te taire !? Là, il faut encore patienter !!	fait	seconde voix, Claude (Legired) 2026-12-22
 DEBU_BEHIND.mlg:66	Uh oh... isn't this getting a little bad?	Dis donc... ça devient un peu chaud, non ?	fait	
 DEBU_BEHIND.mlg:67	Too fast... There's no way I can catch up!?	C'est trop rapide... C'est impossible de le rattraper !?	fait	
 DEBU_BEHIND.mlg:68	I can't even see him anymore...	Je ne le vois plus du tout...	fait	
@@ -86,7 +86,7 @@ DEBU_LEADER.mlg:3	Think you can keep up!! Full braking, straight from the circui
 DEBU_LEADER.mlg:4	The long straight ahead is my chance. I'm going all out!	La longue ligne droite qui arrive, c'est ma chance : je vais le semer !	fait	
 DEBU_LEADER.mlg:5	That corner where I went for full braking... my heart was pounding like crazy. But man, I think I pulled off a seriously tight entry.	L'entrée en freinage à bloc dans ce virage... j'ai eu le cœur qui battait la chamade. Je crois que j'ai fait une entrée incroyable, à la limite...	fait	
 DEBU_LEADER.mlg:6	It looks like we're neck and neck, but I'm not even pushing it yet.	On dirait qu'on est à égalité, mais je ne me donne pas encore à fond.	fait	
-DEBU_LEADER.mlg:6.2				
+DEBU_LEADER.mlg:6.2	Oh really? Guess I worried for nothing.	Ah bon ? Je me suis inquiété pour rien.	fait	seconde voix, Claude (Legired) 2026-12-22
 DEBU_LEADER.mlg:7	You're no match for someone trained on the circuit...	Tu n'es pas de taille face à moi, j'ai été entraîné sur circuit...	fait	
 DEBU_LEADER.mlg:8	Hehehe... how's that? There's no way you can keep up with... Huh?	Hi hi hi hi... Alors, qu'est-ce que t'en dis ? Tu ne peux pas me suivre... Hein ?	fait	
 DEBU_LEADER.mlg:9	Heh heh heh... I'll make sure you lose sight of me in no time.	Shi-shi-shi... Tu vas bientôt me perdre de vue.	fait	
@@ -151,31 +151,31 @@ DEBU_LEADER.mlg:67	My bad! I'm just too fast!!	Désolé d'être aussi rapide !!	
 DEBU_LEADER.mlg:68	Reality isn't that easy!!	La réalité, c'est pas si simple !!	fait	
 DEBU_LEADER.mlg:69	I hate to say it, but with your technique... I don't think you'll ever post a decent time on the circuit.	Sans vouloir te vexer, avec ta technique... je pense que tu ne feras jamais de bons temps sur circuit.	fait	
 DEBU_LEADER.mlg:70	If you're a street racer, shouldn't you be on a circuit instead...?	Si t'es un vrai pilote de rue, tu devrais plutôt aller sur circuit...	fait	
-DEBU_LEADER.mlg:70.2				
+DEBU_LEADER.mlg:70.2	Racers say one day at the circuit is worth way more than ten trips to the pass, you know...	Même les pilotes de course le disent : une journée sur circuit vaut bien plus que dix sorties sur les cols...	fait	seconde voix, Claude (Legired) 2026-12-22
 DEBU_LEADER.mlg:71	Hmm, this guy's making some pretty good moves.	Hmm, il assure pas mal en entrée de virage, celui-là.	fait	
 DEBU_LEADER.mlg:72	Is... is he keeping up with my exit speed...?	Tu... tu arrives à me suivre en sortie de virage... ?	fait	
 DEBU_LEADER.mlg:73	Ah, my bad... I didn't realize there was such a gap in our driving.	Ah, je suis désolé... Je ne pensais pas qu'il y aurait une telle différence de niveau en conduite.	fait	
 DEBU_LEADER.mlg:74	He's right on my tail... what the hell?	Il me suit... C'est quoi ce délire ?	fait	
-DEBU_LEADER.mlg:74.2				
+DEBU_LEADER.mlg:74.2	You're imagining it... That's impossible.	Tu te fais des idées... C'est impossible.	fait	seconde voix, Claude (Legired) 2026-12-22
 DEBU_LEADER.mlg:75	Pfft, you're too slow...	Pff, il est trop lent, lui...	fait	
 DEBU_LEADER.mlg:76	What's with that slowness...? Is that the best they can do?	C'est quoi cette lenteur... C'est tout ce qu'il a dans le ventre ?	fait	
 DEBU_LEADER.mlg:77	Looks like you've still got plenty of room to spare...	On dirait que tu as encore de la marge...	fait	
-DEBU_LEADER.mlg:77.2				
+DEBU_LEADER.mlg:77.2	I'm keeping plenty of margin... I'm nowhere near the limit.	Je garde une bonne marge... Je suis loin de la limite.	fait	seconde voix, Claude (Legired) 2026-12-22
 DEBU_LEADER.mlg:78	Your entry speed is way too slow. Unlike mine, anyway.	Il entre trop lentement dans les virages, contrairement à moi.	fait	
-DEBU_LEADER.mlg:78.2				
+DEBU_LEADER.mlg:78.2	Sure, but... don't lump me in with those mountain-pass racers... heh heh heh	C'est vrai, mais... ne me mets pas dans le même sac que ces pilotes des cols... hé hé hé	fait	seconde voix, Claude (Legired) 2026-12-22
 DEBU_LEADER.mlg:79	You really can feel the gap between the haves and the have-nots, can't you?	On voit bien qu'on n'est pas du même monde, hein ?	fait	
 DEBU_LEADER.mlg:80	It'd be too bad if I actually started trying.	Ce serait cruel de m'y mettre pour de vrai.	fait	
 DEBU_LEADER.mlg:81	I should go a little easier on you... hehe.	Il faut que je me retienne un peu pour toi... hihi.	fait	
 DEBU_LEADER.mlg:82	There's no way you're gonna overtake me, right...?	J'espère que tu ne vas pas me dépasser... ?	fait	
 DEBU_LEADER.mlg:83	Hey... the car behind us is gone.	Hé... la voiture de derrière a disparu ?	fait	
-DEBU_LEADER.mlg:83.2				
+DEBU_LEADER.mlg:83.2	Don't be silly, that can't... He's really gone!?	Dis pas de bêtises, c'est impossi... Il a vraiment disparu !?	fait	seconde voix, Claude (Legired) 2026-12-22
 DEBU_LEADER.mlg:84	Your skills really are amazing. They're at their absolute limit over there.	Ton talent est vraiment incroyable. De l'autre côté, ils sont à bout de souffle.	fait	
-DEBU_LEADER.mlg:84.2				
+DEBU_LEADER.mlg:84.2	Well, I'm especially fast even on the circuit... It's not fair to compare us.	Bah, même sur circuit, je suis particulièrement rapide... Ce serait cruel de comparer.	fait	seconde voix, Claude (Legired) 2026-12-22
 DEBU_LEADER.mlg:85	I pulled away! I pulled away! Serves you right!!	Je t'ai décroché, je t'ai décroché ! Bien fait pour toi !!	fait	
 DEBU_LEADER.mlg:86	You're going too far... You must be feeling pretty miserable right about now.	Tu y vas fort... Il doit se sentir minable, à l'heure qu'il est.	fait	
 DEBU_LEADER.mlg:87	People without talent will never get anywhere, no matter how much they drive.	Ceux qui n'ont pas de talent peuvent rouler autant qu'ils veulent, ça ne sert à rien.	fait	
 DEBU_LEADER.mlg:88	I can't show off my technique if you're that far away!	Si tu es aussi loin, je ne peux pas te montrer ma technique.	fait	
-DEBU_LEADER.mlg:88.2				
+DEBU_LEADER.mlg:88.2	Then maybe I'll ease off the gas as a favor... pfff	Alors je vais peut-être lever le pied pour lui faire une fleur... pfff	fait	seconde voix, Claude (Legired) 2026-12-22
 DEBU_LEADER.mlg:89	This is getting intense!	C'est un suspense à couper le souffle !	fait	
 DEBU_LEADER.mlg:90	He's right behind me!?	Il est juste derrière moi !?	fait	
 DEBU_LEADER.mlg:91	You're making me wait a long time... This isn't even a race anymore... pffft.	Tu me fais attendre bien longtemps... À ce rythme-là, ça ne sera même pas une vraie bataille... pffft.	fait	
@@ -183,20 +183,20 @@ DEBU_LEADER.mlg:92	That guy... I bet his face is bright red right about now... *
 DEBU_LEADER.mlg:93	The opponent's car can't keep up at all!	La voiture de l'adversaire ne peut pas du tout me suivre !	fait	
 DEBU_LEADER.mlg:94	"Man, this ""relaxed education"" is terrifying."	Ouah... la jeunesse d'aujourd'hui, ça fait peur.	fait	
 DEBU_LEADER.mlg:95	Ugh... the lateral G-force is insane...!!	Argh... la force latérale est incroyable... !!	fait	
-DEBU_LEADER.mlg:95.2				
+DEBU_LEADER.mlg:95.2	Heh heh heh, my handling really is top-class, right!?	Hé hé hé, mon pilotage est vraiment de premier ordre, hein !?	fait	seconde voix, Claude (Legired) 2026-12-22
 DEBU_LEADER.mlg:96	Hehe... looks like that guy is doing all he can just to keep up...	Hi hi... On dirait qu'il fait de son mieux juste pour essayer de me suivre...	fait	
-DEBU_LEADER.mlg:96.2				
+DEBU_LEADER.mlg:96.2	Of course! He and I understand driving on totally different levels!	Évidemment ! Lui et moi, on ne comprend pas du tout le pilotage au même niveau !	fait	seconde voix, Claude (Legired) 2026-12-22
 DEBU_LEADER.mlg:97	Time to pluck these low-tier street racers... there.	Je plume les pilotes de rue de bas étage, là... voilà.	fait	
 DEBU_LEADER.mlg:98	On a circuit, you'd definitely be lapped... So lame.	Sur circuit, tu prendrais un tour à coup sûr... Trop naze.	fait	
 DEBU_LEADER.mlg:99	You're just gonna say the horsepower difference was too much, aren't you!! (lol)	Tu vas encore sortir la même excuse bidon en disant que la puissance de nos caisses est trop différente !!	fait	
 DEBU_PASSBEHIND.mlg:0	Hey, listen...	Dis donc...	fait	
-DEBU_PASSBEHIND.mlg:0.2				
+DEBU_PASSBEHIND.mlg:0.2	Sorry, but... could you not talk to me for a while? I can't concentrate.	Désolé, mais... tu peux arrêter de me parler un moment ? Je n'arrive pas à me concentrer.	fait	seconde voix, Claude (Legired) 2026-12-22
 DEBU_PASSBEHIND.mlg:1	You're really motivated... to take that on.	Il va le faire... ce truc-là.	fait	
-DEBU_PASSBEHIND.mlg:1.2				
+DEBU_PASSBEHIND.mlg:1.2	Sure am... Here comes my secret move... the ultra... mega... super-late braking!!	Et comment... Voici ma botte secrète... l'ultra... méga... freinage super tardif !!	fait	seconde voix, Claude (Legired) 2026-12-22
 DEBU_PASSLEADER.mlg:0	I've really gained some confidence in my technique now!	Je commence vraiment à avoir confiance en ma technique !	fait	
-DEBU_PASSLEADER.mlg:0.2				
+DEBU_PASSLEADER.mlg:0.2	That driver might quit racing from the shock...	Ce pilote va peut-être arrêter de courir sous le choc...	fait	seconde voix, Claude (Legired) 2026-12-22
 DEBU_PASSLEADER.mlg:1	You're really motivated... to take that on.	Il va le faire... ce truc-là.	fait	
-DEBU_PASSLEADER.mlg:1.2				
+DEBU_PASSLEADER.mlg:1.2	Sure am... Here comes my secret move... the ultra... mega... super-late braking!!	Et comment... Voici ma botte secrète... l'ultra... méga... freinage super tardif !!	fait	seconde voix, Claude (Legired) 2026-12-22
 DEBU_START.mlg:0	Total focus, 120 percent. Like diving into turn one on a circuit...	Concentration à 120 % ! Comme au premier virage d'un circuit...	fait	
 DEBU_START.mlg:1	There's no way I'd lose, not after all my training at circuit track days!	Je me suis entraîné en sessions de roulage sur circuit, c'est impossible que je perde !	fait	
 DEBU_START.mlg:2	If you think you can keep up with me, you're dead wrong! I'm gonna leave you in my dust!!	Tu crois pouvoir me suivre ? Tu te trompes lourdement ! Je vais te laisser loin derrière !!	fait	
@@ -204,14 +204,14 @@ DEBU_START.mlg:3	You're in luck, because you get to witness my super technique!	
 DEBU_START.mlg:4	I'll show you what real braking looks like, something you'd never see on a mountain pass.	Je vais te montrer ce qu'est le vrai freinage, un truc que tu ne verras jamais sur les cols de montagne.	fait	
 DEBU_START.mlg:5	I've been training hard at circuit track days since then... Just so you know, I don't think you can keep up anymore.	Depuis la dernière fois, je me suis entraîné lors de sessions de roulage... Je te préviens, tu ne vas plus pouvoir me suivre.	fait	
 DEBU_START.mlg:6	I'll teach you some circuit techniques.	Je vais te donner quelques cours de technique sur circuit.	fait	
-DEBU_START.mlg:6.2				
+DEBU_START.mlg:6.2	Yeah, yeah... It's an honor to get to see your driving.	Ouais, ouais... C'est un honneur de voir ta technique.	fait	seconde voix, Claude (Legired) 2026-12-22
 DEBU_START.mlg:7	To think you could stand a chance against me, when I'm top-tier in both style and driving technique... You're seriously delusional.	Tu crois vraiment pouvoir rivaliser avec moi, alors que je suis un expert autant en style qu'en technique de conduite... Tu te fais de sacrées illusions.	fait	
 DEBU_START.mlg:8	I'll never forgive him... I'm gonna show him what he's really up against...!!	Je ne lui pardonnerai jamais... Je vais lui montrer de quoi je suis capable... !!	fait	
-DEBU_START.mlg:8.2				
+DEBU_START.mlg:8.2	Whoa...!! I don't know why, but I can see an aura around you right now!!	Ouah... !! Je ne sais pas pourquoi, mais là, je vois une aura autour de toi !!	fait	seconde voix, Claude (Legired) 2026-12-22
 DEBU_START.mlg:9	I'm not losing to a low-class street racer like you!	Je ne perdrai pas face à un pilote de rue de ton niveau !	fait	
 DEBU_START.mlg:10	Pfft... You're really trying to challenge me with a car like that...?	Pffft... Tu comptes vraiment me défier avec une voiture pareille... ?	fait	
 DEBU_START.mlg:11	Hehe, what percentage of your strength are you using today?	Hi hi... Tu vas rouler à quel pourcentage de tes capacités aujourd'hui ?	fait	
-DEBU_START.mlg:11.2				
+DEBU_START.mlg:11.2	Hmm, let's see... I want to make him cry, so it's full throttle this time... pfff	Hmm, voyons... J'ai envie de le faire pleurer, alors ce sera plein gaz... pfff	fait	seconde voix, Claude (Legired) 2026-12-22
 DEBU_STRIDE.mlg:0	Now's the time!!	C'est le moment !!	fait	
 DEBU_STRIDE.mlg:1	I got you!!	Je t'ai eu !!	fait	
 DEBU_STRIDE.mlg:2	That's nothing!!	T'es pas si fort que ça !!	fait	
@@ -231,7 +231,7 @@ DEBU_STRIDE.mlg:15	Good job!!	À la prochaine !!	fait
 DEBU_STRIDE.mlg:16	Why don't you practice more on the game? Shishishi!	Tu devrais t'entraîner un peu plus aux jeux vidéo, hihihi !	fait	
 DEBU_STRIDE.mlg:17	This is my chance!! This will be a piece of cake for me!!	Une chance !! Entre mes mains, c'est un jeu d'enfant !!	fait	
 DEBU_STRIDE.mlg:18	Hey you... you need to work on your driving technique a bit more.	Toi, là-bas... Travaille un peu plus ta technique de conduite.	fait	
-DEBU_STRIDE.mlg:18.2				
+DEBU_STRIDE.mlg:18.2	Talk about breaking the fourth wall...	C'est carrément briser le quatrième mur...	fait	seconde voix, Claude (Legired) 2026-12-22
 DEBU_STRIDE.mlg:19	Is this supposed to be game over? Pfft...	C'est ce qu'on appelle un Game Over ? Pffft...	fait	
 DEBU_STRIDE.mlg:20	Yay! You're such an idiot!!	Nananère, abruti, abruti !!	fait	
 DEBU_STRIDE.mlg:21	Hehehe! It's because you're driving so slow!!	Hé hé ! C'est parce que tu roules à deux à l'heure !!	fait	
@@ -260,9 +260,9 @@ DEBU_TAKEN.mlg:18	Yeah, I thought sooo!!	Je m'en doutaiiis !!	fait
 DEBU_TAKEN.mlg:19	Heh, I let you get ahead on purpose...	Hehe, je t'ai laissé passer exprès...	fait	
 DEBU_TAKEN.mlg:20	Wait... I just got overtaken...!!	Hein... il m'a dépassé... !!	fait	
 DEBU_TAKEN.mlg:21	He passed me!!	Il m'a doublé !!	fait	
-DEBU_TAKEN.mlg:21.2				
+DEBU_TAKEN.mlg:21.2	I-I was just waiting a bit... I like to enjoy the mind games too.	J-j'attendais juste un peu... J'aime bien jouer au chat et à la souris aussi.	fait	seconde voix, Claude (Legired) 2026-12-22
 DEBU_TAKEN.mlg:22	What just happened!?	Qu'est-ce qui s'est passé ?!	fait	
-DEBU_TAKEN.mlg:22.2				
+DEBU_TAKEN.mlg:22.2	I don't know either! That was cheating!!	J'en sais rien, moi non plus ! C'est de la triche !!	fait	seconde voix, Claude (Legired) 2026-12-22
 DEBU_TAKEN.mlg:23	Whoaaaa!!	Waaaaah !!	fait	
 DEBU_TAKEN.mlg:24	Ah... this is no good...	Ah... c'est foutu...	fait	
 DEBU_TAKEN.mlg:25	Yeah, I thought sooo!!	Je m'en doutaiiis !!	fait	

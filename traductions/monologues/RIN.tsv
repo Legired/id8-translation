@@ -67,7 +67,7 @@ RIN_BEHIND.mlg:64	That drift... it's like a work of art.	Un drift qui vous aspir
 RIN_BEHIND.mlg:65	First, let me see what you've got...	D'abord, montre-moi ce que tu as dans le ventre...	fait	
 RIN_BEHIND.mlg:66	Show me your rear end... and you'll regret it...	Si tu m'exposes ton arrière... tu vas le regretter...	fait	
 RIN_BEHIND.mlg:67	I'm driving behind you with nothing but pure hostility...	C'est avec une hostilité pure que je roule derrière toi...	fait	
-RIN_BEHIND.mlg:67.2				
+RIN_BEHIND.mlg:67.2	One wrong move and there's no coming back...	Une seule erreur, et ce sera irréparable...	fait	seconde voix, Claude (Legired) 2026-12-22
 RIN_BEHIND.mlg:68	This is making me feel unpleasant...	Quelle sensation désagréable...	fait	
 RIN_BEHIND.mlg:69	No matter how much I think about it... I can't find the answer...	J'ai beau réfléchir... je ne trouve pas de réponse...	fait	
 RIN_BEHIND.mlg:70	My negative impression of you just keeps growing...	Comme toujours, seules les images négatives continuent de grossir...	fait	
@@ -81,12 +81,12 @@ RIN_BEHIND.mlg:77	The front tires have no grip left... but even worse than that.
 RIN_BEHIND.mlg:78	My brakes are completely gone...!!	Mes freins ne répondent plus du tout... !!	fait	
 RIN_BEHIND.mlg:79	What...!? There are things that speak more eloquently than any words could ever convey...	Quoi... !? Sa conduite me parle plus éloquemment que n'importe quel discours...	fait	
 RIN_BEHIND.mlg:80	He's more straightforward than he looks...	Il est d'une droiture naïve, contrairement aux apparences...	fait	
-RIN_BEHIND.mlg:80.2				
+RIN_BEHIND.mlg:80.2	So he's taking it head-on without running... For what... for whom...	Il encaisse sans fuir, alors... Pour quoi... Pour qui...	fait	seconde voix, Claude (Legired) 2026-12-22
 RIN_BEHIND.mlg:81	So, you're saying that driving with nothing but negative emotions won't let you perform at your best...	On ne fait pas de bonnes performances quand on roule en se nourrissant d'émotions négatives, c'est ça...	fait	
 RIN_BEHIND.mlg:82	Will the endless nights of blaming yourself and being unable to sleep just keep going...?	Les nuits blanches à me le reprocher vont-elles recommencer sans fin...	fait	
 RIN_BEHIND.mlg:83	Was it me... who heard the requiem...?	Le requiem que j'ai entendu... c'était donc pour moi...	fait	
 RIN_BEHIND.mlg:84	Racing this guy... I feel like something has finally lifted.	En roulant avec lui, j'ai l'impression que quelque chose s'est dénoué en moi...	fait	
-RIN_BEHIND.mlg:84.2				
+RIN_BEHIND.mlg:84.2	Maybe because I was able to pour out everything I felt...	Peut-être parce que j'ai pu vider tout ce que j'avais sur le cœur...	fait	seconde voix, Claude (Legired) 2026-12-22
 RIN_BEHIND.mlg:85	That can't be the limit of your skill... Show me everything you've built up...!!	Tu vaux mieux que ça... Montre-moi tout ce que tu as forgé jusqu'ici... !!	fait	
 RIN_BEHIND.mlg:86	I'll show you just how terrifying the mountain passes can be...!!	Je vais te montrer à quel point les cols de montagne peuvent être terrifiants... !!	fait	
 RIN_BEHIND.mlg:87	Nothing like a beginner's gamble... Only a street racer with real skill can drive like this...	Rien à voir avec la conduite à pile ou face d'un débutant... Seul un pilote de rue très doué peut conduire comme ça...	fait	
@@ -183,7 +183,7 @@ RIN_LEADER.mlg:74	Chasing each other on a mountain pass... the outcome is decide
 RIN_LEADER.mlg:75	More... more... show me your fighting spirit...!!	Encore... encore plus... montre-moi ta combativité... !!	fait	
 RIN_LEADER.mlg:76	Forget about your stubbornness and pride... just have fun.	Lâche ton entêtement et ta fierté, et amuse-toi...	fait	
 RIN_PASSBEHIND.mlg:0	Tires starting to give out...? That's just fine by me...	Tes pneus commencent à fatiguer... C'est parfait pour moi...	fait	
-RIN_PASSBEHIND.mlg:0.2				
+RIN_PASSBEHIND.mlg:0.2	If you can't stop, then it's force majeure... I'll just hit you...	Si tu ne peux pas t'arrêter, ce sera un cas de force majeure... Je n'aurai qu'à te percuter...	fait	seconde voix, Claude (Legired) 2026-12-22
 RIN_START.mlg:0	If you can manage to escape, then you win... but I won't let you get away...!!	Si tu arrives à t'échapper jusqu'au bout, tu as gagné... Mais je ne te laisserai pas filer... !!	fait	
 RIN_START.mlg:1	I have no regrets even if I die right here... I'm not afraid of anything!!	Je n'aurai aucun regret de mourir ici... Je n'ai peur de rien !!	fait	
 RIN_START.mlg:2	This time, it's a fight to the death... There's no turning back now...!!	Cette fois, c'est un combat à mort... Il n'y a plus de retour en arrière possible... !!	fait	

@@ -53,7 +53,7 @@ TAKUMI_BEHIND.mlg:50	I thought I was going to be left in the dust... but I can't
 TAKUMI_BEHIND.mlg:51	Whatever it takes, I'll hang on for dear life and not lose...!!	Quoi qu'il arrive, je m'accroche à mort, je ne perdrai pas... !!	fait	
 TAKUMI_BEHIND.mlg:52	I'll catch up no matter what and put the pressure on...!!	Je vais le rattraper coûte que coûte et lui mettre la pression... !!	fait	
 TAKUMI_BEHIND.mlg:53	It's like he can see every single move I make...	Ce type arrive à lire chacun de mes mouvements...	fait	
-TAKUMI_BEHIND.mlg:53.2				
+TAKUMI_BEHIND.mlg:53.2	He's never going to leave me an opening...!!	Il ne me laissera jamais d'ouverture... !!	fait	seconde voix, Claude (Legired) 2026-12-22
 TAKUMI_BEHIND.mlg:54	Seriously, it's neck and neck!! This pace is definitely faster than last time...!!	C'est vraiment serré !! C'est nettement plus rapide que la dernière fois... !!	fait	
 TAKUMI_BEHIND.mlg:55	If I lose focus for even a second, it'll be all over!!	Si je perds ne serait-ce qu'un instant ma concentration, ça va être la catastrophe !!	fait	
 TAKUMI_BEHIND.mlg:56	This guy is incredible... He's insanely dangerous!!	Ce type est incroyable... complètement dingue !!	fait	
@@ -170,7 +170,7 @@ TAKUMI_BEHIND.mlg:166	This is bad... This is bad... This is really, really bad..
 TAKUMI_BEHIND.mlg:167	If you can take that corner at that speed... there's no way I can't!!	S'il peut prendre ce virage à cette vitesse... il n'y a pas de raison que je n'y arrive pas... !!	fait	
 TAKUMI_BEHIND.mlg:168	I've gotta push it... No matter what... I'm gonna overtake you!!	Je n'ai pas d'autre choix que d'attaquer... Quoi qu'il en coûte... Je vais le doubler !!	fait	
 TAKUMI_BEHIND.mlg:169	When the corners keep coming like this, it's getting hard to keep up... Is it because our cars are on different levels...?	Avec l'enchaînement des virages, j'ai de plus en plus de mal à suivre... C'est la performance de la voiture qui fait la différence ?	fait	
-TAKUMI_BEHIND.mlg:169.2				
+TAKUMI_BEHIND.mlg:169.2	That can't be it... Then the one losing... is me!?	Ça ne peut pas être ça... Alors celui qui perd... c'est moi !?	fait	seconde voix, Claude (Legired) 2026-12-22
 TAKUMI_BEHIND.mlg:170	Crap... I'm cornered...!!	Merde... je suis acculé... !!	fait	
 TAKUMI_BEHIND.mlg:171	You're definitely incredible... You're too fast...	C'est vrai, tu es incroyable... Tu es trop rapide...	fait	
 TAKUMI_BEHIND.mlg:172	Whose car is this...? A friend of Mogi's...?	C'est la voiture de qui... ? Un ami de Mogi... ?	fait	
@@ -224,13 +224,13 @@ TAKUMI_LEADER.mlg:39	Almost at the goal... Can I... keep this up...!?	Je vais bi
 TAKUMI_LEADER.mlg:40	I won't lose... I'm not letting my guard down until the very end...!!	Je ne veux pas perdre... Je ne relâcherai absolument pas ma vigilance jusqu'au bout... !!	fait	
 TAKUMI_LEADER.mlg:41	If it comes to this, I'll pull out my secret weapon and shake him off no matter what...!!	Dans ce cas, je sors mon atout et je le sème coûte que coûte... !!	fait	
 TAKUMI_LEADER.mlg:42	This has never happened before...	Ça ne m'est jamais arrivé comme ça jusqu'à présent...	fait	
-TAKUMI_LEADER.mlg:42.2				
+TAKUMI_LEADER.mlg:42.2	No matter what!! I want to win with this car!!	Quoi qu'il arrive !! Je veux gagner avec cette voiture !!	fait	seconde voix, Claude (Legired) 2026-12-22
 TAKUMI_LEADER.mlg:43	No way!? They can do the same thing we can!!	C'est pas vrai !? Lui aussi peut faire la même chose que moi !!	fait	
 TAKUMI_LEADER.mlg:44	This is such a drag... I just want to go home.	C'est la flemme, je veux vite rentrer...	fait	
 TAKUMI_LEADER.mlg:45	I won't go all out. About 90 percent should do...	Pas besoin d'être à fond, 90 %, ça suffira...	fait	
 TAKUMI_LEADER.mlg:46	I guess I did something a little unfortunate.	J'ai peut-être été un peu dur avec lui...	fait	
 TAKUMI_LEADER.mlg:47	There really isn't any special technique at all...	En réalité, je n'ai aucune technique spéciale...	fait	
-TAKUMI_LEADER.mlg:47.2				
+TAKUMI_LEADER.mlg:47.2	I just drive well here because I'm used to this place...	Je roule bien ici juste parce que j'y suis habitué...	fait	seconde voix, Claude (Legired) 2026-12-22
 TAKUMI_LEADER.mlg:48	I wonder why... I'm picking up so much speed... it feels amazing...	Je me demande pourquoi... j'ai une sensation incroyable, la vitesse augmente toute seule...	fait	
 TAKUMI_LEADER.mlg:49	I take pride in the skills I've built up through five years of driving alone...	Je suis fier de la technique que j'ai accumulée en roulant seul pendant cinq ans...	fait	
 TAKUMI_LEADER.mlg:50	I guess it's no contest here on Akina...	Comme prévu, à Akina, il n'y a pas match...	fait	
@@ -293,7 +293,7 @@ TAKUMI_PASSBEHIND.mlg:0	The point to make my move is... these next five consecut
 TAKUMI_PASSBEHIND.mlg:1	As long as they can't see me... If I can just disappear from their sight... I've thought of a way!!	Si je ne suis pas visible... si je disparais de sa vue... j'ai trouvé une méthode !!	fait	
 TAKUMI_PASSBEHIND.mlg:2	As long as they can't see me... If I vanish from their sight... Time for... that move...!!	Tant qu'il ne me voit pas... si je disparais de sa vue... Allez... on sort ça... !!	fait	
 TAKUMI_PASSBEHIND.mlg:3	I didn't really want to do this... but the battle ends just before the corner on the bridge!!	Je n'avais pas vraiment envie de le faire... mais ça se jouera un virage avant celui du pont !!	fait	
-TAKUMI_PASSBEHIND.mlg:3.2				
+TAKUMI_PASSBEHIND.mlg:3.2	Secret move: gutter run, part 2!!	Botte secrète : le passage dans le caniveau, deuxième partie !!	fait	seconde voix, Claude (Legired) 2026-12-22
 TAKUMI_PASSLEADER.mlg:0	This opponent is no pushover... Time for... that move...!!	C'est un adversaire coriace... Allez... on sort ça... !!	fait	
 TAKUMI_SCOREBEHIND.mlg:0	The condition isn't bad... I'm catching up!!	Les conditions ne sont pas mauvaises... Je vais remonter !!	fait	
 TAKUMI_SCOREBEHIND.mlg:1	My overall pace is still too slow... Keisuke isn't even pushing for real...	Le rythme général est encore lent... Keisuke n'appuie pas vraiment à fond...	fait	
@@ -341,7 +341,7 @@ TAKUMI_START.mlg:4	I can't just lose easily... not with my whole team counting o
 TAKUMI_START.mlg:5	I want to win... I've never felt this determined before...	Je veux gagner... C'est la première fois que j'y pense aussi intensément...	fait	
 TAKUMI_START.mlg:6	I want to win... I've never felt this determined before... Is it because we're both driving a Hachi-Roku...?	Je veux gagner... C'est la première fois que j'y pense aussi intensément... Est-ce parce qu'en face, c'est aussi une Hachi-Roku... ?	fait	
 TAKUMI_START.mlg:7	I can feel it... It's coming from the entire body of the Hachi-Roku...	Je comprends... Je le ressens à travers toute la carrosserie de la Hachi-Roku...	fait	
-TAKUMI_START.mlg:7.2				
+TAKUMI_START.mlg:7.2	The feel of the tires on the wet asphalt right at the edge of sliding... I can sense it as if it were in my hands. Even the amount of rainwater running over the asphalt... with this car, I feel like I can tell...	La sensation des pneus collés à l'asphalte mouillé, juste avant qu'ils glissent... je la sens comme si je l'avais en main. Même la quantité d'eau qui ruisselle sur la route... avec cette voiture, j'ai l'impression de la sentir...	fait	seconde voix, Claude (Legired) 2026-12-22
 TAKUMI_START.mlg:8	Doing what I can on Akina... and doing it somewhere else. That's all there is to it.	Ce que je peux faire à Akina... je le fais ailleurs. C'est tout ce qu'il y a à savoir.	fait	
 TAKUMI_START.mlg:9	I've been hoping for another chance to race you... This time, I'm gonna win.	J'espérais pouvoir te défier à nouveau si l'occasion se présentait... Cette fois, c'est moi qui vais gagner !	fait	
 TAKUMI_START.mlg:10	The faster the opponent, the better... Maybe I'll be able to grasp something through that.	Plus l'adversaire est rapide, mieux c'est... C'est peut-être comme ça que je pourrai apprendre quelque chose.	fait	

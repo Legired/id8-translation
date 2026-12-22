@@ -31,13 +31,13 @@ RYOSUKE_BEHIND.mlg:28	There aren't many chances left... but I'm going to make th
 RYOSUKE_BEHIND.mlg:29	I didn't expect to struggle in a place like this...	Je ne m'attendais pas à ce que ça coince autant ici...	fait	
 RYOSUKE_BEHIND.mlg:30	Such uncontrollable power... Up close like this, I have to tip my hat again!!	Une puissance indomptable... La voir de si près me laisse encore une fois sans voix !!	fait	
 RYOSUKE_BEHIND.mlg:31	So you're dead sure of your speed when it counts...	Tu as une confiance absolue en ta vitesse quand ça compte...	fait	
-RYOSUKE_BEHIND.mlg:31.2				
+RYOSUKE_BEHIND.mlg:31.2	Then that's exactly where my chance to exploit you lies!!	Alors c'est justement là que j'ai une faille à exploiter !!	fait	seconde voix, Claude (Legired) 2026-12-22
 RYOSUKE_BEHIND.mlg:32	If you keep pushing through such a hard downhill, the front tires and brakes will inevitably fade... If there's a chance to attack, that's it!!	Si tu continues cette descente brutale, tes pneus avant et tes freins finiront forcément par fatiguer... C'est là que j'aurai une chance d'attaquer !!	fait	
 RYOSUKE_BEHIND.mlg:33	Your cornering work has become even more refined than before...!!	Ta technique de passage en courbe est encore plus affinée qu'avant... !!	fait	
 RYOSUKE_BEHIND.mlg:34	I don't need to play at their pace... It's time to strike back.	Pas besoin de suivre son rythme... Il est temps de contre-attaquer.	fait	
 RYOSUKE_BEHIND.mlg:35	I'll need to adjust the simulation slightly... That's all. The result won't change.	Je dois juste modifier un peu la simulation... C'est tout. Le résultat ne changera pas.	fait	
 RYOSUKE_BEHIND.mlg:36	I'll counter technique with technique...	C'est par la technique que je réponds à la technique...	fait	
-RYOSUKE_BEHIND.mlg:36.2				
+RYOSUKE_BEHIND.mlg:36.2	If he drifts, I'll drift too. It's not about logic!!	S'il drifte, je drifte aussi. Ce n'est pas une question de logique !!	fait	seconde voix, Claude (Legired) 2026-12-22
 RYOSUKE_BEHIND.mlg:37	Tough... This guy is a real threat!! He's not making a single mistake...	Il est coriace, c'est un adversaire redoutable !! Il ne fait aucune erreur...	fait	
 RYOSUKE_BEHIND.mlg:38	Even if my tires are a little worn, my technique remains flawless!!	Même si mes pneus sont un peu usés, ma technique reste infaillible !!	fait	
 RYOSUKE_BEHIND.mlg:39	I'll find a breakthrough, even if it's as small as the eye of a needle!	Je vais m'engouffrer dans cette brèche minuscule comme un chas d'aiguille, qui apparaît et disparaît !	fait	
@@ -116,11 +116,11 @@ RYOSUKE_BEHIND.mlg:111	He's tough... As he gets cornered, he undergoes another a
 RYOSUKE_BEHIND.mlg:112	Understeer caused by front tire degradation cannot be controlled, no matter what technique you use... The only way to handle it is to reduce your entry speed into the corner...!!	Le sous-virage causé par l'usure des pneus avant ne peut être contrôlé, quelle que soit la technique... Réduire la vitesse d'entrée en virage est la seule solution... !!	fait	
 RYOSUKE_BEHIND.mlg:113	Not bad... Something had to be shaken up. That extra something I hoped for might finally kick in...!!	Pas mal... Il fallait tout secouer. Ce petit plus que j'attendais va peut-être enfin se déclencher... !!	fait	
 RYOSUKE_BEHIND.mlg:114	His cornering is only possible because his mastery of the course is on an extraordinary level...	Sa façon de prendre les virages n'est possible qu'avec une connaissance hors du commun du parcours...	fait	
-RYOSUKE_BEHIND.mlg:114.2				
+RYOSUKE_BEHIND.mlg:114.2	Frightening...!! Who'd have thought such talent was being raised here...!!	Redoutable... !! Qui aurait cru qu'un tel talent mûrissait ici... !!	fait	seconde voix, Claude (Legired) 2026-12-22
 RYOSUKE_BEHIND.mlg:115	This is tough... But it's not like all my chances are gone... I still have one last card to play!!	C'est dur... Mais tout n'est pas encore perdu... Il me reste encore une dernière carte à jouer !!	fait	
 RYOSUKE_BEHIND.mlg:116	You too... might just be another driver who will sprout wings and soar away from this pass...	Tu es peut-être aussi... l'un de ces pilotes qui déploient leurs ailes pour s'envoler loin de ce col...	fait	
 RYOSUKE_BEHIND.mlg:117	I... I'm thinking of trying to train a diamond in the rough like you into a driver who can compete on the world stage...	Moi... j'aimerais faire d'un diamant brut comme toi un pilote capable de s'imposer dans le monde entier...	fait	
-RYOSUKE_BEHIND.mlg:117.2				
+RYOSUKE_BEHIND.mlg:117.2	That's... the wish I put into the initial D...	C'est... le vœu que j'ai mis dans l'initiale D...	fait	seconde voix, Claude (Legired) 2026-12-22
 RYOSUKE_LEADER.mlg:0	I feel like I've finally found a target that can truly make me burn with passion again.	J'ai l'impression d'avoir enfin trouvé une cible capable de me faire vibrer à nouveau.	fait	
 RYOSUKE_LEADER.mlg:1	It's been a while since I felt this excited. This is a delicious target, well worth the hunt...	Ça fait un bail que je ne me suis pas senti aussi excité... C'est une cible savoureuse, qui vaut la peine d'être abattue.	fait	
 RYOSUKE_LEADER.mlg:2	I can't afford to lose, even if it means throwing my pride away!!	Je ne peux pas me permettre de perdre, même si je dois y laisser ma fierté !!	fait	
@@ -199,7 +199,7 @@ RYOSUKE_LEADER.mlg:74	You can't feel the wing's worth on the Akagi roads, but I 
 RYOSUKE_LEADER.mlg:75	The important thing is how efficiently you can use your tires...	L'important, c'est de savoir utiliser ses pneus avec le plus d'efficacité possible...	fait	
 RYOSUKE_LEADER.mlg:76	His tire management is impressive... This opponent won't be easy to handle.	Sa gestion des pneus est impeccable... C'est un adversaire redoutable.	fait	
 RYOSUKE_LEADER.mlg:77	Don't rush... the enemy will be pressing you with everything they've got...	Ne panique pas... l'adversaire va te mettre la pression comme s'il jouait sa vie...	fait	
-RYOSUKE_LEADER.mlg:77.2				
+RYOSUKE_LEADER.mlg:77.2	If your driving falls apart, the situation can flip in a heartbeat!!	Si ta conduite se dérègle, la situation peut basculer en un instant !!	fait	seconde voix, Claude (Legired) 2026-12-22
 RYOSUKE_LEADER.mlg:78	I have a bad feeling about this... There's still more to come...!!	J'ai un mauvais pressentiment... Il y a encore quelque chose... !!	fait	
 RYOSUKE_LEADER.mlg:79	You were saving that for this moment? You're quite the performer!!	Tu gardais ça pour ce moment ? Quel grand comédien !!	fait	
 RYOSUKE_LEADER.mlg:80	You've really polished your performance for this single sprint.	Son sprint décisif est vraiment bien peaufiné.	fait	
@@ -207,14 +207,14 @@ RYOSUKE_LEADER.mlg:81	At this critical moment, they've pushed their limits even 
 RYOSUKE_LEADER.mlg:82	That settles it...	C'est fini... La course est pliée.	fait	
 RYOSUKE_LEADER.mlg:83	Mistakes come 100 percent from the human mind... It's your own fault...	Les erreurs naissent à 100 % de l'esprit humain... C'est ta propre faute...	fait	
 RYOSUKE_LEADER.mlg:84	You prioritized avoiding mistakes in your driving, but... that alone isn't enough.	Tu as privilégié une conduite sans erreur, mais... ça ne suffira pas.	fait	
-RYOSUKE_LEADER.mlg:84.2				
+RYOSUKE_LEADER.mlg:84.2	Fighting spirit is absolutely essential for a driver to get faster...!!	L'esprit combatif est indispensable pour qu'un pilote devienne plus rapide... !!	fait	seconde voix, Claude (Legired) 2026-12-22
 RYOSUKE_LEADER.mlg:85	Just flooring the accelerator with pure spirit won't work on me!!	Une simple accélération à l'instinct ne suffira pas face à moi !!	fait	
 RYOSUKE_LEADER.mlg:86	Alright... I'll go with the B-pattern combination for half-wet conditions...	Bon... je pars sur la combinaison B pour piste semi-humide...	fait	
 RYOSUKE_LEADER.mlg:87	Will the deciding factor in this battle be skill... or something else?	Est-ce que ce qui décidera de cette bataille, c'est le talent... ou bien autre chose...	fait	
 RYOSUKE_LEADER.mlg:88	I've given almost no information about the limit zone... The battle of intelligence is neck and neck...!!	Je ne lui ai presque rien laissé voir de mon pilotage à la limite... La guerre de l'information est à égalité... !!	fait	
 RYOSUKE_LEADER.mlg:89	A dream... huh...	Un rêve... hein...	fait	
 RYOSUKE_LEADER.mlg:90	The pressure of being chased from behind... I'll just let it slide!!	La pression d'être poursuivi... je n'ai qu'à la laisser glisser !!	fait	
-RYOSUKE_LEADER.mlg:90.2				
+RYOSUKE_LEADER.mlg:90.2	Something's off with his pace...? There are a few possible reasons...	Son rythme est bizarre... ? Il y a plusieurs raisons possibles...	fait	seconde voix, Claude (Legired) 2026-12-22
 RYOSUKE_LEADER.mlg:91	Following me so effortlessly... that's some impressive technique.	Il me suit comme si de rien n'était... Sa technique est impressionnante...	fait	
 RYOSUKE_LEADER.mlg:92	Between drivers, you can feel it even if you don't want to... they must be feeling at least a little bit of panic.	Entre pilotes, ça se sent forcément... Il doit ressentir pas mal d'impatience.	fait	
 RYOSUKE_LEADER.mlg:93	If you just keep observing, you'll never be able to overtake me...!!	Si tu te contentes d'observer, tu ne parviendras jamais à me dépasser... !!	fait	
@@ -229,11 +229,11 @@ RYOSUKE_LEADER.mlg:101	There is no scenario where I simply keep driving ahead li
 RYOSUKE_LEADER.mlg:102	Based on my pre-planned simulation, this battle was looking like a certain defeat... The key to victory lies in an approach the complete opposite of everything before!!	Avec une simulation convenue, cette bataille était perdue d'avance... La clé de la victoire, c'est une approche à l'opposé de tout ce que j'ai fait jusqu'ici !!	fait	
 RYOSUKE_LEADER.mlg:103	Even if you can maintain the same speed, even you won't be able to use your tires the same way... By now, you're probably struggling with understeer.	Même si tu roules à la même vitesse, tu ne sauras pas utiliser tes pneus de la même manière... À l'heure qu'il est, tu dois sûrement être en train de lutter contre le sous-virage...	fait	
 RYOSUKE_LEADER.mlg:104	Understand the gear range... If you can floor it without hesitation in moments where your opponent hesitates to shift... You can shave off 0.3 to 0.4 seconds...	Maîtriser la plage de chaque rapport... Si j'accélère sans hésiter là où l'adversaire hésite à changer de rapport... je peux gagner 3 à 4 dixièmes...	fait	
-RYOSUKE_LEADER.mlg:104.2				
+RYOSUKE_LEADER.mlg:104.2	It might only be half a car length... but in a neck-and-neck battle, there's always a spot on a mountain course where that advantage pays off!!	C'est peut-être une demi-longueur de voiture... mais dans un duel serré, il y a toujours sur un col un endroit où cet avantage paie !!	fait	seconde voix, Claude (Legired) 2026-12-22
 RYOSUKE_LEADER.mlg:105	I can't even control it anymore... but I think this kind of battle is exactly what we deserve.	Je ne peux plus rien contrôler... mais je pense que c'est précisément ce genre de combat qui nous va.	fait	
-RYOSUKE_LEADER.mlg:105.2				
+RYOSUKE_LEADER.mlg:105.2	The cast is all here. No half-baked script needed... The greatest drama is about to begin!!	Tous les acteurs sont là. Pas besoin d'un scénario bâclé... Le plus grand des drames va commencer !!	fait	seconde voix, Claude (Legired) 2026-12-22
 RYOSUKE_PASSBEHIND.mlg:0	The only reason I've been playing it safe until now... is to save my tires for the final showdown!!	Si j'ai suivi ce rythme sans faire de vagues jusqu'ici... c'est pour économiser mes pneus en vue du duel final !!	fait	
-RYOSUKE_PASSBEHIND.mlg:0.2				
+RYOSUKE_PASSBEHIND.mlg:0.2	All or nothing, one shot!! I'll strike your only weakness!!	Ça passe ou ça casse, une seule chance !! J'attaque ton unique point faible !!	fait	seconde voix, Claude (Legired) 2026-12-22
 RYOSUKE_PASSLEADER.mlg:0	"Ever wondered why you were born, Ryosuke?
 There she goes again... Kaori's Zen riddles...
 Don't dodge it. Tell me: what do you really want to do?
@@ -248,13 +248,23 @@ That's not like you at all..."	"Ryosuke, il y a une chose que je ne t'ai pas dit
 Dans quelques années, je l'épouserai...
 C'est une blague nulle, Kaori... Obéir à tes parents, c'est vraiment ce que tu veux ?
 Ça ne te ressemble pas du tout..."	fait	
-RYOSUKE_PASSLEADER.mlg:1.2				
+RYOSUKE_PASSLEADER.mlg:1.2	"You just don't know the real me...
+Then I'll get to know you from now on... I'm not giving up on you, Kaori...
+No, give up on me...
+What's making you cry, Kaori...? I'll protect you no matter what."	"Tu ne connais pas la vraie moi, c'est tout...
+Alors j'apprendrai à te connaître... Je n'ai pas l'intention de renoncer à toi, Kaori...
+Non, renonce à moi...
+Qu'est-ce qui te fait pleurer, Kaori... ? Je te protégerai quoi qu'il arrive."	fait	seconde voix, Claude (Legired) 2026-12-22
 RYOSUKE_PASSLEADER.mlg:2	"I can't marry you... I'm sorry, Rin...
 Wait... that can't be... Tell me why... It's not just because your parents decided, is it...
 Understand, Kaori. I love you... from the bottom of my heart..."	"Je ne peux pas vous épouser... Pardonnez-moi, Hojo-san...
 Attends... tu ne peux pas me faire ça... Dis-moi pourquoi... Pour moi, ce n'est pas qu'une décision de nos parents...
 Comprends-le, Kaori... je t'aime du fond du cœur..."	fait	
-RYOSUKE_PASSLEADER.mlg:2.2				
+RYOSUKE_PASSLEADER.mlg:2.2	"I can't tell you. It has nothing to do with you...
+I can't accept it unless I hear it... There's a man you love, isn't there?
+Tell me... the name of the man who took you from me... Who is he...!?"	"Je ne peux pas vous le dire. Cela ne vous regarde pas...
+Je ne peux pas l'accepter sans savoir... Tu aimes un autre homme, c'est ça ?
+Dis-moi... le nom de l'homme qui t'a prise à moi... Qui est-ce... !?"	fait	seconde voix, Claude (Legired) 2026-12-22
 RYOSUKE_PASSLEADER.mlg:3	"Ryosuke... you're such a mysterious person... So calm, even though you're younger than me...
 It's a little irritating... but you're always sincere, kind and strong-willed... I'm sure you'll make a girl happy...
 Is it okay if it's me...? I'm not so sure... I might not deserve your love...

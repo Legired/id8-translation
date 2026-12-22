@@ -74,12 +74,12 @@ NAKAZATO_LEADER.mlg:0	My R-32 is the strongest and the fastest!!	Ma R-32 est la 
 NAKAZATO_LEADER.mlg:1	These slow hairpins are exactly where the GT-R excels.	Ces épingles à basse vitesse, c'est la spécialité de la GT-R !	fait	
 NAKAZATO_LEADER.mlg:2	There are a lot of skilled Hachi-Roku drivers out there, so I can't let my guard down.	Les pilotes de Hachi-Roku sont souvent doués, alors je ne vais pas me relâcher.	fait	
 NAKAZATO_LEADER.mlg:3	I won't accept a win that only comes from raw power on the uphill.	Être rapide seulement en montée, où la puissance suffit à gagner, je ne reconnais pas ça.	fait	
-NAKAZATO_LEADER.mlg:3.2				
+NAKAZATO_LEADER.mlg:3.2	A mountain racer isn't the real deal unless he's fast downhill.	Un pilote des cols n'est pas un vrai s'il n'est pas rapide en descente.	fait	seconde voix, Claude (Legired) 2026-12-22
 NAKAZATO_LEADER.mlg:4	In the rain, the pressure is even harder on me since I'm in the lead!!	Avec la pluie, c'est moi qui subis le plus de pression en tête !!	fait	
 NAKAZATO_LEADER.mlg:5	The start of the rain is the scariest... It hits you all of a sudden, with no warning at all.	C'est le début de la pluie qui est le plus effrayant... Ça arrive sans aucun signe avant-coureur, d'un coup.	fait	
 NAKAZATO_LEADER.mlg:6	What's the matter? You're acting pretty timid. Come at me with everything you've got!!	Qu'est-ce qu'il y a, tu manques de cran ? Attaque plus fort !!	fait	
 NAKAZATO_LEADER.mlg:7	This is it... This is the feeling!!	C'est ça... Cette sensation !!	fait	
-NAKAZATO_LEADER.mlg:7.2				
+NAKAZATO_LEADER.mlg:7.2	This rush, like all the blood in my body is boiling!! This is what a battle is!!	Cette exaltation, comme si tout mon sang bouillait !! Ça, c'est un vrai combat !!	fait	seconde voix, Claude (Legired) 2026-12-22
 NAKAZATO_LEADER.mlg:8	I'll show you the true power of the RB26!!	Je vais te montrer toute la puissance du RB26 !!	fait	
 NAKAZATO_LEADER.mlg:9	I just have to keep you from diving into the inside, right...!!	Il suffit de ne pas le laisser plonger vers l'intérieur, c'est ça... !!	fait	
 NAKAZATO_LEADER.mlg:10	He can't get inside...!!	Il ne vient pas à l'intérieur... !!	fait	
@@ -136,7 +136,7 @@ NAKAZATO_LEADER.mlg:60	You're no big deal.	T'es rien du tout.	fait
 NAKAZATO_LEADER.mlg:61	I can't stand everybody going on and on about drifting...	Je ne supporte pas que tout le monde ne parle que de drift...	fait	
 NAKAZATO_LEADER.mlg:62	This is boring... I want a real battle!!	C'est trop naze... Moi, je veux une vraie bataille !!	fait	
 NAKAZATO_LEADER.mlg:63	Drifting is just a show to hype up the crowd... It's not a technique for going fast!!	Le drift, c'est juste du spectacle pour chauffer la galerie... C'est pas une technique pour aller vite !!	fait	
-NAKAZATO_LEADER.mlg:63.2				
+NAKAZATO_LEADER.mlg:63.2	What kind of street racer doesn't chase speed all the way?	C'est quoi, un pilote de rue qui ne cherche pas la vitesse à fond ?	fait	seconde voix, Claude (Legired) 2026-12-22
 NAKAZATO_LEADER.mlg:64	Damn him... With that over-the-top crab driving, there's no way he keeps up with me!!	Il se fout de moi... Avec cette conduite en crabe exagérée, il n'a aucune chance de me suivre !!	fait	
 NAKAZATO_LEADER.mlg:65	If it's not a battle so intense my mind goes blank, I'm just not feeling it!!	Il me faut une bataille limite, un truc qui te vide complètement la tête, sinon ça ne m'intéresse pas !!	fait	
 NAKAZATO_LEADER.mlg:66	Can't even keep up when I pick up the pace... What a letdown.	Si je prends de la vitesse, tu ne pourras plus me suivre... C'est décevant.	fait	
@@ -250,7 +250,7 @@ NAKAZATO_TAKEN.mlg:11	Wh... What the hell!?	Quoi... Quoi !?	fait
 NAKAZATO_TAKEN.mlg:12	Damn it... What a bastard!!	Fait chier... Quel enfoiré !!	fait	
 NAKAZATO_TAKEN.mlg:13	He's blocking my line for the exit... I can't even step on the gas...!!	Il m'a bloqué l'espace pour repartir... Je ne peux plus accélérer... !!	fait	
 NAKAZATO_TAKEN.mlg:14	He's lost it! There's no way he can keep up at that speed!!	Il a pété les plombs ! Impossible de passer à une vitesse pareille !!	fait	
-NAKAZATO_TAKEN.mlg:14.2				
+NAKAZATO_TAKEN.mlg:14.2	The idiot's gonna slam into the rock wall!!	L'abruti va s'encastrer dans la paroi !!	fait	seconde voix, Claude (Legired) 2026-12-22
 NAKAZATO_TAKEN.mlg:15	You've gotta be kidding me...!?	C'est pas vrai... !?	fait	
 NAKAZATO_TAKEN.mlg:16	Impossible...!?	C'est pas possible... !?	fait	
 NAKAZATO_TAKEN.mlg:17	Wh... What!?	Quoi... quoi ?!	fait	

@@ -74,7 +74,7 @@ MINAGAWA_BEHIND.mlg:71	My pride and stubbornness won't let me lose when it comes
 MINAGAWA_BEHIND.mlg:72	That's a phenomenal performance... but that alone won't be enough to win... though you might just hold me off...	Une performance phénoménale... Mais ça ne suffira pas pour gagner... Enfin, tu ne perdras peut-être pas...	fait	
 MINAGAWA_BEHIND.mlg:73	How should I put this... I'm feeling a little bit envious...	Comment dire... je me sens un peu envieux, là...	fait	
 MINAGAWA_BEHIND.mlg:74	The line when cutting in with full throttle... is drifting a few centimeters deeper than before...	La trajectoire quand il coupe la corde à fond... elle est décalée de quelques centimètres plus loin qu'avant...	fait	
-MINAGAWA_BEHIND.mlg:74.2				
+MINAGAWA_BEHIND.mlg:74.2	Attacking like that, he could crack at any moment. His concentration can't last long either...!!	À attaquer comme ça, il peut craquer à tout moment. Sa concentration ne tiendra pas longtemps non plus... !!	fait	seconde voix, Claude (Legired) 2026-12-22
 MINAGAWA_LEADER.mlg:0	How boring... Are you just trying to size me up?	C'est ennuyeux... Tu comptes rester là à m'observer ?	fait	
 MINAGAWA_LEADER.mlg:1	I'll show you what it means to drive at the limit, like a pro racer.	Je vais te faire goûter à ce qu'est la conduite limite d'un pilote pro.	fait	
 MINAGAWA_LEADER.mlg:2	The world of racing is simple... the fastest guy wins. That's all there is to it!!	Le monde de la course est simple... celui qui est le plus rapide gagne. C'est tout ce qui compte !!	fait	
@@ -149,7 +149,7 @@ MINAGAWA_LEADER.mlg:70	I can feel it... that guy behind me is about to pull some
 MINAGAWA_LEADER.mlg:71	Did you give up? Or... either way, I can only pray that this doesn't end in total destruction...	Il a lâché, ou bien... Dans tous les cas, j'espère seulement que ça ne s'est pas fini en catastrophe...	fait	
 MINAGAWA_LEADER.mlg:72	Man, this is seriously lacking... It's just not enough...	Franchement, ça manque de sensation... C'est pas assez pour moi...	fait	
 MINAGAWA_PASSBEHIND.mlg:0	Losing a sprint battle is not an option... We're pros in this game, after all...	Je ne peux pas me permettre de perdre un sprint... On est des pros dans ce domaine, après tout.	fait	
-MINAGAWA_PASSBEHIND.mlg:0.2				
+MINAGAWA_PASSBEHIND.mlg:0.2	You don't have a one-in-ten-thousand chance left!!	Il ne te reste pas la moindre chance !!	fait	seconde voix, Claude (Legired) 2026-12-22
 MINAGAWA_PASSLEADER.mlg:0	Don't take it personally... I'm gonna smash the fastest record with my attack from here on out!!	Ne m'en veux pas... avec l'attaque qui vient, je vais signer le meilleur temps !!	fait	
 MINAGAWA_SCOREBEHIND.mlg:0	You'd better keep acting all high and mighty...	Fais donc ta fierté tant que tu peux...	fait	
 MINAGAWA_SCOREBEHIND.mlg:1	This is annoying... I won't let it stay like this!!	C'est désagréable... Ça ne restera pas comme ça !!	fait	
@@ -182,7 +182,7 @@ MINAGAWA_SCORELEADERMERGE.mlg:3	This is all there is to a mountain pass chase...
 MINAGAWA_SCORELEADERMERGE.mlg:4	It looks like you don't understand what a real race is...	On dirait que tu ne comprends pas ce qu'est une vraie course...	fait	
 MINAGAWA_SCORELEADERMERGE.mlg:5	Hmph. This is a boring battle for us...	Pff, pour nous, c'est une bataille bien ennuyeuse...	fait	
 MINAGAWA_START.mlg:0	I wonder why... I'm feeling strangely irritated, or maybe just cruel.	Pourquoi est-ce que je me sens si irrité... ou comme si j'avais envie d'être cruel... ?	fait	
-MINAGAWA_START.mlg:0.2				
+MINAGAWA_START.mlg:0.2	I feel like crushing him completely...	J'ai envie de l'écraser complètement...	fait	seconde voix, Claude (Legired) 2026-12-22
 MINAGAWA_START.mlg:1	Since we're in a battle... I'm gonna enjoy myself.	Puisque c'est une bataille, je vais bien m'amuser...	fait	
 MINAGAWA_START.mlg:2	I only came to the pass to clear my head... but if you're looking for a fight, I'll take it!!	Je suis juste venu me détendre sur le col... mais si tu me proposes un combat, je l'accepte !!	fait	
 MINAGAWA_START.mlg:3	Don't hold back even a little bit... I'll face you with everything I've got, as a professional.	Je n'ai aucune raison de me retenir... En tant que pro, je vais t'affronter de toutes mes forces.	fait	

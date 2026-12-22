@@ -1,13 +1,13 @@
 id	en	fr	statut	note
 RIN_BEHIND.mlg:0	I'm impressed... You're the first one to make it this far.	Je suis impressionné... Tu es le premier à tenir aussi longtemps.	fait	
-RIN_BEHIND.mlg:1	You'll pay the price for challenging me...	Tu vas payer pour avoir ose me défier...	fait	
+RIN_BEHIND.mlg:1	You'll pay the price for challenging me...	Tu vas payer pour avoir osé me défier...	fait	
 RIN_BEHIND.mlg:2	Under braking, the lighter weight gives the other car the edge... and the closer to the end we get, the clearer that will become...	Au freinage, la légèreté avantage l'adversaire... Plus on approche de la fin, plus ça se verra...	fait	
-RIN_BEHIND.mlg:3	If I'm just tailing him, I only have to ram his rear.	Si je le suis, je n'ai qu'à le percuter à l'arrière.	fait	
+RIN_BEHIND.mlg:3	If I'm just tailing him, I only have to ram his rear.	Si je suis derrière, il me suffit de le percuter à l'arrière.	fait	
 RIN_BEHIND.mlg:4	What's wrong...? I see a hint of hesitation in your corner entry...	Qu'est-ce qui t'arrive... Je vois une légère hésitation dans ton entrée de virage...	fait	
 RIN_BEHIND.mlg:5	That movement shows they know their car inside out... It won't be that easy...	On dirait qu'il connaît sa voiture par coeur... Ce ne sera pas si facile...	fait	
-RIN_BEHIND.mlg:6	That's more like it...	C'est comme ça qu'on te veut...	fait	
-RIN_BEHIND.mlg:7	One more time... the next one's gonna be tough.	Encore un effort... le prochain va être dur.	fait	
-RIN_BEHIND.mlg:8	Impressive... the hesitation from a moment ago is gone.	Impressionnant... l'hésitation de tout à l'heure à disparu.	fait	
+RIN_BEHIND.mlg:6	That's more like it...	Voilà qui est mieux...	fait	
+RIN_BEHIND.mlg:7	One more time... the next one's gonna be tough.	Encore un coup... le prochain va faire mal.	fait	
+RIN_BEHIND.mlg:8	Impressive... the hesitation from a moment ago is gone.	Impressionnant... l'hésitation de tout à l'heure a disparu.	fait	
 RIN_BEHIND.mlg:9	That's impressive adaptability...	Une capacité d'adaptation incroyable...	fait	
 RIN_BEHIND.mlg:10	It's no fun if you don't put up at least a little resistance...	Si tu ne résistes pas un peu, ça n'aura aucun intérêt...	fait	
 RIN_BEHIND.mlg:11	That's it... keep it up...	C'est bien... continue comme ça...	fait	
@@ -18,7 +18,7 @@ RIN_BEHIND.mlg:15	I'll make every street racer taste my rage... and my pain.	Je 
 RIN_BEHIND.mlg:16	Is it painful? You won't die that easily.	C'est dur ? Tu ne mourras pas si facilement.	fait	
 RIN_BEHIND.mlg:17	Not bad, you're actually pretty good.	Tu te débrouilles pas mal.	fait	
 RIN_BEHIND.mlg:18	Don't get cocky with just this...!!	Ne t'emballe pas pour si peu... !!	fait	
-RIN_BEHIND.mlg:19	Don't make this harder than it needs to be...	Ne me fais pas perdre mon temps...	fait	
+RIN_BEHIND.mlg:19	Don't make this harder than it needs to be...	Tu me donnes du fil à retordre...	fait	
 RIN_BEHIND.mlg:20	I wonder if you can handle a side press with the weight of this car behind it?	Tu penses pouvoir encaisser un side press avec tout le poids de cette voiture ?	fait	
 RIN_BEHIND.mlg:21	No opening at the corner exit...? Then I'll break him before he dives in!!	Pas de faille en sortie de virage... ? Alors je le ferai craquer avant l'entrée !!	fait	
 RIN_BEHIND.mlg:22	You're... surprisingly... persistent...	Tu es... étonnamment endurant...	fait	
@@ -30,7 +30,7 @@ RIN_BEHIND.mlg:27	The real battle starts now...	Le vrai combat ne fait que comme
 RIN_BEHIND.mlg:28	Got you... Now prepare yourself!!	Je t'ai eu... Prépare-toi !!	fait	
 RIN_BEHIND.mlg:29	I have no intention of losing... even with the disadvantage I'm facing.	Je n'ai pas l'intention de perdre... même en tenant compte de mon désavantage.	fait	
 RIN_BEHIND.mlg:30	!! That entry speed is too fast... I can't keep up...	!! Sa vitesse d'entrée est trop élevée... Je n'arrive pas à le suivre...	fait	
-RIN_BEHIND.mlg:31	Did it miss!? Did you dodge it...?	Il a raté !? Il a esquive... ?	fait	
+RIN_BEHIND.mlg:31	Did it miss!? Did you dodge it...?	Raté !? Il a esquivé... ?	fait	
 RIN_BEHIND.mlg:32	He's actually doing it... He's keeping a steady distance!!	Il assure... il garde une bonne distance !!	fait	
 RIN_BEHIND.mlg:33	Is the car starting to whine...!? Well... now I can slam it without holding back!!	Ta voiture commence à se plaindre... !? Mais... ça me permet de t'écraser sans retenue !!	fait	
 RIN_BEHIND.mlg:34	Time to settle this...!!	Je vais en finir... !!	fait	
@@ -38,18 +38,18 @@ RIN_BEHIND.mlg:35	I won't let you leave in one piece...	Je ne te laisserai pas r
 RIN_BEHIND.mlg:36	Enough of this, you're getting on my nerves... It's time to finish this!!	Tu commences à m'énerver... Je vais en finir avec toi !!	fait	
 RIN_BEHIND.mlg:37	The finish line is close... I'll hit you with the toughest one yet!!	L'arrivée est proche... Je vais t'envoyer le plus dur pour la fin !!	fait	
 RIN_BEHIND.mlg:38	You've got some nerve...!!	Tu te payes ma tête... !!	fait	
-RIN_BEHIND.mlg:39	I'll pay you back for this humiliation, twofold!!	Je te rendrai cette humiliation au centuple !!	fait	
+RIN_BEHIND.mlg:39	I'll pay you back for this humiliation, twofold!!	Je te rendrai cette humiliation au double !!	fait	
 RIN_BEHIND.mlg:40	The gap is widening even more... That monster...!!	L'écart se creuse encore... C'est un monstre... !!	fait	
 RIN_BEHIND.mlg:41	I'm not letting you off easy...	Je ne te laisserai pas repartir comme ça...	fait	
-RIN_BEHIND.mlg:42	You're getting by for now... but you won't last much longer.	Tu t'en sors pour l'instant... mais tu ne tiendras pas plus longtemps.	fait	
+RIN_BEHIND.mlg:42	You're getting by for now... but you won't last much longer.	Il fait illusion pour l'instant... mais il ne tiendra pas plus longtemps.	fait	
 RIN_BEHIND.mlg:43	His pace is picking up even more!? Does that guy have no limits!!	Le rythme s'accélère encore !? Il n'a donc aucune limite !!	fait	
 RIN_BEHIND.mlg:44	This driver is beyond anything I imagined...!?	C'est un pilote qui dépasse tout ce que j'imaginais... !?	fait	
 RIN_BEHIND.mlg:45	So... fast... what kind of speed is that!?	C'est... trop... rapide... Quelle vitesse !?	fait	
-RIN_BEHIND.mlg:46	How frustrating... to just be standing here with my hands tied!!	C'est frustrant... de rester la sans rien faire !!	fait	
+RIN_BEHIND.mlg:46	How frustrating... to just be standing here with my hands tied!!	C'est frustrant... de rester là sans rien pouvoir faire !!	fait	
 RIN_BEHIND.mlg:47	I won't accept it... I won't!	Je ne l'accepte pas... Je ne l'accepterai jamais... !!	fait	
-RIN_BEHIND.mlg:48	How pathetic... You've finally hit rock bottom, haven't you?	C'est pathétique... Tu as fini par toucher le fond, hein...	fait	
+RIN_BEHIND.mlg:48	How pathetic... You've finally hit rock bottom, haven't you?	C'est pathétique... J'en suis donc arrivé à toucher le fond...	fait	
 RIN_BEHIND.mlg:49	No timing to set up the press...!?	Impossible de trouver le moment pour placer mon side press... !?	fait	
-RIN_BEHIND.mlg:50	Is this the end for a man consumed by revenge...?	Est-ce donc la la fin d'un homme obsède par la vengeance...	fait	
+RIN_BEHIND.mlg:50	Is this the end for a man consumed by revenge...?	Est-ce donc là la fin d'un homme obsédé par la vengeance...	fait	
 RIN_BEHIND.mlg:51	Tch!!	Tch !!	fait	
 RIN_BEHIND.mlg:52	Tch!!	Merde !!	fait	
 RIN_BEHIND.mlg:53	Damn!!	Grrr !!	fait	
@@ -57,102 +57,102 @@ RIN_BEHIND.mlg:54	Mm...!!	Mm... !!	fait
 RIN_BEHIND.mlg:55	So fast!!	Trop rapide !!	fait	
 RIN_BEHIND.mlg:56	Cheap tricks!!	Petit malin !!	fait	
 RIN_BEHIND.mlg:57	Not bad!!	Pas mal !!	fait	
-RIN_BEHIND.mlg:58	That's right... try your best to run away!!	C'est vrai... essaie de me semer de toutes tes forces !!	fait	
-RIN_BEHIND.mlg:59	I'm getting bored... of this little skirmish...	Je commence à m'ennuyer... de ce petit conflit...	fait	
+RIN_BEHIND.mlg:58	That's right... try your best to run away!!	C'est ça... essaie de fuir de toutes tes forces !!	fait	
+RIN_BEHIND.mlg:59	I'm getting bored... of this little skirmish...	Je commence à me lasser... de ces escarmouches...	fait	
 RIN_BEHIND.mlg:60	He released the G-force at the moment of impact... to absorb the shock..!!	Il a réussi à évacuer la force G au moment de l'impact pour absorber le choc... !!	fait	
-RIN_BEHIND.mlg:61	Why...!! Why can't I take him down...!?	Pourquoi... !! Pourquoi je n'arrive pas à le faire tomber... !?	fait	
+RIN_BEHIND.mlg:61	Why...!! Why can't I take him down...!?	Pourquoi... !! Pourquoi je n'arrive pas à l'abattre... !?	fait	
 RIN_BEHIND.mlg:62	I'll never forgive you!!	Je ne te pardonnerai jamais !!	fait	
 RIN_BEHIND.mlg:63	Don't forget... this pain...	N'oublie pas... cette souffrance...	fait	
-RIN_BEHIND.mlg:64	That drift... it's like a work of art.	Ce drift est si profond... On dirait de l'art.	fait	
+RIN_BEHIND.mlg:64	That drift... it's like a work of art.	Un drift qui vous aspire... On dirait de l'art.	fait	
 RIN_BEHIND.mlg:65	First, let me see what you've got...	D'abord, montre-moi ce que tu as dans le ventre...	fait	
 RIN_BEHIND.mlg:66	Show me your rear end... and you'll regret it...	Si tu m'exposes ton arrière... tu vas le regretter...	fait	
-RIN_BEHIND.mlg:67	I'm driving behind you with nothing but pure hostility...	C'est avec une hostilité pure que je te poursuis dans ton sillage...	fait	
-RIN_BEHIND.mlg:68	This is making me feel unpleasant...	Ça m'énerve...	fait	
-RIN_BEHIND.mlg:69	No matter how much I think about it... I can't find the answer...	Peu importe mes réflexions... je n'en trouverai pas la réponse...	fait	
-RIN_BEHIND.mlg:70	My negative impression of you just keeps growing...	L'image négative que j'ai de toi ne fait que s'agrandir, comme d'habitude...	fait	
+RIN_BEHIND.mlg:67	I'm driving behind you with nothing but pure hostility...	C'est avec une hostilité pure que je roule derrière toi...	fait	
+RIN_BEHIND.mlg:68	This is making me feel unpleasant...	Quelle sensation désagréable...	fait	
+RIN_BEHIND.mlg:69	No matter how much I think about it... I can't find the answer...	J'ai beau réfléchir... je ne trouve pas de réponse...	fait	
+RIN_BEHIND.mlg:70	My negative impression of you just keeps growing...	Comme toujours, seules les images négatives continuent de grossir...	fait	
 RIN_BEHIND.mlg:71	That guy... he stays so calm, no matter what.	Ce type... il reste imperturbable, peu importe le moment.	fait	
-RIN_BEHIND.mlg:72	How can you stay so composed? This isn't somebody else's problem...	Comment peux-tu rester aussi calme ? Ce n'est pas l'affaire de quelqu'un d'autre...	fait	
+RIN_BEHIND.mlg:72	How can you stay so composed? This isn't somebody else's problem...	Comment peux-tu rester aussi serein ? Ça te concerne aussi, tu sais...	fait	
 RIN_BEHIND.mlg:73	Are you enjoying this dead heat?!	Tu t'éclates, toi ? Dans ce duel acharné !!	fait	
 RIN_BEHIND.mlg:74	I can't force them off... even with an attack like this...	Je n'arrive pas à te faire sortir de la route... même en attaquant autant...	fait	
-RIN_BEHIND.mlg:75	The biggest miscalculation was him pulling away at such a high pace...!!	Le fait qu'il mène la course à un rythme aussi élevé est ma plus grosse erreur... !!	fait	
+RIN_BEHIND.mlg:75	The biggest miscalculation was him pulling away at such a high pace...!!	Qu'il s'échappe à un rythme aussi élevé, c'est ce que j'avais le plus mal calculé... !!	fait	
 RIN_BEHIND.mlg:76	Don't think something like this will shake my resolve...!!	Ne crois pas que ce genre de chose puisse ébranler ma détermination... !!	fait	
 RIN_BEHIND.mlg:77	The front tires have no grip left... but even worse than that... the brakes are completely shot...!!	Il n'y a plus d'adhérence sur le pneu avant... Mais pire encore... les freins sont foutus... !!	fait	
 RIN_BEHIND.mlg:78	My brakes are completely gone...!!	Mes freins ne répondent plus du tout... !!	fait	
-RIN_BEHIND.mlg:79	What...!? There are things that speak more eloquently than any words could ever convey...	Quoi... !? Il y a des choses qui s'expriment bien plus éloquemment que n'importe quel discours...	fait	
-RIN_BEHIND.mlg:80	He's more straightforward than he looks...	Il est bien plus simple qu'il n'en à l'air...	fait	
-RIN_BEHIND.mlg:81	So, you're saying that driving with nothing but negative emotions won't let you perform at your best...	Ça veut dire que tu ne peux pas faire de bonnes performances en utilisant des émotions négatives comme motivation...	fait	
-RIN_BEHIND.mlg:82	Will the endless nights of blaming yourself and being unable to sleep just keep going...?	Est-ce que les nuits sans sommeil à te blâmer toi-même vont continuer indéfiniment...	fait	
-RIN_BEHIND.mlg:83	Was it me... who heard the requiem...?	C'est moi... qui ai entendu un requiem... ?	fait	
-RIN_BEHIND.mlg:84	Racing this guy... I feel like something has finally lifted.	En courant contre lui, j'ai l'impression de m'être libéré de quelque chose...	fait	
-RIN_BEHIND.mlg:85	That can't be the limit of your skill... Show me everything you've built up...!!	Ce n'est pas tout ce que tu vaux... Montre-moi tout ce que tu as forgé jusqu'ici... !!	fait	
+RIN_BEHIND.mlg:79	What...!? There are things that speak more eloquently than any words could ever convey...	Quoi... !? Sa conduite me parle plus éloquemment que n'importe quel discours...	fait	
+RIN_BEHIND.mlg:80	He's more straightforward than he looks...	Il est d'une droiture naïve, contrairement aux apparences...	fait	
+RIN_BEHIND.mlg:81	So, you're saying that driving with nothing but negative emotions won't let you perform at your best...	On ne fait pas de bonnes performances quand on roule en se nourrissant d'émotions négatives, c'est ça...	fait	
+RIN_BEHIND.mlg:82	Will the endless nights of blaming yourself and being unable to sleep just keep going...?	Les nuits blanches à me le reprocher vont-elles recommencer sans fin...	fait	
+RIN_BEHIND.mlg:83	Was it me... who heard the requiem...?	Le requiem que j'ai entendu... c'était donc pour moi...	fait	
+RIN_BEHIND.mlg:84	Racing this guy... I feel like something has finally lifted.	En roulant avec lui, j'ai l'impression que quelque chose s'est dénoué en moi...	fait	
+RIN_BEHIND.mlg:85	That can't be the limit of your skill... Show me everything you've built up...!!	Tu vaux mieux que ça... Montre-moi tout ce que tu as forgé jusqu'ici... !!	fait	
 RIN_BEHIND.mlg:86	I'll show you just how terrifying the mountain passes can be...!!	Je vais te montrer à quel point les cols de montagne peuvent être terrifiants... !!	fait	
-RIN_BEHIND.mlg:87	Nothing like a beginner's gamble... Only a street racer with real skill can drive like this...	Rien a voir avec le jeu d'un débutant... Seul un pilote de rue très doué peut conduire comme ça...	fait	
+RIN_BEHIND.mlg:87	Nothing like a beginner's gamble... Only a street racer with real skill can drive like this...	Rien à voir avec la conduite à pile ou face d'un débutant... Seul un pilote de rue très doué peut conduire comme ça...	fait	
 RIN_BEHIND.mlg:88	Step on the gas more... at that rate... I'll catch up to you in no time...	Appuie plus fort sur l'accélérateur... avec ça... je vais te rattraper en un rien de temps...	fait	
 RIN_BEHIND.mlg:89	I won't let you get away like this... I'm definitely going to corner you...!!	Je ne te laisserai pas filer comme ça... Je vais finir par te coincer... !!	fait	
 RIN_BEHIND.mlg:90	Whoa... I didn't realize this guy had this much skill...	Tiens... je ne pensais pas qu'il avait un tel talent...	fait	
-RIN_BEHIND.mlg:91	You're definitely getting better... You've got real talent...	Tu progresses vraiment... Tu as un talent inné...	fait	
+RIN_BEHIND.mlg:91	You're definitely getting better... You've got real talent...	Tu progresses vraiment... Tu es doué...	fait	
 RIN_BEHIND.mlg:92	You improve at an unbelievable speed... You've got talent... Too good to lose...	Ta vitesse de progression est incroyable... Tu as un vrai talent... Ce serait dommage de le perdre...	fait	
 RIN_BEHIND.mlg:93	I can feel it through this battle... a powerful fighting spirit, declaring that I'm the fastest...!!	À travers ce combat, je ressens... une volonté de fer qui crie que c'est moi le plus rapide... !!	fait	
-RIN_BEHIND.mlg:94	Your handling is starting to fall apart... Well, suffer all you like...	Ta conduite commence à se dégrader... Enfin, souffre tant que tu veux...	fait	
+RIN_BEHIND.mlg:94	Your handling is starting to fall apart... Well, suffer all you like...	Ta conduite commence à se dérégler... Allez, souffre donc...	fait	
 RIN_BEHIND.mlg:95	Because you have such high skill... you're all the more worth taking down...!!	C'est justement parce que tu as un tel talent... que ça vaut la peine de te faire tomber... !!	fait	
 RIN_BEHIND.mlg:96	You're in no state to worry about car setup or course strategy now...!?	Tu n'es plus en état de penser aux réglages ou à la maîtrise du parcours... !?	fait	
-RIN_BEHIND.mlg:97	By now his mind must be frozen blank with shock... I won't give him time to recover.	Son esprit doit être complètement vide, fige par le choc... Je ne lui laisserai pas le temps de se reprendre...	fait	
+RIN_BEHIND.mlg:97	By now his mind must be frozen blank with shock... I won't give him time to recover.	Son esprit doit être complètement vide, figé par le choc... Je ne lui laisserai pas le temps de se reprendre...	fait	
 RIN_BEHIND.mlg:98	Why... why does racing against you feel so unpleasant...!?	Pourquoi... pourquoi une course contre toi me procure un sentiment aussi désagréable... !?	fait	
 RIN_BEHIND.mlg:99	His driving is getting more consistent... He's adapting to the course well...	Sa conduite devient plus régulière... Il s'adapte bien au parcours...	fait	
 RIN_BEHIND.mlg:100	Just for today, the higher my adrenaline levels, the better...	Juste pour aujourd'hui, plus mon taux d'adrénaline sera élevé, mieux ce sera...	fait	
-RIN_BEHIND.mlg:101	It tickles... Something deep inside me is waking up... Returning to my very roots... as a street racer!!	Ça me chatouille... Ce qui est au plus profond de moi, mes racines, s'éveillent... Je retourne... à l'essence même du pilote de rue !!	fait	
-RIN_BEHIND.mlg:102	Impressive... anyone can see that was a perfect performance.	Impressionnant... N'importe qui dirait que c'est la meilleure performance.	fait	
-RIN_LEADER.mlg:0	How admirable...	Quelle bonne volonté...	fait	
+RIN_BEHIND.mlg:101	It tickles... Something deep inside me is waking up... Returning to my very roots... as a street racer!!	Ça me chatouille... Ce que j'avais au plus profond de moi se réveille... Je retourne... aux origines du pilote de rue !!	fait	
+RIN_BEHIND.mlg:102	Impressive... anyone can see that was a perfect performance.	Superbe... Tout le monde dirait que c'est une performance parfaite.	fait	
+RIN_LEADER.mlg:0	How admirable...	Admirable...	fait	
 RIN_LEADER.mlg:1	This is just the right way to warm up.	C'est parfait pour s'échauffer.	fait	
-RIN_LEADER.mlg:2	Cornering is even... or is it?	En virage, on est à égalité... non ?	fait	
+RIN_LEADER.mlg:2	Cornering is even... or is it?	En virage, on est à égalité... hein.	fait	
 RIN_LEADER.mlg:3	My horsepower is clearly superior...	La puissance est clairement de mon côté...	fait	
-RIN_LEADER.mlg:4	So I'm in the lead... I guess the car's performance backfired on me...	En tête... La performance de la voiture a fini par se retourner contre moi...	fait	
-RIN_LEADER.mlg:5	Are you afraid of the ultra-high speed stage...!?	Tu as peur de la vitesse extrême... !?	fait	
+RIN_LEADER.mlg:4	So I'm in the lead... I guess the car's performance backfired on me...	Je me retrouve devant... La puissance de ma voiture m'a joué un tour...	fait	
+RIN_LEADER.mlg:5	Are you afraid of the ultra-high speed stage...!?	Tu as peur des passages à très haute vitesse... !?	fait	
 RIN_LEADER.mlg:6	Too soft... If you're still half-asleep, then wake up!!	Trop facile... Si tu dors encore, réveille-toi !!	fait	
-RIN_LEADER.mlg:7	You've certainly got spirit.	T'as au moins l'audace.	fait	
+RIN_LEADER.mlg:7	You've certainly got spirit.	Tu n'as que de l'audace.	fait	
 RIN_LEADER.mlg:8	It's not just this, is it?	C'est pas tout ce que tu as dans le ventre, non ?	fait	
-RIN_LEADER.mlg:9	Tricks and gimmicks won't mean a thing.	La technique purement superficielle ne sert a rien.	fait	
+RIN_LEADER.mlg:9	Tricks and gimmicks won't mean a thing.	La technique superficielle ne sert à rien.	fait	
 RIN_LEADER.mlg:10	Good grief...	Bon, bon...	fait	
 RIN_LEADER.mlg:11	This tension is perfect... A battle has to be like this.	Quelle tension... C'est comme ça qu'on doit mener un combat.	fait	
-RIN_LEADER.mlg:12	Heh... you're actually keeping up... This is gonna be fun.	Fu... Tu vas essayer de me suivre... Ça va être amusant.	fait	
-RIN_LEADER.mlg:13	More... come at me more!	Encore... donne tout ce que tu as !	fait	
+RIN_LEADER.mlg:12	Heh... you're actually keeping up... This is gonna be fun.	Heh... Il me suit... Ça promet d'être amusant.	fait	
+RIN_LEADER.mlg:13	More... come at me more!	Encore... viens, encore !	fait	
 RIN_LEADER.mlg:14	That attack was too weak...	C'est une attaque bien trop molle...	fait	
 RIN_LEADER.mlg:15	You're persistent... Don't you realize that trick won't work?	Tu es persistant... Tu ne comprends pas que cette technique ne marchera pas ?	fait	
-RIN_LEADER.mlg:16	Alright... time to start picking up the pace...?	Allez... à partir de là, je vais accélérer progressivement... ?	fait	
+RIN_LEADER.mlg:16	Alright... time to start picking up the pace...?	Allez... à partir d'ici, je vais accélérer petit à petit...	fait	
 RIN_LEADER.mlg:17	Are you afraid...?	Tu as peur... ?	fait	
-RIN_LEADER.mlg:18	Do I see this situation as a deadlock, or do I have the advantage...?	Est-ce que je considère ça comme une impasse ou comme un avantage...	fait	
+RIN_LEADER.mlg:18	Do I see this situation as a deadlock, or do I have the advantage...?	Faut-il voir ça comme une impasse ou comme un avantage...	fait	
 RIN_LEADER.mlg:19	You'll never catch me unless you push your margins to the limit.	Si tu ne réduis pas ta marge, tu ne pourras jamais me rattraper.	fait	
 RIN_LEADER.mlg:20	That's more like it... otherwise, it wouldn't be any fun.	C'est comme ça que ça devient intéressant...	fait	
 RIN_LEADER.mlg:21	That's some persistent chasing...	Une poursuite acharnée...	fait	
-RIN_LEADER.mlg:22	That's too good a technique to waste in a place like this...	C'est une technique trop précieuse pour être gaspillée dans un endroit pareil...	fait	
-RIN_LEADER.mlg:23	That speed is threatening... I can't believe they're actually keeping up...!!	Une vitesse terrifiante... Je n'arrive pas à croire que tu arrives à me suivre... !!	fait	
+RIN_LEADER.mlg:22	That's too good a technique to waste in a place like this...	C'est une technique trop belle pour la voir disparaître ici...	fait	
+RIN_LEADER.mlg:23	That speed is threatening... I can't believe they're actually keeping up...!!	Une vitesse redoutable... Je ne pensais pas que tu me suivrais... !!	fait	
 RIN_LEADER.mlg:24	You seem to think you'll have a chance ahead... but I'm afraid I won't let that happen.	Tu sembles croire que tu as une chance ici... Malheureusement, je ne te laisserai pas faire.	fait	
 RIN_LEADER.mlg:25	I have the racing line... nothing has changed, I'm still in the advantage.	La priorité de la trajectoire est pour moi... La situation reste en ma faveur.	fait	
 RIN_LEADER.mlg:26	I still have plenty of grip left in these tires... I'm going for it all at once!!	Il me reste encore de la marge sur l'adhérence des pneus, alors je vais tout donner d'un coup !!	fait	
-RIN_LEADER.mlg:27	Both cars are picking up speed... If you don't want to die, you'd better back out of this race.	Les deux voitures gagnent en vitesse... Si tu ne veux pas finir mort, abandonne la course.	fait	
-RIN_LEADER.mlg:28	That's not enough pressure... Come and hit my bumper!!	Une poussée pareille, c'est pas assez... Viens me percuter le pare-chocs !!	fait	
-RIN_LEADER.mlg:29	You're a stubborn one...	Quel acharnement...	fait	
+RIN_LEADER.mlg:27	Both cars are picking up speed... If you don't want to die, you'd better back out of this race.	Les deux voitures gagnent en vitesse... Si tu ne veux pas mourir, abandonne.	fait	
+RIN_LEADER.mlg:28	That's not enough pressure... Come and hit my bumper!!	Une poussée comme ça, ça ne suffit pas... Viens taper dans mon pare-chocs !!	fait	
+RIN_LEADER.mlg:29	You're a stubborn one...	Tu ne sais pas quand abandonner...	fait	
 RIN_LEADER.mlg:30	The pressure is suffocating!!	C'est une pression à couper le souffle !!	fait	
 RIN_LEADER.mlg:31	To think I'd run into an opponent like this... You never know what life has in store!!	Je ne pensais pas tomber sur un adversaire de ce calibre... On ne sait jamais ce que la vie nous réserve !!	fait	
 RIN_LEADER.mlg:32	It's too late, no matter how much you struggle.	Tu peux bien lutter, il est déjà trop tard.	fait	
 RIN_LEADER.mlg:33	You half-dead wretch...!!	Espèce de moribond... !!	fait	
 RIN_LEADER.mlg:34	You're a better driver than I imagined...	Tu es un pilote bien plus doué que je ne l'imaginais...	fait	
-RIN_LEADER.mlg:35	It's almost over... I guess I failed to finish it off properly...	Ça va bientôt se terminer... Je n'ai pas réussi à porter le coup fatal...	fait	
-RIN_LEADER.mlg:36	He's coming for me...!! No matter how much distance I put between us, I can still feel his killing intent through the rearview mirror!!	Il va tenter un dépassement... !? Peu importe la distance, je sens sa soif de victoire à travers le rétro !!	fait	
-RIN_LEADER.mlg:37	You're no fun...	Tu n'es vraiment pas facile à vivre...	fait	
-RIN_LEADER.mlg:38	Whoa, whoa...	Hé, he...	fait	
+RIN_LEADER.mlg:35	It's almost over... I guess I failed to finish it off properly...	Ce sera bientôt fini... Je n'aurai pas réussi à l'achever...	fait	
+RIN_LEADER.mlg:36	He's coming for me...!! No matter how much distance I put between us, I can still feel his killing intent through the rearview mirror!!	Il va attaquer... !! Même quand il disparaît, je sens sa soif de sang à travers le rétro !!	fait	
+RIN_LEADER.mlg:37	You're no fun...	Tu ne joues pas le jeu...	fait	
+RIN_LEADER.mlg:38	Whoa, whoa...	Hé, hé...	fait	
 RIN_LEADER.mlg:39	Are you getting cold feet...?	Tu as pris peur... ?	fait	
 RIN_LEADER.mlg:40	No matter how much you bark, reality won't change...	Peu importe tes aboiements, la réalité ne changera pas...	fait	
 RIN_LEADER.mlg:41	Looks like you can't even handle a proper battle.	On dirait que tu n'es même pas capable de faire une vraie course.	fait	
-RIN_LEADER.mlg:42	So, you were just a disappointing amateur...	Décevant, tu n'es qu'un vrai bébé...	fait	
+RIN_LEADER.mlg:42	So, you were just a disappointing amateur...	Décevant... tu n'es qu'un enfant gâté...	fait	
 RIN_LEADER.mlg:43	For all your big talk, you're not much...	Pour quelqu'un qui parle autant, tu n'es pas terrible...	fait	
-RIN_LEADER.mlg:44	I'm honestly speechless... You're not even worth my time...!!	Franchement, j'en ai marre... Ça n'en vaut même pas la peine... !!	fait	
+RIN_LEADER.mlg:44	I'm honestly speechless... You're not even worth my time...!!	Franchement, c'est risible... Ça n'en vaut même pas la peine... !!	fait	
 RIN_LEADER.mlg:45	I'll put you out of your misery now...	Je vais abréger tes souffrances...	fait	
 RIN_LEADER.mlg:46	Pathetic...	Nul...	fait	
 RIN_LEADER.mlg:47	There's not even a one in ten thousand chance of winning this battle, so why do you keep going...?	Tu n'as aucune chance de gagner ce combat, alors pourquoi tu continues... ?	fait	
 RIN_LEADER.mlg:48	I don't even need to get my hands dirty myself.	Pas besoin que je m'en occupe moi-même.	fait	
 RIN_LEADER.mlg:49	My target is strictly Ryosuke... For me, this is nothing more than a game.	Ma cible, c'est uniquement Ryosuke... Pour moi, ce n'est qu'un jeu.	fait	
-RIN_LEADER.mlg:50	And so, another one... another street racer of the pass vanishes into the mist...	Et voilà, un autre... un pilote de rue de la montagne qui s'est volatilisé...	fait	
+RIN_LEADER.mlg:50	And so, another one... another street racer of the pass vanishes into the mist...	Et voilà, encore un pilote de rue des cols qui s'évanouit comme la rosée...	fait	
 RIN_LEADER.mlg:51	Heh.	Pff.	fait	
 RIN_LEADER.mlg:52	Hmph.	Hmpf.	fait	
 RIN_LEADER.mlg:53	Ho...	Tiens donc...	fait	
@@ -164,99 +164,99 @@ RIN_LEADER.mlg:58	Too light... that's not nearly enough.	C'est trop léger... Ce
 RIN_LEADER.mlg:59	I don't think you're the type to give up that easily...	Je ne pense pas que tu sois le genre de type qui abandonne si facilement...	fait	
 RIN_LEADER.mlg:60	So, this is the limit of your skill...!?	C'est donc ça, ton vrai niveau... !?	fait	
 RIN_LEADER.mlg:61	Gone already...	Il n'est déjà plus là...	fait	
-RIN_LEADER.mlg:62	This pass puts more strain on the brakes than driving on a circuit.	Ce col sollicite bien plus les freins que de rouler sur circuit.	fait	
+RIN_LEADER.mlg:62	This pass puts more strain on the brakes than driving on a circuit.	Ce col sollicite bien plus les freins qu'un circuit.	fait	
 RIN_LEADER.mlg:63	Get in front of me... Are you scared...!?	Viens devant moi... Tu as peur... !?	fait	
 RIN_LEADER.mlg:64	It's not about winning or losing, it's about whether you can enjoy yourself... Today is a carnival, after all...!!	L'important n'est pas de gagner ou de perdre, mais de s'amuser... Aujourd'hui, c'est la fête... !!	fait	
-RIN_LEADER.mlg:65	Hey, hey... how long do you plan on keeping me waiting?	Hé, he... Tu comptes me faire attendre encore combien de temps... ?	fait	
+RIN_LEADER.mlg:65	Hey, hey... how long do you plan on keeping me waiting?	Hé, hé... Tu comptes me faire attendre encore combien de temps... ?	fait	
 RIN_LEADER.mlg:66	Don't hold back... Give it everything you've got...!!	Ne te retiens pas... Donne tout ce que tu as toi aussi... !!	fait	
 RIN_LEADER.mlg:67	The one who decides the outcome of this battle... is me...!!	C'est moi... qui rends le verdict de ce combat... !!	fait	
 RIN_LEADER.mlg:68	I never imagined this game would drag on this long...	Je n'aurais jamais cru que cette course durerait aussi longtemps...	fait	
 RIN_LEADER.mlg:69	So, you were just another street racer not even worth my time.	Au bout du compte, tu n'étais qu'un pilote de rue qui ne méritait même pas que je m'en occupe.	fait	
-RIN_LEADER.mlg:70	Even when you're backed into a corner, you seem to be enjoying yourself...!?	Même en étant dos au mur, tu sembles t'en amuser quelque part... !?	fait	
-RIN_LEADER.mlg:71	Are you an idiot?	T'es pas idiot, toi ?	fait	
-RIN_LEADER.mlg:72	Just waiting to see what your opponent does... that kind of driving is crap. It's just cheap and has no aesthetic.	Attendre que l'autre fasse le premier pas... une conduite pareille, c'est de la merde. C'est juste de la lâcheté, ça n'a aucune esthétique.	fait	
+RIN_LEADER.mlg:70	Even when you're backed into a corner, you seem to be enjoying yourself...!?	Même au pied du mur, il y prend du plaisir quelque part... !?	fait	
+RIN_LEADER.mlg:71	Are you an idiot?	T'es idiot ou quoi ?	fait	
+RIN_LEADER.mlg:72	Just waiting to see what your opponent does... that kind of driving is crap. It's just cheap and has no aesthetic.	Guetter ce que fait l'adversaire... une conduite comme ça, c'est de la merde... C'est mesquin et sans aucune élégance...	fait	
 RIN_LEADER.mlg:73	I'm disappointed in you...	Tu m'as déçu...	fait	
-RIN_LEADER.mlg:74	Chasing each other on a mountain pass... the outcome is decided by something incredibly simple.	Une course de poursuite dans les cols... c'est un truc tellement simple qui décide du vainqueur.	fait	
+RIN_LEADER.mlg:74	Chasing each other on a mountain pass... the outcome is decided by something incredibly simple.	Une poursuite sur les cols... ça se décide sur quelque chose de très simple.	fait	
 RIN_LEADER.mlg:75	More... more... show me your fighting spirit...!!	Encore... encore plus... montre-moi ta combativité... !!	fait	
 RIN_LEADER.mlg:76	Forget about your stubbornness and pride... just have fun.	Lâche ton entêtement et ta fierté, et amuse-toi...	fait	
 RIN_PASSBEHIND.mlg:0	Tires starting to give out...? That's just fine by me...	Tes pneus commencent à fatiguer... C'est parfait pour moi...	fait	
-RIN_START.mlg:0	If you can manage to escape, then you win... but I won't let you get away...!!	Si tu arrives à t'échapper, tu auras gagné... Mais je ne te laisserai pas filer... !!	fait	
+RIN_START.mlg:0	If you can manage to escape, then you win... but I won't let you get away...!!	Si tu arrives à t'échapper jusqu'au bout, tu as gagné... Mais je ne te laisserai pas filer... !!	fait	
 RIN_START.mlg:1	I have no regrets even if I die right here... I'm not afraid of anything!!	Je n'aurai aucun regret de mourir ici... Je n'ai peur de rien !!	fait	
 RIN_START.mlg:2	This time, it's a fight to the death... There's no turning back now...!!	Cette fois, c'est un combat à mort... Il n'y a plus de retour en arrière possible... !!	fait	
-RIN_START.mlg:3	What a reckless fool... It's like they're begging for death!!	Y'en à qui n'ont vraiment aucune peur de la mort... On dirait qu'il cherche lui-même à rejoindre l'au-delà !!	fait	
-RIN_START.mlg:4	I'll show you why they call me that... I'll show you why I am the Grim Reaper.	Tu veux savoir pourquoi on m'appelle ainsi... Je vais te montrer pourquoi je suis le Dieu de la Mort.	fait	
-RIN_START.mlg:5	By sending him off, I can lay flowers at that guy's grave...	En l'envoyant dans l'au-delà, je pourrai déposer des fleurs sur la tombe de l'autre...	fait	
+RIN_START.mlg:3	What a reckless fool... It's like they're begging for death!!	Y'en a qui n'ont vraiment peur de rien... Il veut aller dans l'au-delà de lui-même !!	fait	
+RIN_START.mlg:4	I'll show you why they call me that... I'll show you why I am the Grim Reaper.	Tu veux savoir pourquoi on m'appelle ainsi... Je vais te montrer pourquoi je suis le Shinigami.	fait	
+RIN_START.mlg:5	By sending him off, I can lay flowers at that guy's grave...	En l'envoyant dans l'au-delà, je déposerai des fleurs sur la tombe de Kaori...	fait	
 RIN_START.mlg:6	Kaori... you're watching from nearby, aren't you... I'll dedicate this battle to you!!	Kaori... tu dois être tout près pour regarder ça... Je te dédie ce combat !!	fait	
-RIN_START.mlg:7	Dreams end someday... I hope you're tormented by the feeling of it all crumbling away...	Les rêves finissent toujours par s'arrêter... J'espère que tu seras ronge par le désespoir de tout voir s'effondrer...	fait	
-RIN_START.mlg:8	Our unlucky connection ends here... I'm going to clean up my own mess...!!	C'en est fini de notre lien toxique... Je vais venir régler mes propres comptes... !!	fait	
+RIN_START.mlg:7	Dreams end someday... I hope you're tormented by the feeling of it all crumbling away...	Les rêves finissent toujours... Sois rongé par le désespoir de tout voir s'effondrer...	fait	
+RIN_START.mlg:8	Our unlucky connection ends here... I'm going to clean up my own mess...!!	C'en est fini de notre lien maudit... Je vais réparer mes propres erreurs... !!	fait	
 RIN_START.mlg:9	Show me your absolute best... because I'm going to crush you!!	Montre-moi ton meilleur pilotage... Je vais t'écraser !!	fait	
-RIN_START.mlg:10	I could have easily just ignored you... but I'm glad you showed up...!!	J'aurais pu choisir de t'ignorer... mais tu as bien fait de venir... !!	fait	
-RIN_START.mlg:11	I'll wash away the shame of letting my prey escape, right here and now...!!	Je vais laver l'affront d'avoir laisse échapper ma proie, ici et maintenant... !!	fait	
+RIN_START.mlg:10	I could have easily just ignored you... but I'm glad you showed up...!!	Tu aurais pu m'ignorer si tu l'avais voulu... Tu as bien fait de venir... !!	fait	
+RIN_START.mlg:11	I'll wash away the shame of letting my prey escape, right here and now...!!	Je vais laver l'affront d'avoir laissé échapper ma proie, ici et maintenant... !!	fait	
 RIN_START.mlg:12	Strategies, pride... all that annoying baggage is meaningless in this battle.	Les tactiques, la fierté... toutes ces contraintes agaçantes sont inutiles dans cette bataille.	fait	
 RIN_START.mlg:13	Once the start is over, all that's left is to push as hard as I can...	Une fois la course lancée, il n'y a plus qu'à foncer sans réfléchir...	fait	
-RIN_START.mlg:14	No complaints here... there's no other situation where I can floor the accelerator like this...	Aucun reproche à faire... il n'y a pas d'autre situation ou je peux enfoncer l'accélérateur avec autant de force...	fait	
+RIN_START.mlg:14	No complaints here... there's no other situation where I can floor the accelerator like this...	Rien à redire... il n'y a pas d'autre situation où je peux enfoncer l'accélérateur à ce point...	fait	
 RIN_START.mlg:15	Do what you can... Give me your best drive... and entertain me!!	Fais de ton mieux... Donne tout ce que tu as... et amuse-moi !!	fait	
-RIN_STRIDE.mlg:0	This is just a warm-up...!!	Ceci n'est qu'un simple échauffement... !!	fait	
+RIN_STRIDE.mlg:0	This is just a warm-up...!!	Ce n'est qu'un petit bonjour... !!	fait	
 RIN_STRIDE.mlg:1	Sorry...	Désolé...	fait	
 RIN_STRIDE.mlg:2	No time to be looking away.	T'as pas le temps de regarder ailleurs.	fait	
 RIN_STRIDE.mlg:3	You're an eyesore.	Tu me gênes.	fait	
-RIN_STRIDE.mlg:4	I'll say it straight... I have no use for small fry!!	Je vais être franc... je n'ai pas de temps à perdre avec les figurants !!	fait	
+RIN_STRIDE.mlg:4	I'll say it straight... I have no use for small fry!!	Je le dis franchement... le menu fretin ne m'intéresse pas !!	fait	
 RIN_STRIDE.mlg:5	You piece of trash!!	Espèce de déchet !!	fait	
-RIN_STRIDE.mlg:6	Take this!! Now you're finished!!	Prends ça !! Avec ça, tu ne pourras plus jamais te rétablir !!	fait	
+RIN_STRIDE.mlg:6	Take this!! Now you're finished!!	Prends ça !! Tu ne pourras pas t'en remettre !!	fait	
 RIN_STRIDE.mlg:7	Dodge it if you can!!	Esquive-moi ça si tu peux !!	fait	
 RIN_STRIDE.mlg:8	Go to hell!!	Va en enfer !!	fait	
 RIN_STRIDE.mlg:9	Sorry, but this is goodbye!!	C'est dommage, mais c'est l'heure des adieux !!	fait	
 RIN_STRIDE.mlg:10	I'll make sure you crash right here!!	C'est ici que tu vas tomber !!	fait	
 RIN_STRIDE.mlg:11	I never miss my mark!!	Je ne rate jamais ma cible !!	fait	
-RIN_STRIDE.mlg:12	2... 1... 0... This is the end!!	2..1..zéro, c'est fini !!	fait	
+RIN_STRIDE.mlg:12	2... 1... 0... This is the end!!	2... 1... zéro, c'est fini !!	fait	
 RIN_STRIDE.mlg:13	Despair is your... finish line!!	Le désespoir... sera ta ligne d'arrivée !!	fait	
 RIN_STRIDE.mlg:14	Bad luck.	Tu n'as pas eu de chance.	fait	
-RIN_STRIDE.mlg:15	Take this as a souvenir for the afterlife!!	Prends ça en cadeau pour l'au-delà !!	fait	
-RIN_STRIDE.mlg:16	Just give up...	Tu n'as plus qu'à abandonner...	fait	
+RIN_STRIDE.mlg:15	Take this as a souvenir for the afterlife!!	Un souvenir à emporter dans l'au-delà !!	fait	
+RIN_STRIDE.mlg:16	Just give up...	Résigne-toi...	fait	
 RIN_STRIDE.mlg:17	Goodbye...!!	Adieu... !!	fait	
 RIN_STRIDE.mlg:18	There's no escape this time...!!	Cette fois, tu n'as plus d'issue... !!	fait	
 RIN_STRIDE.mlg:19	It's over..!!	C'est fini... !!	fait	
-RIN_STRIDE.mlg:20	Get lost!!	Dégage de là !!	fait	
-RIN_STRIDE.mlg:21	Take this...!!	Prends ça... !!	fait	
-RIN_STRIDE.mlg:22	The so-called strongest Rotary Master... falls on the Hakone pass... Take this!!	Le maître du rotary, réputé comme le plus fort... va s'écraser sur les cols de Hakone... Reçois ça... !!	fait	
+RIN_STRIDE.mlg:20	Get lost!!	Disparais !!	fait	
+RIN_STRIDE.mlg:21	Take this...!!	Reçois ça... !!	fait	
+RIN_STRIDE.mlg:22	The so-called strongest Rotary Master... falls on the Hakone pass... Take this!!	Le maître du rotatif, réputé le plus fort... va tomber sur les cols de Hakone... Reçois ça... !!	fait	
 RIN_STRIDE.mlg:23	I'm going to crush you...	Je vais t'écraser...	fait	
 RIN_STRIDE.mlg:24	Shut up...!!	Tais-toi... !!	fait	
-RIN_STRIDE.mlg:25	No matter what anyone says... I'm settling this now!!	Peu importe ce que les gens disent... c'est ici que tout se décide !!	fait	
-RIN_STRIDE.mlg:26	Hmph... There's plenty of space to overtake...	Hmph... il y a un sacré espace vide ici...	fait	
+RIN_STRIDE.mlg:25	No matter what anyone says... I'm settling this now!!	Quoi qu'on en dise... c'est ici que je vais en finir !!	fait	
+RIN_STRIDE.mlg:26	Hmph... There's plenty of space to overtake...	Hmph... l'espace est grand ouvert...	fait	
 RIN_STRIDE.mlg:27	Did you get cold feet?	T'as pris peur ?	fait	
 RIN_STRIDE.mlg:28	Handling the weight of an R32... that car just can't do it...!!	Encaisser le poids de la R32... c'est impossible avec cette voiture... !!	fait	
-RIN_STRIDE.mlg:29	There's no way you can stop... this heavy R32 body.	Impossible de m'arrêter... avec le poids de cette R32...	fait	
+RIN_STRIDE.mlg:29	There's no way you can stop... this heavy R32 body.	Impossible d'arrêter... la lourde carrosserie de cette R32...	fait	
 RIN_STRIDE.mlg:30	Let's end this...	On va en rester là...	fait	
-RIN_STRIDE.mlg:31	Call it childish, fine by me...	Gamin ? Ça me va...	fait	
+RIN_STRIDE.mlg:31	Call it childish, fine by me...	Puéril ? Tant mieux...	fait	
 RIN_STRIDE.mlg:32	I'm not giving you time to recover...!!	Je ne te laisserai pas le temps de te reprendre... !!	fait	
 RIN_STRIDE.mlg:33	Tch, I missed it... You got lucky.	Tch, je t'ai raté... Tu as eu de la chance.	fait	
 RIN_TAKEN.mlg:0	How dare you do that to me!	Comment oses-tu me faire ça !	fait	
 RIN_TAKEN.mlg:1	Ridiculous...!!	Ridicule... !!	fait	
-RIN_TAKEN.mlg:2	I guess I've been given the cold shoulder...	On m'a rembarre froidement...	fait	
-RIN_TAKEN.mlg:3	So you thought that would work?	Tu pensais vraiment m'avoir ?	fait	
+RIN_TAKEN.mlg:2	I guess I've been given the cold shoulder...	On m'a repoussé sans ménagement...	fait	
+RIN_TAKEN.mlg:3	So you thought that would work?	C'est ça que tu appelles viser ?	fait	
 RIN_TAKEN.mlg:4	A half-hearted attack will only backfire... You've made a fatal mistake.	Une attaque à moitié faite est contre-productive... Tu viens de commettre une erreur fatale...	fait	
 RIN_TAKEN.mlg:5	So what? I'm still alive, as you can see.	Et alors ? Je suis toujours bien vivant, moi !	fait	
 RIN_TAKEN.mlg:6	You must really want to die!!	Tu as vraiment envie de mourir, on dirait !!	fait	
 RIN_TAKEN.mlg:7	So fast!?	Trop rapide !?	fait	
 RIN_TAKEN.mlg:8	Impossible... how can this be!!	C'est pas possible... Comment ça peut arriver !!	fait	
-RIN_TAKEN.mlg:9	Sharp!!	Tranchant !!	fait	
+RIN_TAKEN.mlg:9	Sharp!!	Incisif !!	fait	
 RIN_TAKEN.mlg:10	Damn it!?	Zut !?	fait	
 RIN_TAKEN.mlg:11	What!?	Quoi ?!	fait	
 RIN_TAKEN.mlg:12	...!! Did I just feel fear!?	... !! J'ai eu peur, ne serait-ce qu'un instant !?	fait	
 RIN_TAKEN.mlg:13	Wh... what is this speed!?	Qu... cette vitesse !?	fait	
-RIN_TAKEN.mlg:14	I messed up!!	J'ai merde !!	fait	
+RIN_TAKEN.mlg:14	I messed up!!	J'ai merdé !!	fait	
 RIN_TAKEN.mlg:15	I got beaten!?	Je me suis fait avoir ?!	fait	
 RIN_TAKEN.mlg:16	What...!?	Quoi... ?!	fait	
-RIN_TAKEN.mlg:17	Ugh... I can't hold it back!!	Argh... je n'arrive pas à me contenir !!	fait	
+RIN_TAKEN.mlg:17	Ugh... I can't hold it back!!	Argh... je n'arrive pas à le contenir !!	fait	
 RIN_TAKEN.mlg:18	Is this the end that's fitting for me...!!	Une fin qui me ressemble... !!	fait	
 RIN_TAKEN.mlg:19	This guy is just like me!? He's diving straight into the dead line without even flinching...!!	Lui aussi est comme moi... ?! Il fonce droit vers la limite sans même sourciller... !!	fait	
 RIN_TAKEN.mlg:20	He read me...!!	Il m'a lu... !!	fait	
 RIN_TAKEN.mlg:21	You...!!	Espèce de... !!	fait	
-RIN_TAKEN.mlg:22	Actually, this is more convenient... since I've managed to pull up right behind you.	C'est même plutôt une bonne chose... Je suis juste derrière toi, de toute façon...	fait	
+RIN_TAKEN.mlg:22	Actually, this is more convenient... since I've managed to pull up right behind you.	C'est même plutôt une bonne chose... me voilà derrière toi...	fait	
 RIN_TAKEN.mlg:23	Don't mess with me...!!	Ne te fous pas de moi... !!	fait	
 RIN_TAKEN.mlg:24	That was a miscalculation...!!	C'était une erreur de calcul... !!	fait	
 RIN_TAKEN.mlg:25	What... what are you doing...!?	Qu'est-ce que... Qu'est-ce que tu fais... !?	fait	
-RIN_TAKEN.mlg:26	I'm understeering way too much...	Je fais un sous-virage terrible...	fait	
+RIN_TAKEN.mlg:26	I'm understeering way too much...	Quel sous-virage affreux, je dois l'avouer...	fait	
 RIN_TAKEN.mlg:27	Kaori...	Kaori...	fait	
-RIN_TAKEN.mlg:28	Heh... you actually managed to pull ahead...	F... tu t'es bien frayé un chemin devant moi...	fait	
-RIN_TAKEN.mlg:29	To think you'd push a GT-R aside and overtake me...!!	Se frayer un chemin devant une GT-R... !!	fait	
+RIN_TAKEN.mlg:28	Heh... you actually managed to pull ahead...	Heh... tu es tombé dans le piège en passant devant...	fait	
+RIN_TAKEN.mlg:29	To think you'd push a GT-R aside and overtake me...!!	Passer devant en écartant une GT-R... !!	fait	

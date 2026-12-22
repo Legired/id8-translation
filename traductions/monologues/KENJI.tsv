@@ -34,7 +34,7 @@ KENJI_BEHIND.mlg:31	Things are getting tough...	Ça devient sérieux là...	fait
 KENJI_BEHIND.mlg:32	I've got no choice but to go for the overtake at the very last second...!!	Y'a plus qu'à tenter le tout pour le tout a la toute fin... !!	fait	
 KENJI_BEHIND.mlg:33	The finish line is getting closer...!!	L'arrivée approche... !!	fait	
 KENJI_BEHIND.mlg:34	No way... I can't catch up!!	C'est mort... Je n'arrive pas à le suivre !!	fait	
-KENJI_BEHIND.mlg:35	I can't afford to lose after coming this far...!!	Je ne peux pas me permettre de perdre après être arrivé jusque-la... !!	fait	
+KENJI_BEHIND.mlg:35	I can't afford to lose after coming this far...!!	Je ne peux pas me permettre de perdre après être arrivé jusque-là... !!	fait	
 KENJI_BEHIND.mlg:36	If I can just shake them up, I might have a chance...!!	Si je parviens à le déstabiliser, je pourrais m'en sortir... !!	fait	
 KENJI_BEHIND.mlg:37	This is brutal... I'm at my limit!!	C'est trop dur... Je suis au bout du rouleau là !!	fait	
 KENJI_BEHIND.mlg:38	He's gone...	Il a disparu...	fait	
@@ -58,7 +58,7 @@ KENJI_BEHIND.mlg:55	Damn it!	Merde !	fait
 KENJI_BEHIND.mlg:56	Tch!!	Merde !!	fait	
 KENJI_BEHIND.mlg:57	Damn it!!	Merde !!	fait	
 KENJI_BEHIND.mlg:58	Tsk...!!	Tsss... !!	fait	
-KENJI_BEHIND.mlg:59	I can't catch up...!!	Je n'arrive pas à le rattraper...!!	fait	
+KENJI_BEHIND.mlg:59	I can't catch up...!!	Je n'arrive pas à le rattraper... !!	fait	
 KENJI_BEHIND.mlg:60	It's tough to keep up with that... Just watching him makes me nervous...	C'est dur de le suivre... Ça me fout les jetons rien qu'à regarder...	fait	
 KENJI_BEHIND.mlg:61	It's just not the same... No matter how I look at it, they're on a whole different level..!!	C'est pas possible... Peu importe comment je le vois, il y a un monde entre nous... !!	fait	
 KENJI_BEHIND.mlg:62	No matter how you look at it, this is an abnormal situation... I can't even begin to imagine what's going on...	C'est une situation totalement anormale... Je n'arrive même pas à imaginer ce qui se passe...	fait	
@@ -132,7 +132,7 @@ KENJI_SCOREBEHIND.mlg:0	It can't be helped... there's still another chance...	Pa
 KENJI_SCOREBEHIND.mlg:1	It's no big deal!! I'm making my comeback from here!	C'est rien du tout !! Je vais remonter la pente à partir de maintenant !	fait	
 KENJI_SCOREBEHIND.mlg:2	Gah...! What am I supposed to do about this...?!	Argh... qu'est-ce que je vais faire, là...	fait	
 KENJI_SCOREBEHIND.mlg:3	Is it all over...? No, wait... there must still be something I can do...!	C'est déjà fini... Non, attends... Je peux encore faire quelque chose...	fait	
-KENJI_SCOREBEHINDMERGE.mlg:0	Whoa, whoa... don't give up just yet!	He, he... ne baisse pas les bras !	fait	
+KENJI_SCOREBEHINDMERGE.mlg:0	Whoa, whoa... don't give up just yet!	Hé, he... ne baisse pas les bras !	fait	
 KENJI_SCOREBEHINDMERGE.mlg:1	Damn it! He got the jump on me!!	Merde ! Je me suis fait distancer !!	fait	
 KENJI_SCOREBEHINDMERGE.mlg:2	Hell yeah!! This is where the battle is decided!!	C'est ça !! C'est ici que tout se joue !!	fait	
 KENJI_SCOREBEHINDMERGE.mlg:3	Iketani... this is getting bad...	Iketani... ça devient vraiment mauvais là...	fait	
@@ -158,7 +158,7 @@ KENJI_SCORELEADER.mlg:2	Hell yeah!! If I can win this, it's a total jackpot!!	Ou
 KENJI_SCORELEADER.mlg:3	Here it comes! Here it comes!! That was a total lucky punch!!	Ça y est, ça y est ! Quel coup de chance incroyable !!	fait	
 KENJI_SCORELEADERMERGE.mlg:0	Whoa!! Are we actually gonna win like this...!?	Oh !! On va finir par gagner comme ça... !?	fait	
 KENJI_SCORELEADERMERGE.mlg:1	Whoa... you're actually better than I thought!!	Oh ! C'est plus costaud que ce que je pensais !!	fait	
-KENJI_SCORELEADERMERGE.mlg:2	H... Hey... Pull yourself together!!	He... He... Réveille-toi !!	fait	
+KENJI_SCORELEADERMERGE.mlg:2	H... Hey... Pull yourself together!!	Hé... Hé... Réveille-toi !!	fait	
 KENJI_SCORELEADERMERGE.mlg:3	I can do this... I can actually do this, Iketani!!	J'y arrive... ça va le faire, Iketani... !!	fait	
 KENJI_SCORELEADERMERGE.mlg:4	Whoa...? You're doing way too well, it's not like you...	Oh... ? T'es en forme, c'est pas ton genre d'habitude...	fait	
 KENJI_SCORELEADERMERGE.mlg:5	Itsuki, don't get ahead of yourself...	Itsuki, tu ne devrais pas prendre la grosse tête trop vite...	fait	
@@ -178,7 +178,7 @@ KENJI_STRIDE.mlg:4	Hell yeah!!	C'est ça !!	fait
 KENJI_STRIDE.mlg:5	I got it!!	Je l'ai eu !!	fait	
 KENJI_STRIDE.mlg:6	That's how it's done!!	Voilà le travail !!	fait	
 KENJI_STRIDE.mlg:7	Don't you underestimate me!!	Tu ne peux pas me sous-estimer comme ça !!	fait	
-KENJI_STRIDE.mlg:8	Hehe... I did it!!	He he... J'ai réussi !!	fait	
+KENJI_STRIDE.mlg:8	Hehe... I did it!!	Hé hé... J'ai réussi !!	fait	
 KENJI_STRIDE.mlg:9	I'll take that!!	Je t'ai eu !!	fait	
 KENJI_STRIDE.mlg:10	I'm gonna keep charging straight to the finish line!!	Je vais foncer jusqu'à l'arrivée comme ça !!	fait	
 KENJI_STRIDE.mlg:11	Alright! A comeback victory!!	Allez ! Victoire par la remontee !!	fait	
@@ -192,7 +192,7 @@ KENJI_TAGSTART.mlg:2	Don't let 'em intimidate you! Let's see just how good these
 KENJI_TAGSTARTMERGE.mlg:0	Even Itsuki... well, he can probably drive... He's probably not much different from Iketani anyway.	Itsuki peut bien conduire aussi... il ne doit pas être bien différent d'Iketani.	fait	
 KENJI_TAGSTARTMERGE.mlg:1	Don't get too hyped and make a stupid mistake, okay...?	Ne fais pas d'erreur stupide juste parce que tu es trop excité... ?	fait	
 KENJI_TAGSTARTMERGE.mlg:2	We might not be famous street racers or anything... but let's make this a good fight!!	On n'est pas des pilotes de rue très connus, mais... faisons un beau combat !!	fait	
-KENJI_TAGSTARTMERGE.mlg:3	Ah...!! I'll finish this race, if only to protect the pride of the SpeedStars!!	Ah...!! Je vais finir cette course, ne serait-ce que pour l'honneur des SpeedStars !!	fait	
+KENJI_TAGSTARTMERGE.mlg:3	Ah...!! I'll finish this race, if only to protect the pride of the SpeedStars!!	Ah... !! Je vais finir cette course, ne serait-ce que pour l'honneur des SpeedStars !!	fait	
 KENJI_TAGSTARTMERGE.mlg:4	If I push it for real, I've got a chance...!! Let's do this, Iketani!!	Si je m'y mets sérieusement, j'ai une chance... !! On va lui montrer, Iketani !!	fait	
 KENJI_TAKEN.mlg:0	It feels like a rabbit just overtook a turtle on a stroll...	On dirait bien qu'un lapin vient de doubler une tortue en pleine promenade...	fait	
 KENJI_TAKEN.mlg:1	Gahhhhh!!	Gueeeeee!!	fait	

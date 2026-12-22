@@ -100,7 +100,7 @@ IKETANI_LEADER.mlg:19	So my technique actually works well enough, huh?	Ça veut 
 IKETANI_LEADER.mlg:20	I've gotta shake him off somehow!!	Il faut que je le décroche coûte que coûte !!	fait	
 IKETANI_LEADER.mlg:21	I'm gonna push it to the limit!!	Je vais foncer sans retenue !!	fait	
 IKETANI_LEADER.mlg:22	After getting pushed that far, I definitely don't want to let you win!	Après avoir subi ça, je n'ai pas du tout envie de te laisser gagner !?	fait	
-IKETANI_LEADER.mlg:23	I'm pushing it to the absolute limit, but I just can't shake them...!!	Je pousse mes limites au maximum, mais je n'arrive pas à le distancer...!!	fait	
+IKETANI_LEADER.mlg:23	I'm pushing it to the absolute limit, but I just can't shake them...!!	Je pousse mes limites au maximum, mais je n'arrive pas à le distancer... !!	fait	
 IKETANI_LEADER.mlg:24	Tch... I can't shake him!!	Merde... je n'arrive pas à le semer !!	fait	
 IKETANI_LEADER.mlg:25	He just keeps clinging to me...	Il ne me lâche pas d'une semelle...	fait	
 IKETANI_LEADER.mlg:26	He's right on my tail...!!	Il me colle au train... !!	fait	
@@ -142,7 +142,7 @@ IKETANI_LEADER.mlg:61	There's gotta be more... a comeback is still possible...	I
 IKETANI_LEADER.mlg:62	He's trying to overtake me... I won't let him!!	Il essaie de me doubler... Je ne te laisserai pas faire !!	fait	
 IKETANI_LEADER.mlg:63	I feel bad for you... but it looks like this time, the win is mine!!	C'est dommage... mais cette fois, on dirait que c'est ma victoire !!	fait	
 IKETANI_LEADER.mlg:64	Pathetic... Pull yourself together!	C'est pathétique... Reprends-toi !	fait	
-IKETANI_LEADER.mlg:65	Your countersteer is way too late!! Hey, hey, are you okay?	Ton contre-braquage est trop tardif !! He, ça va ?	fait	
+IKETANI_LEADER.mlg:65	Your countersteer is way too late!! Hey, hey, are you okay?	Ton contre-braquage est trop tardif !! Hé, ça va ?	fait	
 IKETANI_LEADER.mlg:66	If I can just pull this much ahead, there's no way I'll lose.	Avec autant d'écart, je ne peux pas perdre.	fait	
 IKETANI_LEADER.mlg:67	Was my Silvia really this fast...!!	Ma Silvia était donc aussi rapide que ça... !!	fait	
 IKETANI_LEADER.mlg:68	It took me a long time to master drifting myself...	J'ai moi aussi du m'en donner un mal pour maîtriser le drift...	fait	
@@ -182,7 +182,7 @@ IKETANI_SCORELEADER.mlg:3	It's not just luck anymore... I can actually do this!!
 IKETANI_SCORELEADERMERGE.mlg:0	We're on a roll, guys!!	On est dans un super rythme, les gars !!	fait	
 IKETANI_SCORELEADERMERGE.mlg:1	Ah... even I'm surprised myself.	Ah... même moi, je suis surpris.	fait	
 IKETANI_SCORELEADERMERGE.mlg:2	Kenji... I thought I could win, but now I'm starting to get nervous...	Kenji... Je pensais pouvoir gagner, mais là, je commence à stresser...	fait	
-IKETANI_SCORELEADERMERGE.mlg:3	Whoa!! It looks like we might actually win this time, guys...!!	Oh !! On dirait qu'on va gagner, c'est rare pour nous...!!	fait	
+IKETANI_SCORELEADERMERGE.mlg:3	Whoa!! It looks like we might actually win this time, guys...!!	Oh !! On dirait qu'on va gagner, c'est rare pour nous... !!	fait	
 IKETANI_SCORELEADERMERGE.mlg:4	I'm giving it my all, but... Mako is seriously incredible too...!!	Moi aussi je suis à fond... mais Mako est vraiment incroyable... !!	fait	
 IKETANI_SCORELEADERMERGE.mlg:5	Maybe... we're actually a good match as a team...!!	On dirait que... notre compatibilité en tant qu'équipe est excellente... !!	fait	
 IKETANI_SCORELEADERMERGE.mlg:6	It feels like a dream... I want to keep racing together like this forever...	C'est comme un rêve... Je voudrais qu'on continue à rouler ensemble pour toujours...	fait	
@@ -230,7 +230,7 @@ IKETANI_TAGSTART.mlg:4	I'll push the speed even if it's risky, and give Mako a v
 IKETANI_TAGSTARTMERGE.mlg:0	Are you mentally ready, Kenji...? We're pushing hard in this battle!	T'es prêt, Kenji... On va attaquer à fond dans cette bataille !	fait	
 IKETANI_TAGSTARTMERGE.mlg:1	I get it!! Kenji's actually saying something smart for once!!	C'est compris !! Parfois, Kenji dit des trucs pas mal non plus !!	fait	
 IKETANI_TAGSTARTMERGE.mlg:2	Me too... It feels like a dream, battling with Mako as my partner...	Moi aussi... C'est comme un rêve de courir avec Mako pour partenaire...	fait	
-IKETANI_TAGSTARTMERGE.mlg:3	Winning this battle is everything I've got...!!	Gagner cette bataille, c'est tout ce que je peux donner...!!	fait	
+IKETANI_TAGSTARTMERGE.mlg:3	Winning this battle is everything I've got...!!	Gagner cette bataille, c'est tout ce que je peux donner... !!	fait	
 IKETANI_TAGSTARTMERGE.mlg:4	Got it, Mako! Let's both give it our all!!	Compris, Mako ! On fait de notre mieux tous les deux !!	fait	
 IKETANI_TAKEN.mlg:0	Did I get beat!?	Il m'a eu !?	fait	
 IKETANI_TAKEN.mlg:1	What--!?	Quoi... ?!	fait	
@@ -240,13 +240,13 @@ IKETANI_TAKEN.mlg:4	He passed me!?	Il m'a dépassé !?	fait
 IKETANI_TAKEN.mlg:5	So fast!!	Trop rapide !!	fait	
 IKETANI_TAKEN.mlg:6	What!?	Quoi !?	fait	
 IKETANI_TAKEN.mlg:7	Whoa!?	Wouah !?	fait	
-IKETANI_TAKEN.mlg:8	Whoa, whoa! You're going for it already!?	He, he ! Tu comptes y aller comme ça, d'un coup !?	fait	
+IKETANI_TAKEN.mlg:8	Whoa, whoa! You're going for it already!?	Hé, he ! Tu comptes y aller comme ça, d'un coup !?	fait	
 IKETANI_TAKEN.mlg:9	Whoa!! This is insane!!	Waaaaah ! C'est trop dingue !!	fait	
-IKETANI_TAKEN.mlg:10	Daaaah!! Damn it, I can't do it...!!	Argh... Merde... C'est pas possible...!!	fait	
+IKETANI_TAKEN.mlg:10	Daaaah!! Damn it, I can't do it...!!	Argh... Merde... C'est pas possible... !!	fait	
 IKETANI_TAKEN.mlg:11	Uwaaaaaah!!	Waaaaah !!	fait	
-IKETANI_TAKEN.mlg:12	Damn it... I can't do it...!!	Merde... c'est pas possible...!!	fait	
+IKETANI_TAKEN.mlg:12	Damn it... I can't do it...!!	Merde... c'est pas possible... !!	fait	
 IKETANI_TAKEN.mlg:13	Waaaaaaaah!!	Waaaaaaah !!	fait	
-IKETANI_TAKEN.mlg:14	Damn it! I can't believe I'm getting overtaken this far into the race!!	Merde ! Se faire doubler après être arrivé jusque-la !!	fait	
+IKETANI_TAKEN.mlg:14	Damn it! I can't believe I'm getting overtaken this far into the race!!	Merde ! Se faire doubler après être arrivé jusque-là !!	fait	
 IKETANI_TAKEN.mlg:15	No way... I was so close to the finish line!!	C'est pas possible... j'y étais presque, à deux doigts de la ligne d'arrivée !!	fait	
 IKETANI_TAKEN.mlg:16	I'm so frustrated! It was right at the very end!!	C'est trop frustrant, juste à la toute fin !!	fait	
 IKETANI_TAKEN.mlg:17	Dammit!!	Mince alors~~~~!!	fait	
@@ -256,7 +256,7 @@ IKETANI_TAKEN.mlg:20	I've got goosebumps...!!	J'en ai la chair de poule... !!	fa
 IKETANI_TAKEN.mlg:21	Incredible!!	C'est dingue !!	fait	
 IKETANI_TAKEN.mlg:22	That's... just impossible!	C'est... c'est n'importe quoi !	fait	
 IKETANI_TAKEN.mlg:23	I'm such an idiot... An idiot, idiot, idiot!!	Je suis trop stupide... stupide, stupide, stupide !!	fait	
-IKETANI_TAKEN.mlg:24	Not after coming all this way... God, that's just not fair!!	Pas après être arrivé jusque-la... Oh mon Dieu, c'est pas juste !!	fait	
+IKETANI_TAKEN.mlg:24	Not after coming all this way... God, that's just not fair!!	Pas après être arrivé jusque-là... Oh mon Dieu, c'est pas juste !!	fait	
 IKETANI_TAKEN.mlg:25	From the side!? Damn, I was too slow to notice!!	Par le côté !? Merde, j'ai mis trop de temps à m'en rendre compte !!	fait	
 IKETANI_TAKEN.mlg:26	Incredible... just how much...	C'est dingue... C'est quoi ce niveau...	fait	
 IKETANI_TAKEN.mlg:27	How should I put this... there's an aura radiating from them...!!	C'est quoi ce... on dirait qu'il dégage une aura... !!	fait	

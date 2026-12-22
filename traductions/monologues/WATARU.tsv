@@ -45,7 +45,7 @@ WATARU_BEHIND.mlg:42	If this turns into a war of attrition, the driver will run 
 WATARU_BEHIND.mlg:43	The fastest guy on the pass is the coolest. You're looking pretty good!	Celui qui est le plus rapide sur les cols est le plus classe. T'assures, toi !	fait	
 WATARU_BEHIND.mlg:44	I can tell for sure right now. I feel something beyond all logic. I can see the aura radiating from your car!!	Je le sens très clairement maintenant. C'est une sensation qui dépasse la logique. Je peux voir l'aura qui émane de ta voiture !!	fait	
 WATARU_BEHIND.mlg:45	He's tougher than he looks...!!	Il est bien plus costaud qu'il n'en à l'air... !!	fait	
-WATARU_BEHIND.mlg:46	Damn, I can't catch up...!!	Merde, je n'arrive pas à le rattraper...!!	fait	
+WATARU_BEHIND.mlg:46	Damn, I can't catch up...!!	Merde, je n'arrive pas à le rattraper... !!	fait	
 WATARU_BEHIND.mlg:47	I can't believe it's come down to this... You've got some serious guts!!	Je ne pensais pas que ça finirait comme ça... T'as du cran, toi !!	fait	
 WATARU_BEHIND.mlg:48	He's tough!! Even with all this pressure, he doesn't lose his cool!!	C'est un dur à cuire !! Même avec autant de pression, il ne perd pas ses moyens !!	fait	
 WATARU_BEHIND.mlg:49	This isn't good... I've got no choice but to go all out!!	Ça va mal finir si ça continue... Je n'ai plus d'autre choix que de tout miser sur un seul coup !!	fait	
@@ -54,7 +54,7 @@ WATARU_BEHIND.mlg:51	If I'm losing my pace because of fatigue... that's bad... I
 WATARU_BEHIND.mlg:52	Damn it... I'm not giving up until the very end!!	Merde... Je n'abandonnerai pas avant la fin, tu verras !!	fait	
 WATARU_BEHIND.mlg:53	The finish line is close... I've gotta do something or I'm in trouble!!	La ligne d'arrivée est proche... Il faut que je fasse quelque chose, sinon c'est la fin !!	fait	
 WATARU_BEHIND.mlg:54	Don't let some bourgeois tuning leave you in the dust!! Show some spirit, my 4A-G!!	Ne te laisse pas distancer par des tuning de bourgeois !! Montre ta détermination, mon 4À-G !!	fait	
-WATARU_BEHIND.mlg:55	The outdated basic design of that Hachi-Roku is hitting me like a body blow... it's slowly wearing me down..!!	La conception obsolète de la Hachi-Roku me frappe petit à petit, comme un coup au corps...!!	fait	
+WATARU_BEHIND.mlg:55	The outdated basic design of that Hachi-Roku is hitting me like a body blow... it's slowly wearing me down..!!	La conception obsolète de la Hachi-Roku me frappe petit à petit, comme un coup au corps... !!	fait	
 WATARU_BEHIND.mlg:56	My head's starting to go blank... I'm really feeling the fatigue.	Je commence sérieusement à perdre la tête... La fatigue commence à peser.	fait	
 WATARU_BEHIND.mlg:57	My tires have been sliding for a while now... though, for me, they've actually lasted longer than usual!!	Mes pneus glissent depuis un moment... Enfin, pour moi, ils tiennent plus longtemps que d'habitude quand même... !!	fait	
 WATARU_BEHIND.mlg:58	What the hell is this...?! This isn't funny...	C'est quoi ça... !? C'est pas drôle du tout...	fait	
@@ -76,7 +76,7 @@ WATARU_BEHIND.mlg:73	So fast...!! He can actually take those corners...!? Just l
 WATARU_BEHIND.mlg:74	He's getting even more intense...!!	Sa présence est encore plus impressionnante... !!	fait	
 WATARU_BEHIND.mlg:75	I can only say I must have been possessed... Even I can't believe what I just did...	Je ne peux que dire qu'un démon m'a possède... Je n'arrive même pas à y croire moi-même...	fait	
 WATARU_BEHIND.mlg:76	Gah!!	Grrr... !!	fait	
-WATARU_BEHIND.mlg:77	Ugh...!!	K... ugh...!!	fait	
+WATARU_BEHIND.mlg:77	Ugh...!!	K... ugh... !!	fait	
 WATARU_BEHIND.mlg:78	Ugh...!!	Ugh... !!	fait	
 WATARU_BEHIND.mlg:79	Damn it...!!	Merde... !!	fait	
 WATARU_BEHIND.mlg:80	Tch!!	Tch !!	fait	
@@ -148,9 +148,9 @@ WATARU_LEADER.mlg:51	What's with that pathetic display...? Are you mocking me?	C
 WATARU_LEADER.mlg:52	Don't mess with me!! There's no way you're that slow...	Ne te moque pas de moi !! C'est pas possible que tu sois aussi lent...	fait	
 WATARU_LEADER.mlg:53	Are you even taking this seriously...? You're making a mockery of me...	T'es sérieux là... Tu te fous de ma gueule ?	fait	
 WATARU_LEADER.mlg:54	Hmph... As a street racer, you're missing something vital!! I absolutely cannot lose to someone like you!!	Hmph... En tant que pilote de rue, il te manque l'essentiel !! Je ne peux pas perdre contre toi, surtout pas toi !!	fait	
-WATARU_LEADER.mlg:55	Hey, hey, get it together! What the hell was that?	He, oh ! Reprends-toi un peu ! C'est quoi ce délire ?	fait	
+WATARU_LEADER.mlg:55	Hey, hey, get it together! What the hell was that?	Hé, oh ! Reprends-toi un peu ! C'est quoi ce délire ?	fait	
 WATARU_LEADER.mlg:56	You're not really serious about this, are you?	Tu ne vas pas me dire que c'est du sérieux ?	fait	
-WATARU_LEADER.mlg:57	Whoa, is that it? Is it over already?	He, he, c'est déjà fini ?	fait	
+WATARU_LEADER.mlg:57	Whoa, is that it? Is it over already?	Hé, he, c'est déjà fini ?	fait	
 WATARU_LEADER.mlg:58	You think you can hide your hand...?	Tu crois cacher ton jeu... ?	fait	
 WATARU_LEADER.mlg:59	Is this all you've got!!	C'est tout ce que tu as !?	fait	
 WATARU_LEADER.mlg:60	This isn't enough... Let's start over.	Ça ne me suffit pas... On recommence.	fait	
@@ -186,7 +186,7 @@ WATARU_SCOREBEHINDMERGE.mlg:1	It's tough... I can never tell where the limit is 
 WATARU_SCOREBEHINDMERGE.mlg:2	Wh... what...? He's clearly overdriving...!!	Qu... quoi... ? Il roule clairement trop vite... !!	fait	
 WATARU_SCOREBEHINDMERGE.mlg:3	Damn... it's so hard, I can't take it...!!	Merde... c'est insupportable... j'étouffe... !!	fait	
 WATARU_SCOREBEHINDMERGE.mlg:4	I don't care what tricks I have to use, as long as I catch up!! Let's do this!!	Peu importe la technique, l'important c'est de te rattraper !! On va y arriver !!	fait	
-WATARU_SCOREBEHINDMERGE.mlg:5	Hey, hey! Get it together! Don't let your spirit lose!!	He, oh ! Reste concentre ! Ne laisse pas ton mental flancher !!	fait	
+WATARU_SCOREBEHINDMERGE.mlg:5	Hey, hey! Get it together! Don't let your spirit lose!!	Hé, oh ! Reste concentre ! Ne laisse pas ton mental flancher !!	fait	
 WATARU_SCOREEVEN.mlg:0	Sakamoto's skills are the real deal... I won't screw this up...	Il faut avouer que le talent de Sakamoto est réel... Je ne ferai pas d'erreur...	fait	
 WATARU_SCOREEVEN.mlg:1	It's time to go all out...!!	Il est temps de se lancer à fond... !!	fait	
 WATARU_SCOREEVEN.mlg:2	A close race is right up my alley... I'll make sure to pull ahead of you!!	Une course serrée, c'est justement mon domaine... Je vais finir par te distancer, c'est certain !!	fait	
@@ -197,9 +197,9 @@ WATARU_SCOREEVENMERGE.mlg:2	This is creepy... I can't let them mess with my pace
 WATARU_SCOREEVENMERGE.mlg:3	Looks like this is turning into a battle of endurance... Hang in there, Sakamoto!!	Ça va devenir une guerre d'usure... Tiens bon... Sakamoto !!	fait	
 WATARU_SCOREEVENMERGE.mlg:4	Once it's come to this, it's all about who can keep their focus longer...!!	Maintenant que ça en est arrivé là, tout dépend de qui de nous deux arrivera à garder sa concentration jusqu'au bout... !!	fait	
 WATARU_SCOREEVENMERGE.mlg:5	I'll keep up with you until the very end... If it's a battle of hearts, then bring it on!!	Je vais te tenir tête jusqu'au bout... Si c'est un duel de coeur que tu veux, je suis prêt !!	fait	
-WATARU_SCORELEADER.mlg:0	Heh... Nobuhiko's coordination is always on point...!!	He... Nobuhiko a vraiment du goût, il ne se trompe jamais... !!	fait	
+WATARU_SCORELEADER.mlg:0	Heh... Nobuhiko's coordination is always on point...!!	Hé... Nobuhiko a vraiment du goût, il ne se trompe jamais... !!	fait	
 WATARU_SCORELEADER.mlg:1	What, you're not used to tough conditions...? You're nothing but a total greenhouse brat!!	T'as pas l'habitude des conditions difficiles... ? T'es vraiment un enfant gâte !	fait	
-WATARU_SCORELEADER.mlg:2	Alright... it's working... our plan is going exactly as intended...!!	Allez... c'est ça... notre stratégie est parfaite...!!	fait	
+WATARU_SCORELEADER.mlg:2	Alright... it's working... our plan is going exactly as intended...!!	Allez... c'est ça... notre stratégie est parfaite... !!	fait	
 WATARU_SCORELEADER.mlg:3	How's this!! Can you still stand against me!?	Alors, qu'est-ce que t'en dis !! Tu penses pouvoir encore me tenir tête comme ça !?	fait	
 WATARU_SCORELEADERMERGE.mlg:0	Not a bad start! Let's keep it going!!	Le départ n'est pas mauvais, on continue comme ça !!	fait	
 WATARU_SCORELEADERMERGE.mlg:1	You're too relaxed... The battle has only just begun!	Tu es bien trop tranquille... La course ne fait que commencer !	fait	

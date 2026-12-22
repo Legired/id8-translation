@@ -60,13 +60,13 @@ SHINGO_BEHIND.mlg:57	Damn it!	Merde !	fait
 SHINGO_BEHIND.mlg:58	N... ngh...	N... ngh...	fait	
 SHINGO_BEHIND.mlg:59	So fast...!!	Trop rapide... !!	fait	
 SHINGO_BEHIND.mlg:60	I never expected the guy in front of me to be this pathetic.	Je n'aurais jamais cru que celui qui me précède soit aussi nul.	fait	
-SHINGO_BEHIND.mlg:61	Hey... don't tell me that slow corner entry is your limit?	He, he... Dis-moi que cette entrée de virage si lente n'est pas ta limite ?	fait	
+SHINGO_BEHIND.mlg:61	Hey... don't tell me that slow corner entry is your limit?	Hé, he... Dis-moi que cette entrée de virage si lente n'est pas ta limite ?	fait	
 SHINGO_BEHIND.mlg:62	Tch... what an annoying bastard.	Tch... Quel type agaçant.	fait	
 SHINGO_BEHIND.mlg:63	So smooth... He clears every corner brilliantly with minimal countersteer after braking drifts!!	Magnifique... Il passe chaque virage avec un contre-braquage minimal après ses drifts au freinage !!	fait	
 SHINGO_BEHIND.mlg:64	This can't be!! My Civic was the fastest in Night Kids!	C'est pas possible !! Ma Civic était la plus rapide de Night Kids !	fait	
 SHINGO_BEHIND.mlg:65	This is terrifying... I've never felt this much fear attacking a mountain pass before!!	C'est terrifiant... Je n'ai jamais ressenti une telle peur lors d'une attaque de col jusqu'à présent !!	fait	
 SHINGO_BEHIND.mlg:66	What a cocky brat... I'm gonna wipe you out at the next corner!!	Quel petit insolent... Je vais t'éliminer au prochain virage !!	fait	
-SHINGO_BEHIND.mlg:67	Whoa, whoa... what's wrong? Your rear end is starting to fishtail...	He, he... Qu'est-ce qui t'arrive ? Ton train arrière commence à partir en vrille... ?	fait	
+SHINGO_BEHIND.mlg:67	Whoa, whoa... what's wrong? Your rear end is starting to fishtail...	Hé, he... Qu'est-ce qui t'arrive ? Ton train arrière commence à partir en vrille... ?	fait	
 SHINGO_BEHIND.mlg:68	Tch... I can't shake the feeling that my opponent is holding the winning card!!	Tch... J'ai l'impression que la carte maîtresse est plutôt du côté de l'adversaire, ça ne me quitte pas l'esprit !!	fait	
 SHINGO_BEHIND.mlg:69	What a bastard... I can't even see his taillights anymore...!!	Quel enfoiré... je ne vois même plus son train arrière... !!	fait	
 SHINGO_BEHIND.mlg:70	Damn... You're telling me I can't even catch a guy like this...!?	Merde... Comment est-ce que je peux ne pas réussir à rattraper un type comme lui... !?	fait	
@@ -102,7 +102,7 @@ SHINGO_LEADER.mlg:28	No one can keep up with my downhill!!	Personne ne pourra me
 SHINGO_LEADER.mlg:29	I can see you're panicking!!	On voit bien que tu paniques !!	fait	
 SHINGO_LEADER.mlg:30	He's closing in... He's gaining on me fast!	Il se rapproche... il réduit l'écart à toute vitesse !	fait	
 SHINGO_LEADER.mlg:31	He's stuck to me!!	Il me colle !!	fait	
-SHINGO_LEADER.mlg:32	He's completely caught up to me...!!	Il m'a complètement rattrapé...!!	fait	
+SHINGO_LEADER.mlg:32	He's completely caught up to me...!!	Il m'a complètement rattrapé... !!	fait	
 SHINGO_LEADER.mlg:33	What a cocky brat! I can't stand him!!	Quel culot ! Ça me sort par les yeux !!	fait	
 SHINGO_LEADER.mlg:34	Don't take it personally...	Ne m'en veux pas...	fait	
 SHINGO_LEADER.mlg:35	I'm gonna block you!!	Je vais te bloquer !!	fait	
@@ -149,7 +149,7 @@ SHINGO_SCOREBEHINDMERGE.mlg:4	I'll win... no matter what it takes!!	Je gagnerai.
 SHINGO_SCOREBEHINDMERGE.mlg:5	It's terrifying... to think that we're being cornered...!!	C'est terrifiant... de se dire qu'on est acculés... !!	fait	
 SHINGO_SCOREEVEN.mlg:0	I'll be watching closely... to see exactly when you guys try to make your move!!	Je vais voir exactement à quel moment vous allez tenter votre accélération... !!	fait	
 SHINGO_SCOREEVEN.mlg:1	There's no way I'm letting my Civic lose the downhill at Myogi!!	Ma Civic ne peut pas se permettre de te laisser passer dans la descente de Myogi... c'est pas possible !!	fait	
-SHINGO_SCOREEVEN.mlg:2	These guys... they're absolute monsters...!!	Ces types... sont de sacrés monstres...!!	fait	
+SHINGO_SCOREEVEN.mlg:2	These guys... they're absolute monsters...!!	Ces types... sont de sacrés monstres... !!	fait	
 SHINGO_SCOREEVEN.mlg:3	Takeshi is driving his heart out, putting everything on the line... I've gotta step it up too!!	Takeshi fait aussi tout son possible pour protéger sa fierté... Je vais devoir me donner à fond moi aussi !!	fait	
 SHINGO_SCOREEVENMERGE.mlg:0	Doing this much... it's no fluke...!!	À ce niveau, ce n'est plus de la chance... !!	fait	
 SHINGO_SCOREEVENMERGE.mlg:1	It's about time to make your move, Takeshi...	C'est le moment de t'y mettre, Takeshi...	fait	
@@ -194,7 +194,7 @@ SHINGO_STRIDE.mlg:6	I can overtake you whenever I feel like it!!	Je peux te doub
 SHINGO_STRIDE.mlg:7	Heh... try and keep up if you can!!	Tch... essaie un peu de me suivre si tu en es capable !!	fait	
 SHINGO_STRIDE.mlg:8	Don't you mock me!!	Ne me sous-estime pas !!	fait	
 SHINGO_STRIDE.mlg:9	Don't get cocky!!	Ne te crois pas arrive !!	fait	
-SHINGO_STRIDE.mlg:10	Come on, come on! Where'd all that energy go?!	Allez, allez ! Elle est passée ou, ton énergie de tout a l'heure !!	fait	
+SHINGO_STRIDE.mlg:10	Come on, come on! Where'd all that energy go?!	Allez, allez ! Elle est passée ou, ton énergie de tout à l'heure !!	fait	
 SHINGO_STRIDE.mlg:11	You're too slow!!	T'es trop lent !!	fait	
 SHINGO_STRIDE.mlg:12	You're too soft!!	T'es trop tendre !!	fait	
 SHINGO_STRIDE.mlg:13	This is easy!!	C'est facile !!	fait	

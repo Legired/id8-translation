@@ -9,7 +9,7 @@ MINAGAWA_BEHIND.mlg:6	Don't get cocky with just this much.	Ne crois pas que tu a
 MINAGAWA_BEHIND.mlg:7	You're quite used to battling, aren't you...	Tu as l'air bien habitue aux combats...	fait	
 MINAGAWA_BEHIND.mlg:8	Just a lowly racer... don't get cocky!!	Un simple pilote du dimanche... ne te monte pas la tête !!	fait	
 MINAGAWA_BEHIND.mlg:9	He's driving a good line... He's hitting the clipping points perfectly.	Tu prends une bonne trajectoire... Tu te places bien dans le point de corde.	fait	
-MINAGAWA_BEHIND.mlg:10	The gap between us is 1 second... no, 2 seconds... but I'll overtake you in an instant...!!	L'écart avec toi est d'une seconde... non, deux secondes... mais je vais te doubler en un instant...!!	fait	
+MINAGAWA_BEHIND.mlg:10	The gap between us is 1 second... no, 2 seconds... but I'll overtake you in an instant...!!	L'écart avec toi est d'une seconde... non, deux secondes... mais je vais te doubler en un instant... !!	fait	
 MINAGAWA_BEHIND.mlg:11	Your average speed is decent... but you're still too soft.	Ta vitesse moyenne est plutôt pas mal... mais c'est encore trop mou.	fait	
 MINAGAWA_BEHIND.mlg:12	You've got some nerve... trying to engage me in a dogfight!!	T'as du cran... tu cherches vraiment le combat aérien avec moi !!	fait	
 MINAGAWA_BEHIND.mlg:13	...You're just an amateur who happens to be fast!!	..T'es qu'un amateur qui ne sait que rouler vite !!	fait	
@@ -41,7 +41,7 @@ MINAGAWA_BEHIND.mlg:38	A mountain racer overwhelming a pro racing driver!?	Un pi
 MINAGAWA_BEHIND.mlg:39	I can't believe I got left in the dust that easily.	Je ne pensais pas me faire distancer aussi facilement.	fait	
 MINAGAWA_BEHIND.mlg:40	I can't close the gap even under braking!?	Je n'arrive pas à le rattraper même au freinage !?	fait	
 MINAGAWA_BEHIND.mlg:41	Even pushing the car to its limit, I can't reach him!?	Même en poussant la voiture à sa limite, je n'arrive pas à l'atteindre !?	fait	
-MINAGAWA_BEHIND.mlg:42	If I let an amateur beat me like this, I'd be a failure as a professional...!!	Si je me laisse battre par un amateur comme ça, je ne vaux rien en tant que pro...!!	fait	
+MINAGAWA_BEHIND.mlg:42	If I let an amateur beat me like this, I'd be a failure as a professional...!!	Si je me laisse battre par un amateur comme ça, je ne vaux rien en tant que pro... !!	fait	
 MINAGAWA_BEHIND.mlg:43	Our common sense just doesn't apply to him!?	Ses méthodes défient toute notre logique !	fait	
 MINAGAWA_BEHIND.mlg:44	Is... is that all you've got!!	Ah... c'est donc tout ce que tu as !?	fait	
 MINAGAWA_BEHIND.mlg:45	This is getting interesting...	C'est intéressant...	fait	
@@ -49,7 +49,7 @@ MINAGAWA_BEHIND.mlg:46	Tch...	Tch...	fait
 MINAGAWA_BEHIND.mlg:47	Darn it...!!	Tch... !!	fait	
 MINAGAWA_BEHIND.mlg:48	Damn!!	Grrr... !!	fait	
 MINAGAWA_BEHIND.mlg:49	Tch!!	Tch !!	fait	
-MINAGAWA_BEHIND.mlg:50	Guh... ugh...!!	Grrr... Argh...!!	fait	
+MINAGAWA_BEHIND.mlg:50	Guh... ugh...!!	Grrr... Argh... !!	fait	
 MINAGAWA_BEHIND.mlg:51	So fast...!!	Il est rapide... !!	fait	
 MINAGAWA_BEHIND.mlg:52	Damn you!!	Putain de merde !!	fait	
 MINAGAWA_BEHIND.mlg:53	Don't get cocky!!	Ne te monte pas la tête !!	fait	
@@ -83,7 +83,7 @@ MINAGAWA_LEADER.mlg:5	No matter how amateur the race, a race is still a race... 
 MINAGAWA_LEADER.mlg:6	If you can't draw out the full potential of your car, you'll never beat me.	Si tu n'arrives pas à tirer le maximum du potentiel de ta voiture, tu ne pourras jamais me battre.	fait	
 MINAGAWA_LEADER.mlg:7	The speed range on a circuit and a mountain pass is just too different...	La plage de vitesse est trop différente entre le circuit et les cols...	fait	
 MINAGAWA_LEADER.mlg:8	As long as I'm in front, you don't stand a chance!!	Tant que je suis devant, tu n'as aucune chance de gagner !!	fait	
-MINAGAWA_LEADER.mlg:9	Hey, what's wrong!! Don't tell me you're getting cold feet!!	He, qu'est-ce qui t'arrive !! Ne faiblis pas maintenant !!	fait	
+MINAGAWA_LEADER.mlg:9	Hey, what's wrong!! Don't tell me you're getting cold feet!!	Hé, qu'est-ce qui t'arrive !! Ne faiblis pas maintenant !!	fait	
 MINAGAWA_LEADER.mlg:10	Don't think you can beat a racing driver with nothing but momentum..!!	Ne crois pas que tu puisses battre un pilote de course uniquement avec ton élan... !!	fait	
 MINAGAWA_LEADER.mlg:11	It's not a difference in cars. It's a difference in skill.	Ce n'est pas une question de voiture, c'est une question de talent.	fait	
 MINAGAWA_LEADER.mlg:12	I can't believe you're actually keeping up with this pace...	Tu arrives à suivre ce rythme effréné...	fait	
@@ -152,7 +152,7 @@ MINAGAWA_PASSLEADER.mlg:0	Don't take it personally... I'm gonna smash the fastes
 MINAGAWA_SCOREBEHIND.mlg:0	You'd better keep acting all high and mighty...	Fais donc ta fierté tant que tu peux...	fait	
 MINAGAWA_SCOREBEHIND.mlg:1	This is annoying... I won't let it stay like this!!	C'est désagréable... Ça ne restera pas comme ça !!	fait	
 MINAGAWA_SCOREBEHIND.mlg:2	Are you saying I'm inferior...!? Don't screw with me...!!	Tu veux dire que je suis moins bon que toi... !? Ne te fous pas de moi... !!	fait	
-MINAGAWA_SCOREBEHIND.mlg:3	Pathetic... I'll make a comeback, for my pride...!!	C'est pathétique... Je dois me rattraper, pour mon honneur...!!	fait	
+MINAGAWA_SCOREBEHIND.mlg:3	Pathetic... I'll make a comeback, for my pride...!!	C'est pathétique... Je dois me rattraper, pour mon honneur... !!	fait	
 MINAGAWA_SCOREBEHINDMERGE.mlg:0	Don't get too cocky... do you even know what's going to happen to your tires in the second half?	Ne fais pas trop le fier... tu sais seulement ce qui va arriver à tes pneus en fin de course ?	fait	
 MINAGAWA_SCOREBEHINDMERGE.mlg:1	If you can manage to escape us, then I'll be impressed...	Tu feras déjà une sacrée performance si tu arrives à nous échapper...	fait	
 MINAGAWA_SCOREBEHINDMERGE.mlg:2	You're just a fool getting drunk on a temporary lead...	T'es qu'un idiot qui se laisse bercer par une avance temporaire...	fait	

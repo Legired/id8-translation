@@ -34,7 +34,7 @@ KAI_BEHIND.mlg:31	Damn, this is tough...	Merde, c'est dur...	fait
 KAI_BEHIND.mlg:32	This is bad...	Ça va mal finir si ça continue comme ça...	fait	
 KAI_BEHIND.mlg:33	The wind's been playing tricks, piling up drifts here and there... Ride one and I'll shoot right through!	Le vent s'est amusé à faire des amas par endroits... Si je passe dessus, je file d'un coup !	fait	
 KAI_BEHIND.mlg:34	He's hard to deal with...	Il n'est pas facile à manoeuvrer...	fait	
-KAI_BEHIND.mlg:35	I couldn't tell for sure a moment ago... but now I feel it... this guy is fast!!	Je n'en étais pas sur tout a l'heure... mais maintenant je le sens... il est rapide !!	fait	
+KAI_BEHIND.mlg:35	I couldn't tell for sure a moment ago... but now I feel it... this guy is fast!!	Je n'en étais pas sur tout à l'heure... mais maintenant je le sens... il est rapide !!	fait	
 KAI_BEHIND.mlg:36	There's no doubt about it, this guy's car is anything but ordinary.	C'est clair, cette caisse n'est pas normale.	fait	
 KAI_BEHIND.mlg:37	Under these conditions, being in the lead should be harder...	Dans ces conditions, celui qui est en tête devrait souffrir le plus...	fait	
 KAI_BEHIND.mlg:38	He rode right onto the drift...!? So a slippery road is exactly where you drift, huh...!!	Il est monté sur l'amas... !? Donc une route glissante, c'est le terrain idéal pour drifter... !!	fait	
@@ -50,7 +50,7 @@ KAI_BEHIND.mlg:47	I'll blow past this fast car from behind!!	Je vais doubler cet
 KAI_BEHIND.mlg:48	Tch! A half-baked attack won't work!!	Tch ! Une attaque à moitié ne passera pas !!	fait	
 KAI_BEHIND.mlg:49	The key is knowing exactly when to strike!!	L'important, c'est de savoir quand et ou déclencher ça !!	fait	
 KAI_BEHIND.mlg:50	I see... You've got what it takes to challenge Irohazaka!!	Je vois... Tu as de quoi défier Irohazaka !!	fait	
-KAI_BEHIND.mlg:51	If you're going that far, I won't hold back... I'm bringing out my trump card!!	Si tu es prêt à aller jusque-la, je ne vais pas me retenir... Je vais sortir mon dernier atout !!	fait	
+KAI_BEHIND.mlg:51	If you're going that far, I won't hold back... I'm bringing out my trump card!!	Si tu es prêt à aller jusque-là, je ne vais pas me retenir... Je vais sortir mon dernier atout !!	fait	
 KAI_BEHIND.mlg:52	That's a great line!! Even as a local, I'm impressed.	Quelle ligne parfaite !! Même moi, qui suis du coin, je suis impressionné !	fait	
 KAI_BEHIND.mlg:53	That drift that adapts to the unpredictable, leaf-slick surface is incredible!!	Ce drift qui s'adapte à la route imprévisible, glissante de feuilles mortes, est incroyable !!	fait	
 KAI_BEHIND.mlg:54	He's carving through these mountain passes like he's sewing them together... He's fast!!	Il traverse ce col comme s'il le cousait... Il est rapide !!	fait	
@@ -193,7 +193,7 @@ KAI_LEADER.mlg:76	Did you really think you could drive on par with a pro like me
 KAI_LEADER.mlg:77	I'll end this right now.	Je vais en finir avec toi.	fait	
 KAI_LEADER.mlg:78	I can tell... it's like the bell just rang for the start of the final round in a boxing match.	Je le sens... C'est comme si la cloche du dernier round venait de sonner.	fait	
 KAI_LEADER.mlg:79	Now, all that's left is to push forward, giving it everything I've got!	Il ne me reste plus qu'à tout donner et foncer jusqu'au bout.	fait	
-KAI_LEADER.mlg:80	I'll admit... you're doing a hell of a job...!!	Je dois bien l'admettre... tu fais du super boulot...!!	fait	
+KAI_LEADER.mlg:80	I'll admit... you're doing a hell of a job...!!	Je dois bien l'admettre... tu fais du super boulot... !!	fait	
 KAI_LEADER.mlg:81	A true pro controls the car just a split second before it loses grip!!	Un vrai pro, c'est celui qui contrôle la voiture juste avant qu'elle ne perde l'adhérence !!	fait	
 KAI_LEADER.mlg:82	I'll push it to the absolute limit, using left-foot braking!!	Je vais pousser à la limite avec le freinage du pied gauche !!	fait	
 KAI_LEADER.mlg:83	Still not making a move... I guess we're both just playing it safe and saving some energy for later.	Il n'attaque toujours pas... On en est au stade ou on observe chacun de notre côté, en gardant de la réserve...	fait	
@@ -277,7 +277,7 @@ KAI_TAGSTARTMERGE.mlg:2	The key to conquering these ultra-slow stages... is simp
 KAI_TAKEN.mlg:0	Not bad...!!	Pas mal... !!	fait	
 KAI_TAKEN.mlg:1	I see... It doesn't look like an easy win.	Je vois... ça ne sera pas si facile de te battre.	fait	
 KAI_TAKEN.mlg:2	Looks like it's not going to be an easy win.	On dirait que ça ne sera pas aussi facile que prévu.	fait	
-KAI_TAKEN.mlg:3	Heh... I never thought I'd be the one getting overtaken.	He... Je n'aurais jamais cru me faire doubler.	fait	
+KAI_TAKEN.mlg:3	Heh... I never thought I'd be the one getting overtaken.	Hé... Je n'aurais jamais cru me faire doubler.	fait	
 KAI_TAKEN.mlg:4	As expected, you're fast...!!	T'es vraiment rapide, quand même... !!	fait	
 KAI_TAKEN.mlg:5	Gah!?	Quoi ?!	fait	
 KAI_TAKEN.mlg:6	Ugh... no way!!	Argh... c'est pas possible !!	fait	
@@ -295,4 +295,4 @@ KAI_TAKEN.mlg:17	You've gotta be kidding me!?	C'est une blague, non ?!	fait
 KAI_TAKEN.mlg:18	Does this guy have no fear!? This is pure madness...	Il ne connaît donc pas la peur !? C'est de la pure folie...	fait	
 KAI_TAKEN.mlg:19	I can't let my guard down...	Je ne peux pas baisser ma garde...	fait	
 KAI_TAKEN.mlg:20	Incredible... I got goosebumps all over my body in an instant...!!	C'est incroyable... J'ai eu des frissons dans tout le corps en un instant... !!	fait	
-KAI_TAKEN.mlg:21	Did he really just control that!? Does he have no fear of going off the course...!!	Il a réussi à le contrôler !? Il n'a donc aucune peur de sortir de la piste...!!	fait	
+KAI_TAKEN.mlg:21	Did he really just control that!? Does he have no fear of going off the course...!!	Il a réussi à le contrôler !? Il n'a donc aucune peur de sortir de la piste... !!	fait	

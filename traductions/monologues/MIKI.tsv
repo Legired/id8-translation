@@ -3,7 +3,7 @@ MIKI_BEHIND.mlg:0	Kukuku... If I overtake you too easily, you'll probably be dis
 MIKI_BEHIND.mlg:1	Maybe I'll taunt them a little...	Je vais bien l'énerver un peu...	fait	
 MIKI_BEHIND.mlg:2	Hmm... this guy's pretty fast...	Hmm... celui-là est sacrément rapide...	fait	
 MIKI_BEHIND.mlg:3	Don't get too cocky...!!	Ne te crois pas arrive, merde... !!	fait	
-MIKI_BEHIND.mlg:4	Dammit... I'm stuck behind you! Get moving already!!	He... tu me bloques la route ! Dépêche-toi de passer !!	fait	
+MIKI_BEHIND.mlg:4	Dammit... I'm stuck behind you! Get moving already!!	Hé... tu me bloques la route ! Dépêche-toi de passer !!	fait	
 MIKI_BEHIND.mlg:5	Being chased by a car this fast... you must be losing your mind, huh?	Être poursuivi par une voiture aussi rapide, ça doit te rendre dingue, non ?	fait	
 MIKI_BEHIND.mlg:6	Don't you underestimate me... I'll be watching to see if that confidence lasts until the very end...	Tu me sous-estimes... Je vais voir si tu gardes ce sang-froid jusqu'au bout...	fait	
 MIKI_BEHIND.mlg:7	As long as you keep it around here, I can overtake you anytime...	Tant que tu restes dans ce secteur, je pourrai te doubler quand je veux...	fait	
@@ -32,7 +32,7 @@ MIKI_BEHIND.mlg:29	Am I... racing someone seriously dangerous...?	Je suis... en 
 MIKI_BEHIND.mlg:30	It's... it's impossible...!! There's no way I can keep up with a stupid speed like that...!!	C'est... c'est impossible... !! Je ne pourrai jamais suivre une vitesse aussi stupide... !!	fait	
 MIKI_BEHIND.mlg:31	This is impossible... Don't you get tired!? Driving at this speed non-stop...!!	C'est pas possible... Tu ne fatigues jamais !? À continuer de rouler à une telle vitesse... !!	fait	
 MIKI_BEHIND.mlg:32	Phew... I'm getting eye strain from concentrating too hard...	Pfiou... Je me suis trop concentré, j'en ai les yeux fatigues...	fait	
-MIKI_BEHIND.mlg:33	Hey... I'm just an amateur... Give me a break...!!	He... je suis qu'un débutant, moi... Laisse-moi un peu de répit... !!	fait	
+MIKI_BEHIND.mlg:33	Hey... I'm just an amateur... Give me a break...!!	Hé... je suis qu'un débutant, moi... Laisse-moi un peu de répit... !!	fait	
 MIKI_BEHIND.mlg:34	The finish line is... Argh, forget it!! I'm just gonna go for it!!	La ligne d'arrivée est déjà... Allez, j'en ai marre, je fonce à l'aveugle !!	fait	
 MIKI_BEHIND.mlg:35	This is insane... Is this really the speed of someone who's always racing on the mountain passes...?	C'est n'importe quoi... C'est donc ça, la vitesse de celui qui roule toujours sur les cols...	fait	
 MIKI_BEHIND.mlg:36	The... the meter... it's entering a dangerous zone...	Le... le compteur... il entre dans une zone critique...	fait	
@@ -87,7 +87,7 @@ MIKI_LEADER.mlg:27	You... from today on, you're gonna do exactly what I say.	Toi
 MIKI_LEADER.mlg:28	If a street racer loses to some amateur college kid, it's not even funny, is it?	Si un pilote de rue se fait battre par un étudiant amateur, c'est pas drôle, non ?	fait	
 MIKI_LEADER.mlg:29	Once I'm back in Tokyo, I'm gonna use this as a story to impress the girls at my next mixer...	Quand je serai de retour à Tokyo, j'utiliserai ça pour épater les filles en soiree...	fait	
 MIKI_LEADER.mlg:30	This is too easy... Guess I'll put some music on...	C'est trop facile... Je vais me mettre un peu de musique...	fait	
-MIKI_LEADER.mlg:31	This is nothing... back in Tokyo, this is totally normal!!	À Tokyo, c'est tout a fait banal... ce genre de truc !!	fait	
+MIKI_LEADER.mlg:31	This is nothing... back in Tokyo, this is totally normal!!	À Tokyo, c'est tout à fait banal... ce genre de truc !!	fait	
 MIKI_LEADER.mlg:32	Alright... this is getting more fun than I thought...	C'est bon... ça devient plus fun que ce que je pensais...	fait	
 MIKI_LEADER.mlg:33	You don't even have the guts to come and overtake me, do you!?	De toute façon, t'as même pas le cran de venir me doubler, non !?	fait	
 MIKI_LEADER.mlg:34	You've got at least ten years before you can try to cross me!!	Tu n'es pas encore assez mur pour me tenir tête, reviens dans 10 ans !!	fait	
@@ -143,7 +143,7 @@ MIKI_TAKEN.mlg:4	Tch... This little brat!!	Tch... ce sale gamin !!	fait
 MIKI_TAKEN.mlg:5	Y-You...!?	T'es... t'es qu'un... !?	fait	
 MIKI_TAKEN.mlg:6	I knew you'd do that...!!	Je me disais bien que tu ferais ça... !!	fait	
 MIKI_TAKEN.mlg:7	No... no way...!?	C'est... c'est pas vrai... !?	fait	
-MIKI_TAKEN.mlg:8	Whoa, hey... you're not just gonna blow past me...	He, attends... tu ne vas pas me laisser passer comme ça...	fait	
+MIKI_TAKEN.mlg:8	Whoa, hey... you're not just gonna blow past me...	Hé, attends... tu ne vas pas me laisser passer comme ça...	fait	
 MIKI_TAKEN.mlg:9	No way...!?	C'est pas possible... !?	fait	
 MIKI_TAKEN.mlg:10	Don't... Don't dive in on me!!	Ne me colle pas comme ça !!	fait	
 MIKI_TAKEN.mlg:11	Gueh... *Cough*..!! (Coughing)	Guehh... Kof ! (tousse)	fait	

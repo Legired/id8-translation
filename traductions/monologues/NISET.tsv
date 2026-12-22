@@ -47,7 +47,7 @@ NISET_BEHIND.mlg:44	Don't you think we need to push it right to the edge of the 
 NISET_BEHIND.mlg:45	At... at this rate, I'm gonna lose!	Si... si ça continue comme ça, je vais perdre !	fait	
 NISET_BEHIND.mlg:46	It's all over!!	C'est fini !!	fait	
 NISET_BEHIND.mlg:47	We're... already at the end of the line!	On est... vraiment arrives au bout, là !	fait	
-NISET_BEHIND.mlg:48	Hey, what's going to happen to us now?	He, on va devenir quoi, nous ?	fait	
+NISET_BEHIND.mlg:48	Hey, what's going to happen to us now?	Hé, on va devenir quoi, nous ?	fait	
 NISET_BEHIND.mlg:49	This is no good...	Ça, c'est pas bon...	fait	
 NISET_BEHIND.mlg:50	I knew it would end up like this...	Je m'en doutais...	fait	
 NISET_BEHIND.mlg:51	No way, the real deal?	C'est pas possible, le vrai ?	fait	
@@ -82,7 +82,7 @@ NISET_LEADER.mlg:19	You're the first one who's actually been able to keep up wit
 NISET_LEADER.mlg:20	The finish line is close... you don't stand a chance...	La ligne d'arrivée est proche... Tu n'as aucune chance...	fait	
 NISET_LEADER.mlg:21	Phew... if I actually got serious, this would be nothing..!!	Pfiou... Si je me mettais vraiment en sérieux, ce serait à peu près ça... !!	fait	
 NISET_LEADER.mlg:22	Heh, nice push... It might have worked on anyone but me.	Heh, belle attaque... Ça aurait pu marcher contre n'importe qui d'autre que moi.	fait	
-NISET_LEADER.mlg:23	Hey... is that car behind me still following me?	He... la voiture derrière me colle encore ?	fait	
+NISET_LEADER.mlg:23	Hey... is that car behind me still following me?	Hé... la voiture derrière me colle encore ?	fait	
 NISET_LEADER.mlg:24	This guy's not even worth my time.	Il ne fait même pas le poids.	fait	
 NISET_LEADER.mlg:25	Haha, I get it now... that guy was just a stalker.	Haha, je vois... ce n'était qu'un simple harceleur.	fait	
 NISET_LEADER.mlg:26	Oh, for some reason the opponent is pulling away.	Oh, l'adversaire s'éloigne pour une raison quelconque...	fait	
@@ -127,7 +127,7 @@ NISET_START.mlg:0	I'm not in the mood to give in... This is getting exciting!	Pa
 NISET_START.mlg:1	It can't be helped... I'll show you the true skill of Project D's ace!!	Je n'ai pas le choix... Je vais te montrer la véritable force de l'as du Projet D !!	fait	
 NISET_START.mlg:2	Damn it, if that's how it is, I'm going all out!!	Merde, alors on va faire ça a ma façon ! J'y vais... !!	fait	
 NISET_START.mlg:3	Eek! I knew they'd come after me!!	Hiii ! Je savais bien qu'il allait me coller aux basques !!	fait	
-NISET_START.mlg:4	H... Hey!? That guy... he's totally fired up!	He... He ! Il est... il est super motive de l'autre côté !	fait	
+NISET_START.mlg:4	H... Hey!? That guy... he's totally fired up!	Hé... Hé ! Il est... il est super motive de l'autre côté !	fait	
 NISET_START.mlg:5	He's chasing me again!!	Il m'a encore collé aux basques !!	fait	
 NISET_START.mlg:6	A... anyway, escaping is the priority!!	Quoi qu'il en soit, la priorité c'est de s'enfuir !!	fait	
 NISET_STRIDE.mlg:0	Alright!!	C'est parti !!	fait	
@@ -146,7 +146,7 @@ NISET_STRIDE.mlg:12	Now's your chance! Run!!	C'est le moment, fuis !!	fait
 NISET_STRIDE.mlg:13	It's decided...	C'est plié...	fait	
 NISET_STRIDE.mlg:14	The difference in experience is showing.	L'expérience a fait la différence.	fait	
 NISET_STRIDE.mlg:15	...How was I able to pull that off just now...?	...Comment j'ai pu passer maintenant... ?	fait	
-NISET_TAKEN.mlg:0	I... I messed up...!!	J'ai... j'ai fait une erreur...!!	fait	
+NISET_TAKEN.mlg:0	I... I messed up...!!	J'ai... j'ai fait une erreur... !!	fait	
 NISET_TAKEN.mlg:1	Whoa!?	Wouah !?	fait	
 NISET_TAKEN.mlg:2	D- Damn it!	M... Merde !	fait	
 NISET_TAKEN.mlg:3	Damn it!?	Zut !?	fait	

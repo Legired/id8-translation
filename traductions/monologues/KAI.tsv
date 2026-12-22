@@ -1,16 +1,16 @@
 id	en	fr	statut	note
 KAI_BEHIND.mlg:0	You're a worthy opponent!!	Un adversaire à ma hauteur !!	fait	
 KAI_BEHIND.mlg:1	I'm coming for you!!	Je vais te coller de près !!	fait	
-KAI_BEHIND.mlg:2	You're stronger than I expected... I'll give you everything I've got!!	T'es plus fort que ce que je pensais... Je vais te répondre avec toute ma puissance !!	fait	
+KAI_BEHIND.mlg:2	You're stronger than I expected... I'll give you everything I've got!!	T'es plus fort que ce que je pensais... Je vais t'affronter de toutes mes forces !!	fait	
 KAI_BEHIND.mlg:3	So fast... he's carving through the corners with such a perfect line...	Rapide... il prend une trajectoire parfaite...	fait	
 KAI_BEHIND.mlg:4	I'll show you the difference in our skill by overtaking you from behind!!	Je vais te montrer la différence de niveau en te doublant par l'arrière !!	fait	
 KAI_BEHIND.mlg:5	Nice... That's incredible technique!!	Pas mal... quelle technique incroyable !!	fait	
-KAI_BEHIND.mlg:6	You're still too soft when it comes to hitting the racing line!!	Tu es encore trop léger sur la trajectoire !!	fait	
-KAI_BEHIND.mlg:7	I won't expect an ugly mistake like running wide in understeer.	Je ne compte pas sur une erreur aussi minable que de partir en sous-virage.	fait	
+KAI_BEHIND.mlg:6	You're still too soft when it comes to hitting the racing line!!	Ta trajectoire a encore des failles !!	fait	
+KAI_BEHIND.mlg:7	I won't expect an ugly mistake like running wide in understeer.	Je ne peux pas compter sur une erreur aussi grossière qu'un sous-virage qui l'envoie au large.	fait	
 KAI_BEHIND.mlg:8	This guy is tough.	Il est coriace, celui-là.	fait	
-KAI_BEHIND.mlg:9	Bring it on!! That's just what I wanted!!	Parfait !! C'est exactement ce que je voulais !!	fait	
+KAI_BEHIND.mlg:9	Bring it on!! That's just what I wanted!!	Très bien !! C'est tout ce que je demande !!	fait	
 KAI_BEHIND.mlg:10	A tiny mistake will be fatal... This battle is a test of concentration.	La moindre petite erreur peut être fatale... Cette bataille est une question de concentration.	fait	
-KAI_BEHIND.mlg:11	I can't care about anything else right now... This is where I make my move!!	Je ne peux plus me retenir... C'est ici que tout se joue !!	fait	
+KAI_BEHIND.mlg:11	I can't care about anything else right now... This is where I make my move!!	Pas le temps de faire dans la dentelle... C'est ici que tout se joue !!	fait	
 KAI_BEHIND.mlg:12	Damn it... I'm definitely gonna catch you!!	Merde... Je vais t'attraper, c'est certain !!	fait	
 KAI_BEHIND.mlg:13	Don't think you can just drive away like this!!	Ne crois pas que tu vas pouvoir t'échapper comme ça !!	fait	
 KAI_BEHIND.mlg:14	There's absolutely no opening...	Il n'y a absolument aucune faille...	fait	
@@ -29,17 +29,17 @@ KAI_BEHIND.mlg:26	Tch!!	Tch !!	fait
 KAI_BEHIND.mlg:27	Ngh!!	Ngh !!	fait	
 KAI_BEHIND.mlg:28	So fast...!!	Trop rapide... !!	fait	
 KAI_BEHIND.mlg:29	Impossible!!	C'est pas possible !!	fait	
-KAI_BEHIND.mlg:30	He got me good.	Il m'a bien eu.	fait	
+KAI_BEHIND.mlg:30	He got me good.	Il est fort, celui-là.	fait	
 KAI_BEHIND.mlg:31	Damn, this is tough...	Merde, c'est dur...	fait	
 KAI_BEHIND.mlg:32	This is bad...	Ça va mal finir si ça continue comme ça...	fait	
-KAI_BEHIND.mlg:33	The wind's been playing tricks, piling up drifts here and there... Ride one and I'll shoot right through!	Le vent s'est amusé à faire des amas par endroits... Si je passe dessus, je file d'un coup !	fait	
-KAI_BEHIND.mlg:34	He's hard to deal with...	Il n'est pas facile à manoeuvrer...	fait	
-KAI_BEHIND.mlg:35	I couldn't tell for sure a moment ago... but now I feel it... this guy is fast!!	Je n'en étais pas sur tout à l'heure... mais maintenant je le sens... il est rapide !!	fait	
+KAI_BEHIND.mlg:33	The wind's been playing tricks, piling up drifts here and there... Ride one and I'll shoot right through!	Le vent a formé des tas de feuilles par endroits... En passant dessus, la voiture part d'un coup !	fait	
+KAI_BEHIND.mlg:34	He's hard to deal with...	Il est pénible à gérer...	fait	
+KAI_BEHIND.mlg:35	I couldn't tell for sure a moment ago... but now I feel it... this guy is fast!!	Je n'en étais pas sûr tout à l'heure... mais maintenant je le sens... il est rapide !!	fait	
 KAI_BEHIND.mlg:36	There's no doubt about it, this guy's car is anything but ordinary.	C'est clair, cette caisse n'est pas normale.	fait	
 KAI_BEHIND.mlg:37	Under these conditions, being in the lead should be harder...	Dans ces conditions, celui qui est en tête devrait souffrir le plus...	fait	
-KAI_BEHIND.mlg:38	He rode right onto the drift...!? So a slippery road is exactly where you drift, huh...!!	Il est monté sur l'amas... !? Donc une route glissante, c'est le terrain idéal pour drifter... !!	fait	
+KAI_BEHIND.mlg:38	He rode right onto the drift...!? So a slippery road is exactly where you drift, huh...!!	Il est passé sur le tas de feuilles... !? Sur route glissante, c'est le drift qui s'impose, c'est ça... !!	fait	
 KAI_BEHIND.mlg:39	Drifting is the standard for corners, but... something is fundamentally different...	La base dans les virages, c'est le drift... mais là, il y a quelque chose de fondamentalement différent...	fait	
-KAI_BEHIND.mlg:40	I don't get it at all, but as long as you're that fast, I've got no complaints!!	Je n'y comprends rien, mais si t'es aussi rapide que ça, je n'ai rien a redire !!	fait	
+KAI_BEHIND.mlg:40	I don't get it at all, but as long as you're that fast, I've got no complaints!!	Je n'y comprends rien, mais si t'es aussi rapide que ça, je n'ai rien à redire !!	fait	
 KAI_BEHIND.mlg:41	This is electrifying... If I let their aura overwhelm me, I'm finished!!	Ça donne des frissons... Si je me laisse impressionner par l'aura de mon adversaire, c'est la défaite !!	fait	
 KAI_BEHIND.mlg:42	Let's see just how good you really are.	Je vais voir ce que tu as vraiment dans le ventre.	fait	
 KAI_BEHIND.mlg:43	Ho... You're clearly no ordinary racer.	Ho... Tu n'es visiblement pas un pilote ordinaire.	fait	
@@ -48,33 +48,33 @@ KAI_BEHIND.mlg:45	I'll hold back for now... I'm going to make my move all at onc
 KAI_BEHIND.mlg:46	Your racing line is definitely perfect... for now!!	C'est vrai que ta trajectoire est parfaite... pour l'instant !!	fait	
 KAI_BEHIND.mlg:47	I'll blow past this fast car from behind!!	Je vais doubler cette voiture rapide par l'arrière !!	fait	
 KAI_BEHIND.mlg:48	Tch! A half-baked attack won't work!!	Tch ! Une attaque à moitié ne passera pas !!	fait	
-KAI_BEHIND.mlg:49	The key is knowing exactly when to strike!!	L'important, c'est de savoir quand et ou déclencher ça !!	fait	
+KAI_BEHIND.mlg:49	The key is knowing exactly when to strike!!	L'important, c'est de savoir où déclencher le coup, et à quel moment !!	fait	
 KAI_BEHIND.mlg:50	I see... You've got what it takes to challenge Irohazaka!!	Je vois... Tu as de quoi défier Irohazaka !!	fait	
 KAI_BEHIND.mlg:51	If you're going that far, I won't hold back... I'm bringing out my trump card!!	Si tu es prêt à aller jusque-là, je ne vais pas me retenir... Je vais sortir mon dernier atout !!	fait	
-KAI_BEHIND.mlg:52	That's a great line!! Even as a local, I'm impressed.	Quelle ligne parfaite !! Même moi, qui suis du coin, je suis impressionné !	fait	
+KAI_BEHIND.mlg:52	That's a great line!! Even as a local, I'm impressed.	Quelle trajectoire !! Même moi, qui suis du coin, je suis admiratif !	fait	
 KAI_BEHIND.mlg:53	That drift that adapts to the unpredictable, leaf-slick surface is incredible!!	Ce drift qui s'adapte à la route imprévisible, glissante de feuilles mortes, est incroyable !!	fait	
-KAI_BEHIND.mlg:54	He's carving through these mountain passes like he's sewing them together... He's fast!!	Il traverse ce col comme s'il le cousait... Il est rapide !!	fait	
+KAI_BEHIND.mlg:54	He's carving through these mountain passes like he's sewing them together... He's fast!!	Il se faufile dans ce col comme une aiguille... Il est rapide !!	fait	
 KAI_BEHIND.mlg:55	As a street racer of Irohazaka, I can't just sit here and lose.	En tant que pilote de rue d'Irohazaka, je ne peux pas me permettre de perdre sans rien faire.	fait	
-KAI_BEHIND.mlg:56	Are you out of your mind...? I've never seen a corner entry like that.	T'es sérieux... J'ai jamais vu une entrée de virage pareille.	fait	
+KAI_BEHIND.mlg:56	Are you out of your mind...? I've never seen a corner entry like that.	T'es fou ou quoi... J'ai jamais vu une entrée de virage pareille.	fait	
 KAI_BEHIND.mlg:57	Who is this guy...? He's clearing this difficult pass like it's nothing!!	Quel type... il traverse ce col difficile sans aucun effort !!	fait	
 KAI_BEHIND.mlg:58	This guy is pure mountain pass instinct!!	C'est un pur talent des cols, ce type !!	fait	
 KAI_BEHIND.mlg:59	Just a little more... there's gotta be one more chance before the finish line!!	Encore un effort... Il doit bien rester une chance avant l'arrivée !!	fait	
 KAI_BEHIND.mlg:60	This... might be an opponent I can't beat.	C'est... peut-être un adversaire que je ne pourrai pas battre.	fait	
-KAI_BEHIND.mlg:61	I have a bad feeling about this...	Je sens que ça va être chaud...	fait	
+KAI_BEHIND.mlg:61	I have a bad feeling about this...	Je ne sais pas pourquoi, mais je le sens mal...	fait	
 KAI_BEHIND.mlg:62	Damn, I feel totally bewildered.	Merde, je suis complètement perdu.	fait	
 KAI_BEHIND.mlg:63	It's a shock to get left in the dust on my home turf...	Se faire distancer chez moi, ça me fait un choc...	fait	
 KAI_BEHIND.mlg:64	I never thought I'd fall this far behind on Irohazaka...	Je n'aurais jamais cru prendre autant de retard sur Irohazaka...	fait	
-KAI_BEHIND.mlg:65	I'll finish you off... once I've witnessed your own evolution!!	Je vais attendre de voir ta propre évolution... avant de t'achever sans aucun doute !	fait	
-KAI_BEHIND.mlg:66	Dogfighting is what we racing drivers do best!!	Le combat serre, c'est notre spécialité de pilotes !	fait	
+KAI_BEHIND.mlg:65	I'll finish you off... once I've witnessed your own evolution!!	Je vais d'abord voir jusqu'où tu progresses... puis je t'achèverai à coup sûr !	fait	
+KAI_BEHIND.mlg:66	Dogfighting is what we racing drivers do best!!	Le combat rapproché, c'est notre spécialité à nous, pilotes de course !	fait	
 KAI_BEHIND.mlg:67	You might be fast... but that's only among amateurs.	C'est vrai, tu es peut-être rapide... Mais ça, c'est seulement parmi les amateurs.	fait	
 KAI_BEHIND.mlg:68	I'll have to show you the clear difference between a pro and someone like you...	Je dois te montrer clairement la différence avec un pro...	fait	
-KAI_BEHIND.mlg:69	You're too slow... This is more like gymkhana than a race...	Trop lent... On dirait plus du gymkhana qu'une course...	fait	
+KAI_BEHIND.mlg:69	You're too slow... This is more like gymkhana than a race...	Trop lent... C'est plus du gymkhana qu'une course...	fait	
 KAI_BEHIND.mlg:70	A pro is a pro, no matter the situation... It doesn't change the fact that I'm going to win!!	Peu importe la situation, un pro reste un pro... Ça ne changera rien au fait que c'est moi qui vais gagner !!	fait	
 KAI_BEHIND.mlg:71	It's tedious work... but I'm going to shave off every last millisecond, piece by piece!!	C'est un travail ingrat, mais... je vais gratter chaque millième de seconde pour réduire ce temps au maximum !!	fait	
-KAI_BEHIND.mlg:72	That car is still as shady as ever.	Toujours aussi tricheuse, cette voiture.	fait	
-KAI_BEHIND.mlg:73	An in-wheel lift... Not bad at all.	Un in-wheel lift... C'est bien maîtrisé.	fait	
+KAI_BEHIND.mlg:72	That car is still as shady as ever.	Elle a toujours l'air truquée, cette voiture.	fait	
+KAI_BEHIND.mlg:73	An in-wheel lift... Not bad at all.	Il lève la roue intérieure... C'est bien maîtrisé.	fait	
 KAI_BEHIND.mlg:74	I doubt how much that artistic control actually contributes to speed...	Je me demande à quel point un contrôle aussi artistique peut vraiment servir la vitesse...	fait	
-KAI_BEHIND.mlg:75	In this terrifyingly strict world, ruled by the absolute god known as time... there is no room for play.	Dans ce monde terriblement sévère, domine par le dieu absolu qu'est l'horloge... il n'y a pas de place pour le jeu...	fait	
+KAI_BEHIND.mlg:75	In this terrifyingly strict world, ruled by the absolute god known as time... there is no room for play.	Dans ce monde terriblement sévère, dominé par le dieu absolu qu'est le chrono... il n'y a pas de place pour le jeu...	fait	
 KAI_BEHIND.mlg:76	It feels like I'm chasing a four-wheel drive...	J'ai l'impression de courir après une quatre roues motrices...	fait	
 KAI_BEHIND.mlg:77	You haven't got this far on the car's performance alone...	Tu n'es pas arrivé jusqu'ici grâce aux seules performances de ta voiture...	fait	
 KAI_BEHIND.mlg:78	You've got some skill... That's unexpected.	Tu te débrouilles pas mal... C'est inattendu.	fait	
@@ -83,22 +83,22 @@ KAI_BEHIND.mlg:80	My plan was to avoid any mistakes... So why am I falling behin
 KAI_BEHIND.mlg:81	What bothers me most is that I'm panicking...	Ce qui m'énerve le plus, c'est que je suis en train de paniquer...	fait	
 KAI_BEHIND.mlg:82	Not making mistakes... that kind of calculation...	Ne pas faire d'erreur... ce genre de calcul...	fait	
 KAI_BEHIND.mlg:83	He's slowly pulling away... but I expected this much...!!	Il me distance petit à petit... mais je m'y attendais... !!	fait	
-KAI_BEHIND.mlg:84	Finally, I'm awake... This is where the real battle begins!!	Enfin réveille... Le vrai combat commence maintenant !!	fait	
+KAI_BEHIND.mlg:84	Finally, I'm awake... This is where the real battle begins!!	Je suis enfin réveillé... Le vrai combat commence maintenant !!	fait	
 KAI_BEHIND.mlg:85	I'll corner you with my braking!!	Je vais te coincer au freinage !!	fait	
 KAI_BEHIND.mlg:86	It's mid-engine, and it even has a wing...	C'est un moteur central, et il y a même un aileron...	fait	
 KAI_BEHIND.mlg:87	You're plotting something... I can tell...	Tu complotes quelque chose... Je le vois bien...	fait	
 KAI_BEHIND.mlg:88	Now this is what I call a battle on the pass!!	C'est ça, une vraie bataille sur les cols !!	fait	
 KAI_BEHIND.mlg:89	If you can clear it, there's no way I can't do it too!!	Si tu peux y arriver, alors il n'y a aucune raison que je ne puisse pas non plus !!	fait	
-KAI_BEHIND.mlg:90	The same speed, the same line... and my MR has a higher limit than an FR... There's no way I can't overtake you!!	À la même vitesse, sur la même trajectoire... et en plus, j'ai une MR avec une limite bien plus élevée qu'une FR... C'est impossible que je ne puisse pas te doubler !!	fait	
+KAI_BEHIND.mlg:90	The same speed, the same line... and my MR has a higher limit than an FR... There's no way I can't overtake you!!	À la même vitesse, sur la même trajectoire... et en plus, j'ai une MR avec une limite bien plus élevée qu'une FR... Il n'y a pas de raison que je n'y arrive pas !!	fait	
 KAI_BEHIND.mlg:91	Am I... still not letting loose like a kid...?	Je n'arrive pas encore à... me lâcher comme un gamin... ?	fait	
-KAI_BEHIND.mlg:92	Tch, how could I let this happen!?	Tch, comment j'ai pu en arriver là !?	fait	
+KAI_BEHIND.mlg:92	Tch, how could I let this happen!?	Tch, ça ne me ressemble pas !?	fait	
 KAI_BEHIND.mlg:93	What!? He's clearly picking up the pace...	Quoi !? Il est clairement en train d'accélérer...	fait	
 KAI_BEHIND.mlg:94	That car shouldn't be that fast... What's happening!?	Ce n'était pas censé être une voiture si rapide... Qu'est-ce qui se passe !?	fait	
 KAI_BEHIND.mlg:95	I can see the goal approaching... there's still a chance.	L'arrivée approche... Il doit bien me rester une chance.	fait	
 KAI_BEHIND.mlg:96	I can't believe it... Who the hell is that guy!?	C'est incroyable... C'est qui ce type !?	fait	
 KAI_BEHIND.mlg:97	This is reality... I have no choice but to admit it.	C'est la réalité... je suis obligé de l'admettre.	fait	
 KAI_BEHIND.mlg:98	Pathetic... I've been on the receiving end the whole time.	Minable... je me fais dominer du début à la fin.	fait	
-KAI_BEHIND.mlg:99	What a monster... He won't let me do a thing.	Quel type incroyable... Il ne me laisse rien faire.	fait	
+KAI_BEHIND.mlg:99	What a monster... He won't let me do a thing.	Quel type incroyable... Il ne me laisse rien tenter.	fait	
 KAI_BEHIND.mlg:100	I can see exactly where your racing line is breaking...	Je vois parfaitement quand ta trajectoire dévie...	fait	
 KAI_BEHIND.mlg:101	I've changed my mind... I'm going all out with everything I've got!!	J'ai changé d'avis... Je vais y aller à fond, avec toute ma combativité !!	fait	
 KAI_BEHIND.mlg:102	From here on, it's going to be a brutal exchange of blows-it's either me taking you down, or you taking me!	À partir de maintenant, ça va devenir un duel acharné : soit je te terrasse, soit c'est moi qui tombe.	fait	
@@ -106,17 +106,17 @@ KAI_BEHIND.mlg:103	This is tough... I'm the one with no room for error, losing p
 KAI_BEHIND.mlg:104	I can say whatever I want, but... I still ran away...	Je peux dire ce que je veux, mais... j'ai fui...	fait	
 KAI_BEHIND.mlg:105	To me... it just looks like you're driving like a maniac...	Pour moi... ça ressemble juste à quelqu'un qui roule comme un fou...	fait	
 KAI_BEHIND.mlg:106	I'm just gonna make sure I give my best performance in this final battle!!	Je vais juste faire de mon mieux pour donner la meilleure performance possible lors de cette finale !!	fait	
-KAI_BEHIND.mlg:107	I've just gotta go for it... If I lose after giving it everything, I'll accept it...!!	Autant y aller à fond... Si je perds après avoir tout donne, je l'accepterai... !!	fait	
-KAI_BEHIND.mlg:108	I'm flooring the gas and pushing the tires to their limit... but more than anything, the car's handling and the racing line are the real deal!!	J'écrase l'accélérateur et je pousse les pneus au maximum... Mais surtout, la trajectoire et le comportement de la voiture sont d'un sérieux !	fait	
-KAI_BEHIND.mlg:109	That's a strange car... There's something unsettling about that driving style...	C'est une voiture étrange... Il y a quelque chose de bizarre dans sa façon de conduire...	fait	
-KAI_BEHIND.mlg:110	Why is it... that just watching you makes me feel so suffocated?	Pourquoi est-ce que je me sens si oppresse en te regardant... ?	fait	
+KAI_BEHIND.mlg:107	I've just gotta go for it... If I lose after giving it everything, I'll accept it...!!	Autant y aller à fond... Si je perds après avoir tout donné, je l'accepterai... !!	fait	
+KAI_BEHIND.mlg:108	I'm flooring the gas and pushing the tires to their limit... but more than anything, the car's handling and the racing line are the real deal!!	Il écrase l'accélérateur et pousse ses pneus au maximum... Surtout, sa trajectoire et le comportement de sa voiture ne mentent pas : il est sérieux !!	fait	
+KAI_BEHIND.mlg:109	That's a strange car... There's something unsettling about that driving style...	C'est une voiture étrange... Il y a quelque chose qui cloche dans sa façon de rouler...	fait	
+KAI_BEHIND.mlg:110	Why is it... that just watching you makes me feel so suffocated?	Pourquoi est-ce que j'étouffe rien qu'à le regarder... ?	fait	
 KAI_BEHIND.mlg:111	From here on, it's a real brawl!!	À partir de maintenant, c'est la bagarre !	fait	
-KAI_BEHIND.mlg:112	I'll overtake you using that shortcut line I perfected back in the two-wheel days...!!	Je vais te doubler avec la ligne de raccourci que j'ai perfectionnée à l'époque des deux roues... !!	fait	
+KAI_BEHIND.mlg:112	I'll overtake you using that shortcut line I perfected back in the two-wheel days...!!	Je vais te doubler par le raccourci que j'ai mis au point à l'époque de la moto... !!	fait	
 KAI_BEHIND.mlg:113	Something really hits me right in the heart... You're so cool...!!	Ça me frappe droit au coeur... T'es vraiment classe... toi !!	fait	
-KAI_LEADER.mlg:0	If someone who might be faster than me takes the lead, I've already lost...	Si quelqu'un qui pourrait être plus rapide que moi me dépasse, c'est comme si j'avais déjà perdu...	fait	
+KAI_LEADER.mlg:0	If someone who might be faster than me takes the lead, I've already lost...	Si je laisse passer devant un type peut-être plus rapide que moi, c'est comme si j'avais déjà perdu...	fait	
 KAI_LEADER.mlg:1	Just as I expected.	C'est exactement ce que j'avais prévu.	fait	
 KAI_LEADER.mlg:2	I won't hold back! I'm gonna pull further and further ahead!!	Je ne vais pas me retenir, je vais creuser l'écart encore plus !!	fait	
-KAI_LEADER.mlg:3	What's wrong? Don't even think about holding back.	Qu'est-ce qui t'arrive ? Ne pense même pas à te retenir.	fait	
+KAI_LEADER.mlg:3	What's wrong? Don't even think about holding back.	Qu'est-ce qui t'arrive ? Si tu te retiens, oublie ça tout de suite.	fait	
 KAI_LEADER.mlg:4	You've got quite a lot of breathing room... Are you saving your tires?	T'as l'air bien à l'aise... Tu préserves tes pneus ?	fait	
 KAI_LEADER.mlg:5	I won't let you get ahead of me...	Je ne te laisserai pas passer...	fait	
 KAI_LEADER.mlg:6	I'm gonna take the initiative and push you to your absolute limit!	Je vais prendre l'initiative et attaquer jusqu'à la limite !	fait	
@@ -125,14 +125,14 @@ KAI_LEADER.mlg:8	There's no way you can overtake me... I'm staying right ahead o
 KAI_LEADER.mlg:9	I'll make you realize the difference in our skill.	Je vais te faire comprendre la différence de niveau.	fait	
 KAI_LEADER.mlg:10	You think that'll rattle me...? I'll shake you off!!	Tu crois m'intimider comme ça... ? Je vais te semer !!	fait	
 KAI_LEADER.mlg:11	Pretty fast... but that's as far as you go!!	C'est vraiment rapide... mais ça s'arrête là !!	fait	
-KAI_LEADER.mlg:12	I'm gonna end this right now!! Don't take it personally!!	Je vais tout décider d'un coup !! Ne m'en veux pas !!	fait	
+KAI_LEADER.mlg:12	I'm gonna end this right now!! Don't take it personally!!	Je vais conclure d'un coup !! Ne m'en veux pas !!	fait	
 KAI_LEADER.mlg:13	I won this battle!!	J'ai gagné ce duel !!	fait	
 KAI_LEADER.mlg:14	No matter how hard you hang on, it's already too late!!	Peu importe tes efforts pour me coller, c'est déjà trop tard !!	fait	
 KAI_LEADER.mlg:15	I'll hold you off until the very end!!	Je vais te tenir jusqu'au bout !!	fait	
-KAI_LEADER.mlg:16	This is beyond just being a kid!? Turning off your headlights is suicide!	C'est plus du niveau d'un gamin, là ! Éteindre les phares, c'est un suicide !	fait	
-KAI_LEADER.mlg:17	It's as good as decided...	C'est déjà fini, la partie est pliée...	fait	
+KAI_LEADER.mlg:16	This is beyond just being a kid!? Turning off your headlights is suicide!	Ça dépasse le niveau d'un gamin, là !? Éteindre ses phares, c'est du suicide !?	fait	
+KAI_LEADER.mlg:17	It's as good as decided...	La partie est pratiquement pliée...	fait	
 KAI_LEADER.mlg:18	I'm not holding back!!	Je ne vais pas te ménager !!	fait	
-KAI_LEADER.mlg:19	Sorry, but I'm taking this all in one go!!	Désolé, mais je vais tout décider d'un coup !!	fait	
+KAI_LEADER.mlg:19	Sorry, but I'm taking this all in one go!!	Désolé, mais je vais conclure d'un coup !!	fait	
 KAI_LEADER.mlg:20	This gap is never closing...	L'écart ne se comblera plus jamais...	fait	
 KAI_LEADER.mlg:21	Heh...	Heh...	fait	
 KAI_LEADER.mlg:22	Too slow!!	Trop lent !!	fait	
@@ -146,47 +146,47 @@ KAI_LEADER.mlg:29	Goooo!!	Vas-yyy !!	fait
 KAI_LEADER.mlg:30	I'm pushing straight through!!	Je fonce droit devant !!	fait	
 KAI_LEADER.mlg:31	Try and keep up if you can!!	Essaie de me suivre si tu en es capable !!	fait	
 KAI_LEADER.mlg:32	I'm actually getting fired up, which is unlike me.	Ça m'enflamme, même si ce n'est pas trop mon genre.	fait	
-KAI_LEADER.mlg:33	It's a strangely leafy night...	C'est une nuit avec beaucoup trop de feuilles...	fait	
+KAI_LEADER.mlg:33	It's a strangely leafy night...	Il y a drôlement beaucoup de feuilles, cette nuit...	fait	
 KAI_LEADER.mlg:34	Not bad... but there's no way you're passing me.	Pas mal... mais je ne me laisserai pas dépasser.	fait	
 KAI_LEADER.mlg:35	If you feel any doubt in your driving, you've already lost!! I have total confidence in my skills!!	Si tu doutes de ta conduite, la course est déjà perdue !! Moi, j'ai confiance en ma technique !!	fait	
-KAI_LEADER.mlg:36	I've got every single corner burned into my memory.	J'ai chaque virage grave dans la tête.	fait	
-KAI_LEADER.mlg:37	No matter who shows up or what car they drive... I don't feel like I could ever lose on Irohazaka!!	Peu importe qui vient ou avec quelle voiture... je ne me sens pas capable de perdre sur Irohazaka !!	fait	
-KAI_LEADER.mlg:38	You've got skill... but choosing me as your opponent was your mistake!!	Tu as du talent... mais avoir choisi de me défier était ta plus grande erreur !!	fait	
+KAI_LEADER.mlg:36	I've got every single corner burned into my memory.	J'ai chaque virage gravé dans la tête.	fait	
+KAI_LEADER.mlg:37	No matter who shows up or what car they drive... I don't feel like I could ever lose on Irohazaka!!	Peu importe qui vient ou avec quelle voiture... je ne me vois pas perdre sur Irohazaka !!	fait	
+KAI_LEADER.mlg:38	You've got skill... but choosing me as your opponent was your mistake!!	Tu as du talent... mais me choisir comme adversaire, c'était une erreur !!	fait	
 KAI_LEADER.mlg:39	Time to get serious... Prepare yourself!!	Il est temps de passer aux choses sérieuses... Prépare-toi !!	fait	
-KAI_LEADER.mlg:40	There's no way I'm losing on Irohazaka, a road I know like the back of my hand!!	Je ne vais pas perdre sur une route que je connais par coeur comme Irohazaka !!	fait	
-KAI_LEADER.mlg:41	Too soft... there's no way you can keep up with a local street racer!!	Trop facile... Tu ne pourras jamais suivre un pilote de rue local !!	fait	
-KAI_LEADER.mlg:42	Once I get ahead of you, there's no more chance!!	Une fois que je serai devant toi, tu n'auras plus aucune chance !!	fait	
+KAI_LEADER.mlg:40	There's no way I'm losing on Irohazaka, a road I know like the back of my hand!!	Je ne vais pas perdre sur Irohazaka, que je connais par cœur !!	fait	
+KAI_LEADER.mlg:41	Too soft... there's no way you can keep up with a local street racer!!	Trop facile... Tu ne pourras jamais suivre un pilote du coin chez lui !!	fait	
+KAI_LEADER.mlg:42	Once I get ahead of you, there's no more chance!!	Une fois que tu m'as laissé passer devant, tu n'as plus aucune chance !!	fait	
 KAI_LEADER.mlg:43	I feel great... everything is going exactly according to plan!!	Je me sens bien... Tout se passe exactement comme prévu !!	fait	
 KAI_LEADER.mlg:44	Can you keep up until the very end!?	Tu vas réussir à me coller jusqu'au bout !?	fait	
 KAI_LEADER.mlg:45	Got you... there's no point ahead where you can overtake me.	Je t'ai eu... Il n'y a plus aucun point de dépassement possible après ça.	fait	
-KAI_LEADER.mlg:46	Once we hit that next high-speed section, you won't stand a chance.	Une fois arrive dans la section de haute vitesse, tu ne pourras plus rien faire.	fait	
+KAI_LEADER.mlg:46	Once we hit that next high-speed section, you won't stand a chance.	Une fois arrivé dans la section rapide, tu ne pourras plus rien faire.	fait	
 KAI_LEADER.mlg:47	I won't let you get ahead of me again!!	Je ne te laisserai plus passer !!	fait	
 KAI_LEADER.mlg:48	I'm gonna push all the way to the finish line like this!!	Je vais foncer jusqu'à l'arrivée sans m'arrêter !!	fait	
 KAI_LEADER.mlg:49	I can't let my guard down... I have to maintain this lead and drive through!!	Je ne vais pas me relâcher... Je vais maintenir cette avance et foncer jusqu'au bout !!	fait	
-KAI_LEADER.mlg:50	The amount and quality of my driving is on a whole different level than yours.	La quantité et la qualité de mes sorties en voiture ne sont pas les mêmes que les tiennes.	fait	
+KAI_LEADER.mlg:50	The amount and quality of my driving is on a whole different level than yours.	J'ai roulé bien plus que toi, et bien mieux.	fait	
 KAI_LEADER.mlg:51	It's impossible to close a gap this large!!	Il est impossible de réduire un tel écart !!	fait	
 KAI_LEADER.mlg:52	Don't take it personally... there's a local special line for the Irohazaka downhill!!	Ne m'en veux pas... mais il y a une trajectoire spéciale pour les locaux dans la descente d'Irohazaka !!	fait	
 KAI_LEADER.mlg:53	Realistically, there's no way you can overtake me back...	Franchement, tu ne pourras jamais me redépasser...	fait	
-KAI_LEADER.mlg:54	Perfect... I'm dialed in for this course.	Parfait... Je suis parfaitement calé sur ce circuit.	fait	
-KAI_LEADER.mlg:55	No matter how I look at it... it's harder to find a reason why I'd lose.	Peu importe comment je le vois... c'est plus dur de chercher une raison de perdre.	fait	
-KAI_LEADER.mlg:56	While my mountain instincts haven't dulled yet, I can still fight without fear.	Tant que mon instinct de col n'est pas rouille, je peux encore me battre sans peur.	fait	
+KAI_LEADER.mlg:54	Perfect... I'm dialed in for this course.	Parfait... Je suis parfaitement calé sur ce parcours.	fait	
+KAI_LEADER.mlg:55	No matter how I look at it... it's harder to find a reason why I'd lose.	Quoi que j'en pense... j'aurais du mal à trouver une raison de perdre.	fait	
+KAI_LEADER.mlg:56	While my mountain instincts haven't dulled yet, I can still fight without fear.	Tant que mon instinct de col n'est pas rouillé, je peux encore me battre sans peur.	fait	
 KAI_LEADER.mlg:57	The reason you're strong... for better or worse, it's because you're just a kid.	La raison de ta force... pour le meilleur comme pour le pire, c'est parce que tu n'es qu'un gamin.	fait	
 KAI_LEADER.mlg:58	If you experience enough limit driving on the circuit...	Plus tu t'entraîneras à la limite sur circuit...	fait	
 KAI_LEADER.mlg:59	That car... it's evolving.	Cette voiture... elle a progressé.	fait	
-KAI_LEADER.mlg:60	You're faster than before... But to me right now, there's nothing mysterious about it...	Tu es plus rapide qu'avant... Mais pour moi, en ce moment, il n'y a plus rien de mystérieux là-dedans...	fait	
+KAI_LEADER.mlg:60	You're faster than before... But to me right now, there's nothing mysterious about it...	Tu es plus rapide qu'avant... Mais pour moi, maintenant, il n'y a plus rien de mystérieux là-dedans...	fait	
 KAI_LEADER.mlg:61	If it's a battle of pure technique, I won't be outdone!!	Si c'est une question de technique, je ne me laisserai jamais distancer !!	fait	
 KAI_LEADER.mlg:62	What matters isn't driving technique...	L'important, ce n'est pas la technique de conduite...	fait	
-KAI_LEADER.mlg:63	Maybe... I'm still not pushing hard enough...	Je n'ai... pas encore attaque avec assez d'acharnement, non ?	fait	
+KAI_LEADER.mlg:63	Maybe... I'm still not pushing hard enough...	Je n'ai... pas encore attaqué avec assez d'acharnement, non ?	fait	
 KAI_LEADER.mlg:64	He's catching up... I'll pick up the pace and break away!!	Il essaie de me rattraper... Je vais accélérer pour creuser l'écart !!	fait	
-KAI_LEADER.mlg:65	If the average were any higher, I could clearly show the difference between a pro and an amateur...	Si la moyenne était plus élevée, la différence entre pro et amateur serait bien plus nette...	fait	
+KAI_LEADER.mlg:65	If the average were any higher, I could clearly show the difference between a pro and an amateur...	Si la vitesse moyenne était plus élevée, la différence entre pro et amateur serait bien plus nette...	fait	
 KAI_LEADER.mlg:66	You think you can challenge a racing driver with your braking!? You've got guts!!	Tu comptes défier un pilote de course sur le freinage !? T'as du cran !!	fait	
 KAI_LEADER.mlg:67	You've got some nerve, thinking an amateur could beat a pro!!	C'est trop présomptueux de vouloir battre un pro quand on n'est qu'un amateur !!	fait	
 KAI_LEADER.mlg:68	This guy... does he really think he can beat me in a sprint!?	Ce type... il croit vraiment qu'il peut me battre en sprint !?	fait	
 KAI_LEADER.mlg:69	I'll stake my pride as a racer and settle this right here!!	Je mise ma fierté de pilote sur ce moment... On va en finir ici !!	fait	
-KAI_LEADER.mlg:70	Don't get cocky!! I've already seen all that car has to offer!!	Ne te crois pas invincible !! J'ai déjà percé le potentiel de ta voiture !!	fait	
-KAI_LEADER.mlg:71	The key to conquering these ultra-slow stages is... simply not making any mistakes!!	La base pour maîtriser un stage aussi lent... c'est de ne faire aucune erreur !!	fait	
+KAI_LEADER.mlg:70	Don't get cocky!! I've already seen all that car has to offer!!	Ne te crois pas si malin !! J'ai déjà cerné le potentiel de ta voiture !!	fait	
+KAI_LEADER.mlg:71	The key to conquering these ultra-slow stages is... simply not making any mistakes!!	La base pour maîtriser un tracé aussi lent... c'est de ne faire aucune erreur !!	fait	
 KAI_LEADER.mlg:72	I'm crossing that finish line no matter what!!	Je vais franchir la ligne d'arrivée comme ça, coûte que coûte !!	fait	
-KAI_LEADER.mlg:73	I guess I'm still just a kid, barely hanging on.	Ça veut dire que je ne suis encore qu'un gamin, à la limite.	fait	
+KAI_LEADER.mlg:73	I guess I'm still just a kid, barely hanging on.	Faut croire que je suis encore un gamin, moi aussi... de justesse.	fait	
 KAI_LEADER.mlg:74	You're certainly trying... but you don't stand a chance.	Tu fais des efforts, mais... tu n'as aucune chance de gagner.	fait	
 KAI_LEADER.mlg:75	It's useless to struggle!!	Tes efforts sont inutiles !!	fait	
 KAI_LEADER.mlg:76	Did you really think you could drive on par with a pro like me...? You're delusional.	Tu pensais vraiment pouvoir faire jeu égal avec un pro comme moi... Tu te trompes lourdement.	fait	
@@ -196,56 +196,56 @@ KAI_LEADER.mlg:79	Now, all that's left is to push forward, giving it everything 
 KAI_LEADER.mlg:80	I'll admit... you're doing a hell of a job...!!	Je dois bien l'admettre... tu fais du super boulot... !!	fait	
 KAI_LEADER.mlg:81	A true pro controls the car just a split second before it loses grip!!	Un vrai pro, c'est celui qui contrôle la voiture juste avant qu'elle ne perde l'adhérence !!	fait	
 KAI_LEADER.mlg:82	I'll push it to the absolute limit, using left-foot braking!!	Je vais pousser à la limite avec le freinage du pied gauche !!	fait	
-KAI_LEADER.mlg:83	Still not making a move... I guess we're both just playing it safe and saving some energy for later.	Il n'attaque toujours pas... On en est au stade ou on observe chacun de notre côté, en gardant de la réserve...	fait	
-KAI_LEADER.mlg:84	He's syncing up with me... using insane sense and concentration...!?	Il arrive à me suivre avec un talent et une concentration de dingue... !?	fait	
-KAI_LEADER.mlg:85	He caught my line and copied it in an instant!? This guy is good at riding on someone else's racing style...!!	Il a capte mon point de passage et l'a copie en un instant ! C'est un type doué pour s'appuyer sur la trajectoire des autres... !!	fait	
-KAI_LEADER.mlg:86	To an ordinary spectator, this might just look like a naturally heated battle...	Pour un simple spectateur, ça doit ressembler à une bataille acharnée...	fait	
+KAI_LEADER.mlg:83	Still not making a move... I guess we're both just playing it safe and saving some energy for later.	Il n'attaque toujours pas... On en est au stade où chacun observe l'autre en gardant de la réserve...	fait	
+KAI_LEADER.mlg:84	He's syncing up with me... using insane sense and concentration...!?	Il se cale sur moi avec un talent et une concentration de dingue... !?	fait	
+KAI_LEADER.mlg:85	He caught my line and copied it in an instant!? This guy is good at riding on someone else's racing style...!!	Il a capté mon point de passage et l'a copié en un instant !? C'est un type doué pour s'appuyer sur la trajectoire des autres... !!	fait	
+KAI_LEADER.mlg:86	To an ordinary spectator, this might just look like a naturally heated battle...	Pour un spectateur lambda, ça doit avoir l'air d'une bataille acharnée...	fait	
 KAI_PASSBEHIND.mlg:0	I can't wait any longer... Time to go...	Je ne peux plus attendre... C'est l'heure d'y aller...	fait	
 KAI_PASSBEHIND.mlg:1	You're telling me I'm just gonna lose without even being able to do anything!? Don't screw with me!!	Tu crois que je vais me laisser battre sans rien faire !? Ne te fous pas de moi !!	fait	
 KAI_PASSLEADER.mlg:0	Not bad... he cleared the jump in a single go.	Pas mal... il a réussi le saut du premier coup.	fait	
-KAI_PASSLEADER.mlg:1	You're driving with a huge safety margin... but that's exactly what'll cost you.	Tu conduis avec une trop grande marge de sécurité... Mais c'est justement ça qui te fera perdre.	fait	
+KAI_PASSLEADER.mlg:1	You're driving with a huge safety margin... but that's exactly what'll cost you.	Tu conduis avec une sacrée marge de sécurité... Mais c'est justement ça qui est trompeur.	fait	
 KAI_SCOREBEHIND.mlg:0	What is this...? The gap is widening in such a strange way...?	C'est quoi ça... ? L'écart se creuse de façon bizarre... ?	fait	
 KAI_SCOREBEHIND.mlg:1	A pro is a pro, no matter the situation... they don't make excuses.	Peu importe la situation, un pro reste un pro... il ne cherche pas d'excuses.	fait	
 KAI_SCOREBEHIND.mlg:2	Impossible... At this pace, against pros like us...!?	C'est pas possible... À ce rythme, face à des pros comme nous... !?	fait	
-KAI_SCOREBEHIND.mlg:3	He's about to pull away... Don't screw with me...!!	Il est sur le point de me distancer... Je ne me laisserai pas faire... !!	fait	
+KAI_SCOREBEHIND.mlg:3	He's about to pull away... Don't screw with me...!!	Il est sur le point de me semer... Pas question... !!	fait	
 KAI_SCOREBEHINDMERGE.mlg:0	Making a plan before you drive is the basics of being a racing driver!!	Établir un plan avant de conduire, c'est la base d'un pilote de course !!	fait	
 KAI_SCOREBEHINDMERGE.mlg:1	I'll just watch how things go for now... I'm gonna follow you.	Je vais d'abord observer... Je vais te coller de près.	fait	
 KAI_SCOREBEHINDMERGE.mlg:2	They're trying to pull away... these guys.	Ils cherchent à nous lâcher... ces types.	fait	
-KAI_SCOREBEHINDMERGE.mlg:3	I've tossed all those useless calculations aside... Your old man driving ends here!!	J'ai laissé de côté tous ces calculs inutiles... Ta conduite de petit vieux s'arrête ici !!	fait	
+KAI_SCOREBEHINDMERGE.mlg:3	I've tossed all those useless calculations aside... Your old man driving ends here!!	J'ai laissé tomber les calculs inutiles... Fini, la conduite de papy !!	fait	
 KAI_SCOREBEHINDMERGE.mlg:4	He's clearly picking up the pace... What's happening!?	Il accélère clairement... Qu'est-ce qui se passe !?	fait	
 KAI_SCOREBEHINDMERGE.mlg:5	I hate this... the fact that I'm panicking...!!	Ça me gonfle... de voir que je suis en train de paniquer... !!	fait	
 KAI_SCOREEVEN.mlg:0	Our technique is superior... If we attack with certainty, the results will follow.	Côté technique, on est au-dessus... Si on attaque avec précision, les résultats suivront.	fait	
 KAI_SCOREEVEN.mlg:1	As a pro driver, Kai Kogashiwa is gonna show you nothing but the best.	En tant que pilote pro, Kai Kogashiwa va faire un travail parfait !	fait	
 KAI_SCOREEVEN.mlg:2	This battle is getting intense... Now, it's just a matter of fighting spirit!!	Ça devient un combat acharné... Maintenant, tout est une question de combativité !!	fait	
-KAI_SCOREEVEN.mlg:3	The bell for the final round has rung...!!	La cloche du dernier round à sonne... !!	fait	
-KAI_SCOREEVENMERGE.mlg:0	So you can even use tactics during the battle... Interesting!!	On peut aussi jouer la tactique pendant le combat... Intéressant !!	fait	
+KAI_SCOREEVEN.mlg:3	The bell for the final round has rung...!!	La cloche du dernier round a sonné... !!	fait	
+KAI_SCOREEVENMERGE.mlg:0	So you can even use tactics during the battle... Interesting!!	Ils savent aussi jouer la tactique en plein combat, hein... Intéressant !!	fait	
 KAI_SCOREEVENMERGE.mlg:1	The gap is within what I expected... but it doesn't feel right.	L'écart est celui que j'avais prévu... mais je ne le sens pas.	fait	
-KAI_SCOREEVENMERGE.mlg:2	I'll size up my opponent's skill first, then finish them off for sure!!	Je vais évaluer ton niveau avant de t'achever avec certitude !!	fait	
-KAI_SCOREEVENMERGE.mlg:3	You can't just drive so timidly... I'm going all out!!	Tu ne peux pas conduire de manière aussi défensive... Je vais attaquer sans retenue !!	fait	
+KAI_SCOREEVENMERGE.mlg:2	I'll size up my opponent's skill first, then finish them off for sure!!	Je vais d'abord jauger leur niveau, puis je les achèverai à coup sûr !!	fait	
+KAI_SCOREEVENMERGE.mlg:3	You can't just drive so timidly... I'm going all out!!	Pas question de rouler recroquevillé... J'attaque sans retenue !!	fait	
 KAI_SCOREEVENMERGE.mlg:4	Alright... I'm going all out too!!	Allez... je vais y aller sérieusement moi aussi !!	fait	
 KAI_SCOREEVENMERGE.mlg:5	You're tougher than I thought... This battle is going to drag on...	T'es plus costaud que prévu... Cette bataille va durer...	fait	
 KAI_SCORELEADER.mlg:0	The suspension is perfectly adjusted... I can push it to the limit.	La suspension est parfaitement réglée... Je peux y aller sans retenue !	fait	
 KAI_SCORELEADER.mlg:1	Not a bad pace... I wonder if this street racer can keep up...?	C'est un bon rythme... Je me demande si le pilote de rue pourra me suivre... ?	fait	
-KAI_SCORELEADER.mlg:2	I can't afford to get cocky with a game this easy...	Je ne peux pas me permettre de m'en réjouir avec un jeu aussi médiocre...	fait	
+KAI_SCORELEADER.mlg:2	I can't afford to get cocky with a game this easy...	Pas question de s'emballer pour une partie de ce niveau...	fait	
 KAI_SCORELEADER.mlg:3	You're not the only one who's staked his life on speed... Minagawa!!	Ce n'est pas seulement Minagawa qui mise sa vie sur la vitesse !!	fait	
-KAI_SCORELEADERMERGE.mlg:0	I wish you'd drive like you actually mean it...	J'aimerais bien que tu attaques avec plus de détermination...	fait	
+KAI_SCORELEADERMERGE.mlg:0	I wish you'd drive like you actually mean it...	J'aimerais bien qu'ils attaquent comme si leur vie en dépendait...	fait	
 KAI_SCORELEADERMERGE.mlg:1	This might be a bit too fast for them...	Ça pourrait être un rythme trop élevé pour eux... ça.	fait	
 KAI_SCORELEADERMERGE.mlg:2	I'll give you credit for challenging me on my home turf...	Je respecte le fait que tu oses me défier sur mon propre terrain...	fait	
-KAI_SCORELEADERMERGE.mlg:3	Compared to the mind games on a circuit, this is nothing but child's play...	Compare à la lecture de jeu sur circuit, ce n'est qu'un jeu d'enfant...	fait	
+KAI_SCORELEADERMERGE.mlg:3	Compared to the mind games on a circuit, this is nothing but child's play...	Comparé à la lecture de jeu sur circuit, ce n'est qu'un jeu d'enfant...	fait	
 KAI_SCORELEADERMERGE.mlg:4	The difference between a pro and an amateur is clear now...	La différence entre un pro et un amateur est devenue flagrante...	fait	
-KAI_SCORELEADERMERGE.mlg:5	It's not your fault... This attack has gone beyond the level of a mountain pass.	Ce n'est pas de votre faute... Votre attaque a dépassé le niveau d'un col.	fait	
-KAI_START.mlg:0	The key is knowing exactly when to make that move!!	L'important, c'est de savoir quand et ou lancer l'attaque !!	fait	
-KAI_START.mlg:1	This is getting exciting!! I've gotta give it everything I've got...	Ça commence à devenir excitant !! Faut y aller, c'est parti...	fait	
+KAI_SCORELEADERMERGE.mlg:5	It's not your fault... This attack has gone beyond the level of a mountain pass.	Ce n'est pas de votre faute... Notre attaque dépasse le niveau d'un col.	fait	
+KAI_START.mlg:0	The key is knowing exactly when to make that move!!	L'important, c'est de savoir où déclencher le coup, et à quel moment !!	fait	
+KAI_START.mlg:1	This is getting exciting!! I've gotta give it everything I've got...	Ça commence à me faire frissonner !! Y'a plus qu'à y aller...	fait	
 KAI_START.mlg:2	It's been a while since my last battle. I'm gonna give it everything I've got...	Ça faisait longtemps qu'on n'avait pas fait de course... Je vais tout donner !	fait	
-KAI_START.mlg:3	As one of the street racers of Irohazaka, I can't just sit here and watch...	En tant que pilote de rue d'Irohazaka, je ne peux pas rester la sans rien faire...	fait	
+KAI_START.mlg:3	As one of the street racers of Irohazaka, I can't just sit here and watch...	En tant que pilote de rue d'Irohazaka, je ne peux pas rester là sans rien faire...	fait	
 KAI_START.mlg:4	This is a good opportunity... to show you that there's always someone better!!	C'est l'occasion idéale... Je vais te montrer qu'il y a toujours plus fort que toi !!	fait	
 KAI_START.mlg:5	Losing on my home turf would leave me with too many regrets... So, I'm gonna settle this once and for all!!	Perdre sur mon propre terrain me laisserait un goût amer... Je vais donc mettre les choses au clair !!	fait	
-KAI_START.mlg:6	I'll pay you back for what happened at Irohazaka right here!!	Je vais te rendre la pareille ici, sur Irohazaka !!	fait	
-KAI_START.mlg:7	This time, I'll finish you off... I'm the one who's going to stop you!!	Cette fois, c'est fini pour toi... Je vais t'arrêter !!	fait	
+KAI_START.mlg:6	I'll pay you back for what happened at Irohazaka right here!!	Je vais te rendre la monnaie de ta pièce pour Irohazaka !!	fait	
+KAI_START.mlg:7	This time, I'll finish you off... I'm the one who's going to stop you!!	Cette fois, je vais te régler ton compte... C'est moi qui vais t'arrêter !!	fait	
 KAI_START.mlg:8	This is a welcome thing... since it gives me another chance for revenge.	C'est une bonne chose... car ça veut dire que j'ai une nouvelle chance de me venger...	fait	
 KAI_START.mlg:9	I'm about to show you what a real racing driver can do!!	Je vais maintenant te montrer ce qu'un vrai pilote de course peut faire !!	fait	
 KAI_START.mlg:10	Even if it's a mountain pass... there's no way a pro like me could lose...	Même sur un col... il est impossible que je perde, moi le pro.	fait	
-KAI_START.mlg:11	This is my graduation ceremony... By beating you, I'm finally leaving these mountain passes behind for good!!	C'est ma remise de diplôme... En te battant, je vais pouvoir dire adieu à ce col de montagne proprement !!	fait	
+KAI_START.mlg:11	This is my graduation ceremony... By beating you, I'm finally leaving these mountain passes behind for good!!	C'est ma remise de diplôme... En te battant, je vais pouvoir dire adieu aux cols, proprement !!	fait	
 KAI_START.mlg:12	I can't forget... that I lost to this guy... Otherwise, there's no point... in this battle!!	Je ne dois pas oublier que j'ai perdu face à lui... Sinon, ce combat... n'aurait aucun sens !!	fait	
 KAI_START.mlg:13	I have this sudden urge to race... I just want to dive right into this intensity...!!	J'ai une envie irrésistible de piloter... J'ai juste envie de me plonger dans cette adrénaline... !!	fait	
 KAI_STRIDE.mlg:0	I messed up!!	Tu t'es planté !!	fait	
@@ -267,32 +267,32 @@ KAI_STRIDE.mlg:15	You're wide open... Don't underestimate a pro!!	Tu es plein de
 KAI_STRIDE.mlg:16	With that much space, there's plenty of room to pass!!	Avec autant de place, j'ai largement de quoi te doubler !!	fait	
 KAI_STRIDE.mlg:17	You're such an amateur...!!	T'es qu'un amateur... !!	fait	
 KAI_STRIDE.mlg:18	Sorry... my intuition hasn't dulled.	Désolé... mon instinct est toujours aussi affûté.	fait	
-KAI_STRIDE.mlg:19	Slowing down at this point is a misjudgment!!	Ralentir à ce virage, c'est une erreur de jugement !!	fait	
+KAI_STRIDE.mlg:19	Slowing down at this point is a misjudgment!!	Ralentir à cet endroit, c'est une erreur de jugement !!	fait	
 KAI_STRIDE.mlg:20	That settles it...!!	C'est réglé... !!	fait	
 KAI_TAGSTART.mlg:0	I feel bad for Minagawa, but I don't care about Kanagawa's pride... All I want is to win this battle.	Désolé Minagawa, mais la fierté de Kanagawa, ça ne m'intéresse pas... Je veux juste gagner ce combat.	fait	
 KAI_TAGSTART.mlg:1	Since turning pro, I haven't had much reason to go all out on the mountain passes... But today is different...!!	Depuis que je suis devenu pro, je n'ai jamais eu besoin de me donner à fond sur les cols... Mais aujourd'hui, c'est différent... !!	fait	
-KAI_TAGSTARTMERGE.mlg:0	Heh... I'm going to show you exactly what the difference between a pro and an amateur is.	Eh bien... je vais te montrer clairement la différence entre un pro et un amateur.	fait	
+KAI_TAGSTARTMERGE.mlg:0	Heh... I'm going to show you exactly what the difference between a pro and an amateur is.	Oui... je vais leur montrer clairement la différence entre un pro et des amateurs.	fait	
 KAI_TAGSTARTMERGE.mlg:1	This battle... it's harder to find a reason why I'd lose...!!	Ce combat... il est plus difficile de trouver une raison de perdre... !!	fait	
-KAI_TAGSTARTMERGE.mlg:2	The key to conquering these ultra-slow stages... is simply not making any mistakes.	Pour réussir un circuit aussi lent... il faut simplement ne commettre aucune erreur.	fait	
+KAI_TAGSTARTMERGE.mlg:2	The key to conquering these ultra-slow stages... is simply not making any mistakes.	Pour réussir un tracé aussi lent... il faut simplement ne commettre aucune erreur.	fait	
 KAI_TAKEN.mlg:0	Not bad...!!	Pas mal... !!	fait	
 KAI_TAKEN.mlg:1	I see... It doesn't look like an easy win.	Je vois... ça ne sera pas si facile de te battre.	fait	
 KAI_TAKEN.mlg:2	Looks like it's not going to be an easy win.	On dirait que ça ne sera pas aussi facile que prévu.	fait	
-KAI_TAKEN.mlg:3	Heh... I never thought I'd be the one getting overtaken.	Hé... Je n'aurais jamais cru me faire doubler.	fait	
+KAI_TAKEN.mlg:3	Heh... I never thought I'd be the one getting overtaken.	Tiens... Je n'aurais jamais cru me faire doubler.	fait	
 KAI_TAKEN.mlg:4	As expected, you're fast...!!	T'es vraiment rapide, quand même... !!	fait	
 KAI_TAKEN.mlg:5	Gah!?	Quoi ?!	fait	
 KAI_TAKEN.mlg:6	Ugh... no way!!	Argh... c'est pas possible !!	fait	
-KAI_TAKEN.mlg:7	This guy!? He's actually giving me a run for my money!!	Lui !? Il va falloir assurer !!	fait	
+KAI_TAKEN.mlg:7	This guy!? He's actually giving me a run for my money!!	Ce type !? Il est fort !!	fait	
 KAI_TAKEN.mlg:8	!! What a sharp cut-in!!	!! Quel cut-in fulgurant !!	fait	
 KAI_TAKEN.mlg:9	That's impossible!?	C'est pas possible !?	fait	
 KAI_TAKEN.mlg:10	I've been beaten... You've gotta be kidding me...!?	Je me suis fait avoir... C'est pas vrai... !?	fait	
-KAI_TAKEN.mlg:11	I'm breaking out in a cold sweat... I've never felt like this before!!	J'ai une sueur froide... C'est la première fois que ça m'arrive !!	fait	
+KAI_TAKEN.mlg:11	I'm breaking out in a cold sweat... I've never felt like this before!!	Je suis en nage d'un coup... C'est la première fois que ça m'arrive !!	fait	
 KAI_TAKEN.mlg:12	Ugh... I never thought I'd get passed!!	Tss... Je n'aurais jamais cru me faire doubler !!	fait	
 KAI_TAKEN.mlg:13	Damn it...!!	Merde... !!	fait	
 KAI_TAKEN.mlg:14	Wh-what!?	Quoi ?!	fait	
 KAI_TAKEN.mlg:15	What the hell just happened...!?	Mais qu'est-ce qui s'est passé... !?	fait	
-KAI_TAKEN.mlg:16	Damn it all!!	Putain de merde !!	fait	
+KAI_TAKEN.mlg:16	Damn it all!!	Saloperie !!	fait	
 KAI_TAKEN.mlg:17	You've gotta be kidding me!?	C'est une blague, non ?!	fait	
 KAI_TAKEN.mlg:18	Does this guy have no fear!? This is pure madness...	Il ne connaît donc pas la peur !? C'est de la pure folie...	fait	
 KAI_TAKEN.mlg:19	I can't let my guard down...	Je ne peux pas baisser ma garde...	fait	
 KAI_TAKEN.mlg:20	Incredible... I got goosebumps all over my body in an instant...!!	C'est incroyable... J'ai eu des frissons dans tout le corps en un instant... !!	fait	
-KAI_TAKEN.mlg:21	Did he really just control that!? Does he have no fear of going off the course...!!	Il a réussi à le contrôler !? Il n'a donc aucune peur de sortir de la piste... !!	fait	
+KAI_TAKEN.mlg:21	Did he really just control that!? Does he have no fear of going off the course...!!	Il a réussi à le contrôler !? Il n'a donc aucune peur de sortir de la route... !!	fait	

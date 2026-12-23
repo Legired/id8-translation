@@ -5,7 +5,7 @@ de source : on peut reconstruire autant de fois qu'on veut. --restaurer remet le
 Pour l'instant : textes de l'exe, Shift-JIS puis UTF-16 (lignes avec statut fait, doute, relu ou brouillon ; --sans-brouillons : sans les brouillons)."""
 import sys, os, csv, shutil, argparse, glob
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import commun, exe, exe16, bulles
+import commun, exe, exe16, bulles, soustitres
 R = commun.RACINE; J = commun.jeu(); cfg = commun.config()
 ORIG = os.path.join(R, 'travail', 'orig')
 def original(rel):
@@ -24,7 +24,7 @@ if args.restaurer:
     for r, _, fs in os.walk(ORIG):
         for f in fs:
             rel = os.path.relpath(os.path.join(r, f), ORIG); shutil.copyfile(os.path.join(r, f), os.path.join(J, rel))
-    print('originaux restaures'); sys.exit()
+    soustitres.retirer(); print('originaux restaures'); sys.exit()
 # exe
 trad = {}
 for p in sorted(glob.glob(os.path.join(R, 'traductions', 'exe', '*.tsv'))):
@@ -58,6 +58,7 @@ def filtre_refs():
 print('exe :', len(trad), 'textes', exe.injecter(src, os.path.join(J, cfg['exe']), trad, deplacer=not args.sans_deplacement, refs_donnees=filtre_refs()))
 print('exe, UTF-16 :', exe16.injecter(os.path.join(J, cfg['exe']), args.langue, STATUTS))
 print('exe, bulles :', bulles.patch_exe(os.path.join(J, cfg['exe'])))      # et outils/bulles.py poser pour les textes
+print('exe, sous-titres :', soustitres.patch_exe(os.path.join(J, cfg['exe'])), '+', soustitres.poser())      # monologues dans les courses
 if args.monologues:
     import mlg
     etats = ('fait', 'doute', 'relu') + (('brouillon',) if args.monologues == 'brouillon' else ()); tr = {}

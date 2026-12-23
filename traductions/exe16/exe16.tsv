@@ -2317,6 +2317,7 @@ bd4af8	Racer Event	Racer Event	fait
 bd4b14	$p[16]Challengers wanted!$p	$p[16]Rivaux recherches !$p	fait	
 bd4b44	Last month: store #%4d	Mois dernier : salle no %4d	fait	
 bd4b6c	Selected!	Choisi !	fait	
+bd4b84		%d CREDIT(S) POUR JOUER	fait	english in the original
 bd4cd8	Beginner	Debutant	fait	
 bd4ce8	Intermediate	Moyen	fait	
 bd4cf8	Advanced	Avance	fait	
@@ -2982,7 +2983,7 @@ bdfea0	Scare your rivals before the race with your own line!	Impressionnez vos r
 bdfed8	Customize your battle line on Initial D.NET!	Personnalisez votre phrase sur Initial D.NET !	fait	
 bdff0c	Initial D 8 Tips	Astuces Initial D 8	fait	
 bdff84	Become a member at once, even without a phone!	Devenez membre tout de suite, meme sans mobile !	fait	
-bdffb0	Buy Initial D.NET access in the Factory!	Achetez l'acces Initial D.NET a la Factory !	fait	
+bdffb0	Buy Initial D.NET access in the Factory!	Achetez l'acces Initial D.NET au Garage !	fait	
 bdffe4	Initial D 8 Tips	Astuces Initial D 8	fait	
 be0054	was added to the race BGM!!	rejoint les BGM de course !!	fait	
 be00f4	You cleared the Original story.	Histoire Original terminee.	fait	
@@ -3115,11 +3116,11 @@ be1cfc	Aura not set.	Aura non activee.	fait
 be1d20			ignorer	
 be1d38	Aura set!	Aura activee !	fait	
 be1d54			ignorer	
-be1d6c	Back to the Factory menu.	Retour au menu Factory.	fait	
+be1d6c	Back to the Factory menu.	Retour au menu Garage.	fait	
 be1d90	Adding the car was canceled.	Ajout de la voiture annule.	fait	
 be1db0	No car was added	Aucune voiture ajoutee	fait	
 be1dcc			ignorer	
-be1de4	Back to the Factory menu.	Retour au menu Factory.	fait	
+be1de4	Back to the Factory menu.	Retour au menu Garage.	fait	
 be1e08	The car you chose to scrap stays in the garage.	L'auto a supprimer reste au garage.	fait	
 be1e34	Adding the car was canceled.	Ajout de la voiture annule.	fait	
 be1e54	No car was added	Aucune voiture ajoutee	fait	

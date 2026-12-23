@@ -6,7 +6,7 @@ button; the frames are the empty ones of famille_ouinon2.py. No erasing. Lists a
 import os, csv, functools, glob
 import numpy as np, cv2
 from PIL import Image, ImageFilter
-import style, pinceau, famille_accueil as ac, famille_permis as fp, famille_zselect as zs
+import style, pinceau, lettrage as lettrage_g, famille_accueil as ac, famille_permis as fp, famille_zselect as zs
 from famille_ouinon2 import IMG, KDS, CADRE, vide
 arr, couche, grossir, sur = ac.arr, ac.couche, ac.grossir, ac.sur
 img = lambda a: Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
@@ -56,7 +56,9 @@ def solo(im, n, mot):
     P = photo(base, 1, 260, (52, 116, 208, 170), 'MODmain010_bg_image_01_a_D8' if i == '1' else 'MODmain020_bg_image_0%s_a_D8' % i); m = lettrage(260, mot, b, 5)
     for k, c in enumerate(cs): f = fond(im.crop((k * 260, 0, k * 260 + 260, 260)), c, P, ma, b); metal(f, m, b, c, 5); e.paste(f, (k * 260, 0))
     p = Image.new('RGBA', (128, 128), (0, 0, 0, 255)); p.alpha_composite(KDS.crop((521, 1, 649, 129))); e.paste(masque(p, m, 5), (521, 1))
-    print(n, mot, 'mask offset (%d, %d), match %.2f' % style.verifier_masque(e.crop((260, 0, 520, 260)), p, (30, 34, 230, 112)) if n < 5 else ''); return e
+    print(n, mot, 'mask offset (%d, %d), match %.2f' % style.verifier_masque(e.crop((260, 0, 520, 260)), p, (30, 34, 230, 112)) if n < 5 else '')
+    if mot == 'LÉGENDE': S = dict(fond='lisse', ef=4, large=140, h=17, plancher=0.6); e = lettrage_g.appliquer(e, [((54, 170, 210, 204), None, 'Mode Histoire', dict(S, face=lambda z: z[..., :3].max(-1) < 88)), ((316, 170, 468, 204), None, 'Mode Histoire', dict(S, face=lambda z: z[..., 2] > 190))], 1)
+    return e
 def masque(p, m, bord):
     t = Image.new('RGBA', m.size); t.alpha_composite(couche(grossir(m, bord + 2), (0, 0, 0))); t.alpha_composite(couche(grossir(m, bord), (255, 255, 255))); t.alpha_composite(couche(m, (0, 0, 0))); p.alpha_composite(t.resize(p.size, Image.LANCZOS)); return p
 # ---- first screen: 3 buttons of 400, cyan then copper; two masks of 200 each; lists

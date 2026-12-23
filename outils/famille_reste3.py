@@ -5,7 +5,7 @@ import lettrage as L
 from famille_conseils import phrase, poser
 from famille_reste2 import vider
 from famille_reste1 import V, G, H, S, BR, BLANC, OMBRES, OR, GRISE, MODES
-from famille_reste2 import incline
+from famille_reste2 import incline, sortie
 from famille_panneaux import vertical
 from famille_story import RG
 import famille_voiture as fv
@@ -70,14 +70,14 @@ def unite(b, h):
     return f
 def monnaie(im, k):
     e = unite((398, 396, 460, 460), 24)(im, k)
-    return e if not k else L.appliquer(e, [((x + 20, 338, x + 142, 382), '', 'SORTIE', dict(face='sombre', fond='grain', ef=3, large=114, haut=0.9, plat=[((20, 12, 6, 255), 0, 0, 0)])) for x in (0, 200)], k)
+    return L.appliquer(e, sortie((20, 338), (220, 338)), k)
 R = {
  'ADVload020_parts_n_D7': un(((10, 194, 500, 254), 'EVENT PREVIEW', 'EVENT À VENIR', dict(police='serif', ita=0, haut=0.85))),
  'ADVload020_icon_n_D7': un(((16, 460, 172, 490), 'LAST DAY!', 'DERNIER !', dict(H, fond='vide', face='alpha', ita=0, plat=STAMP))), 'LICload020_event_icon_n_D7': un(((10, 300, 150, 332), 'LAST DAY!', 'DERNIER !', dict(H, fond='vide', face='alpha', ita=0, plat=STAMP))),
  'ADVrank_E_rank_top10_a_D8': un(*places((4, 78, 206, 148), [((111, 157 + 72 * i, 182, 213 + 72 * i), i + 2) for i in range(4)] + [((317, 14 + 72 * i, 390, 70 + 72 * i), i + 6) for i in range(4)] + [((337, 301, 412, 357), 10)], police='serif', ita=0.1)),
  'LICeven040_rankin_top10_n_D8': un(*places((10, 130, 356, 240), [((183, 262 + 120 * i, 306, 358 + 120 * i), i + 2) for i in range(4)] + [((528, 22 + 120 * i, 655, 118 + 120 * i), i + 6) for i in range(4)] + [((549, 502, 680, 598), 10)], police='serif', ita=0.1)),
  'TMLplad010_plate_a_D8': [((20, 84, 118, 127), 'WINNER', 'GAGNANT', dict(H, police='serif', ita=0.1, plat=OR, haut=0.75, large=84, plancher=0.5))] + [((80, 154 + 70 * i, 114, 196 + 70 * i), *SUFFIXE(i + 2), dict(H, police='serif', ita=0.1, plat=OR, haut=0.75, large=28, al='g', plancher=0.4)) for i in range(9)] + [((18, 786, 118, 826), 'PRIZE', 'PRIX', dict(H, police='serif', ita=0.1, haut=0.85, plat=[((0, 0, 0, 255), 2, 0, 0), (((245, 255, 255, 255), (170, 195, 205, 255)), 0, 0, 0)]))],
- 'LICeven040_rankin_cnt_n_D8': lambda im, k: vider(im, (200, 200, 300, 300)), 'CINmain010_cnt_a_D8': unite((200, 216, 300, 324), 34), 'CINmain010_select_a_D8': monnaie, 'TMLcstm010_dcoin_count_a_D8': unite((880, 0, 960, 80), 22), 'TUNmain010_select_cnt_02_n_D8': unite((60, 60, 90, 90), 9), 'GOVmain010_teampoint_cnt_n_D8': [([(100, 300, 200, 400), (200, 300, 300, 400)], 'PTS', 'PTS', dict(V, pas=80, haut=0.9, groupes=(2, 1)))],
+ 'LICeven040_rankin_cnt_n_D8': lambda im, k: vider(im, (200, 200, 300, 300)), 'CINmain010_cnt_a_D8': unite((200, 216, 300, 324), 34), 'CINmain010_select_a_D8': monnaie, 'TMLmain010_panel_03_a_D8': sortie((50, 109), (310, 109)), 'TMLcstm010_panel_04_a_D8': sortie((50, 109), (310, 109)), 'TMLcstm010_dcoin_count_a_D8': unite((880, 0, 960, 80), 22), 'TUNmain010_select_cnt_02_n_D8': unite((60, 60, 90, 90), 9), 'GOVmain010_teampoint_cnt_n_D8': [([(100, 300, 200, 400), (200, 300, 300, 400)], 'PTS', 'PTS', dict(V, pas=80, haut=0.9, groupes=(2, 1)))],
  'ADVrank_T_list_icons_a_D8': zones,
  'ADVlive020_style_n_D8': [((6, 652, 356, 745), *STYLE, dict(BR, fond='vide', face='alpha', plat=NACRE, haut=0.72, plancher=0.5)), ((6, 750, 356, 838), *STYLE, dict(H, plat=[((255, 255, 255, 110), 5, 0, 0), ((255, 255, 255, 255), 1.5, 0, 0)], comme=(6, 652, 356, 745)))],
  'LICnewc050_window_n_D7': un(((4, 102, 508, 186), 'INITIAL D LICENSE', 'PERMIS INITIAL D', dict(ita=0, haut=0.85))),

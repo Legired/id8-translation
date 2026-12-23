@@ -11,7 +11,34 @@ COURSES = {'akinako': ('LAKE AKINA',) * 2, 'usui': ('USUI',) * 2, 'myogi': ('MYO
 def grille(cols, x, y, dx, dy, w, h, **o):
     """cols = one list of names per column, '' = empty cell."""
     xs = x if isinstance(x, (list, tuple)) else [x + i * dx for i in range(len(cols))]; return [((xs[i], round(y + j * dy), xs[i] + w, round(y + j * dy) + h), *COURSES[n], o) for i, c in enumerate(cols) for j, n in enumerate(c) if n]
+def eau(im, k, ang=32):
+    """Water gauge of the paper cup: the two copies of 水量 (dark with a light rim, white glow) lie at 32 degrees; each is turned upright, written and turned back."""
+    import cv2
+    a = L.arr(im); pl = [[((236, 242, 242, 255), 1.0, 0, 0), ((70, 78, 86, 255), 0, 0, 0)], [((252, 254, 252, 60), 1.8, 0, 0), ((252, 254, 252, 160), 0.8, 0, 0), ((252, 254, 252, 255), 0, 0, 0)]]
+    for j, (y0, y1) in enumerate(((0, 28), (28, 57))):
+        P = np.zeros((64, 64, 4), np.float32); P[18:18 + y1 - y0, 9:55] = a[y0:y1, 494:540]
+        up = np.clip(cv2.warpAffine(P, cv2.getRotationMatrix2D((32, 32), -ang, 1), (64, 64), flags=cv2.INTER_CUBIC), 0, 255); x0, v0, x1, v1 = L.boite(L.visage(up, 'alpha'))
+        out = up.copy(); L.ligne(out, up, (x0 - 3, v0 - 3, x1 + 3, v1 + 3), ('H2O', 'EAU')[k], face='alpha', fond='vide', ita=0, large=x1 - x0 - 2, h=9.5, plat=pl[j])
+        a[y0:y1, 494:540] = np.clip(cv2.warpAffine(out, cv2.getRotationMatrix2D((32, 32), ang, 1), (64, 64), flags=cv2.INTER_CUBIC)[18:18 + y1 - y0, 9:55], 0, 255)
+    return L.img(a)
+def bruit(en, fr, ang, police='pinceau', gras=1.35, trait=0.09):
+    """Manga sound (paper cup, loading screen): white letters with a black rim on an empty sprite, turned by ang degrees
+    (reading direction of the Japanese) and fitted into the box the Japanese ink takes, centred on it."""
+    import cv2
+    from PIL import Image
+    def f(im, k):
+        a = L.arr(im); ys, xs = np.where(a[..., 3] > 40); x0, x1, y0, y1 = xs.min(), xs.max() + 1, ys.min(), ys.max() + 1
+        m, _ = L.masque((en, fr)[k], 96, police, 0, gras); m = np.array(m).astype(np.float32); r = max(2, round(m.shape[0] * trait))
+        m = np.pad(m, r + 4); bord = cv2.dilate(m, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * r + 1, 2 * r + 1)))
+        q = np.zeros(m.shape + (4,), np.float32); q[..., 3] = bord; t = m / 255; q[..., :3] = (t * 255)[..., None]
+        q = Image.fromarray(q.astype(np.uint8), 'RGBA').rotate(ang, Image.BICUBIC, expand=True); q = q.crop(q.getbbox())
+        z = min((x1 - x0) / q.width, (y1 - y0) / q.height); q = q.resize((max(1, round(q.width * z)), max(1, round(q.height * z))), Image.LANCZOS)
+        o = Image.new('RGBA', im.size); o.alpha_composite(q, (round((x0 + x1 - q.width) / 2), round((y0 + y1 - q.height) / 2))); return o
+    return f
 R = {
+    'RAChud_sub_cup_frame_n_D8': eau,
+    'RAChud_sub_cup_text_n_D8': bruit('SPLASH!', 'SPLASH !', -66, gras=1.7), 'RAChud_sub_cup_text2_n_D8': bruit('SILENCE...', 'SILENCE...', -90, gras=1.1, trait=0.08),
+    'RACload_Z_effect_n_D8': bruit('BAM!', 'BAM!', 38, gras=1.7),
     'RAChud_mode_01_n_D8': [((48, 38, 345, 96), 'STREET LEGEND', 'LÉGENDE', MODE)], 'RAChud_mode_02_n_D8': [((48, 34, 345, 96), 'TIME ATTACK', 'TIME ATTACK', MODE)],
     'RAChud_mode_03_n_D8': [((66, 34, 335, 96), 'NATIONAL', 'NATIONAL', MODE)], 'RAChud_mode_04_n_D8': [((54, 38, 340, 96), 'RACER EVENT', 'ÉVÉNEMENT', MODE)],
     'RAChud_mode_05_n_D8': [((48, 32, 360, 96), 'KANTO PROJECT', 'PROJET KANTO', MODE)], 'RAChud_mode_06_n_D8': [((140, 34, 372, 96), 'TAG BATTLE', 'DUEL EN DUO', MODE)], 'RAChud_mode_07_n_D8': [((74, 34, 332, 96), 'STORE BATTLE', 'EN SALLE', MODE)],

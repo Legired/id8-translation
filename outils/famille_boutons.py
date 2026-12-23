@@ -56,7 +56,7 @@ for t, c in (('CRSmain030_panel_01', 'sec'), ('CRSmain030_panel_02', 'pluie'), (
 for t, en, fr in (('01_supply', 'SUPPLIES', 'PRODUITS'), ('02_aero', 'AERO', 'AÉRO'), ('03_tuning', 'TUNING', 'TUNING'), ('04_stepup', 'STEP UP', 'STEP UP')): un('GARpart10_panel_%s_n_D8' % t, en, fr, (16, 143, 244, 201), 'rodin', garde=203)
 DEUX = ((22, 26, 238, 78), (22, 74, 238, 126))
 def deux(t, en, fr, b=DEUX, **o): R[t + '_a_D8'] = bouton(t + '_a_D8', [(q, x, y, 'rodin') for q, x, y in zip(b, en, fr)], **o)
-deux('TMLmain010_panel_01', ('FACTORY', 'MENU'), ('MENU', 'FACTORY')); deux('TMLmain010_panel_09', ('INITIAL D.NET', 'BUY ACCESS'), ('INITIAL D.NET', 'ACHAT ACCÈS'))
+deux('TMLmain010_panel_01', ('FACTORY', 'MENU'), ('MENU', 'GARAGE')); deux('TMLmain010_panel_09', ('INITIAL D.NET', 'BUY ACCESS'), ('INITIAL D.NET', 'ACHAT ACCÈS'))
 un('TMLmain010_panel_02_a_D8', 'TEMP PASS', 'PASS TEMPO', (14, 26, 246, 84), 'rodin'); un('TMLmain010_panel_06_a_D8', 'MY SLOT', 'MON SLOT', (14, 50, 246, 108), 'rodin'); un('TMLmain010_panel_07_a_D8', 'PLAY DATA', 'DONNÉES', (14, 50, 246, 108), 'rodin')
 un('TMLmain010_panel_08_a_D8', 'CONFIG', 'CONFIG', (14, 46, 246, 104), 'rodin'); un('TMLmain010_panel_10_a_D8', 'MODE SELECT', 'CHOIX MODE', (14, 46, 246, 104), 'rodin')
 deux('XRSmode070_panel_01', ('KANTO', 'PROJECT'), ('PROJET', 'KANTO')); deux('XRSmode070_panel_02', ('NATIONAL', 'TAG BATTLE'), ('DUEL EN DUO', 'NATIONAL')); deux('XRSmode070_panel_03', ('STORE', 'TAG BATTLE'), ('DUEL EN DUO', 'EN SALLE'))

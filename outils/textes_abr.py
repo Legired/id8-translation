@@ -9,6 +9,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import commun
 R = commun.RACINE; EX = os.path.join(R, 'extraits', 'abr', 'textes.tsv'); TR = os.path.join(R, 'traductions', 'abr', 'textes.tsv')
 JP = re.compile('[\u3040-\u30ff\u4e00-\u9fff]'); CODE = re.compile(r'\$[a-z](?:\[[^\]]*\])?')
+LATIN = ('INSERT COIN(S)', 'INSERT MORE COIN(S)', '2 CREDIT(S) TO START', 'PRESS START BUTTON', 'FREE PLAY', 'SWIPE CARD TO PLAY', 'EXIT')      # anglais dans l'original, traduit en francais
 PRETS = ('fait', 'doute', 'relu', 'brouillon')
 def cle(s): return hashlib.sha1(s.encode('utf-8')).hexdigest()[:10]
 def tables(d):
@@ -60,7 +61,7 @@ def extraire():
             if d[q:q + 4 + struct.unpack_from('<I', d, q)[0]] != ecrire(T, suite): raise SystemExit('aller-retour faux : ' + c)
             for k, t in T:
                 s = t[:-1].decode('utf-8')
-                if JP.search(s) or ('$' in s and re.search('[a-z]{4}', CODE.sub('', s))): vus.setdefault(s, []).append(c)
+                if JP.search(s) or s in LATIN or ('$' in s and re.search('[a-z]{4}', CODE.sub('', s))): vus.setdefault(s, []).append(c)
     for p in (EX, TR): os.makedirs(os.path.dirname(p), exist_ok=True)
     ligne = lambda v: '\t'.join(v) + '\n'
     with open(EX, 'w', encoding='utf-8', newline='') as o:

@@ -614,3 +614,16 @@ GARnewc010_bg_main_n_D8	GARnewc010_bg_main_n_D	a valider	famille_reste2.py
 TMLcnfg010_frame_a_D8	TMLcnfg010_frame_a_D	a valider	famille_reste1.py
 XRSmain030_base_n_D8	XRSmain030_base_n_D	a valider	famille_reste2.py
 ZENmain080_appeal_n_D8	ZENmain080_appeal_n_D	a valider	famille_reste2.py
+TMLcstm010_panel_04_a_D8	TMLcstm010_panel_04_a_D	a valider	famille_reste3.py
+TMLmain010_panel_03_a_D8	TMLmain010_panel_03_a_D	a valider	famille_reste3.py
+RAChud_sub_cup_frame_n_D8	RAChud_sub_cup_frame_n_D	a valider	famille_hud.py
+RAChud_sub_cup_text_n_D8	cup_text_n_D	a valider	famille_hud.py
+RAChud_sub_cup_text2_n_D8	cup_text_n_D	a valider	famille_hud.py
+RACload_Z_effect_n_D8	effect_n_D	a valider	famille_hud.py
+XRKmain010_panel_02_n_D7	panel_n_D	a valider	famille_reste4.py
+XRKmain010_panel_03_n_D7	panel_n_D	a valider	famille_reste4.py
+XRKmain010_panel_04_n_D7	panel_n_D	a valider	famille_reste4.py
+XRKmain010_panel_06_n_D7	panel_n_D	a valider	famille_reste4.py
+XRKmain010_panel_09_n_D7	panel_n_D	a valider	famille_reste4.py
+XRKmain010_panel_11_n_D7	panel_n_D	a valider	famille_reste4.py
+XRKmain010_panel_13_n_D7	panel_n_D	a valider	famille_reste4.py

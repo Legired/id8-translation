@@ -10,6 +10,17 @@ XC = ((0, 280), (292, 572), (600, 880), (880, 1160)); LARGE = (190, 190, 130, 13
 def halos():
     """Shape of every Japanese name, read in the glow copy: {name: alpha of its cell}."""
     g = L.arr(L.charger('CRSmain010_decision_glow_n_D8'))[..., 3]; return {n: np.pad(g[j * CH:(j + 1) * CH, XC[c][0]:XC[c][1]], ((0, 0), (0, 12)))[:, :280] for c, col in enumerate(C8) for j, n in enumerate(col) if n}
+@functools.lru_cache(None)
+def meteo_lettres():
+    """Exact shape of 晴れ and 雨 (with their rim): where the cell differs from the empty weather plate of row 7 (identical elsewhere in the body atlas)."""
+    o = L.arr(L.charger('CRSmain010_decision_body_n_D8')).astype(np.float64); x0, x1 = XC[1]; v = o[700:800, x0:x1]
+    return {n: cv2.dilate((np.abs(o[r:r + CH, x0:x1] - v).max(-1) > 10).astype(np.uint8), np.ones((5, 5), np.uint8)) > 0 for r, n in ((800, 'sec'), (900, 'pluie'))}
+def traits(z, n):
+    """Strokes of 晴れ / 雨 in this copy of the atlas (the copies do not all put them at the same place): dark letter pixels near the glow zone, with their rim."""
+    xs = np.where(zone(n).any(0))[0]; dark = (L.lum(z) < 110) & (z[..., 3] > 128); dark[:, :max(xs[0] - 25, 0)] = False; dark[:, xs[-1] + 5:] = False
+    if dark.sum() < 300 and z is not None and not getattr(traits, 'dedans', False):      # white letters: same place as in the dark copy 'last'
+        traits.dedans = True; o = L.arr(L.charger('CRSmain010_decision_last_n_D8')); r = {'sec': 800, 'pluie': 900}[n]; m = traits(o[r:r + CH, XC[1][0]:XC[1][1]], n); traits.dedans = False; return m
+    return cv2.dilate(dark.astype(np.uint8), np.ones((11, 11), np.uint8)) > 0
 def zone(n):
     """Cell covered by the letters of n (rough for the two names the glow copy does not have)."""
     h = halos()
@@ -21,15 +32,21 @@ def plaques(o, noms, c, vides):
     groupes = [[j for j in cel if noms[c][j] not in ('sec', 'pluie', 'jour', 'nuit')], [j for j in cel if noms[c][j] in ('sec', 'pluie', 'jour', 'nuit')]]
     for gr in groupes:
         if not gr: continue
-        src = [(cel[j], cv2.dilate(zone(noms[c][j]).astype(np.uint8), np.ones((5, 5), np.uint8)) == 0) for j in gr]
-        if vides and c in (0, 2) and noms[c][gr[0]] != 'jour': src.append((o[:CH, x0:x1], np.ones((CH, x1 - x0), bool)))
-        if vides and c == 2 and noms[c][gr[0]] == 'jour': src.append((o[400:500, x0:x1], np.ones((CH, x1 - x0), bool)))
+        src = [(cel[j], (cv2.dilate(zone(noms[c][j]).astype(np.uint8), np.ones((5, 5), np.uint8)) == 0) & ~(traits(cel[j], noms[c][j]) if c == 1 and noms[c][j] in ('sec', 'pluie') else np.zeros(cel[j].shape[:2], bool))) for j in gr]
+        if vides and c in (0, 2) and noms[c][gr[0]] != 'jour' and o[:CH, x0:x1, 3].mean() > 40: src.append((o[:CH, x0:x1], np.ones((CH, x1 - x0), bool)))
+        if vides and c == 2 and noms[c][gr[0]] == 'jour' and o[400:500, x0:x1, 3].mean() > 40: src.append((o[400:500, x0:x1], np.ones((CH, x1 - x0), bool)))
         S = np.zeros((CH, x1 - x0, 4)); N = np.zeros((CH, x1 - x0))
         for z, libre in src: p = z.copy(); p[..., :3] *= p[..., 3:] / 255; S[libre] += p[libre]; N += libre
         ok = N > 0; P = S / np.maximum(N, 1)[..., None]
         for y in range(CH):
             if ok[y].any() and not ok[y].all(): xs = np.arange(x1 - x0); P[y] = np.stack([np.interp(xs, xs[ok[y]], P[y, ok[y], i]) for i in range(4)], -1)
         for j in gr: R[j] = P
+        if c == 1 and noms[c][gr[0]] in ('sec', 'pluie') and len(noms[c]) > 7 and not noms[c][7] and o[700:800, x0:x1, 3].sum() > 1000:      # the empty weather plate of row 7: same plate without letters
+            vide = o[700:800, x0:x1].astype(np.float64); vide[..., :3] *= vide[..., 3:] / 255
+            for (z, libre), j in zip(src, gr): p = z.astype(np.float64); p[..., :3] *= p[..., 3:] / 255; R[j] = np.where(libre[..., None], p, vide) if np.median(np.abs(p - vide)[libre]) < 1 else np.where(libre[..., None], p, P)      # other plate shape: own pixels, the mean plate under the old letters
+        if c in (2, 3) and noms[c][gr[0]] not in ('jour', 'nuit') and not noms[2][0] and o[:CH, XC[2][0]:XC[2][1], 3].mean() > 15:      # directions: the empty plate at the top of column 2 is the same plate
+            vide = o[:CH, XC[2][0]:XC[2][1]].astype(np.float64); vide[..., :3] *= vide[..., 3:] / 255
+            for (z, libre), j in zip(src, gr): p = z.astype(np.float64); p[..., :3] *= p[..., 3:] / 255; R[j] = np.where((libre & (np.abs(p - vide).max(-1) < 12))[..., None], p, vide)
     return R
 def aspect(cellules):
     """Colour of the letters and of their rim, by height: median over all the names of the column (premultiplied RGBA)."""
@@ -44,10 +61,14 @@ def aspect(cellules):
     return R
 def pose(n, c, k, cx, haut, bord):
     """Our name in its cell: distance to the edge of the letters, height in the letter, distance as a column of the table."""
-    meteo = n in ('sec', 'pluie'); h = haut if c < 2 and not meteo else haut * 0.82; lg = 130 if meteo else LARGE[c]; m, acc = L.masque(COURSES[n][k], h, 'pinceau', gras=1.35); r = lg * L.SS / m.width
+    meteo = n in ('sec', 'pluie'); h = haut if c < 2 and not meteo else haut * 0.82; lg = 130 if meteo else LARGE[c]
+    lim = None
+    if n in halos(): xs = np.where(zone(n).any(0))[0]; lim = (xs[0] + 7.5, xs[-1] - 8.5); lg = min(lg, lim[1] - lim[0])      # no wider than the Japanese word (with its rim): the game shows the cells side by side
+    m, acc = L.masque(COURSES[n][k], h, 'pinceau', gras=1.35); r = lg * L.SS / m.width
     if r < 0.75: h *= max(r / 0.75, 0.75); m, acc = L.masque(COURSES[n][k], h, 'pinceau', gras=1.35); r = lg * L.SS / m.width
     if r < 1: m = m.resize((round(m.width * r), m.height), L.Image.LANCZOS)
     X = max((np.mean([np.where(zone(v).any(0))[0].mean() for v in ('sec', 'pluie')]) if meteo else cx) - m.width / L.SS / 2, bord + 2); Y = max(50 - h / 2 - acc / L.SS, bord)
+    if lim: X = min(max(X, lim[0]), lim[1] - m.width / L.SS)
     g = L.Image.new('L', (280 * L.SS, CH * L.SS)); g.paste(m, (round(X * L.SS), round(Y * L.SS))); d = L.distance(np.array(g) > 127) / L.SS; yy = (np.mgrid[0:d.shape[0], 0:d.shape[1]][0] + 0.5) / L.SS
     return d, (np.clip((yy - Y - acc / L.SS) / h * 0.6 + 0.2, 0.01, 0.98) * L.NT).astype(np.float32), np.clip(d * 2 + 2 * L.DM, 0, 4 * L.DM).astype(np.float32)
 def centre(noms): return np.median([(b[0] + b[-1]) / 2 for b in (np.where(zone(n).any(0))[0] for n in noms if n in halos())])

@@ -58,7 +58,7 @@ def filtre_refs():
 print('exe :', len(trad), 'textes', exe.injecter(src, os.path.join(J, cfg['exe']), trad, deplacer=not args.sans_deplacement, refs_donnees=filtre_refs()))
 print('exe, UTF-16 :', exe16.injecter(os.path.join(J, cfg['exe']), args.langue, STATUTS))
 print('exe, bulles :', bulles.patch_exe(os.path.join(J, cfg['exe'])))      # et outils/bulles.py poser pour les textes
-print('exe, sous-titres :', soustitres.patch_exe(os.path.join(J, cfg['exe'])), '+', soustitres.poser())      # monologues dans les courses
+print('exe, sous-titres :', soustitres.patch_exe(os.path.join(J, cfg['exe'])), '+', soustitres.poser(args.langue))      # monologues dans les courses
 if args.monologues:
     import mlg
     etats = ('fait', 'doute', 'relu') + (('brouillon',) if args.monologues == 'brouillon' else ()); tr = {}

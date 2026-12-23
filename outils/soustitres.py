@@ -1,11 +1,11 @@
 """Subtitles of the race monologues (the game only plays the voice; the translated text is in the .mlg files put in by construire.py).
   python outils/soustitres.py dll      -> builds outils/soustitres/id8sub.dll from id8sub.c (llvm-mingw, i686; the built DLL is kept in git)
-  python outils/soustitres.py poser    -> writes id8sub.dll, id8sub.fnt and (if missing) id8sub.ini beside the exe of the game copy (construire.py does it too)
+  python outils/soustitres.py poser [en|fr] -> writes id8sub.dll, id8sub.fnt, id8sub.txt (passenger lines, from traductions/voix/) and (if missing) id8sub.ini beside the exe of the game copy (construire.py does it too)
   python outils/soustitres.py retirer  -> removes them
 How it works: see the top of outils/soustitres/id8sub.c. patch_exe (called by construire.py) makes the exe load id8sub.dll before
 anything else: a few bytes in a gap of the code (LoadLibraryA, then the normal start). Without the DLL the game starts as before.
 id8sub.fnt = the printable ASCII letters of the game's bubble font (data/DEMO/balloon.rfo), cut out: game data, never in git."""
-import sys, os, struct, subprocess, shutil, glob
+import sys, os, csv, struct, subprocess, shutil, glob
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np
 from PIL import Image
@@ -41,14 +41,25 @@ def police():
     H = 1 << (y + hl + m - 1).bit_length(); z = np.zeros((H, W), np.uint8)
     for x, y, g in cases: z[y:y + g.shape[0], x:x + g.shape[1]] = g
     return struct.pack('<4i', 0x46384449, W, H, len(out)) + b''.join(struct.pack('<8h', *o) for o in out) + z.tobytes()
-def poser():
+def voix(langue):
+    """traductions/voix/*.tsv (id = voice name, ms = length of the voice) -> id8sub.txt: the passenger lines of the "make them faint" races, voice only in the game."""
+    out = []
+    for p in sorted(glob.glob(os.path.join(R, 'traductions', 'voix', '*.tsv'))):
+        for l in csv.DictReader(open(p, encoding='utf-8'), delimiter='\t'):
+            t = l[langue].strip()
+            if l['statut'] not in ('fait', 'doute', 'relu') or not t: continue
+            if not t.isascii(): raise SystemExit(l['id'] + ' : caractere non ASCII')
+            out.append('%s\t%s\t%s\n' % (l['id'], l['ms'], t))
+    return ''.join(out)
+def poser(langue='en'):
     if not os.path.exists(DLL): raise SystemExit('outils/soustitres/id8sub.dll missing: python outils/soustitres.py dll')
     shutil.copyfile(DLL, os.path.join(J, 'id8sub.dll')); open(os.path.join(J, 'id8sub.fnt'), 'wb').write(police())
+    open(os.path.join(J, 'id8sub.txt'), 'w', encoding='ascii', newline='\n').write(voix(langue))
     ini = os.path.join(J, 'id8sub.ini')      # settings (size, position, colours): never overwrite the player's own
     if not os.path.exists(ini): shutil.copyfile(os.path.join(ICI, 'id8sub.ini'), ini)
-    return 'id8sub.dll + id8sub.fnt + id8sub.ini'
+    return 'id8sub.dll + id8sub.fnt + id8sub.txt + id8sub.ini'
 def retirer():
-    for f in ('id8sub.dll', 'id8sub.fnt', 'id8sub.ini'):
+    for f in ('id8sub.dll', 'id8sub.fnt', 'id8sub.txt', 'id8sub.ini'):
         p = os.path.join(J, f)
         if os.path.exists(p): os.remove(p)
 def dll():
@@ -58,6 +69,6 @@ def dll():
 if __name__ == '__main__':
     q = sys.argv[1] if len(sys.argv) > 1 else ''
     if q == 'dll': dll()
-    elif q == 'poser': print(poser())
+    elif q == 'poser': print(poser(*sys.argv[2:3]))
     elif q == 'retirer': retirer()
     else: print(__doc__)

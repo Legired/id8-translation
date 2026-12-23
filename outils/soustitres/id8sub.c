@@ -1,6 +1,8 @@
 /* id8sub.dll: subtitles of the race monologues of Initial D Arcade Stage 8 Infinity (fan translation EN + FR).
-   Loaded by the exe at start (a few bytes put in by outils/soustitres.py). Two hooks:
+   Loaded by the exe at start (a few bytes put in by outils/soustitres.py). Three hooks:
    - the routine that starts a monologue line (0x779d93: the line is kept in object + 0x58c): we keep its text;
+   - the routine that plays a passenger's voice in the "make them faint" races (0x6dc939: Iketani, Mika, Natsuki): the game
+     has no text for these lines, so it is looked up by voice name in id8sub.txt (name TAB voice length in ms TAB text);
    - SwapBuffers (the exe's import table): just before the picture is shown, the text is drawn over it with OpenGL,
      so it works in a window and in full screen alike.
    The letters come from the game's own bubble font (data/DEMO/balloon.rfo), cut out by soustitres.py into id8sub.fnt.
@@ -14,8 +16,10 @@
 #include <stdlib.h>
 
 #define HOOK_LINE   0x779d93u   /* mov [esi+0x58c], eax ; mov dword [esi+0x590], 300 (16 bytes) */
+#define HOOK_VOIX   0x6dc939u   /* call [std::string::c_str] -> eax = voice name, just before it is played (6 bytes) */
 #define IAT_SWAP    0xf29070u   /* gdi32!SwapBuffers in the exe's import table */
 static const unsigned char ORIG_LINE[16] = {0x89,0x86,0x8c,0x05,0,0, 0xc7,0x86,0x90,0x05,0,0, 0x2c,0x01,0,0};
+static const unsigned char ORIG_VOIX[6] = {0xff,0x15,0xc8,0x92,0xf2,0};
 
 typedef BOOL (WINAPI *swap_t)(HDC);
 static swap_t swap_orig;
@@ -83,6 +87,40 @@ __attribute__((naked)) static void crochet(void) {
         "pushal\n\t" "pushfl\n\t"
         "pushl %eax\n\t"
         "call _nouvelle_ligne@4\n\t"
+        "popfl\n\t" "popal\n\t"
+        "ret\n\t");
+}
+
+/* ---- passenger voices: id8sub.txt, looked up by voice name */
+static char *voix;
+static void charger_voix(void) {
+    char p[MAX_PATH]; FILE *f; long n; snprintf(p, sizeof p, "%sid8sub.txt", dossier); f = fopen(p, "rb"); if (!f) return;
+    fseek(f, 0, SEEK_END); n = ftell(f); fseek(f, 0, SEEK_SET);
+    if (n > 0 && n < 1000000 && (voix = (char *)malloc(n + 1))) { n = (long)fread(voix, 1, n, f); voix[n] = 0; }
+    fclose(f);
+}
+void __stdcall nouvelle_voix(const char *nom) {
+    const char *l; size_t k; int n = 0; DWORD ms; char tmp[600];
+    if (!voix || !nom || IsBadStringPtrA(nom, 64)) return;
+    k = strlen(nom); if (!k) return;
+    for (l = voix; l && *l; l = strchr(l, '\n'), l = l ? l + 1 : 0) {
+        if (strncmp(l, nom, k) || l[k] != '\t') continue;
+        l += k + 1; ms = strtoul(l, 0, 10); while (*l && *l != '\t' && *l != '\n') l++;
+        if (*l != '\t') return;
+        for (l++; *l && *l != '\n' && *l != '\r' && n < 599; l++) { if ((unsigned char)*l >= 0x80) return; tmp[n++] = *l; }
+        if (!n) return;
+        tmp[n] = 0; memcpy(texte, tmp, n + 1);
+        duree = R.t0 + R.t_lettre * n; if (duree > R.t_max) duree = R.t_max; if (duree < ms + 300) duree = ms + 300;      /* at least as long as the voice */
+        debut = GetTickCount(); return;
+    }
+}
+/* called instead of the call at 0x6dc939: does it, then tells us (eax = the voice name) */
+__attribute__((naked)) static void crochet_voix(void) {
+    __asm__ volatile(
+        "call *0xf292c8\n\t"
+        "pushal\n\t" "pushfl\n\t"
+        "pushl %eax\n\t"
+        "call _nouvelle_voix@4\n\t"
         "popfl\n\t" "popal\n\t"
         "ret\n\t");
 }
@@ -185,6 +223,10 @@ BOOL WINAPI DllMain(HINSTANCE h, DWORD raison, LPVOID r) {
         reglages(); swap_orig = *(swap_t *)IAT_SWAP; s = (void *)swap;
         if (!swap_orig) return TRUE;
         ecrire((void *)IAT_SWAP, &s, 4); ecrire((void *)HOOK_LINE, c, 16);
+        if (!IsBadReadPtr((void *)HOOK_VOIX, 6) && !memcmp((void *)HOOK_VOIX, ORIG_VOIX, 6)) {
+            charger_voix(); *(int *)(c + 1) = (int)((unsigned char *)crochet_voix - (unsigned char *)(HOOK_VOIX + 5));
+            if (voix) ecrire((void *)HOOK_VOIX, c, 6);
+        }
     }
     return TRUE;
 }

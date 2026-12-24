@@ -15,7 +15,7 @@ Everything here is written from scratch. No code or translation is taken from ot
 
 You need the Japanese game (SBZZ) **with its update** (`data/ACROBATA_PATCH.xaf`) and its **decrypted** executable, under any name: 25,677,824 bytes (SHA-1 `b8177c07fee38e51ad9c4275fb9e6cf8a496a549`) or 25,673,728 bytes (SHA-1 `51cf31263d25126154afd5470cdf3652063bec7b`). About 1 GB of free space. The installer checks everything first and stops without changing anything if a file is not one it knows. Pictures of another patch in `data/ACROBATA` are set aside, and come back when you uninstall.
 
-**En français (paquet en préparation, les textes sont en cours de relecture) :** aucun .exe ni fichier du jeu n'est partagé, l'installateur modifie ton propre jeu. Dézippe `InitialD8-FR.zip`, copie le dossier dans celui du jeu (à côté de `data`) et double-clique sur `Installer.bat`. `Desinstaller.bat` remet le jeu d'origine. Il faut le jeu japonais avec sa mise à jour et un exécutable déchiffré.
+**En français :** aucun .exe ni fichier du jeu n'est partagé, l'installateur modifie ton propre jeu. Dézippe `InitialD8-FR.zip`, copie le dossier dans celui du jeu (à côté de `data`) et double-clique sur `Installer.bat`. `Desinstaller.bat` remet le jeu d'origine. Il faut le jeu japonais avec sa mise à jour et un exécutable déchiffré.
 
 How the packages are built: `installateur/fabriquer.py` (differences between the original and the translated copy), then `installateur/paquets.py` (the zip).
 

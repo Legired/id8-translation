@@ -19,7 +19,8 @@ def off2va(base, secs, o):
         if s['raw'] <= o < s['raw'] + s['rsz']: return base + s['va'] + o - s['raw']
 SJ = rb'(?:[\x81-\x9f\xe0-\xef][\x40-\x7e\x80-\xfc]|[\x20-\x7e\t\n\r]|[\xa1-\xdf])+\x00'
 JP = re.compile('[\u3040-\u30ff\u4e00-\u9fff\uff00-\uffef]')
-def chaines(d):
+def chaines(d, plus=()):
+    """plus : offsets a prendre meme sans japonais (textes anglais du jeu traduits en francais : traductions/exe/exe_latin.tsv)."""
     base, secs, _, _ = pe(d)
     refs = collections.defaultdict(list)
     for s in secs:
@@ -43,7 +44,7 @@ def chaines(d):
                 if k and len(b) > k + 3 and off2va(base, secs, o + k) in refs: o += k; b = b[k:]
             try: t = b.decode('cp932')
             except UnicodeDecodeError: continue
-            if not JP.search(t): continue
+            if not JP.search(t) and o not in plus: continue
             va = off2va(base, secs, o)
             # place sure : la chaine, son 0 final et le bourrage jusqu'au multiple de 4 suivant.
             # Les autres zeros qui suivent peuvent appartenir a d'autres donnees : on n'y touche pas.
@@ -118,7 +119,7 @@ def injecter(src, dst, traductions, codage='cp932', deplacer=True, refs_donnees=
     """traductions : {offset de la chaine japonaise: texte}. Sur place si ca tient, sinon dans une
     section .trad ajoutee, et les references (push / mov imm32 dans .text, pointeurs dans les donnees) sont corrigees."""
     d = bytearray(open(src, 'rb').read())
-    infos = {c['off']: c for c in chaines(bytes(d)) if c['refs']}
+    infos = {c['off']: c for c in chaines(bytes(d), traductions) if c['refs']}
     base, secs, _, _ = pe(d); text = [s for s in secs if s['nom'] == '.text'][0]; internes = cibles_internes(d, infos, base, text)
     dehors = []
     for off, t in traductions.items():

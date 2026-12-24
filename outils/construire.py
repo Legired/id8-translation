@@ -5,7 +5,7 @@ de source : on peut reconstruire autant de fois qu'on veut. --restaurer remet le
 Pour l'instant : textes de l'exe, Shift-JIS puis UTF-16 (lignes avec statut fait, doute, relu ou brouillon ; --sans-brouillons : sans les brouillons)."""
 import sys, os, csv, shutil, argparse, glob
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import commun, exe, exe16, bulles
+import commun, exe, exe16, bulles, soustitres
 R = commun.RACINE; J = commun.jeu(); cfg = commun.config()
 ORIG = os.path.join(R, 'travail', 'orig')
 def original(rel):
@@ -24,7 +24,7 @@ if args.restaurer:
     for r, _, fs in os.walk(ORIG):
         for f in fs:
             rel = os.path.relpath(os.path.join(r, f), ORIG); shutil.copyfile(os.path.join(r, f), os.path.join(J, rel))
-    print('originaux restaures'); sys.exit()
+    soustitres.retirer(); print('originaux restaures'); sys.exit()
 # exe
 trad = {}
 for p in sorted(glob.glob(os.path.join(R, 'traductions', 'exe', '*.tsv'))):
@@ -60,19 +60,11 @@ def filtre_refs():
 print('exe :', len(trad), 'textes', exe.injecter(src, os.path.join(J, cfg['exe']), trad, deplacer=not args.sans_deplacement, refs_donnees=filtre_refs()))
 print('exe, UTF-16 :', exe16.injecter(os.path.join(J, cfg['exe']), args.langue, STATUTS))
 print('exe, bulles :', bulles.patch_exe(os.path.join(J, cfg['exe'])))      # et outils/bulles.py poser pour les textes
-def brancher_sous_titres(chemin):
-    """Charge id8sub.dll (sous-titres des monologues) au demarrage : petit appel a LoadLibraryA avant le point d'entree d'origine."""
-    if not os.path.exists(os.path.join(J, 'id8sub.dll')): return 'id8sub.dll absent de la copie du jeu : pas de sous-titres'
-    import struct
-    with open(chemin, 'r+b') as f:
-        b = f.read(); pe = struct.unpack_from('<I', b, 0x3c)[0]; ep = struct.unpack_from('<I', b, pe + 0x28)[0]
-        STUB, CHAINE, ENTREE, LOADLIB = 0xA76740, 0xA76760, 0x9883B5, 0xF29180      # bourrage 0xCC en fin de .text ; IAT de LoadLibraryA
-        if ep == STUB: return 'deja branches'
-        if ep != ENTREE or b[STUB:STUB + 0x40] != b'\xcc' * 0x40: raise SystemExit('id8sub : autre version de l\'exe ?')
-        code = b'\x68' + struct.pack('<I', 0x400000 + CHAINE) + b'\xff\x15' + struct.pack('<I', LOADLIB) + b'\xe9' + struct.pack('<i', ENTREE - (STUB + 16))
-        f.seek(STUB); f.write(code); f.seek(CHAINE); f.write(b'id8sub.dll\0'); f.seek(pe + 0x28); f.write(struct.pack('<I', STUB))
-    return 'id8sub.dll charge au demarrage'
-print('exe, sous-titres :', brancher_sous_titres(os.path.join(J, cfg['exe'])))
+print('exe, sous-titres :', soustitres.patch_exe(os.path.join(J, cfg['exe'])), '+', soustitres.poser(args.langue))      # monologues dans les courses
+if args.langue == 'fr':      # lettres accentuees ajoutees a la police des sous-titres
+    import sous_titres
+    if os.path.exists(sous_titres.ORIG): os.remove(sous_titres.ORIG)
+    sous_titres.poser()
 if args.monologues:
     import mlg, sous_titres
     accents = sous_titres.present()

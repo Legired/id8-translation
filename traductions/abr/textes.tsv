@@ -110,6 +110,12 @@ d2342ec3a7	- You can hold up to 999 D Coins. No refunds or exchange.	- 999 D Coi
 e663b20fff	- Giving away or selling D Coins is forbidden.	- Ceder ou vendre des D Coins est interdit.	fait	
 7575866c26	  If found out, the IC card is blocked at once.	  En cas d'abus, la carte IC est bloquee.	fait	
 7eedddc59c	[BGM] Change: VIEW CHANGE	[BGM] Changer : VIEW CHANGE	fait	
+fc225e33b9		INSEREZ DES PIECES	fait	english in the original
+e613a06544		AJOUTEZ DES PIECES	fait	english in the original
+5ef7b7b553		2 CREDIT(S) POUR JOUER	fait	english in the original
+ae8fd904a2		APPUYEZ SUR START	fait	english in the original
+5b499d69c4		JEU GRATUIT	fait	english in the original
+d433b604a7		PASSEZ LA CARTE	fait	english in the original
 190a412bb6	888 expire on 31 December	888 expirent le 31 decembre	fait	
 c5610875bb	Valid until 12.19	Valable : 12.19	fait	
 d372a9d715	Using a continue ticket	Ticket Continue utilise	fait	
@@ -183,7 +189,7 @@ c8ab105388	Choose the transmission	Choisissez la boite de vitesses	fait
 518417a021	Choose a license plate	Choisissez la plaque	fait	
 a4eb590129	Choose tuning parts	Choisissez les pieces tuning	fait	
 6e9b09c1af	6MT	BV6	fait	
-8129b21f9b	Dark Brownish Gray Mica Metallic	Dark Brownish Gray Mica Metallic	fait	
+8129b21f9b	Dark Brownish Gray Mica Metallic	Gris brun fonce mica metallise	fait	
 fb3793fe43	Wakayama	Wakayama	fait	
 615b9a6893	CBY Rear Gate TYPE 2 + CUSCO GT Wing	CBY Rear Gate TYPE 2 + CUSCO GT Wing	fait	
 7f1f921f59	Add new car	Ajouter auto	fait	
@@ -272,7 +278,7 @@ d8f12a3247	log in to Initial D.NET	connectez-vous a Initial D.NET	fait
 a9c7922378	Lan Evo V driver	Pilote Lan Evo V	fait	
 6471822b44	Beat your rival by a big gap!	Semez votre rival !	fait	
 8bd201f737	Make them faint 3 times within the time limit!	Faites-le s'evanouir 3 fois dans le temps !	fait	
-2f9954a9b1	To become a pro:	Pour devenir un as :	fait	
+2f9954a9b1	To go pro:	Objectif :	fait	
 f5f1b6b17b	Hokkaido/Tohoku No. 6000	Hokkaido/Tohoku 6000e	fait	
 79faa374ee	You're in the finals	Vous etes en finale	fait	
 140d254e53	No prize this time	Pas de prix cette fois	fait	
@@ -377,6 +383,7 @@ ddbc19b1eb	Side / Fender	Cote / Ailes	fait
 28352d325e	Rear bumper	Pare-chocs ar.	fait	
 7c8e4ee41c	Rear spoiler	Aileron	fait	
 4dc83a6f5c	Hood	Capot	fait	
+bb1b38004d		SORTIE	fait	english in the original
 ec092a4eff	Maker	Marque	fait	
 9d8622f58f	Part	Piece	fait	
 b38a69d848	Price (pts.)	Prix (pts.)	fait	
@@ -490,13 +497,13 @@ bbb677fa69	On PRIUS (ZVW30) and GT-R (R35)	Sur PRIUS (ZVW30) et GT-R (R35)	fait
 2719d1465f	Set steering force,	Regler retour de force,	fait	
 9a888d0270	force quit and more	abandon et plus	fait	
 6b90902eba	Buy Initial D.NET access	Acheter l'acces Initial D.NET	fait	
-150e440ee7	Leave the Initial D Factory	Quitter l'Initial D Factory	fait	
+150e440ee7	Leave the Initial D Factory	Quitter le Garage Initial D	fait	
 cb0383a321	$x[12]$y[12]Charge D Coins, use the garage and shops,	$x[12]$y[12]Acheter des D Coins, garage et magasins,	fait	
 18f969d6ec	$x[12]$y[12]check your play data and more.	$x[12]$y[12]voir vos donnees de jeu et plus.	fait	
 aebe093844	$x[11]$y[11]$t[0:-3]Buy the temporary license needed for a reissue.	$x[11]$y[11]$t[0:-3]Acheter le permis provisoire pour un duplicata.	fait	
 e56cd63808	$x[10]$y[10]$t[0:-2]$c[ff0000ff]* Licenses not registered on Initial D.NET	$x[10]$y[10]$t[0:-2]$c[ff0000ff]* Sans inscription du permis sur Initial D.NET,	fait	
 42cbe2d277	$x[10]$y[10]$t[0:-6]$c[ff0000ff]can't be reissued.	$x[10]$y[10]$t[0:-6]$c[ff0000ff]pas de duplicata possible.	fait	
-39fb5b6dc2	$x[12]$y[12]Leave the Initial D Factory.	$x[12]$y[12]Quitter l'Initial D Factory.	fait	
+39fb5b6dc2	$x[12]$y[12]Leave the Initial D Factory.	$x[12]$y[12]Quitter le Garage Initial D.	fait	
 8910d24f5a	Time is up	Temps ecoule	fait	
 6a844feb4a	Force quit	Abandon	fait	
 7a4f8ae161	Steering	Volant	fait	
@@ -517,7 +524,7 @@ a7c4889975	Adjust the in-race volume.	Regle le volume en course.	fait
 27d44ac6ee	Turn barricades in National Battle on or off.	Active ou non les barricades en Duel national.	fait	
 b2614428be	Turn ghosts in Time Attack on or off.	Active ou non les fantomes en Time Attack.	fait	
 86e5ab48c9	Press [VIEW CHANGE] to reset all settings.	[VIEW CHANGE] : tout remettre par defaut.	fait	
-c7edf1892c	Press [START] to go to the Factory menu.	[START] : aller au menu Factory.	fait	
+c7edf1892c	Press [START] to go to the Factory menu.	[START] : aller au menu Garage.	fait	
 c2dc6081bf	Get custom items with D Coins	Des objets custom contre des D Coins	fait	
 19f1c7a613	If you are not an Initial D.NET member,	Sans etre membre Initial D.NET,	fait	
 3cb55b29a1	items you don't put on are lost	les objets non mis sont perdus	fait	

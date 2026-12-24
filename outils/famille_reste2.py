@@ -65,7 +65,7 @@ def rafraichi(im, k):
     for x0, x1, n in ((40, 182, 0), (248, 418, 1)):
         z = a[540:576, x0:x1]; z[:] = (0, 0, 0, 255); a[522:540, x0:x1] = o[522:540, (183, 419)[n]][:, None]
         phrase_plat(a, (39, 247)[n], 540, (142, 163)[n], t[n], 21, [((255, 255, 255, 110), 4, 0, 0), ((255, 255, 255, 255), 2.4, 0, 0), ((70, 70, 70, 255), 0, 0, 0)])
-    e = arr(L.appliquer(img(a), [((x, y, x + 110, y + 34), 'STAMP', 'TAMPON', G) for x, y in ((150, 706), (588, 710))] + [((x, y, x + w, y + 36), 'BONUS!!', 'BONUS !!', dict(G, large=100)) for x, y, w in ((150, 740, 116), (588, 742, 104))] + [b for x in (430, 710) for b in (((x + 12, 690, x + 98, 710), 'STAMPS =', 'TAMPON =', G), ((x + 2, 712, x + 118, 746), 'D-COIN', 'D-COIN', G), ((x + 2, 746, x + 118, 776), 'BONUS!!', 'BONUS !!', G))], k)); return img(e)
+    e = arr(L.appliquer(img(a), [((x, y, x + 110, y + 34), 'STAMP', 'TAMPON', G) for x, y in ((150, 706), (588, 710))] + [((x, y, x + w, y + 36), 'BONUS!!', 'BONUS !!', dict(G, large=100)) for x, y, w in ((150, 740, 116), (588, 742, 104))] + [b for x in (430, 710) for b in (((x + 12, 690, x + 98, 710), 'STAMPS =', 'TAMPON =', G), ((x + 2, 712, x + 118, 746), 'D-COIN', 'D-COIN', G), ((x + 2, 746, x + 118, 776), 'BONUS!!', 'BONUS !!', G))] + [((x + dx, y, x + dx + w, y + 26), None, t, dict(fond='lisse', ef=3, plancher=0.6, al='g')) for dx in (0, 440) for x, y, w, t in ((70, 198, 188, 'LANCER LE JEU'), (84, 458, 162, 'GARAGE'))], k)); return img(e)
 def phrase_plat(a, x, y, w, txt, h, plat, police='rodin', ita=0.2, al='c'):
     m, acc = L.masque(txt, h, police, ita); r = min(1, w * SS / m.width)
     if r < 0.5: raise L.TropLong(txt)
@@ -197,12 +197,14 @@ def succes(im, k):
 def profil(im, k):
     E = encre(50, 60, 70); D = dict(fond='lisse', ef=2); l = [((x, 10, x + 90, 26), 'TAG LEVEL', 'NIVEAU DUO', G) for x in (12, 292)] + [((104, 44, 161, 60), 'PRIDE', 'FIERTÉ', dict(S, **E, **D)), ((177, 44, 241, 57), 'NAT. TAG', 'DUO NAT.', dict(S, **E, **D)), ((104, 153, 168, 168), 'PRIDE', 'FIERTÉ', dict(S, **E, **D)), ((177, 154, 231, 167), 'NATIONAL', 'NATIONAL', dict(S, **E, **D)), ((22, 248, 160, 268), 'RENEW LICENSE IN', 'RENOUVELER DANS', dict(G, plat=BLANC)), ((186, 248, 268, 266), 'MILEAGE', 'TOTAL KM', dict(S, **encre(30, 36, 44)))]
     return avec(l, (28, 42.05, 339, 374, T_NOIR), (28, 42.05, 397, 433, T_ROUGE))(im, k)
+SORTIE = dict(face='sombre', fond='grain', ef=3, large=114, haut=0.9, plat=[((20, 12, 6, 255), 0, 0, 0)])      # EXIT next to its arrow
+def sortie(*coins): return [((x, y, x + 122, y + 44), None, 'SORTIE', SORTIE) for x, y in coins]
 def tuning(im, k):
     a = arr(im); o = a.copy(); t = (('D-COIN', 'CHARGE'), ('ACHAT DE', 'D-COINS'))[k]
     for x, f, n in ((0, (90, 200, 215), (6, 40, 56)), (400, (200, 160, 100), (56, 34, 12))):
         for (x0, y0, x1, y1) in ((x + 14, 292, x + 188, 358), (x + 18, 358, x + 188, 412)): z = o[y0:y1, x0:x1]; L.fondre(a, o, (x0, y0, x1, y1), z[..., :3].max(-1) < 110, 'grain', 5)
         for y, s in ((303, t[0]), (361, t[1])): phrase_plat(a, x + 18, y, 164, s, 40, [((255, 255, 255, 120), 5, 0, 0), ((255, 255, 255, 255), 3, 0, 0), (((n[0] + 20, n[1] + 40, n[2] + 40, 255), (*n, 255)), 0, 0, 0)])
-    l = [((x, y, x + 180, y + 38), *s, dict(V, large=170)) for x in (412, 612) for y, s in zip((864, 914, 964, 1014), [('POWER TUNE', 'TUNING MOTEUR'), ('SUSPENSION TUNE', 'TUNING CHÂSSIS'), ('BODY TUNE', 'TUNING CAISSE'), ('ELECTRIC TUNE', 'TUNING ÉLEC.')])] + [((660, 2, 798, 18), 'D.NET MEMBER PRICE', 'PRIX MEMBRE D.NET', dict(H, ita=0))]
+    l = [((x, y, x + 180, y + 38), *s, dict(V, large=170)) for x in (412, 612) for y, s in zip((864, 914, 964, 1014), [('POWER TUNE', 'TUNING MOTEUR'), ('SUSPENSION TUNE', 'TUNING CHÂSSIS'), ('BODY TUNE', 'TUNING CAISSE'), ('ELECTRIC TUNE', 'TUNING ÉLEC.')])] + [((660, 2, 798, 18), 'D.NET MEMBER PRICE', 'PRIX MEMBRE D.NET', dict(H, ita=0))] + sortie((220, 327), (620, 327)) + [((432, 208, 454, 232), 'PCS', 'PCS', dict(fond='h', face=lambda z: z[..., :3].max(-1) > 58, large=24, haut=0.6, plancher=0.5, plat=[((74, 64, 56, 255), 0, 0, 0)]))]
     return L.appliquer(img(a), l, k)
 def regle(im, k):
     a = arr(L.appliquer(im, [((124, 60, 822, 96), 'GRAB PANELS FOR POINTS! TOP SCORE WINS!', 'PRENDS LES PANNEAUX ! LE MEILLEUR SCORE GAGNE !', H), ((346, 172, 502, 204), 'DOUBLE ACE', 'DOUBLE ACE', dict(S, fond='grain', ita=0, plat=[((255, 255, 255, 255), 3, 0, 0), ((10, 10, 10, 255), 0, 0, 0)]))], k)); o = a.copy()

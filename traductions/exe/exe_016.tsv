@@ -122,27 +122,27 @@ b9c08c	Don't oversteer the wheel	Ne braquez pas trop	fait
 b9c0a8	Drive without braking	Roulez sans freiner	fait	
 b9c0c0	Beat the target time	Battez le temps impose	fait	
 b9c0e0	Beat your rival	Battez le rival	fait	
-b9c0f4	Pull off a gutter run	Reussissez le passage en rigole	fait	
+b9c0f4	Pull off a gutter run	Prenez la rigole	fait	
 b9c108	Go with Simulation 3	Suivez la simulation 3	fait	
-b9c124	Go inside the inside line	Passez encore plus a la corde	fait	
+b9c124	Go inside the inside line	Serrez encore la corde	fait	
 b9c144	Take the shortcut	Prenez le raccourci	fait	
-b9c15c	Pull off a Blind Attack	Reussissez un Blind Attack	fait	
+b9c15c	Pull off a Blind Attack	Placez un Blind Attack	fait	
 b9c178	Lift the inside wheel	Levez la roue interieure	fait	
 b9c194	Thrill Natsuki	Captivez Natsuki	fait	
 b9c1a8	Impress Mika	Epatez Mika	fait	
 b9c1bc	No display	Pas d'affichage	fait	
 b9c1c8	Win by %d m at the finish	Gagner avec %d m d'avance	fait	
-b9c1e4	Win, never %d m behind	Gagner sans etre a %d m derriere	fait	
-b9c200	Win, overtaken under %d times	Gagner, double moins de %d fois	fait	
-b9c214	Hit walls %d times at most	Max. %d chocs contre les murs	fait	
+b9c1e4	Win, never %d m behind	Rester a moins de %d m	fait	
+b9c200	Win, passed under %d times	Double moins de %d fois	fait	
+b9c214	Hit walls %d times at most	%d chocs maximum	fait	
 b9c22c	Keep %d/10 of the water	Garder %d/10 de l'eau	fait	
-b9c23c	Make him faint %d times	Le faire s'evanouir %d fois	fait	
-b9c24c	Keep %d gauge segments	Garder %d segments de jauge	fait	
+b9c23c	Make him faint %d times	%d evanouissements	fait	
+b9c24c	Keep %d gauge segments	Garder %d segments	fait	
 b9c260	Brake %d times at most	Freiner %d fois maximum	fait	
 b9c278	"Finish in %d'%02d""%03d"	"Finir en %d'%02d""%03d"	fait	
 b9c294	Win %d times	Gagner %d fois	fait	
-b9c2a4	Do %d gutter runs	Faire %d passages en rigole	fait	
-b9c2b8	Don't pass until section %d	Ne pas doubler avant secteur %d	fait	
+b9c2a4	Do %d gutter runs	%d passages en rigole	fait	
+b9c2b8	No passing until sector %d	Doubler des le secteur %d	fait	
 b9c2d4	Jump %d times	Sauter %d fois	fait	
 b9c2e8	Take %d shortcuts	Prendre %d raccourcis	fait	
 b9c300	Do %d Blind Attacks	Faire %d Blind Attacks	fait	

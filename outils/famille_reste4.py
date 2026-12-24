@@ -76,6 +76,6 @@ R = {
  'RSLmain010_cmn_n_D7': [((62, 4, 344, 84), 'RESULTS', 'RÉSULTATS', dict(V, haut=0.8, plat=GRIS))],
  'XRSmode030_panel_01_n_D7': medaille(('KANTO', 'PROJET'), ('PROJECT', 'KANTO'), True), 'XRSmode030_panel_02_n_D7': medaille(('NATIONAL', 'DUO'), ('TAG BATTLE', 'NATIONAL'), False), 'XRSmode030_panel_03_n_D7': medaille(('STORE', 'DUO'), ('TAG BATTLE', 'EN SALLE'), False),
 }
-for z, l in enumerate(((1, 5), (7, 8), (10,), (), (12, 14, 15))):
+for z, l in enumerate(((1, 2, 3, 4, 5, 6), (7, 8), (9, 10), (11,), (12, 13, 14, 15))):      # area read on each medal: 群馬 1-6, 栃木 7-8, 埼玉 9-10, 茨城 11, 神奈川 12-15
     for n in l: R['XRKmain010_panel_%02d_n_D7' % n] = fichier(z)
 if __name__ == '__main__': L.produire(R, 'reste4', sys.argv[1:])

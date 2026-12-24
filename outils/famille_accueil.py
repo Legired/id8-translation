@@ -123,7 +123,7 @@ R = {'LICstar030_hold_a_D8': (tenir, ('LICENSE', 'NO LICENSE'), ('PERMIS', 'SANS
      'LICload020_E_head_a_D8': (titre, ('RACER EVENT SOON', 'RACER EVENT ON NOW'), ('ÉVÉNEMENT BIENTÔT', 'ÉVÉNEMENT EN COURS')),
      'LICload020_E_type_a_D8': (type_, (('TIME', 'ATTACK'), ('BATTLE',), ('DRIFT',)), (('TIME', 'ATTACK'), ('DUEL',), ('DRIFT',))),
      'LICload020_E_day_a_D8': (lambda i, m: jours(i, 163, m), ('DAYS TO GO', ''), ('DÉBUT DANS', 'J')),
-     'LICload030_E_day_a_D8': (lambda i, m: fin(i, 202, m), ('DAYS LEFT', ''), ('FIN DANS', 'J')),
+     'LICload030_E_day_a_D8': (lambda i, m: fin(i, 163, m), ('ENDS IN', 'D'), ('RESTE', 'J')),
      'ADVload030_lastday_n_D8': (dernier, 'LAST DAY!', 'CLÔTURE !'),
      'CMN_allnet_n_D7': (reseau, ('shop', 'NAT', 'TAG', 'EVT'), ('LOC', 'NAT', 'DUO', 'EVT'))}
 def produire(R, famille, partie=lambda i: i):

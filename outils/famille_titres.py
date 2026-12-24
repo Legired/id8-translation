@@ -8,8 +8,10 @@ import numpy as np, cv2
 from PIL import Image, ImageDraw
 import style
 from famille_ouinon2 import J, IMG
-SS = 4; DMAX = 14; NT = 90; NET = 'INITIAL D.NET'
+SS = 4; NET = 'INITIAL D.NET'
 MIN = 0.6      # narrowest letters allowed: beyond, choose a shorter wording
+TT = np.linspace(0, 1, 15); DD = (1.5, 2.5, 3.5, 5, 6.5, 8)      # grid of the metal: height in the letter, distance to the edge
+BORD = (50, 62, 62); OMBRE = ((0, 1.5, 2.5, 3.5, 4.5, 5.5, 6.5, 7.5, 8.5, 9.5), (255, 255, 245, 167, 108, 62, 33, 14, 3, 0))      # line around the letter, alpha of the black shadow by distance
 # texture without _n_D8 / _a_D8: (en, fr); '/' = small line above; list = several titles in the texture
 MOTS = {
     'CINmain010_headline': ('D COIN CHARGE', 'RECHARGE D-COINS'), 'CNT_headline': ('CONTINUE', 'CONTINUER'), 'CNTmain020_T_headline': ('GHOST', 'FANTÔME'),
@@ -51,23 +53,24 @@ def mesurer(o, deux=False):
     if trous: p = f.copy(); p[trous[0]:] = False; g = f.copy(); g[:trous[0]] = False; return boite(g), boite(p), dec
     return boite(f), None, dec
 def apprendre(titres):
-    """metal[height in the letter, distance to the edge] (premultiplied RGBA), averaged over the Japanese titles."""
-    S = np.zeros((NT, 2 * DMAX * 2 + 1, 4)); N = np.zeros(S.shape[:2]);
+    """metal[height in the letter, distance to the edge] (RGB), median over the Japanese titles: white with two grey bands, stronger in the middle of the strokes.
+    Read coarsely and from 1.5 px inside on, then interpolated: a fine table keeps the compression noise of the originals (streaks, green edges)."""
+    P = []
     for o in titres:
-        a = np.array(o).astype(np.float64); (x0, y0, x1, y1), p, _ = mesurer(o)
+        a = np.array(o).astype(np.float32); (x0, y0, x1, y1), p, _ = mesurer(o)
         if p: continue
-        f = face(a.astype(np.float32)); f[91:] = False; d = distance(f); k = np.clip(np.round(d * 2) + 2 * DMAX, 0, S.shape[1] - 1).astype(int); yy = np.mgrid[0:a.shape[0], 0:a.shape[1]][0]
-        t = np.clip(np.round(((yy - y0) / (y1 - y0) * 0.6 + 0.2) * NT), 0, NT - 1).astype(int); z = yy < y1 + 8
-        q = a.copy(); q[..., :3] *= a[..., 3:] / 255; np.add.at(S, (t[z], k[z]), q[z]); np.add.at(N, (t[z], k[z]), 1)
-    for e in ((0.8, 0.6), (2, 1), (6, 2), (20, 5)):      # light smoothing; the wider ones only fill the empty cells
-        num = cv2.GaussianBlur(S, (0, 0), sigmaX=e[1], sigmaY=e[0]); den = cv2.GaussianBlur(N, (0, 0), sigmaX=e[1], sigmaY=e[0])[..., None]
-        R = num / np.maximum(den, 1e-9) if e[0] < 1 else np.where(ok, R, num / np.maximum(den, 1e-9)); ok = den > 25 if e[0] < 1 else ok | (den > 8)
-    return R
+        f = face(a); f[91:] = False; d = distance(f); yy = np.mgrid[0:a.shape[0], 0:a.shape[1]][0]; z = d > 1; P.append(np.c_[((yy - y0) / (y1 - y0))[z], d[z], a[z][:, :3]])
+    P = np.concatenate(P); S = np.full((len(TT), len(DD), 3), np.nan)
+    for i, t in enumerate(TT):
+        for k, d in enumerate(DD):
+            v = P[(np.abs(P[:, 0] - t) < 0.035) & (np.abs(P[:, 1] - d) < 0.5), 2:]
+            if len(v) > 20: c = np.median(v, 0); S[i, k] = c[0], c[1:].mean(), c[1:].mean()      # red lower than the two others = the light blue tint
+            elif k: S[i, k] = S[i, k - 1]      # no stroke that thick at this height
+    S[0] = S[1]; S[-1] = S[-2]; return S.astype(np.float32)
 def lueur(o, dec):
-    """(alpha by distance to the letter, colour) of the glow copy of one title: its strength differs from title to title."""
-    a = np.array(o).astype(np.float64); f = face(a.astype(np.float32)); f[91:] = False; b = a[dec:dec + 82]; n = b.shape[0]; w = b[..., 3]
-    d = np.clip(np.round(distance(f)[:n]) + DMAX, 0, 2 * DMAX).astype(int); g = np.bincount(d.ravel(), w.ravel(), 2 * DMAX + 1) / np.maximum(np.bincount(d.ravel(), minlength=2 * DMAX + 1), 1)
-    g[DMAX + 4:] = 0; return np.interp(np.arange(4 * DMAX + 1) / 2, np.arange(2 * DMAX + 1), g), (b[..., :3] * w[..., None]).sum((0, 1)) / w.sum()
+    """(alpha by distance to the letter, colour) of the glow copy of one title: full at the edge, nothing inside the letter; its strength differs from title to title."""
+    a = np.array(o).astype(np.float64); f = face(a.astype(np.float32)); f[91:] = False; b = a[dec:dec + 82]; n = b.shape[0]; w = b[..., 3]; d = distance(f)[:n]
+    g = [np.median(w[np.abs(d + k) < 0.5]) for k in range(1, 12)]; return np.array([g[0] * 1.15] + g), (b[..., :3] * w[..., None]).sum((0, 1)) / w.sum()
 def lettres(txt, taille, lmax):
     """Mask of txt x SS, capitals taille px high, condensed to lmax px if needed -> (mask, row of the capitals' top, condensing)."""
     f = next(f for f in (style.police('rodin', t) for t in range(20 * SS, 130 * SS)) if f.getbbox('H')[3] - f.getbbox('H')[1] >= taille * SS)
@@ -80,9 +83,10 @@ def metal(im, txt, y0, y1, cx, dec, st, marge=8):
     x = round(cx * SS - m.width / 2); y = y0 * SS - haut
     if y < 0: raise SystemExit('accent above the texture: ' + txt)
     g.paste(m, (x, y)); d = distance(np.array(g) > 127) / SS; yy = (np.mgrid[0:d.shape[0], 0:d.shape[1]][0] + 0.5) / SS
-    k = (np.clip(d * 2 + 2 * DMAX, 0, R.shape[1] - 1)).astype(np.float32); t = (np.clip((yy - y0) / (y1 - y0) * 0.6 + 0.2, 0.02, 0.98) * NT).astype(np.float32)
-    f = cv2.remap(R.astype(np.float32), k, t, cv2.INTER_LINEAR); f[d < -DMAX + 1] = 0
-    l = np.interp(k, np.arange(len(G)), G).astype(np.float32); l[d < -DMAX + 1] = 0
+    t = (yy - y0) / (y1 - y0); t = np.where(t < 0, 0.1, t); e = cv2.GaussianBlur(np.maximum(d, 0).astype(np.float32), (0, 0), 0.9 * SS)      # accents stay white; blurred distance = no ridge in the middle of the strokes
+    c = cv2.remap(R, np.interp(e, DD, range(len(DD))).astype(np.float32), np.interp(t, TT, range(len(TT))).astype(np.float32), cv2.INTER_LINEAR)
+    c = np.where(d[..., None] > 0, c, np.where(d[..., None] > -1.4, BORD, 0)); f = np.dstack([c, np.interp(-d, OMBRE[0], OMBRE[1])]).astype(np.float32); f[..., :3] *= f[..., 3:] / 255
+    l = np.where(d > 0, 0, np.interp(-d, range(len(G)), G, right=0)).astype(np.float32)
     f = cv2.resize(f, (W, d.shape[0] // SS), interpolation=cv2.INTER_AREA); l = cv2.resize(l, (W, d.shape[0] // SS), interpolation=cv2.INTER_AREA)
     a = np.array(im).astype(np.float32); a[..., :3] *= a[..., 3:] / 255      # premultiplied
     h = min(y1 + 14, H); a[:h] = f[:h] + a[:h] * (1 - f[:h, :, 3:] / 255)

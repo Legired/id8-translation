@@ -63,16 +63,16 @@ b97e14	Mode Select	Choix du mode	fait
 b98084	On	Oui	fait	
 b9808c	Off	Non	fait	
 b98680	The name is %s	Son nom : %s	fait	
-b9868c	The shock of %s appearing	Le choc de l'arrivee de %s	fait	
+b9868c	The shock of %s appearing	L'arrivee de %s	fait	
 b9869c	%s broke away!!	%s s'est envole !!	fait	
-b986b0	That drive of %s	Cette conduite de %s	fait	
+b986b0	That drive of %s	Le pilotage de %s	fait	
 b986c4	The talent of %s	Le talent de %s	fait	
 b986d8	%s did it...	%s a reussi...	fait	
-b986e8	%s, through them,	%s, a travers eux,	fait	
-b986fc	%s VS the White Comet...	%s VS la comete blanche...	fait	
+b986e8	%s, through them,	%s, par eux,	fait	
+b986fc	%s VS the White Comet...	%s VS comete blanche	fait	
 b98710	%s is a force to be feared	%s est redoutable	fait	
 b98724	%s has evolved	%s a evolue	fait	
-b98734	%s, the living proof	%s en est l'incarnation	fait	
+b98734	%s, the living proof	%s l'incarne	fait	
 b98748			ignorer	
 b9875c			ignorer	
 b98770			ignorer	
@@ -113,9 +113,9 @@ b9bd18	Myogi NightKids sticker	Sticker Myogi NightKids	fait
 b9bd34	Emperor sticker	Sticker Emperor	fait	
 b9bffc	No display	Pas d'affichage	fait	
 b9c008	Leave your rival behind	Semez le rival	fait	
-b9c020	Don't let your rival get away	Ne vous laissez pas semer	fait	
-b9c038	Don't get overtaken	Ne vous faites pas doubler	fait	
-b9c050	Don't hit the walls	Ne touchez pas les murs	fait	
+b9c020	Don't let your rival get away	Ne vous faites pas semer	fait	
+b9c038	Don't get overtaken	Ne soyez pas double	fait	
+b9c050	Don't hit the walls	Evitez les murs	fait	
 b9c060	Don't spill the water	Ne renversez pas l'eau	fait	
 b9c078	Make Iketani faint	Faites s'evanouir Iketani	fait	
 b9c08c	Don't oversteer the wheel	Ne braquez pas trop	fait	
@@ -131,25 +131,25 @@ b9c178	Lift the inside wheel	Levez la roue interieure	fait
 b9c194	Thrill Natsuki	Captivez Natsuki	fait	
 b9c1a8	Impress Mika	Epatez Mika	fait	
 b9c1bc	No display	Pas d'affichage	fait	
-b9c1c8	Win by %d m at the finish	Gagner avec %d m d'avance	fait	
-b9c1e4	Win, never %d m behind	Rester a moins de %d m	fait	
-b9c200	Win, passed under %d times	Double moins de %d fois	fait	
+b9c1c8	Win by %d m at the finish	Gagner de %d m	fait	
+b9c1e4	Win, never %d m behind	Rester a %d m max	fait	
+b9c200	Win, passed under %d times	Double %d fois max	fait	
 b9c214	Hit walls %d times at most	%d chocs maximum	fait	
 b9c22c	Keep %d/10 of the water	Garder %d/10 de l'eau	fait	
 b9c23c	Make him faint %d times	%d evanouissements	fait	
 b9c24c	Keep %d gauge segments	Garder %d segments	fait	
-b9c260	Brake %d times at most	Freiner %d fois maximum	fait	
+b9c260	Brake %d times at most	Freiner %d fois max	fait	
 b9c278	"Finish in %d'%02d""%03d"	"Finir en %d'%02d""%03d"	fait	
 b9c294	Win %d times	Gagner %d fois	fait	
 b9c2a4	Do %d gutter runs	%d passages en rigole	fait	
-b9c2b8	No passing until sector %d	Doubler des le secteur %d	fait	
+b9c2b8	No passing until sector %d	Rester derriere : sect. %d	fait	
 b9c2d4	Jump %d times	Sauter %d fois	fait	
 b9c2e8	Take %d shortcuts	Prendre %d raccourcis	fait	
 b9c300	Do %d Blind Attacks	Faire %d Blind Attacks	fait	
 b9c31c	Lift the wheel %d times	Lever la roue %d fois	fait	
 b9c338	Thrill her %d times	La captiver %d fois	fait	
 b9c348	Impress her %d times	L'epater %d fois	fait	
-b9c358	Win without being overtaken	Gagner sans etre double	fait	
+b9c358	Win without being overtaken	Ne pas etre double	fait	
 b9c820	Mirror	Miroir	fait	
 b9c838	Normal	Normal	fait	
 b9c86c	No	Non	fait	
@@ -162,8 +162,8 @@ b9c98c	Course	Circuit	fait
 b9c998	Quit	Quitter	fait	
 b9c9a0	Mode Select	Choix du mode	fait	
 b9cd50			ignorer	
-b9ce3c	Don't update ghost data	Ne pas modifier le fantome	fait	
-b9ce68	Update ghost data	Mettre a jour le fantome	fait	
+b9ce3c	Don't update ghost data	Garder le fantome	fait	
+b9ce68	Update ghost data	Changer le fantome	fait	
 b9d170			ignorer	debogage (auto)
 b9d1b0			ignorer	debogage (auto)
 b9d1f4			ignorer	debogage (auto)

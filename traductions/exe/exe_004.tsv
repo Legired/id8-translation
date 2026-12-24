@@ -130,7 +130,7 @@ b3f9c8	Black	Noir	fait
 b3f9e0	Brown	Marron	fait	
 b3f9f8	Plump	Rond	fait	
 b3fa10	Skinny	Maigre	fait	
-b3fa1c	[Slim]	[Mince]	fait	
+b3fa1c	[Slim]	[Maigre]	fait	
 b3fa2c	Sharp	Percant	fait	
 b3fa4c	Round	Rond	fait	
 b3fa60	Slim	Mince	fait	
@@ -160,18 +160,18 @@ b3fcc8	Hoodie	Sweat	fait
 b3fce0	Girly camisole	Caraco girly	fait	
 b3fd00	Dress	Robe	fait	
 b3fd18	Camisole	Caraco	fait	
-b3fd34	Sleeveless shirt	Chemise sans m.	fait	
-b3fd60	Sleeveless polo	Polo sans m.	fait	
+b3fd34	Sleeveless shirt	Chemise s.m.	fait	
+b3fd60	Sleeveless polo	Polo s.m.	fait	
 b3fd88	Tank top	Debardeur	fait	
 b3fda8	Sports mix	Mix sport	fait	
 b3fdcc	Key neck shirt	Haut key-neck	fait	
-b3fdf4	Check shirt	Chemise a carreaux	fait	
-b3fe14	V-neck shirt	Chemise col V	fait	
+b3fdf4	Check shirt	A carreaux	fait	
+b3fe14	V-neck shirt	Chemise V	fait	
 b3fe38	Shirt	Chemise	fait	
 b3fe4c	T-shirt	T-shirt	fait	
 b3fe64	Ribbon Blazer	Blazer a ruban	fait	
-b3fe88	Short tie	Cravate courte	fait	
-b3fea8	Piped blazer	Blazer passepoil	fait	
+b3fe88	Short tie	Cravate c.	fait	
+b3fea8	Piped blazer	Blazer lisere	fait	
 b3fed4	Tie blazer	Blazer cravate	fait	
 b3fefc	Idol blazer	Blazer idole	fait	
 b3ff24	Sailor uniform	Col marin	fait	
@@ -179,27 +179,27 @@ b3ff3c	Girly dress	Robe girly	fait
 b3ff5c	Happi	Happi	fait	
 b3ff70	Off-shoulder long sleeves	Epaules nues	fait	
 b3ffa0	Sexy stripes	Rayures sexy	fait	
-b3ffc8	Gothic lolita dress	Robe gothic lolita	fait	
+b3ffc8	Gothic lolita dress	Gothic lolita	fait	
 b3ffe8	Bartender	Barman	fait	
 b40008	Fur top	Haut fourrure	fait	
 b40028	Suspenders	Bretelles	fait	
 b40048	Cardigan	Cardigan	fait	
-b40068	Pinafore	Robe chasuble	fait	
+b40068	Pinafore	Chasuble	fait	
 b40084	Denim vest	Gilet en jean	fait	
-b400ac	Denim pinafore	Chasuble en jean	fait	
+b400ac	Denim pinafore	Chasuble jean	fait	
 b400d4	Sleeveless	Sans manches	fait	
 b400f4	Trench coat	Trench-coat	fait	
 b40114	Pastel Knit	Maille pastel	fait	
-b40134	Loungewear	Tenue d'interieur	fait	
+b40134	Loungewear	Pyjama	fait	
 b40154	Special	Special	fait	
 b4016c	Gyaru eyes	Yeux gyaru	fait	
-b40188	Red contacts	Lentilles rouges	fait	
-b401a4	Yellow contacts	Lentilles jaunes	fait	
-b401c0	Blue contacts	Lentilles bleues	fait	
+b40188	Red contacts	Yeux rouges	fait	
+b401a4	Yellow contacts	Yeux jaunes	fait	
+b401c0	Blue contacts	Yeux bleus	fait	
 b401dc	Sharp	Percant	fait	
 b401fc	Cool	Cool	fait	
 b40210	Narrow	Plisses	fait	
-b40228	Droopy eyes	Yeux tombants	fait	
+b40228	Droopy eyes	Tombants	fait	
 b4023c	Wide eyes	Grands yeux	fait	
 b40254	Normal	Normal	fait	
 b4026c	Special	Special	fait	
@@ -210,39 +210,39 @@ b402c8	Small	Petite	fait
 b402d0	[Small]	[Petite]	fait	
 b402dc	Normal	Normal	fait	
 b402f4	Special	Special	fait	
-b4030c	Choker	Choker	fait	
-b40324	Scarf	Echarpe	fait	
+b4030c	Choker	Ras-de-cou	fait	
+b40324	Scarf	Foulard	fait	
 b4033c	Necklace	Collier	fait	
 b40358	Headphones	Casque	fait	
 b40378	Muffler	Echarpe	fait	
 b40390	Goggles (neck)	Goggles (cou)	fait	
 b403bc	Whistle	Sifflet	fait	
 b403d4	Stole	Etole	fait	
-b403ec	Sunglasses	Lunettes de soleil	fait	
-b40408	Rimless	Sans monture	fait	
+b403ec	Sunglasses	Solaires	fait	
+b40408	Rimless	Sans bord	fait	
 b40424	Plastic	Plastique	fait	
 b40440	Metal	Metal	fait	
 b40458	Goggles	Goggles	fait	
 b40474	Special	Special	fait	
-b4048c	Ponytail	Queue-de-cheval	fait	
-b404ac	Brimmed beanie	Bonnet a visiere	fait	
+b4048c	Ponytail	Queue cheval	fait	
+b404ac	Brimmed beanie	Bonnet visiere	fait	
 b404cc	Beanie	Bonnet	fait	
-b404e0	Cowboy hat	Chapeau cowboy	fait	
+b404e0	Cowboy hat	Cowboy	fait	
 b40500	Hat	Chapeau	fait	
-b40514	Golf Cap	Casquette de golf	fait	
+b40514	Golf Cap	Casq. golf	fait	
 b40534	Newsboy cap	Gavroche	fait	
 b40550	Cap	Casquette	fait	
-b40564	Santa hat	Bonnet Pere Noel	fait	
+b40564	Santa hat	Bonnet Noel	fait	
 b4057c	Ear muffs	Cache-oreilles	fait	
-b4059c	Fur hat	Toque fourrure	fait	
+b4059c	Fur hat	Toque	fait	
 b405b8	Earflap beanie	Bonnet peruvien	fait	
-b405cc	[Earflap Knit Cap]	[Bonnet avec cache-oreilles]	fait	
+b405cc	[Earflap Knit Cap]	[Bonnet peruvien]	fait	
 b405e0	Hairband short	Court serre-tete	fait	
 b4060c	Hairband long	Long serre-tete	fait	
 b40634	Headband	Bandeau	fait	
 b40650	Updo	Chignon	fait	
 b40668	Rough updo	Chignon flou	fait	
-b40684	Hairpin	Epingle kanzashi	fait	
+b40684	Hairpin	Kanzashi	fait	
 b40690	[Kanzashi]	[Kanzashi]	fait	
 b406a0	Active style	Style actif	fait	
 b406c0	Scarf style	Style foulard	fait	

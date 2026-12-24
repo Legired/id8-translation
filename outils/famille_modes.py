@@ -129,8 +129,8 @@ R = {'MODmain010_panel_a_D8': (lambda i, m: trois(i, *m),
         (('SOLO', 'COOP', 'DUEL'), (('DUEL NATIONAL', 'ÉVÉNEMENT', '*DUEL NATIONAL', '*ÉVÉNEMENT', 'ÉVÉNEMENT', 'LÉGENDE', 'TIME ATTACK', '', '*PROJET KANTO', '*DUO NATIONAL'),
             ('PROJET KANTO', 'DUO NATIONAL', 'PROJET KANTO', '*DUO NATIONAL', 'PROJET KANTO', 'DUO NATIONAL', 'DUO EN SALLE', 'PROJET KANTO', '*DUO NATIONAL', 'DUO EN SALLE'), ('DUEL EN SALLE', '*DUEL EN SALLE')), ('À deux, en même temps !', 'Fermé pour le moment'))),
      'MODmain020_mode_a_D8': (titres, ('STREET LEGEND', 'TIME ATTACK', 'NATIONAL BATTLE', 'RACER EVENT'), ('LÉGENDE', 'TIME ATTACK', 'DUEL NATIONAL', 'ÉVÉNEMENT')),
-     'MODmain020_mode_caption_a_D8': (phrases, ('TAKE ON NEW RIVALS AND', 'BUILD YOUR RACING THEORY!', 'SET THE WORLD RECORD!', 'RACE THE WORLD ONLINE!'), ('DE NOUVEAUX RIVAUX !', 'CRÉE TA THÉORIE DE COURSE !', 'BATS LE RECORD DU MONDE !', 'DÉFIE LE MONDE EN LIGNE !')),
+     'MODmain020_mode_caption_a_D8': (phrases, ('TAKE ON NEW RIVALS AND', 'BUILD YOUR RACING THEORY!', 'SET THE WORLD RECORD!', 'RACE THE WORLD ONLINE!'), ('DE NOUVEAUX RIVAUX !', 'CRÉEZ VOTRE THÉORIE !', 'À VOUS LE RECORD DU MONDE !', 'DÉFIEZ LE MONDE EN LIGNE !')),
      'MODmain020_mode_notice_a_D8': (avis, ('Data goes to Initial D.NET once online', 'Playable when online!', 'Not started yet', 'Make a license to play!', 'Requirements not met', 'Already ended', 'Not held now'),
-                                     ('Envoi vers Initial D.NET une fois en ligne', 'Jouable en ligne !', 'Pas commencé', 'Crée un permis pour jouer !', 'Conditions non remplies', 'Déjà terminé', 'Pas en cours'))}
+                                     ('Envoi vers Initial D.NET une fois en ligne', 'Jouable en ligne !', 'Pas commencé', 'Créez un permis pour jouer !', 'Conditions non remplies', 'Déjà terminé', 'Pas en cours'))}
 R.update({'MODmain020_panel_0%d_a_D8' % n: (lambda i, m, n=n: solo(i, n, m), v[2], v[3]) for n, v in SOLO.items()}); R.update({'HDEcmn000_mode_%s_n_D8' % n: (entete, *v) for n, v in H.items()})
 if __name__ == '__main__': ac.produire(R, 'modes')

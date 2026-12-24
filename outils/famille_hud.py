@@ -43,7 +43,7 @@ R = {
     'RAChud_mode_03_n_D8': [((66, 34, 335, 96), 'NATIONAL', 'DUEL NATIONAL', MODE)], 'RAChud_mode_04_n_D8': [((54, 38, 340, 96), 'RACER EVENT', 'ÉVÉNEMENT', MODE)],
     'RAChud_mode_05_n_D8': [((48, 32, 360, 96), 'KANTO PROJECT', 'PROJET KANTO', MODE)], 'RAChud_mode_06_n_D8': [((140, 34, 372, 96), 'TAG BATTLE', 'DUEL EN DUO', MODE)], 'RAChud_mode_07_n_D8': [((74, 34, 332, 96), 'STORE BATTLE', 'EN SALLE', MODE)],
     'RAChud_mode_06_opt_n_D8': [dict(BR), ((2, 2, 118, 58), 'NATIONAL', 'NATIONAL'), ((2, 60, 118, 118), 'STORE', 'SALLE')],
-    'RAChud_mode_sub_n_D8': [((2, 122, 158, 152), 'FACE BUNTA', 'DÉFIE BUNTA', BR), ((2, 154, 158, 180), 'BATTLE', 'DUEL', dict(large=105, al='g')), ((2, 184, 158, 210), 'TIME ATTACK', 'TIME ATTACK'), ((2, 214, 158, 238), 'DRIFT', 'DRIFT', dict(al='g'))],
+    'RAChud_mode_sub_n_D8': [((2, 122, 158, 152), 'FACE BUNTA', 'DÉFI BUNTA', BR), ((2, 154, 158, 180), 'BATTLE', 'DUEL', dict(large=105, al='g')), ((2, 184, 158, 210), 'TIME ATTACK', 'TIME ATTACK'), ((2, 214, 158, 238), 'DRIFT', 'DRIFT', dict(al='g'))],
     'RAChud_mode_Ksub_base_n_D8': [dict(fond='grain', plancher=0.6)] + [((296, y, 336, y + 22), 'DRILL', 'EXOS', dict(face='sombre', ef=2, large=32, haut=0.75)) for y in (18, 138)] +
         [((24, 64, 158, 94), 'GOOSEBUMPS!', 'FRISSONS !', dict(face=lambda z: z[..., :3].max(-1) < 60, ef=2, large=136)), ((214, 70, 326, 90), 'COOL!', 'LA CLASSE !', dict(fond='h')), ((39, 140, 140, 160), "YOU'RE KIDDING..", 'TU RIGOLES..', dict(fond='h'))],
     'RAChud_advantage_bg_n_D8': [dict(fond='h'), ((84, 3, 176, 20), 'GAP TO RIVAL', 'ÉCART RIVAL'), ((84, 83, 176, 100), 'GAP TO RIVAL', 'ÉCART RIVAL')],

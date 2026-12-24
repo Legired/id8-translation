@@ -47,12 +47,12 @@ R = {
     'LICeven020_prize_n_D8': [dict(police='serifd', plein=True)] + paires([(0, 0, 340, 200), (340, 0, 680, 200)], 'PRIZE!', 'PRIX !', pas=280) + [((4, 204, 334, 294), 'PRIZE!', 'PRIMÉ !', dict(face='alpha', comme=(0, 0, 340, 200))), ((342, 203, 646, 296), 'PRIZE!', 'PRIMÉ !', dict(V, comme=(0, 0, 340, 200)))]
                              + [((20, 310, 676, 450), 'PRIZE WON!', 'PRIX GAGNÉ !'), ((2, 462, 337, 536), 'PRIZE WON!', 'PRIX GAGNÉ !', dict(V, comme=(20, 310, 676, 450)))],
     'LICeven040_rankin_n_D8': rankin,
-    'RSLmain010_bunta_head1_n_D8': [((30, 5, 780, 165), 'FACE BUNTA', 'DÉFIE BUNTA', dict(police='pinceau', plein=True, gras=1.35, plancher=0.6, haut=0.72, dy=-6))] + deux(*OUV),
+    'RSLmain010_bunta_head1_n_D8': [((30, 5, 780, 165), 'FACE BUNTA', 'DÉFI BUNTA', dict(police='pinceau', plein=True, gras=1.35, plancher=0.6, haut=0.72, dy=-6))] + deux(*OUV),
     'RSLmain010_rivalside_head1_n_D8': deux(*OUV), 'KDSmain220_head1_n_D8': deux('ADDED', 'BONUS'),
     'RSLmain010_bunta_head2_n_D8': [((240, 20, 960, 105), 'THE STRONGEST RACER APPEARS!!', 'LE MEILLEUR PILOTE EST LÀ !!', dict(police='serif', ita=0))],
     'RSLmain010_rivalside_head2_n_D8': [((215, 20, 970, 105), 'A NEW STAGE HAS APPEARED!!', 'UNE NOUVELLE ÉTAPE APPARAÎT !!', dict(police='serif', ita=0))],
-    'KDSmain220_head2_n_D8': [((40, 15, 970, 105), 'YOUR LEGEND IS NOT OVER YET!!', "TA LÉGENDE N'EST PAS FINIE !!", dict(police='serif', ita=0))],
-    'KDSmain010_bunta_n_D8': [dict(police='pinceau', gras=1.35, plancher=0.6, haut=0.68), ((6, 4, 674, 160), 'FACE BUNTA!!', 'DÉFIE BUNTA !!'), ((690, 8, 1018, 80), 'FACE BUNTA!!', 'DÉFIE BUNTA !!', dict(V, comme=(6, 4, 674, 160)))],
+    'KDSmain220_head2_n_D8': [((40, 15, 970, 105), 'YOUR LEGEND IS NOT OVER YET!!', "LA LÉGENDE CONTINUE !!", dict(police='serif', ita=0))],
+    'KDSmain010_bunta_n_D8': [dict(police='pinceau', gras=1.35, plancher=0.6, haut=0.68), ((6, 4, 674, 160), 'FACE BUNTA!!', 'DÉFI BUNTA !!'), ((690, 8, 1018, 80), 'FACE BUNTA!!', 'DÉFI BUNTA !!', dict(V, comme=(6, 4, 674, 160)))],
     'LICeve000_head_n_D7': [((16, 4, 690, 90), 'RACER EVENT RESULTS', 'BILAN ÉVÉNEMENT', dict(ita=0, plancher=0.7))],
     'XRKmain030_clear_cmn_n_D7': [dict(ita=0)] + paires([(0, 0, 256, 220), (256, 0, 512, 220)], 'DONE!', 'FINI !', pas=256, plat=ACIER) + paires([(0, 220, 256, 440), (256, 220, 512, 440)], 'CLEAR!', 'GAGNÉ !', pas=256, plat=ACIER) +
                                  [((4, 444, 254, 548), 'DONE!', 'FINI !', dict(fond='h', comme=(0, 0, 256, 220))), ((258, 444, 510, 548), 'CLEAR!', 'GAGNÉ !', dict(fond='h', comme=(0, 220, 256, 440)))],

@@ -22,8 +22,8 @@ b4098c	Boyish	Garconne	fait
 b409ac	Braids	Nattes	fait	
 b409c0	Twin tails	Couettes	fait	
 b409e0	Ponytail (ribbon)	Queue (ruban)	fait	
-b40a0c	Side tail	Queue laterale	fait	
-b40a2c	Wavy braids	Nattes ondulees	fait	
+b40a0c	Side tail	Queue cote	fait	
+b40a2c	Wavy braids	Nattes ondul.	fait	
 b40a50	Medium wave	Mi-long ondule	fait	
 b40a78	Long wave	Long ondule	fait	
 b40a98	Long style	Long style	fait	
@@ -38,30 +38,30 @@ b40b9c	Soft natural	Naturel doux	fait
 b40bc0	Wavy	Ondule	fait	
 b40bdc	Shaggy	Effile	fait	
 b40bf4	Asymmetric short	Court asym.	fait	
-b40c14	Pinned long	Long a barrette	fait	
+b40c14	Pinned long	Long barrette	fait	
 b40c38	Long center part	Long raie milieu	fait	
 b40c64	Tiara	Tiara	fait	
-b40c7c	Cat Ears	Oreilles de chat	fait	
-b40c84	[Cat Ears]	[Oreilles de chat]	fait	
+b40c7c	Cat Ears	Oreilles chat	fait	
+b40c84	[Cat Ears]	[Oreilles chat]	fait	
 b40c90	Hairband	Serre-tete	fait	
 b40cb0	Lady straight	Demoiselle lisse	fait	
 b40cd8	Mini hat	Mini chapeau	fait	
-b40cf0	Long ponytail	Queue longue	fait	
+b40cf0	Long ponytail	Longue queue	fait	
 b40d10	Ornament short	Court orne	fait	
 b40d34	Ornament long	Long orne	fait	
 b40d58	Cap (tilted)	Casquette (cote)	fait	
 b40d84	Wavy (twin ribbons)	Ondule (2 rubans)	fait	
 b40db8	Headset	Micro-casque	fait	
-b40dfc	Freckles	Taches de rousseur	fait	
+b40dfc	Freckles	Taches rousses	fait	
 b40e18	Fair	Claire	fait	
 b40e2c	Normal	Normal	fait	
 b40e40	Dark	Foncee	fait	
 b40e54	Fair	Claire	fait	
 b40e68	Normal	Normal	fait	
-b40e7c	Freckles	Taches de rousseur	fait	
+b40e7c	Freckles	Taches rousses	fait	
 b40e98	Fair	Claire	fait	
 b40eac	Normal	Normal	fait	
-b40ec0	Freckles	Taches de rousseur	fait	
+b40ec0	Freckles	Taches rousses	fait	
 b40edc	Fair	Claire	fait	
 b40ef0	Normal	Normal	fait	
 b40f04	Dark	Foncee	fait	
@@ -73,28 +73,28 @@ b40f68	Normal	Normal	fait
 b40f7c	Mika's camisole	Caraco de Mika	fait	
 b40fa4	Kyoko's logo T-shirt	T-shirt logo Kyoko	fait	
 b40fd4	Kyoko's overalls	Combi de Kyoko	fait	
-b40ffc	Natsuki's turtleneck	Col roule de Natsuki	fait	
-b41030	Natsuki's coat	Manteau de Natsuki	fait	
-b41040	[Natsuki's Court]	[Le code de Natsuki]	fait	
-b41054	Natsuki's uniform (winter)	Uniforme Natsuki (hiver)	fait	
+b40ffc	Natsuki's turtleneck	Col roule Natsuki	fait	
+b41030	Natsuki's coat	Manteau Natsuki	fait	
+b41040	[Natsuki's Court]	[Manteau Natsuki]	fait	
+b41054	Natsuki's uniform (winter)	Natsuki (hiver)	fait	
 b41080	Kazumi Work Wear	Tenue de Kazumi	fait	
-b410a0	Kazumi's twinset	Ensemble de Kazumi	fait	
-b410d8	Natsuki's uniform (fall)	Uniforme Natsuki (automne)	fait	
-b41104	Sayuki's swimsuit	Maillot de Sayuki	fait	
+b410a0	Kazumi's twinset	Ensemble Kazumi	fait	
+b410d8	Natsuki's uniform (fall)	Natsuki (automne)	fait	
+b41104	Sayuki's swimsuit	Maillot Sayuki	fait	
 b41128	Mako's dress 1	Robe de Mako 1	fait	
 b41150	Mako's swimsuit	Maillot de Mako	fait	
 b41170	Mako's dress 2	Robe de Mako 2	fait	
 b41198	Mako's dress 3	Robe de Mako 3	fait	
-b411c0	Natsuki's swimsuit 2	Maillot de Natsuki 2	fait	
-b411ec	Natsuki's swimsuit 1	Maillot de Natsuki 1	fait	
-b41218	Natsuki's uniform (summer)	Uniforme Natsuki (ete)	fait	
+b411c0	Natsuki's swimsuit 2	Maillot Natsuki 2	fait	
+b411ec	Natsuki's swimsuit 1	Maillot Natsuki 1	fait	
+b41218	Natsuki's uniform (summer)	Natsuki (ete)	fait	
 b41244	Apron	Tablier	fait	
-b4125c	Mika's uniform (summer)	Uniforme Mika (ete)	fait	
-b4126c	[Mika's Uniform (Summer)]	[Uniforme de Mika (Ete)]	fait	
-b41284	Kaori's cardigan	Cardigan de Kaori	fait	
+b4125c	Mika's uniform (summer)	Uniforme Mika	fait	
+b4126c	[Mika's Uniform (Summer)]	[Uniforme Mika]	fait	
+b41284	Kaori's cardigan	Cardigan Kaori	fait	
 b412b0	Kaori's dress	Robe de Kaori	fait	
 b412d8	Mika's swimsuit	Maillot de Mika	fait	
-b412e4	[Mika's Swimsuit]	[Maillot de bain de Mika]	fait	
+b412e4	[Mika's Swimsuit]	[Maillot de Mika]	fait	
 b412f8	White	Blanc	fait	
 b41310	Blue	Bleu	fait	
 b41324	Blue	Bleu	fait	
@@ -201,7 +201,7 @@ b41c74	White	Blanc	fait
 b41c8c	Pink	Rose	fait	
 b41cb0	Gray	Gris	fait	
 b41cc4	Orange	Orange	fait	
-b41cdc	Monotone	Monochrome	fait	
+b41cdc	Monotone	Noir et blanc	fait	
 b41cf4	Purple tone	Ton violet	fait	
 b41d14	Black	Noir	fait	
 b41d2c	Black	Noir	fait	
@@ -210,8 +210,8 @@ b41d5c	White	Blanc	fait
 b41d74	Black tie	Cravate noire	fait	
 b41d94	White	Blanc	fait	
 b41dac	Yellow	Jaune	fait	
-b41dc4	Houndstooth	Pied-de-poule	fait	
-b41dcc	[Houndstooth]	[Pied-de-poule]	fait	
+b41dc4	Houndstooth	Pied-poule	fait	
+b41dcc	[Houndstooth]	[Pied-poule]	fait	
 b41dd8	White	Blanc	fait	
 b41df0	Black	Noir	fait	
 b41e08	Sky blue	Bleu ciel	fait	
@@ -230,7 +230,7 @@ b41f4c	Dejected	Abattu	fait
 b41f54	[Dejected]	[Abattu]	fait	
 b41f60	Smile	Sourire	fait	
 b41f78	Fed up	Blase	fait	
-b41f80	[Sigh]	[Decourage]	fait	
+b41f80	[Sigh]	[Blase]	fait	
 b41f8c	Shocked	Choque	fait	
 b41f94	[Shocked]	[Choque]	fait	
 b41fa0	Normal	Normal	fait	
@@ -248,4 +248,4 @@ b42070	Surprise	Surprise	fait
 b42078	[Surprise]	[Surprise]	fait	
 b42084	Outraged	Indigne	fait	
 b42094	Crying	En pleurs	fait	
-b4209c	[Crying]	[pleure]	fait	
+b4209c	[Crying]	[En pleurs]	fait	

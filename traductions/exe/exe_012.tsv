@@ -1,20 +1,20 @@
 id	en	fr	statut	note
 b6f570	I got careless...	Je me suis relache...	fait	
 b6f58c	I knew you'd make	Je savais que tu allais	fait	
-b6f5a8	your sprint somewhere...	accelerer a un moment...	fait	
+b6f5a8	your sprint somewhere...	attaquer...	fait	
 b6f5c0	Damn it...!!	Mince... !!	fait	
 b6f5e4	He got me...	Il m'a bien eu...	fait	
-b6f5fc	Was something going on	Il se passait quelque chose	fait	
+b6f5fc	Was something going on	Il se passait un truc	fait	
 b6f618	below the surface...	sous la surface...	fait	
 b6f634	without me noticing...!!	et j'ai rien vu... !!	fait	
 b6f654	You guys are amazing...	Vous etes trop forts...	fait	
-b6f66c	That run gave even me	Meme moi, votre course	fait	
-b6f684	the chills...	m'a donne des frissons...	fait	
+b6f66c	That run gave even me	Meme moi, ta course	fait	
+b6f684	the chills...	m'a fait frissonner...	fait	
 b6f6ac	I envy you a little...	Je vous envie un peu...	fait	
 b6f6c4	The pride of refusing	Cette fierte, ce refus	fait	
 b6f6dc	to lose...	de perdre...	fait	
-b6f6f4	you showed it openly	vous la montrez sans detour	fait	
-b6f720	They've reached a level	Ils ont atteint un niveau	fait	
+b6f6f4	you showed it openly	vous la montrez bien	fait	
+b6f720	They've reached a level	Ils sont a un niveau	fait	
 b6f73c	Zero Theory can't explain	que la theorie zero	fait	
 b6f758	That is not something	n'explique pas... Evitons	fait	
 b6f768	we should aim for	de viser ce niveau	fait	
@@ -29,28 +29,28 @@ b6f848	a whole new view	tout nouveau	fait
 b6f86c	In the end...	Finalement...	fait	
 b6f880	I was never cut out	jouer les heros,	fait	
 b6f89c	to be a hero...	c'etait pas pour moi...	fait	
-b6f8c8	It was my own mistake...	C'est entierement ma faute...	fait	
-b6f8e4	Next time I'll get	La prochaine fois, je serai	fait	
-b6f8f8	much closer to you!!	bien plus pres de toi !!	fait	
-b6f928	Always needing to settle it	Toujours vouloir trancher...	fait	
+b6f8c8	It was my own mistake...	C'est ma faute...	fait	
+b6f8e4	Next time I'll get	La prochaine fois,	fait	
+b6f8f8	much closer to you!!	je serai plus pres !!	fait	
+b6f928	Always needing to settle it	Toujours trancher...	fait	
 b6f940	once and for all...	c'est l'instinct	fait	
 b6f954	that's a racer's instinct	du pilote	fait	
 b6f96c	...This one's yours	...Je te laisse celle-la	fait	
-b6f998	It was my own mistake...	C'est entierement ma faute...	fait	
-b6f9b4	Next time I'll get	La prochaine fois, je serai	fait	
-b6f9c8	much closer to you!!	bien plus pres de toi !!	fait	
-b6f9f8	Always needing to settle it	Toujours vouloir trancher...	fait	
+b6f998	It was my own mistake...	C'est ma faute...	fait	
+b6f9b4	Next time I'll get	La prochaine fois,	fait	
+b6f9c8	much closer to you!!	je serai plus pres !!	fait	
+b6f9f8	Always needing to settle it	Toujours trancher...	fait	
 b6fa10	once and for all...	c'est l'instinct	fait	
 b6fa24	that's a racer's instinct	du pilote	fait	
 b6fa3c	...This one's yours	...Je te laisse celle-la	fait	
 b6fa68	That was too amazing	C'etait trop fort	fait	
-b6fa78	I've got goosebumps...	J'en ai la chair de poule...	fait	
-b6fa8c	Please join our team!!	Viens dans notre equipe !!	fait	
+b6fa78	I've got goosebumps...	J'en ai des frissons...	fait	
+b6fa8c	Please join our team!!	Rejoins notre equipe !!	fait	
 b6fac0	I didn't stand a chance...	J'ai rien pu faire...	fait	
 b6fadc	I never thought the gap	J'aurais jamais cru	fait	
-b6faf4	would be this big...!!	qu'il y aurait un tel ecart... !!	fait	
+b6faf4	would be this big...!!	qu'un tel ecart... !!	fait	
 b6fb24	What technique...!!	Quelle technique... !!	fait	
-b6fb40	A real drift is fast...	Un vrai drift, c'est rapide...	fait	
+b6fb40	A real drift is fast...	Un vrai drift va vite...	fait	
 b6fb60	and you're the proof!!	Tu en es la preuve !!	fait	
 b6fb94	Wow... when someone	Enorme... quand je vois	fait	
 b6fbac	shows me that...	un truc pareil...	fait	
@@ -59,7 +59,7 @@ b6fbd8	I can't sit still...	je tiens plus en place...	fait
 b6fc04	He can corner faster	Il prend les virages	fait	
 b6fc18	than my FD...	plus vite que ma FD...	fait	
 b6fc2c	Just thinking about it	Rien que d'y repenser,	fait	
-b6fc40	gives me the chills...!!	j'en ai froid dans le dos... !!	fait	
+b6fc40	gives me the chills...!!	j'en tremble... !!	fait	
 b6fc68	I lost...	J'ai perdu...	fait	
 b6fc74	Me and my GT-R	Ma GT-R et moi,	fait	
 b6fc88	lost a battle...?	battus en duel... ?	fait	
@@ -68,40 +68,40 @@ b6fcc8	Ah...	Ah...	fait
 b6fcd4	What a peaceful face...	Il dort si paisiblement...	fait	
 b6fd00	You beat us completely...	On a perdu, et bien...	fait	
 b6fd18	It makes me so mad...	Ca m'enerve...	fait	
-b6fd30	He had it so easy...	Il etait tellement a l'aise...	fait	
+b6fd30	He had it so easy...	Il etait si a l'aise...	fait	
 b6fd5c	You're even better	Tu es encore meilleur	fait	
 b6fd6c	than I imagined...	que je le pensais...	fait	
 b6fd84	I want you...	Je te veux...	fait	
-b6fd98	on my new team...!!	dans ma nouvelle equipe... !!	fait	
+b6fd98	on my new team...!!	dans ma future equipe !!	fait	
 b6fdc8	This guy...!?	Ce type... !?	fait	
 b6fdd8	He's scary good...	Il est terriblement bon...	fait	
 b6fdf0	A real wolf	Il cachait	fait	
 b6fe00	in sheep's clothing!!	bien son jeu !!	fait	
-b6fe24	You've gotten so good	T'as vachement progresse	fait	
+b6fe24	You've gotten so good	T'as bien progresse	fait	
 b6fe40	Since our battle	Depuis notre duel,	fait	
-b6fe58	you've come a long way!!	c'est plus le meme niveau !!	fait	
-b6fe88	I can't keep up!!	Impossible de le suivre !!	fait	
+b6fe58	you've come a long way!!	quels progres !!	fait	
+b6fe88	I can't keep up!!	Impossible a suivre !!	fait	
 b6fea4	This guy...	Ce type...	fait	
-b6feb8	His technique is incredible...	Il a une technique folle...	fait	
+b6feb8	His technique is incredible...	Quelle technique...	fait	
 b6fee0	You're interesting	Tu es interessant	fait	
 b6fef4	One day I'd like	Un jour, j'aimerais	fait	
 b6ff04	to talk with you...	qu'on discute...	fait	
 b6ff2c	This is a first	C'est la premiere fois	fait	
-b6ff40	Watching someone drive	que la conduite d'un autre	fait	
+b6ff40	Watching someone drive	que voir un autre rouler	fait	
 b6ff54	and getting inspired...	me stimule autant...	fait	
 b6ff80	Why!!	Pourquoi !!	fait	
-b6ff8c	Why is he so fast!?	D'ou vient cette vitesse !?	fait	
+b6ff8c	Why is he so fast!?	Quelle vitesse !?	fait	
 b6ffa4	I have no idea	Je comprends rien	fait	
 b6ffbc	what technique that is...	a sa technique...	fait	
 b6ffe4	How could I...	Comment...	fait	
-b6fff4	lose a rainy downhill	sous la pluie, en descente...	fait	
+b6fff4	lose a rainy downhill	en descente, sous l'eau	fait	
 b70008	so easily...!?	battu si facilement... !?	fait	
-b70038	You really are amazing...	T'es vraiment trop fort...	fait	
+b70038	You really are amazing...	T'es trop fort...	fait	
 b70054	Something's just different...	T'as un truc en plus...	fait	
 b70088	You're even better	Tu es encore meilleur	fait	
 b70098	than I imagined...	que je le pensais...	fait	
 b700b0	There are a few things	Il y a des details que	fait	
-b700cc	even I can't work out...	meme moi je m'explique pas	fait	
+b700cc	even I can't work out...	que je m'explique pas...	fait	
 b700f8	Heh... impressive...	Hehe... bien joue...	fait	
 b70110	This beats	C'etait bien mieux	fait	
 b70128	a plain time trial!!	qu'un simple chrono !!	fait	
@@ -111,13 +111,13 @@ b70178	And you've got style...!!	Et toi, t'as la classe... !!	fait
 b701a8	Good... that's the way	Bien... c'est comme ca	fait	
 b701c0	Stay in a small shell	Reste dans ta coquille,	fait	
 b701d8	and you stop growing...	tu n'avanceras plus...	fait	
-b701f4	Winning needs no beauty!!	Gagner moche, ca compte !!	fait	
+b701f4	Winning needs no beauty!!	Peu importe la maniere !!	fait	
 b70224	You're too big to stay	Le Gunma est trop petit	fait	
-b70240	in Gunma alone	pour quelqu'un comme toi	fait	
+b70240	in Gunma alone	pour toi	fait	
 b7025c	Now I see why Ryosuke	Je comprends pourquoi	fait	
-b70274	has his eye on you...	Ryosuke te suit de pres...	fait	
+b70274	has his eye on you...	Ryosuke te suit...	fait	
 b702a0	I lost...	J'ai perdu...	fait	
-b702b0	I think I finally see	Je crois que je comprends	fait	
+b702b0	I think I finally see	Je comprends mieux	fait	
 b702cc	how deep the art	a quel point	fait	
 b702e0	of car control goes...	la maitrise est un art...	fait	
 b70308	Impressive...	Impressionnant...	fait	
@@ -134,10 +134,10 @@ b70400	Why...!?	Pourquoi... !?	fait
 b70414	I was driving	Je pilotais pourtant	fait	
 b70428	the best I ever have...	mieux que jamais...	fait	
 b70454	Well done...	Beau travail...	fait	
-b70464	Skill that outstanding	Avec une telle technique,	fait	
+b70464	Skill that outstanding	Avec cette technique,	fait	
 b70478	simply drags luck	tu attires la chance	fait	
 b70488	over to its side	de force	fait	
-b704b0	Braking is what I do best	Le freinage, mon point fort...	fait	
+b704b0	Braking is what I do best	Mon freinage, mon atout	fait	
 b704cc	and that's where...	et c'est la...	fait	
 b704e0	he passed me...!?	qu'il m'a double... !?	fait	
 b7050c	If there's a goddess	S'il y a une deesse	fait	
@@ -147,7 +147,7 @@ b70560	I lost...	J'ai perdu...	fait
 b70584	Beaten this thoroughly,	Battu a ce point,	fait	
 b705a0	it almost feels good	c'est presque agreable	fait	
 b705b8	You showed me we're	Tu m'as montre	fait	
-b705c8	not in the same class...	qu'on a pas le meme niveau	fait	
+b705c8	not in the same class...	qu'on joue pas pareil...	fait	
 b705f0	Eek	Hiii	fait	
 b705f8	No good, I lost my nerve!!	Ca y est, j'ai panique !!	fait	
 b70624	You really are	T'es vraiment un pilote	fait	
@@ -156,10 +156,10 @@ b70654	You showed me we're	On joue pas	fait
 b70664	not in the same class	au meme niveau	fait	
 b70688	I lost, but...	J'ai perdu, mais...	fait	
 b7069c	I think I know now	je crois savoir	fait	
-b706b8	what my car needs	ce qui manque a ma voiture	fait	
+b706b8	what my car needs	ce qu'il lui manque	fait	
 b706e0	As amazing...	Toujours...	fait	
 b706f0	as ever...	aussi fort...	fait	
-b70704	Insanely fast...!!	Vraiment trop rapide... !!	fait	
+b70704	Insanely fast...!!	Vraiment trop rapide !!	fait	
 b70734	You're a good driver...	Tu es un bon pilote...	fait	
 b7074c	How about polishing	Et si tu venais	fait	
 b70760	your skills some more...	te perfectionner...	fait	
@@ -167,24 +167,24 @@ b70770	at Todo School...?	a l'ecole Todo... ?	fait
 b70798	He got me...!?	Il m'a eu... !?	fait	
 b707ac	I think I fell for	J'ai du tomber	fait	
 b707c8	an incredibly clever plan	dans un plan tres malin	fait	
-b707f8	Your life on every corner...	Ta vie dans chaque virage...	fait	
+b707f8	Your life on every corner...	Ta vie a chaque virage..	fait	
 b70814	That intensity...	Cette intensite...	fait	
-b70828	It's like seeing my old self!!	On dirait moi a l'epoque !!	fait	
-b7085c	Now I'm convinced...	Maintenant j'en suis sur...	fait	
-b70878	A street specialist...	Un specialiste de la route	fait	
+b70828	It's like seeing my old self!!	Moi a l'epoque !!	fait	
+b7085c	Now I'm convinced...	La, j'en suis sur...	fait	
+b70878	A street specialist...	Un pilote de route	fait	
 b70894	can only beat a pro	ne peut battre un pro	fait	
 b708b0	right there...	que la...	fait	
 b708d4	I'm really moved	La, je suis emu	fait	
 b708e4	That goes beyond the limits	Tu depasses les limites	fait	
-b708fc	of the street, so sharp...	de la route, c'est enorme...	fait	
+b708fc	of the street, so sharp...	de la route, chapeau...	fait	
 b7092c	What's this feeling...	C'est quoi, ca...	fait	
 b70944	It's electric...	Un frisson...	fait	
 b70958	as if lightning	Comme si la foudre	fait	
-b7096c	had struck me...	m'etait tombee dessus...	fait	
+b7096c	had struck me...	m'avait frappee...	fait	
 b70990	In my own way	A ma facon,	fait	
 b7099c	I've understood...	j'ai compris...	fait	
 b709b4	There's only one way	Il y a qu'un moyen de	fait	
-b709d0	to beat that Hachi-Roku...	battre cette Hachi-Roku...	fait	
+b709d0	to beat that Hachi-Roku...	battre l'Hachi-Roku...	fait	
 b709f4	Unbelievable...	J'y crois pas...	fait	
 b70a04	You've become even	T'es devenu encore	fait	
 b70a18	more intense!!	plus impressionnant !!	fait	
@@ -192,12 +192,12 @@ b70a44	You mean I lost	J'ai perdu	fait
 b70a54	on sheer will...!?	sur le mental... !?	fait	
 b70a6c	How pathetic	Quelle	fait	
 b70a78	of me...	honte...	fait	
-b70a9c	Now I see it clearly	Maintenant je la vois bien,	fait	
+b70a9c	Now I see it clearly	La, je la vois bien,	fait	
 b70ab4	The aura bursting	cette aura	fait	
 b70acc	out of you!!	qui jaillit de toi !!	fait	
 b70afc	Screw this!!	Te fous pas de moi !!	fait	
 b70b10	I'll never accept	Un resultat pareil,	fait	
-b70b28	a result like this...!!	je l'accepterai jamais... !!	fait	
+b70b28	a result like this...!!	je l'accepte pas... !!	fait	
 b70b54	Wh... what?	Qu... quoi ?	fait	
 b70b60	Guhhh	Grrr	fait	
 b70b6c	How can he be fine...!?	Comment il fait... !?	fait	
@@ -217,7 +217,7 @@ b70ce8	is pure magic...!!	est divin... !!	fait
 b70d00	It reminds me	Ca me rappelle	fait	
 b70d1c	of God Foot...	God Foot...	fait	
 b70d3c	If you found something	Si ce duel t'a appris	fait	
-b70d58	in this battle, I'm happy	quelque chose, ca me va	fait	
+b70d58	in this battle, I'm happy	un truc, ca me va	fait	
 b70d74	It means our meeting	Notre rencontre	fait	
 b70d90	was worth it...	aura eu un sens...	fait	
 b70db8	Eeek!!	Hiii !!	fait	
@@ -228,21 +228,21 @@ b70e1c	You've got real guts	Tu as du cran	fait
 b70e38	I like you...!!	Tu me plais... !!	fait	
 b70e64	Nothing to be done...	C'est comme ca...	fait	
 b70e78	A result is a result...	Un resultat reste la...	fait	
-b70e88	I did my best work,	J'ai donne mon maximum,	fait	
+b70e88	I did my best work,	J'ai tout donne,	fait	
 b70e9c	so I can live with it...	je peux l'accepter...	fait	
 b70ec4	He's already at the limit	Il est deja a la limite,	fait	
-b70edc	and still he speeds up...	et pourtant il accelere...	fait	
+b70edc	and still he speeds up...	et il accelere encore...	fait	
 b70ef8	He really is	C'est vraiment	fait	
 b70f0c	a mysterious driver...	un pilote etrange...	fait	
-b70f30	He embodies something	Il incarne quelque chose	fait	
+b70f30	He embodies something	Il incarne un truc	fait	
 b70f44	I do not have...!!	que je n'ai pas... !!	fait	
 b70f64	So the Zero Theory	La theorie zero	fait	
-b70f7c	is still not complete	n'est pas encore parfaite	fait	
+b70f7c	is still not complete	reste a parfaire	fait	
 b70fa8	A frighteningly	Une technique	fait	
 b70fb4	high level of skill...	d'un niveau effrayant...	fait	
 b70fcc	He was never someone	Je faisais pas le poids	fait	
 b70fe8	I could handle	face a lui	fait	
-b71010	Amazing... it hits me	Enorme... ca me touche	fait	
+b71010	Amazing... it hits me	Ca me touche	fait	
 b71028	right in the heart	en plein coeur	fait	
 b71040	You're really	T'as vraiment	fait	
 b71054	something...	la classe...	fait	

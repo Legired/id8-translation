@@ -3,14 +3,14 @@ b68a6c	No good...	Decevant...	fait
 b68a78	You let me down	J'esperais mieux	fait	
 b68a98	H... hello...	B... bonjour...	fait	
 b68ac0	I'll show you...	Je vais y arriver...	fait	
-b68aec	Can I go home...?	Je peux rentrer... ?	fait	
-b68b10	I can't... no way...	Je peux pas... jamais...	fait	
-b68b34	I could get	Je pourrais devenir	fait	
+b68aec	Can I go home...?	Je peux rentrer ?	fait	
+b68b10	I can't... no way...	Non... impossible...	fait	
+b68b34	I could get	Je vais devenir	fait	
 b68b40	addicted to this	accro	fait	
 b68b60	Damn	Mince	fait	
 b68b68	I won't lose!	Je perdrai pas !	fait	
 b68b88	What is it...	C'est quoi...	fait	
-b68b94	I feel so safe...	Je me sens si bien...	fait	
+b68b94	I feel so safe...	Quelle serenite...	fait	
 b68bb4	If it's a dream,	Si c'est un reve,	fait	
 b68bbc	let me wake up...	reveillez-moi...	fait	
 b68bdc	Nice to	Enchantee...	fait	
@@ -20,9 +20,9 @@ b68c28	Take this	Un peu de	fait
 b68c34	seriously	serieux	fait	
 b68c50	You're the worst...	T'es nul...	fait	
 b68c6c	So you wanna	Alors, tu veux	fait	
-b68c78	take me on?	te mesurer a moi ?	fait	
+b68c78	take me on?	m'affronter ?	fait	
 b68c9c	Anytime you like!!	Quand tu veux !!	fait	
-b68cc0	Where are you looking!?	Tu regardes ou, la !?	fait	
+b68cc0	Where are you looking!?	Tu regardes quoi !?	fait	
 b68ce4	I-Idiot	I-Idiot	fait	
 b68cf0	As if I could!!	Jamais de la vie !!	fait	
 b68d10	A perfect	Le cobaye	fait	
@@ -40,7 +40,7 @@ b68e14	There's no way	Pas question	fait
 b68e24	I'll lose!!	de perdre !!	fait	
 b68e40	Hey...	Attends...	fait	
 b68e4c	Are you serious!?	Serieux !?	fait	
-b68e64	Hehe... feels good	Hehe... c'est bien parti	fait	
+b68e64	Hehe... feels good	Hehe... pas mal	fait	
 b68e84	I did it...	J'ai fait	fait	
 b68e94	Oh my...	une betise...	fait	
 b68eac	How's that?	Alors ?	fait	
@@ -50,7 +50,7 @@ b68ef0	Let us begin	Commencons	fait
 b68f10	I'll win,	Je vais gagner,	fait	
 b68f20	so don't worry...	ne t'en fais pas...	fait	
 b68f3c	...Wonderful	...Magnifique	fait	
-b68f5c	Don't play with me	Pas de ca avec moi	fait	
+b68f5c	Don't play with me	Ne plaisantez pas	fait	
 b68f7c	Nice to...	Enchantee...	fait	
 b68f88	meet you	Bonne course	fait	
 b68fa8	Here I go...!!	J'y vais... !!	fait	
@@ -64,7 +64,7 @@ b6906c	as to escort me	m'escorter	fait
 b6908c	Below a passing grade...	Sous la moyenne...	fait	
 b690a8	You're such	Tu es quelqu'un	fait	
 b690bc	a mysterious person...	d'etrange...	fait	
-b690d4	If only I could	Si je pouvais rester	fait	
+b690d4	If only I could	Si je pouvais etre	fait	
 b690e4	stay by your side...	a tes cotes...	fait	
 b69104	It's good	C'est bien	fait	
 b69110	to have a dream...	d'avoir un reve...	fait	
@@ -74,26 +74,26 @@ b69154	Nice to meet you...	Enchantee...	fait
 b69170	Battle...	Duel...	fait	
 b6917c	starting	lancement	fait	
 b69198	...That has nothing	...Cela	fait	
-b691a4	to do with me	ne me regarde pas	fait	
+b691a4	to do with me	pas mes affaires	fait	
 b691c4	No meaning...	Aucun sens...	fait	
 b691d0	Cannot compute	Incomprehensible	fait	
 b691ec	Let's go	Allons-y	fait	
 b691fc	at our own pace	a notre rythme	fait	
 b6921c	Hmm hmm!	Hmm hmm !	fait	
 b69238	What's this?	C'est quoi ?	fait	
-b69240	Looks fun!!	Ca a l'air marrant !!	fait	
+b69240	Looks fun!!	Ca a l'air cool !!	fait	
 b69260	Whoa...	Oh...	fait	
 b69268	You scared me	Tu m'as fait peur	fait	
-b693bc	A win is a win, style or not	Gagner suffit, pas de style	fait	
-b693d8	Skill is what you make it!	La technique, ca se forge !	fait	
+b693bc	A win is a win, style or not	Gagner me suffit	fait	
+b693d8	Skill is what you make it!	La technique se forge !	fait	
 b693f0	Touge day and night!	Le touge jour et nuit !	fait	
-b69408	On fire! Feeling great!	En pleine forme ! Ca roule !	fait	
-b69420	In a bit of a slump...	Petite baisse de regime...	fait	
+b69408	On fire! Feeling great!	En pleine forme !	fait	
+b69420	In a bit of a slump...	Petite baisse...	fait	
 b6943c	One run before home	Un run avant de rentrer	fait	
-b69454	Racer buddies welcome!	Invitez-moi, les pilotes !	fait	
+b69454	Racer buddies welcome!	Invitez-moi !	fait	
 b6946c	Looking for racer buddies!	Cherche potes pilotes !	fait	
 b69484	D Missions: help wanted!	Missions D : aidez-moi !	fait	
-b6949c	In-store battle, for real!	Duel en salle, pour de vrai !	fait	
+b6949c	In-store battle, for real!	Un vrai duel en salle !	fait	
 b694b4	Let's tag nationwide!	Vive le duo national !	fait	
 b694cc	Be the fastest in Kanto!	Objectif roi du Kanto !	fait	
 b694e4	Going for the event!	A fond dans l'event !	fait	
@@ -109,50 +109,50 @@ b69670	Pattern	Motif	fait
 b6967c	Pantone	Pantone	fait	
 b69688	Award	Prix	fait	
 b69694	Default/Default	Defaut/Defaut	fait	
-b696ac	Season/Graduation	Saison/Remise des diplomes	fait	
+b696ac	Season/Graduation	Saison/Diplomes	fait	
 b696c0	Season/Cherry Trees	Saison/Cerisiers	fait	
 b696d4	Season/Meadow	Saison/Prairie	fait	
 b696e4	Season/Rapeseed	Saison/Colza	fait	
-b696f8	Season/Moving Day	Saison/Demenagement	fait	
+b696f8	Season/Moving Day	Saison/Cartons	fait	
 b6970c	Season/Carp Streamers	Saison/Koinobori	fait	
 b69724	Season/Plum Trees	Saison/Pruniers	fait	
-b69738	Season/Night Sakura	Saison/Sakura de nuit	fait	
-b69748	Season/Bamboo Shoots	Saison/Pousses de bambou	fait	
+b69738	Season/Night Sakura	Saison/Sakura (nuit)	fait	
+b69748	Season/Bamboo Shoots	Saison/Bambou	fait	
 b6975c	Season/Hydrangeas	Saison/Hortensias	fait	
 b69770	Season/Tanabata	Saison/Tanabata	fait	
 b69780	Season/Pool	Saison/Piscine	fait	
 b69794	Season/Sunflowers	Saison/Tournesols	fait	
-b697a8	Season/Summer Break	Saison/Vacances d'ete	fait	
-b697bc	Season/Fireworks	Saison/Feux d'artifice	fait	
+b697a8	Season/Summer Break	Saison/Vacances	fait	
+b697bc	Season/Fireworks	Saison/Feu d'artif.	fait	
 b697cc	Season/Cool Summer	Saison/Ete frais	fait	
 b697dc	Season/Beach	Saison/Plage	fait	
 b697f0	Season/Veranda	Saison/Veranda	fait	
 b69800	Season/Harvest Moon	Saison/Pleine lune	fait	
 b69814	Season/Festival	Saison/Matsuri	fait	
-b69828	Season/Autumn Reading	Saison/Lecture d'automne	fait	
+b69828	Season/Autumn Reading	Saison/Lecture	fait	
 b6983c	Season/Halloween	Saison/Halloween	fait	
-b69854	Season/Roast Sweet Potato	Saison/Patate douce grillee	fait	
+b69854	Season/Roast Sweet Potato	Saison/Patate douce	fait	
 b69868	Season/Storm	Saison/Tempete	fait	
-b69878	Season/Sunset	Saison/Coucher de soleil	fait	
-b69888	Season/Sports Day	Saison/Fete du sport	fait	
-b6989c	Season/Teru Teru Bozu	Saison/Teru teru bozu	fait	
-b698b4	Season/Happy New Year	Saison/Bonne annee	fait	
-b698c8	Season/Sunrise	Saison/Lever du soleil	fait	
-b698dc	Season/First Calligraphy	Saison/Calligraphie du Nouvel An	fait	
+b69878	Season/Sunset	Saison/Couchant	fait	
+b69888	Season/Sports Day	Saison/Sports	fait	
+b6989c	Season/Teru Teru Bozu	Saison/Teru teru	fait	
+b698b4	Season/Happy New Year	Saison/Nouvel an	fait	
+b698c8	Season/Sunrise	Saison/Aurore	fait	
+b698dc	Season/First Calligraphy	Saison/Calligraphie	fait	
 b698f0	Season/Setsubun	Saison/Setsubun	fait	
-b69900	Season/Ski Slope	Saison/Piste de ski	fait	
-b69914	Season/Valentine's	Saison/Saint-Valentin	fait	
+b69900	Season/Ski Slope	Saison/Ski	fait	
+b69914	Season/Valentine's	Saison/St-Valentin	fait	
 b6992c	Season/Christmas	Saison/Noel	fait	
-b69944	Season/Kamakura	Saison/Igloo kamakura	fait	
+b69944	Season/Kamakura	Saison/Igloo	fait	
 b69958	Season/Kite Flying	Saison/Cerf-volant	fait	
-b6996c	Car/Bucket Seat (Black)	Voiture/Baquet (noir)	fait	
-b6998c	Car/Bucket Seat (Red)	Voiture/Baquet (rouge)	fait	
-b699ac	Car/Bucket Seat (Blue)	Voiture/Baquet (bleu)	fait	
-b699cc	Car/Gauges	Voiture/Compteurs	fait	
-b699e0	Car/AAX Gauges	Voiture/Compteurs AAX	fait	
-b699f8	Car/Tail Lights	Voiture/Feux arriere	fait	
-b69a10	Car/Skid Marks	Voiture/Traces de pneus	fait	
-b69a28	Comic/Vol. 1 Cover	BD/Couverture tome 1	fait	
+b6996c	Car/Bucket Seat (Black)	Auto/Baquet (noir)	fait	
+b6998c	Car/Bucket Seat (Red)	Auto/Baquet (rouge)	fait	
+b699ac	Car/Bucket Seat (Blue)	Auto/Baquet (bleu)	fait	
+b699cc	Car/Gauges	Auto/Compteurs	fait	
+b699e0	Car/AAX Gauges	Auto/Compteurs AAX	fait	
+b699f8	Car/Tail Lights	Auto/Feux arriere	fait	
+b69a10	Car/Skid Marks	Auto/Traces de pneus	fait	
+b69a28	Comic/Vol. 1 Cover	Manga/Tome 1	fait	
 b69a3c	Manga/Light	Manga/Lumiere	fait	
 b69a4c	Manga/Spark	Manga/Etincelle	fait	
 b69a60	Manga/Gyaaaa	Manga/Gyaaaa	fait	
@@ -168,70 +168,70 @@ b69b00	Manga/Hmm	Manga/Hmm	fait
 b69b10	Manga/Ugh	Manga/Argh	fait	
 b69b20	Manga/Huh?	Manga/Hein ?	fait	
 b69b30	Manga/Phew	Manga/Ouf	fait	
-b69b40	Gallery/Keisuke's Crew	Galerie/Disciples de Keisuke	fait	
-b69b58	Gallery/Fake Pro D	Galerie/Faux Projet D	fait	
-b69b70	Quote/Takumi Fujiwara 1	Replique/Takumi Fujiwara 1	fait	
-b69b84	Quote/Takumi Fujiwara 2	Replique/Takumi Fujiwara 2	fait	
-b69b98	Quote/Keisuke Takahashi 1	Replique/Keisuke Takahashi 1	fait	
-b69bac	Quote/Ryosuke Takahashi 1	Replique/Ryosuke Takahashi 1	fait	
-b69bc0	Quote/Itsuki Takeuchi	Replique/Itsuki Takeuchi	fait	
-b69bd0	Quote/Takeshi Nakazato	Replique/Takeshi Nakazato	fait	
-b69be0	Quote/Sayuki	Replique/Sayuki	fait	
-b69bf0	Quote/Kyoichi Sudo	Replique/Kyoichi Sudo	fait	
-b69c04	Quote/Seiji Iwaki	Replique/Seiji Iwaki	fait	
-b69c18	Quote/Wataru Akiyama	Replique/Wataru Akiyama	fait	
-b69c28	Quote/The Tokyo Duo 1	Replique/Le duo de Tokyo 1	fait	
-b69c44	Quote/Kyoko Iwase	Replique/Kyoko Iwase	fait	
-b69c58	Quote/Tomoyuki Tachi	Replique/Tomoyuki Tachi	fait	
-b69c68	Quote/Hideo Minagawa	Replique/Hideo Minagawa	fait	
-b69c7c	Quote/Eiji Kubo	Replique/Eiji Kubo	fait	
-b69c90	Quote/Rin Hojo	Replique/Rin Hojo	fait	
-b69ca0	Quote/Takumi Fujiwara 3	Replique/Takumi Fujiwara 3	fait	
-b69cb4	Quote/Ryosuke Takahashi 2	Replique/Ryosuke Takahashi 2	fait	
-b69cc8	Quote/Smiley Sakai	Replique/Smiley Sakai	fait	
-b69ce0	Quote/The Tokyo Duo 2	Replique/Le duo de Tokyo 2	fait	
-b69cfc	Quote/Kozo Hoshino	Replique/Kozo Hoshino	fait	
-b69d10	Quote/Go Hojo 1	Replique/Go Hojo 1	fait	
-b69d24	Quote/Go Hojo 2	Replique/Go Hojo 2	fait	
-b69d38	Quote/Toru Suetsugu	Replique/Toru Suetsugu	fait	
-b69d4c	Quote/Nobuhiko Akiyama	Replique/Nobuhiko Akiyama	fait	
+b69b40	Gallery/Keisuke's Crew	Public/Clan Keisuke	fait	
+b69b58	Gallery/Fake Pro D	Public/Faux Projet D	fait	
+b69b70	Quote/Takumi Fujiwara 1	Voix/T. Fujiwara 1	fait	
+b69b84	Quote/Takumi Fujiwara 2	Voix/T. Fujiwara 2	fait	
+b69b98	Quote/Keisuke Takahashi 1	Voix/K. Takahashi 1	fait	
+b69bac	Quote/Ryosuke Takahashi 1	Voix/R. Takahashi 1	fait	
+b69bc0	Quote/Itsuki Takeuchi	Voix/Itsuki	fait	
+b69bd0	Quote/Takeshi Nakazato	Voix/T. Nakazato	fait	
+b69be0	Quote/Sayuki	Voix/Sayuki	fait	
+b69bf0	Quote/Kyoichi Sudo	Voix/Kyoichi Sudo	fait	
+b69c04	Quote/Seiji Iwaki	Voix/Seiji Iwaki	fait	
+b69c18	Quote/Wataru Akiyama	Voix/W. Akiyama	fait	
+b69c28	Quote/The Tokyo Duo 1	Voix/Duo de Tokyo 1	fait	
+b69c44	Quote/Kyoko Iwase	Voix/Kyoko Iwase	fait	
+b69c58	Quote/Tomoyuki Tachi	Voix/T. Tachi	fait	
+b69c68	Quote/Hideo Minagawa	Voix/H. Minagawa	fait	
+b69c7c	Quote/Eiji Kubo	Voix/Eiji Kubo	fait	
+b69c90	Quote/Rin Hojo	Voix/Rin Hojo	fait	
+b69ca0	Quote/Takumi Fujiwara 3	Voix/T. Fujiwara 3	fait	
+b69cb4	Quote/Ryosuke Takahashi 2	Voix/R. Takahashi 2	fait	
+b69cc8	Quote/Smiley Sakai	Voix/Smiley Sakai	fait	
+b69ce0	Quote/The Tokyo Duo 2	Voix/Duo de Tokyo 2	fait	
+b69cfc	Quote/Kozo Hoshino	Voix/K. Hoshino	fait	
+b69d10	Quote/Go Hojo 1	Voix/Go Hojo 1	fait	
+b69d24	Quote/Go Hojo 2	Voix/Go Hojo 2	fait	
+b69d38	Quote/Toru Suetsugu	Voix/T. Suetsugu	fait	
+b69d4c	Quote/Nobuhiko Akiyama	Voix/N. Akiyama	fait	
 b69d60	YanMaga/YanMaga 1	YanMaga/YanMaga 1	fait	
 b69d78	YanMaga/YanMaga 2	YanMaga/YanMaga 2	fait	
-b69d90	Scenery/Lake Akina (Boat Dock)	Paysage/Lac Akina (embarcadere)	fait	
-b69db0	Scenery/Usui (Megane Bridge)	Paysage/Usui (pont Megane)	fait	
-b69dc8	Scenery/Myogi (Shrine)	Paysage/Myogi (sanctuaire)	fait	
-b69ddc	Scenery/Myogi (Rock Peaks)	Paysage/Myogi (pics rocheux)	fait	
-b69df0	Scenery/Akagi (Summit Parking)	Paysage/Akagi (parking du sommet)	fait	
-b69e0c	Scenery/Akina (Old Water Tower)	Paysage/Akina (ancien chateau d'eau)	fait	
-b69e24	Scenery/Irohazaka (Gas Station)	Paysage/Irohazaka (station-service)	fait	
-b69e40	Scenery/Irohazaka (Corner)	Paysage/Irohazaka (virage)	fait	
-b69e5c	Scenery/Tsukuba (Junction)	Paysage/Tsukuba (carrefour)	fait	
-b69e74	Scenery/Sadamine (Cherry Trees)	Paysage/Sadamine (cerisiers)	fait	
-b69e88	Scenery/Tsuchisaka (Tunnel)	Paysage/Tsuchisaka (tunnel)	fait	
-b69ea0	Scenery/Happogahara (Parking)	Paysage/Happogahara (parking)	fait	
-b69ebc	Scenery/Happogahara (Hairpin)	Paysage/Happogahara (epingle)	fait	
-b69ed8	Scenery/Nagao (Pass Station)	Paysage/Nagao (relais du col)	fait	
-b69ef0	Scenery/Nanamagari (Under the Bridge)	Paysage/Nanamagari (sous le viaduc)	fait	
-b69f08	Scenery/Akina Snow (Old Water Tower)	Paysage/Akina neige (ancien chateau d'eau)	fait	
-b69f28	Scenery/Hakone (Drive-in)	Paysage/Hakone (drive-in)	fait	
-b69f44	Scenery/Akagi (Lake Onuma)	Paysage/Akagi (lac Onuma)	fait	
-b69f58	Scenery/Hakone (Tollgate)	Paysage/Hakone (peage)	fait	
-b69f70	Scenery/Momiji Line (Start)	Paysage/Momiji Line (depart)	fait	
-b69f8c	Scenery/Momiji Line (Teahouse)	Paysage/Momiji Line (salon de the)	fait	
-b69fa8	Scenery/Gas Station	Paysage/Station-service	fait	
-b69fb8	Scenery/Fujiwara Tofu Shop	Paysage/Tofu Fujiwara	fait	
-b69fcc	Scenery/Gallery	Paysage/Spectateurs	fait	
-b69fe0	Scenery/Driving Range	Paysage/Practice de golf	fait	
-b69ff4	Scenery/Shop Garage	Paysage/Garage	fait	
-b6a00c	Scenery/Sea	Paysage/Mer	fait	
-b6a018	Scenery/Hot Spring Town	Paysage/Ville thermale	fait	
-b6a028	Scenery/Reflected Fuji	Paysage/Fuji en reflet	fait	
-b6a038	Scenery/Circuit	Paysage/Circuit	fait	
-b6a04c	Scenery/Mountain Sunrise	Paysage/Aube en montagne	fait	
-b6a05c	Scenery/Skyscrapers	Paysage/Gratte-ciel	fait	
-b6a06c	Scenery/Zoo	Paysage/Zoo	fait	
-b6a07c	Scenery/Waterfall	Paysage/Cascade	fait	
-b6a088	Scenery/Mt. Fuji	Paysage/Mont Fuji	fait	
+b69d90	Scenery/Lake Akina (Boat Dock)	Vue/Lac Akina (barques)	fait	
+b69db0	Scenery/Usui (Megane Bridge)	Vue/Usui (pont)	fait	
+b69dc8	Scenery/Myogi (Shrine)	Vue/Myogi (temple)	fait	
+b69ddc	Scenery/Myogi (Rock Peaks)	Vue/Myogi (pics)	fait	
+b69df0	Scenery/Akagi (Summit Parking)	Vue/Akagi (sommet)	fait	
+b69e0c	Scenery/Akina (Old Water Tower)	Vue/Akina (reservoir)	fait	
+b69e24	Scenery/Irohazaka (Gas Station)	Vue/Irohazaka (pompe)	fait	
+b69e40	Scenery/Irohazaka (Corner)	Vue/Irohazaka (virage)	fait	
+b69e5c	Scenery/Tsukuba (Junction)	Vue/Tsukuba (fourche)	fait	
+b69e74	Scenery/Sadamine (Cherry Trees)	Vue/Sadamine (sakura)	fait	
+b69e88	Scenery/Tsuchisaka (Tunnel)	Vue/Tsuchisaka (tunnel)	fait	
+b69ea0	Scenery/Happogahara (Parking)	Vue/Happogahara 1	fait	
+b69ebc	Scenery/Happogahara (Hairpin)	Vue/Happogahara 2	fait	
+b69ed8	Scenery/Nagao (Pass Station)	Vue/Nagao (relais)	fait	
+b69ef0	Scenery/Nanamagari (Under the Bridge)	Vue/Nanamagari	fait	
+b69f08	Scenery/Akina Snow (Old Water Tower)	Vue/Akina (neige)	fait	
+b69f28	Scenery/Hakone (Drive-in)	Vue/Hakone (drive-in)	fait	
+b69f44	Scenery/Akagi (Lake Onuma)	Vue/Akagi (lac)	fait	
+b69f58	Scenery/Hakone (Tollgate)	Vue/Hakone (peage)	fait	
+b69f70	Scenery/Momiji Line (Start)	Vue/Momiji (depart)	fait	
+b69f8c	Scenery/Momiji Line (Teahouse)	Vue/Momiji (auberge)	fait	
+b69fa8	Scenery/Gas Station	Vue/Station	fait	
+b69fb8	Scenery/Fujiwara Tofu Shop	Vue/Tofu Fujiwara	fait	
+b69fcc	Scenery/Gallery	Vue/Spectateurs	fait	
+b69fe0	Scenery/Driving Range	Vue/Golf	fait	
+b69ff4	Scenery/Shop Garage	Vue/Garage	fait	
+b6a00c	Scenery/Sea	Vue/Mer	fait	
+b6a018	Scenery/Hot Spring Town	Vue/Station thermale	fait	
+b6a028	Scenery/Reflected Fuji	Vue/Reflet du Fuji	fait	
+b6a038	Scenery/Circuit	Vue/Circuit	fait	
+b6a04c	Scenery/Mountain Sunrise	Vue/Aube	fait	
+b6a05c	Scenery/Skyscrapers	Vue/Gratte-ciel	fait	
+b6a06c	Scenery/Zoo	Vue/Zoo	fait	
+b6a07c	Scenery/Waterfall	Vue/Cascade	fait	
+b6a088	Scenery/Mt. Fuji	Vue/Mont Fuji	fait	
 b6a094	ACE/Downhill Ace	ACE/As de la descente	fait	
 b6a0b0	ACE/Hillclimb Ace	ACE/As de la montee	fait	
 b6a0cc	Aura/Blue	Aura/Bleue	fait	

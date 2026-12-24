@@ -21,7 +21,7 @@ b43840	Purple	Violet	fait
 b43858	Black	Noir	fait	
 b43870	Gold	Or	fait	
 b43888	Long	Long	fait	
-b4389c	Short	Short	fait	
+b4389c	Short	Court	fait	
 b438b4	Brown	Marron	fait	
 b438cc	Black	Noir	fait	
 b438e4	Brown	Marron	fait	
@@ -37,7 +37,7 @@ b439bc	Black	Noir	fait
 b439d4	Black	Noir	fait	
 b439ec	Cerulean blue	Bleu ceruleen	fait	
 b43a10	Black	Noir	fait	
-b43a28	Persimmon	Kaki fruit	fait	
+b43a28	Persimmon	Kaki (fruit)	fait	
 b43a44	Brown	Marron	fait	
 b43a5c	Gold	Or	fait	
 b43a74	Black	Noir	fait	
@@ -51,13 +51,13 @@ b43b1c	Black	Noir	fait
 b43b34	Black	Noir	fait	
 b43b4c	Brown	Marron	fait	
 b43b64	Brown	Marron	fait	
-b43b7c	Persimmon	Kaki fruit	fait	
+b43b7c	Persimmon	Kaki (fruit)	fait	
 b43b98	Black	Noir	fait	
 b43bb0	Gold	Or	fait	
 b43bc8	Gold	Or	fait	
 b43be0	Russet	Roux	fait	
 b43bf8	Brown	Marron	fait	
-b43c10	Persimmon	Kaki fruit	fait	
+b43c10	Persimmon	Kaki (fruit)	fait	
 b43c2c	Black	Noir	fait	
 b43c44	Gold	Or	fait	
 b44ae8			ignorer	
@@ -151,13 +151,13 @@ b63e78			ignorer
 b63e98			ignorer	
 b65398	Nice to meet you!!	Enchante !!	fait	
 b653b4	When it comes to racing	En course,	fait	
-b653c0	I won't lose to anyone!	je ne perds jamais !	fait	
+b653c0	I won't lose to anyone!	imbattable !	fait	
 b653e0	Let's have	Faisons	fait	
 b653f0	a good battle	un beau duel	fait	
 b65404	That's not it...	C'est pas ca...	fait	
 b65428	Nice to meet you!	Enchantee !	fait	
 b65448	Let's have fun racing!!	Amusons-nous !!	fait	
-b6546c	I'm going all out!!	Je vais me donner a fond !!	fait	
+b6546c	I'm going all out!!	Je donne tout !!	fait	
 b65490	Ah... ahaha...	Ah... ahaha...	fait	
 b654ac	Hi... let's have	Bonjour...	fait	
 b654b8	a good one	Bonne course	fait	
@@ -172,12 +172,12 @@ b6556c	Too easy, too easy	Trop facile	fait
 b65578	I'm yawning	Je baille	fait	
 b65594	This is a test	C'est une epreuve	fait	
 b655a0	of endurance!!	d'endurance !!	fait	
-b655bc	Quit your yapping!!	Arrete tes salades !!	fait	
+b655bc	Quit your yapping!!	Assez parle !!	fait	
 b655e4	Think you can	Tu crois pouvoir	fait	
 b655f4	keep up with me?	me suivre ?	fait	
 b65618	Enjoy the view	Admire bien	fait	
 b65624	of my taillights...	mes feux arriere...	fait	
-b65650	I was born this way...	Je suis ne comme ca...	fait	
+b65650	I was born this way...	Je suis ne ainsi...	fait	
 b65674	What a pain	Ah, tu me gaves	fait	
 b6568c	Whoa	Wouah	fait	
 b65694	I'm getting nervous...	J'ai le trac...	fait	
@@ -185,23 +185,23 @@ b656b4	Fine, I'll do it,	C'est bon,	fait
 b656bc	okay!?	je vais le faire !!	fait	
 b656e4	Don't mock me...	Te moque pas...	fait	
 b65708	I'm sorry...	Pardon...	fait	
-b65728	For now I won't	Pour l'instant, personne	fait	
-b65738	lose to anyone...	ne peut me battre...	fait	
+b65728	For now I won't	Nul ne peut encore	fait	
+b65738	lose to anyone...	me battre...	fait	
 b65758	This battle will show	Ce duel dira	fait	
 b6576c	what I'm worth!!	ce que je vaux !!	fait	
 b6578c	You're a good guy	T'es un type bien	fait	
 b657a0	I like you...	Tu me plais...	fait	
 b657c0	Incredible...	Incroyable...	fait	
-b657cc	I've got goosebumps	J'en ai la chair de poule	fait	
+b657cc	I've got goosebumps	Quel frisson	fait	
 b657e8	Maybe I'll toy	Et si je jouais	fait	
 b657f4	with you...	un peu avec toi...	fait	
 b6580c	The lesson	La lecon	fait	
 b65818	won't be cheap	va te couter cher	fait	
 b65834	Come at me like	Viens comme si	fait	
-b65844	your life depends on it	ta vie en dependait	fait	
+b65844	your life depends on it	pour ta survie	fait	
 b65858	That's against	C'est contraire	fait	
 b65864	my policy	a mes principes	fait	
-b65880	My heart's pounding	J'ai le coeur qui bat	fait	
+b65880	My heart's pounding	Mon coeur s'emballe	fait	
 b658a0	Ohhh yeah	Ouh la la	fait	
 b658b4	I'm going flat out	Je mets plein gaz	fait	
 b658d4	I feel like	J'ai envie	fait	
@@ -211,8 +211,8 @@ b65904	huh?	toi ?	fait
 b6591c	Don't talk to me...	Me parle pas...	fait	
 b65938	None of my	Ca me regarde	fait	
 b65944	business	pas	fait	
-b6595c	Don't drive around	C'est quoi ce reglage	fait	
-b65970	with such a lame tune	de ringard	fait	
+b6595c	Don't drive around	Ton reglage est	fait	
+b65970	with such a lame tune	ringard	fait	
 b6598c	I need to polish	Faut que je bosse	fait	
 b65994	my skills	mon pilotage	fait	
 b659b4	I'm on fire!	Je suis en feu	fait	
@@ -229,14 +229,14 @@ b65a84	Excellent!!	Excellent !!	fait
 b65aa4	Mmm, what a thrill	Mmm, quel plaisir	fait	
 b65ac0	No need	Pas la peine	fait	
 b65acc	to be shy	d'avoir peur	fait	
-b65ae8	He won't leave me	Il va quand meme pas	fait	
-b65af8	that far behind	me larguer	fait	
+b65ae8	He won't leave me	Il va pas me	fait	
+b65af8	that far behind	larguer, si ?	fait	
 b65b14	Don't push	N'en fais	fait	
 b65b20	yourself too hard	pas trop	fait	
 b65b3c	Something's just	T'es vraiment	fait	
 b65b48	different about you	pas pareil	fait	
 b65b64	Hyahahaha!!	Hyahahaha !!	fait	
-b65b84	Not paying attention?	Tu penses a autre chose ?	fait	
+b65b84	Not paying attention?	T'es distrait, la ?	fait	
 b65ba4	Don't just rely	Compte pas que	fait	
 b65bb4	on your car!!	sur ta caisse !!	fait	
 b65bd0	I'm paying you	Je viens regler	fait	

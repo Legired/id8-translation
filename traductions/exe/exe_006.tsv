@@ -6,7 +6,7 @@ b420e8	Surprise	Surprise	fait
 b420f0	[Surprise]	[Surprise]	fait	
 b420fc	Outraged	Indigne	fait	
 b4210c	Crying	En pleurs	fait	
-b42114	[Crying]	[pleure]	fait	
+b42114	[Crying]	[En pleurs]	fait	
 b42120	Wink	Clin d'oeil	fait	
 b42138	Normal	Normal	fait	
 b4214c	Serious	Serieux	fait	
@@ -14,7 +14,7 @@ b42160	Surprise	Surprise	fait
 b42168	[Surprise]	[Surprise]	fait	
 b42174	Outraged	Indigne	fait	
 b42184	Crying	En pleurs	fait	
-b4218c	[Crying]	[pleure]	fait	
+b4218c	[Crying]	[En pleurs]	fait	
 b42198	Wink	Clin d'oeil	fait	
 b421b0	Normal	Normal	fait	
 b421c4	Serious	Serieux	fait	
@@ -22,7 +22,7 @@ b421d8	Surprise	Surprise	fait
 b421e0	[Surprise]	[Surprise]	fait	
 b421ec	Outraged	Indigne	fait	
 b421fc	Crying	En pleurs	fait	
-b42204	[Crying]	[pleure]	fait	
+b42204	[Crying]	[En pleurs]	fait	
 b42210	Wink	Clin d'oeil	fait	
 b42228	Normal	Normal	fait	
 b4223c	Serious	Serieux	fait	
@@ -30,7 +30,7 @@ b42250	Surprise	Surprise	fait
 b42258	[Surprise]	[Surprise]	fait	
 b42264	Outraged	Indigne	fait	
 b42274	Crying	En pleurs	fait	
-b4227c	[Crying]	[pleure]	fait	
+b4227c	[Crying]	[En pleurs]	fait	
 b42288	Wink	Clin d'oeil	fait	
 b422a0	Normal	Normal	fait	
 b422b4	Serious	Serieux	fait	
@@ -38,62 +38,62 @@ b422c8	Surprise	Surprise	fait
 b422d0	[Surprise]	[Surprise]	fait	
 b422dc	Outraged	Indigne	fait	
 b422ec	Crying	En pleurs	fait	
-b422f4	[Crying]	[pleure]	fait	
+b422f4	[Crying]	[En pleurs]	fait	
 b42300	Wink	Clin d'oeil	fait	
 b42318	Mask	Masque	fait	
-b4232c	Scarf	Echarpe	fait	
+b4232c	Scarf	Foulard	fait	
 b42344	Bubblegum	Bubble-gum	fait	
 b42360	Lollipop	Sucette	fait	
-b4236c	Lollipop	Sucette	fait	
+b4236c	Lollipop	[Sucette]	fait	
 b4237c	Displeased	Mecontent	fait	
 b42398	Sulking	Boudeur	fait	
 b423ac	Normal	Normal	fait	
 b423c0	Smile	Sourire	fait	
 b423d8	Laughing	Rire	fait	
-b423e0	[laughs]	[Rires]	fait	
+b423e0	[laughs]	[Rire]	fait	
 b423ec	Duck lips	Moue	fait	
 b42404	Surprise	Surprise	fait	
 b4240c	[Surprise]	[Surprise]	fait	
 b42418	Normal	Normal	fait	
 b4242c	Smile	Sourire	fait	
 b42444	Laughing	Rire	fait	
-b4244c	[laughs]	[Rires]	fait	
+b4244c	[laughs]	[Rire]	fait	
 b42458	Frustrated	Depite	fait	
-b42460	[So frustrating!]	[C'est rageant]	fait	
+b42460	[So frustrating!]	[Depite]	fait	
 b42470	Surprise	Surprise	fait	
 b42478	[Surprise]	[Surprise]	fait	
 b42484	Normal	Normal	fait	
 b42498	Smile	Sourire	fait	
 b424b0	Laughing	Rire	fait	
-b424b8	[laughs]	[Rires]	fait	
+b424b8	[laughs]	[Rire]	fait	
 b424c4	Duck lips	Moue	fait	
 b424dc	Surprise	Surprise	fait	
 b424e4	[Surprise]	[Surprise]	fait	
 b424f0	Normal	Normal	fait	
 b42504	Smile	Sourire	fait	
 b4251c	Laughing	Rire	fait	
-b42524	[laughs]	[Rires]	fait	
+b42524	[laughs]	[Rire]	fait	
 b42530	Frustrated	Depite	fait	
-b42538	[So frustrating!]	[C'est rageant]	fait	
+b42538	[So frustrating!]	[Depite]	fait	
 b42548	Surprise	Surprise	fait	
 b42550	[Surprise]	[Surprise]	fait	
 b4255c	Normal	Normal	fait	
 b42570	Smile	Sourire	fait	
 b42588	Laughing	Rire	fait	
-b42590	[laughs]	[Rires]	fait	
+b42590	[laughs]	[Rire]	fait	
 b4259c	Frustrated	Depite	fait	
-b425a4	[So frustrating!]	[C'est rageant]	fait	
+b425a4	[So frustrating!]	[Depite]	fait	
 b425b4	Surprise	Surprise	fait	
 b425bc	[Surprise]	[Surprise]	fait	
-b425c8	Shingo Shoji's cast	Platre Shingo Shoji	fait	
-b425ec	Iketani's corset	Corset d'Iketani	fait	
+b425c8	Shingo Shoji's cast	Platre de Shingo	fait	
+b425ec	Iketani's corset	Corset Iketani	fait	
 b42614	Mika's necklace	Collier de Mika	fait	
 b4263c	Kyoko's accessories	Bijoux de Kyoko	fait	
 b42668	Sayuki's swimsuit accessories	Acc. maillot Sayuki	fait	
 b4269c	Mako's swimsuit accessories	Acc. maillot Mako	fait	
-b426cc	Blushing	Rougissant	fait	
+b426cc	Blushing	Rougeur	fait	
 b426f0	Blushing	Gene	fait	
-b42704	Freckles	Taches de rousseur	fait	
+b42704	Freckles	Taches rousses	fait	
 b42720	Stone	Pierre	fait	
 b42738	Ring	Anneau	fait	
 b4274c	Cross ring	Anneau croix	fait	
@@ -132,16 +132,16 @@ b42a30	Rhinestone	Strass	fait
 b42a50	Round	Rond	fait	
 b42a68	Square	Carre	fait	
 b42a80	Mirror	Miroir	fait	
-b42a94	Big frame	Grande monture	fait	
+b42a94	Big frame	Grands verres	fait	
 b42ab4	Sexy	Sexy	fait	
 b42acc	Round	Rond	fait	
 b42ae4	Chain	Chaine	fait	
 b42afc	Slender	Svelte	fait	
-b42b14	Black frame	Monture noire	fait	
+b42b14	Black frame	Bord noir	fait	
 b42b2c	Hexagon	Hexagone	fait	
-b42b48	Under-Rim	Monture basse	fait	
+b42b48	Under-Rim	Bord bas	fait	
 b42b68	Foggy	Embuees	fait	
-b42b70	[Cloudy]	[Nuageux]	fait	
+b42b70	[Cloudy]	[Embuees]	fait	
 b42b7c	Square	Carre	fait	
 b42b98	Student	Etudiant	fait	
 b42bac	Slender	Svelte	fait	
@@ -178,7 +178,7 @@ b42fc4	Green	Vert	fait
 b42fdc	Yellow	Jaune	fait	
 b42ff4	Red	Rouge	fait	
 b43004	Long	Long	fait	
-b43018	Short	Short	fait	
+b43018	Short	Court	fait	
 b43030	White	Blanc	fait	
 b43048	Yellow	Jaune	fait	
 b43060	White	Blanc	fait	

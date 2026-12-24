@@ -58,7 +58,7 @@ def bulle(im, k):
     for y, t in ((41, ('THIS BATTLE PROVES OUR WORTH..', 'CE DUEL DIRA CE QUE NOUS VALONS...')), (77, ("WE'LL CRUSH YOU COMPLETELY!!", 'NOUS VOUS ÉCRASERONS !!'))): phrase_plat(a, 64, y, 400, t[k], 19, [((14, 14, 16, 255), 0, 0, 0)], 'serif', 0.12, 'g')
     return img(a)
 def regle(im, k):
-    a = arr(L.appliquer(im, [((60, 4, 756, 34), 'GRAB PANELS FOR POINTS! TOP SCORE WINS!', 'PRENDS LES PANNEAUX ! LE MEILLEUR SCORE GAGNE !', H), ((290, 94, 412, 126), 'DOUBLE ACE', 'DOUBLE ACE', dict(S, fond='grain', ita=0, haut=0.7, plat=[((255, 255, 255, 255), 3, 0, 0), ((10, 10, 10, 255), 0, 0, 0)]))], k)); o = a.copy()
+    a = arr(L.appliquer(im, [((60, 4, 756, 34), 'GRAB PANELS FOR POINTS! TOP SCORE WINS!', 'PRENEZ LES PANNEAUX ! LE MEILLEUR SCORE GAGNE !', H), ((290, 94, 412, 126), 'DOUBLE ACE', 'DOUBLE ACE', dict(S, fond='grain', ita=0, haut=0.7, plat=[((255, 255, 255, 255), 3, 0, 0), ((10, 10, 10, 255), 0, 0, 0)]))], k)); o = a.copy()
     for b in ((290, 46, 482, 93), (576, 46, 772, 93)): L.fondre(a, o, b, L.visage(o[b[1]:b[3], b[0]:b[2]], 'clair'), 'grain', 3)
     C, B = (40, 235, 225, 255), (245, 248, 250, 255)
     for x, y, t in ((295, 51, ('*Same color* in the same', '*Même couleur*, même')), (295, 76, ('section makes...', 'section, ça fait...')), (582, 51, ('*FINISH* scores double:', '*FINISH* compte double :')), (582, 76, ('a chance to come back!', 'tout peut basculer !'))): phrase(a, x, y, 184, t[k], 14, B, C)

@@ -1,37 +1,37 @@
 id	en	fr	statut	note
-b343e0	Scenery/Myogi (Shrine)	Paysage/Myogi (sanctuaire)	fait	
-b343f4	Scenery/Myogi (Rock Peaks)	Paysage/Myogi (pics rocheux)	fait	
-b34408	Scenery/Akagi (Summit Parking)	Paysage/Akagi (parking du sommet)	fait	
-b34424	Scenery/Akina (Old Water Tower)	Paysage/Akina (ancien chateau d'eau)	fait	
-b3443c	Scenery/Irohazaka (Gas Station)	Paysage/Irohazaka (station-service)	fait	
-b34458	Scenery/Irohazaka (Corner)	Paysage/Irohazaka (virage)	fait	
-b34474	Scenery/Tsukuba (Junction)	Paysage/Tsukuba (carrefour)	fait	
-b3448c	Scenery/Sadamine (Cherry Trees)	Paysage/Sadamine (cerisiers)	fait	
-b344a0	Scenery/Tsuchisaka (Tunnel)	Paysage/Tsuchisaka (tunnel)	fait	
-b344b8	Scenery/Happogahara (Parking)	Paysage/Happogahara (parking)	fait	
-b344d4	Scenery/Happogahara (Hairpin)	Paysage/Happogahara (epingle)	fait	
-b344f0	Scenery/Nagao (Pass Station)	Paysage/Nagao (relais du col)	fait	
-b34508	Scenery/Nanamagari (Under the Bridge)	Paysage/Nanamagari (sous le viaduc)	fait	
-b34520	Scenery/Akina Snow (Old Water Tower)	Paysage/Akina neige (ancien chateau d'eau)	fait	
-b34540	Scenery/Hakone (Drive-in)	Paysage/Hakone (drive-in)	fait	
-b3455c	Scenery/Akagi (Lake Onuma)	Paysage/Akagi (lac Onuma)	fait	
-b34570	Scenery/Hakone (Tollgate)	Paysage/Hakone (peage)	fait	
-b34588	Scenery/Momiji Line (Start)	Paysage/Momiji Line (depart)	fait	
-b345a4	Scenery/Momiji Line (Teahouse)	Paysage/Momiji Line (salon de the)	fait	
-b345c0	Scenery/Gas Station	Paysage/Station-service	fait	
-b345d0	Scenery/Fujiwara Tofu Shop	Paysage/Tofu Fujiwara	fait	
-b345e4	Scenery/Gallery	Paysage/Spectateurs	fait	
-b345f8	Scenery/Driving Range	Paysage/Practice de golf	fait	
-b3460c	Scenery/Shop Garage	Paysage/Garage	fait	
-b34624	Scenery/Sea	Paysage/Mer	fait	
-b34630	Scenery/Hot Spring Town	Paysage/Ville thermale	fait	
-b34640	Scenery/Reflected Fuji	Paysage/Fuji en reflet	fait	
-b34650	Scenery/Circuit	Paysage/Circuit	fait	
-b34664	Scenery/Mountain Sunrise	Paysage/Aube en montagne	fait	
-b34674	Scenery/Skyscrapers	Paysage/Gratte-ciel	fait	
-b34684	Scenery/Zoo	Paysage/Zoo	fait	
-b34694	Scenery/Waterfall	Paysage/Cascade	fait	
-b346a0	Scenery/Mt. Fuji	Paysage/Mont Fuji	fait	
+b343e0	Scenery/Myogi (Shrine)	Vue/Myogi (temple)	fait	
+b343f4	Scenery/Myogi (Rock Peaks)	Vue/Myogi (pics)	fait	
+b34408	Scenery/Akagi (Summit Parking)	Vue/Akagi (sommet)	fait	
+b34424	Scenery/Akina (Old Water Tower)	Vue/Akina (reservoir)	fait	
+b3443c	Scenery/Irohazaka (Gas Station)	Vue/Irohazaka (pompe)	fait	
+b34458	Scenery/Irohazaka (Corner)	Vue/Irohazaka (virage)	fait	
+b34474	Scenery/Tsukuba (Junction)	Vue/Tsukuba (fourche)	fait	
+b3448c	Scenery/Sadamine (Cherry Trees)	Vue/Sadamine (sakura)	fait	
+b344a0	Scenery/Tsuchisaka (Tunnel)	Vue/Tsuchisaka (tunnel)	fait	
+b344b8	Scenery/Happogahara (Parking)	Vue/Happogahara 1	fait	
+b344d4	Scenery/Happogahara (Hairpin)	Vue/Happogahara 2	fait	
+b344f0	Scenery/Nagao (Pass Station)	Vue/Nagao (relais)	fait	
+b34508	Scenery/Nanamagari (Under the Bridge)	Vue/Nanamagari	fait	
+b34520	Scenery/Akina Snow (Old Water Tower)	Vue/Akina (neige)	fait	
+b34540	Scenery/Hakone (Drive-in)	Vue/Hakone (drive-in)	fait	
+b3455c	Scenery/Akagi (Lake Onuma)	Vue/Akagi (lac)	fait	
+b34570	Scenery/Hakone (Tollgate)	Vue/Hakone (peage)	fait	
+b34588	Scenery/Momiji Line (Start)	Vue/Momiji (depart)	fait	
+b345a4	Scenery/Momiji Line (Teahouse)	Vue/Momiji (auberge)	fait	
+b345c0	Scenery/Gas Station	Vue/Station	fait	
+b345d0	Scenery/Fujiwara Tofu Shop	Vue/Tofu Fujiwara	fait	
+b345e4	Scenery/Gallery	Vue/Spectateurs	fait	
+b345f8	Scenery/Driving Range	Vue/Golf	fait	
+b3460c	Scenery/Shop Garage	Vue/Garage	fait	
+b34624	Scenery/Sea	Vue/Mer	fait	
+b34630	Scenery/Hot Spring Town	Vue/Station thermale	fait	
+b34640	Scenery/Reflected Fuji	Vue/Reflet du Fuji	fait	
+b34650	Scenery/Circuit	Vue/Circuit	fait	
+b34664	Scenery/Mountain Sunrise	Vue/Aube	fait	
+b34674	Scenery/Skyscrapers	Vue/Gratte-ciel	fait	
+b34684	Scenery/Zoo	Vue/Zoo	fait	
+b34694	Scenery/Waterfall	Vue/Cascade	fait	
+b346a0	Scenery/Mt. Fuji	Vue/Mont Fuji	fait	
 b346ac	ACE/Downhill Ace	ACE/As de la descente	fait	
 b346c8	ACE/Hillclimb Ace	ACE/As de la montee	fait	
 b346e4	Aura/Blue	Aura/Bleue	fait	
@@ -90,13 +90,13 @@ b34c4c	Pattern/Squares	Motif/Carres	fait
 b34c64	Wall/Stone	Mur/Pierre	fait	
 b34c78	Wall/Brick	Mur/Brique	fait	
 b34c8c	Wall/Rock	Mur/Roche	fait	
-b34ca0	Paper Cut (Flower)/Brown	Decoupage (fleur)/Brun	fait	
-b34cb8	Paper Cut (Flower)/Black	Decoupage (fleur)/Noir	fait	
-b34cd0	Paper Cut (Flower)/Rainbow	Decoupage (fleur)/Arc-en-ciel	fait	
-b34ce8	Comic/Dandelions	Comique/Pissenlits	fait	
-b34cfc	Comic/Rainbow (Horizon)	Comique/Arc-en-ciel (horizon)	fait	
-b34d14	Comic/Rainbow (Waterfall)	Comique/Arc-en-ciel (cascade)	fait	
-b34d28	Comic/Fallen Leaves	Comique/Feuilles mortes	fait	
+b34ca0	Paper Cut (Flower)/Brown	Papier/Fleur brune	fait	
+b34cb8	Paper Cut (Flower)/Black	Papier/Fleur noire	fait	
+b34cd0	Paper Cut (Flower)/Rainbow	Papier/Fleur iris	fait	
+b34ce8	Comic/Dandelions	Comique/Pissenlit	fait	
+b34cfc	Comic/Rainbow (Horizon)	Comique/Iris (horizon)	fait	
+b34d14	Comic/Rainbow (Waterfall)	Comique/Iris (chute)	fait	
+b34d28	Comic/Fallen Leaves	Comique/Feuilles	fait	
 b34d3c	Team/Fujiwara Tofu Shop	Equipe/Tofu Fujiwara	fait	
 b34d54	Team/SpeedStars	Equipe/SpeedStars	fait	
 b34d70	Team/RedSuns	Equipe/RedSuns	fait	
@@ -137,11 +137,11 @@ b35064	Aurora/Gray	Aurore/Gris	fait
 b35078	Aurora/Dark	Aurore/Sombre	fait	
 b3508c	Aurora/Light	Aurore/Clair	fait	
 b350a0	Dots/Red	Pois/Rouge	fait	
-b350b0	Watercolor/Gray Smoke	Aquarelle/Fumee grise	fait	
-b350c8	Watercolor/Blue Sky	Aquarelle/Ciel bleu	fait	
-b350dc	Watercolor/Green Wood	Aquarelle/Bois vert	fait	
-b350f4	Watercolor/Sunset Sky	Aquarelle/Ciel couchant	fait	
-b3510c	Watercolor/Purple Smoke	Aquarelle/Fumee violette	fait	
+b350b0	Watercolor/Gray Smoke	Lavis/Fumee grise	fait	
+b350c8	Watercolor/Blue Sky	Lavis/Ciel bleu	fait	
+b350dc	Watercolor/Green Wood	Lavis/Bois vert	fait	
+b350f4	Watercolor/Sunset Sky	Lavis/Couchant	fait	
+b3510c	Watercolor/Purple Smoke	Lavis/Fumee violette	fait	
 b35124	Laurel/Gold	Laurier/Or	fait	
 b35138	Laurel/Silver	Laurier/Argent	fait	
 b3514c	Laurel/Bronze	Laurier/Bronze	fait	
@@ -173,27 +173,27 @@ b3565c			ignorer	table de conversion du clavier (handakuten) : ne pas modifier
 b35678			ignorer	table de conversion du clavier : ne pas modifier
 b356b8			ignorer	table de conversion du clavier (handakuten) : ne pas modifier
 b356dc			ignorer	touches de mode du clavier (efface, hira, kata, ABC) : a traiter avec l'image du clavier
-b35c5c	You get %u stamps per play	Tu gagnes %u tampons par partie	fait	
-b35de0	Partner Rival	Rival partenaire	fait	
+b35c5c	You get %u stamps per play	%u tampon(s) par partie	fait	
+b35de0	Partner Rival	Rival du part.	fait	
 b35df4	Partner	Partenaire	fait	
 b35e00	Rival	Rival	fait	
-b35e0c	You	Toi	fait	
-b35e14	%s: Gold Double Ace at point%d!	%s : double as or au point%d !	fait	
+b35e0c	You	Vous	fait	
+b35e14	%s: Gold Double Ace at point%d!	%s : double as or, point%d !	fait	
 b35e44	%s: Gold at point%d!	%s : or au point%d !	fait	
-b35e60	%s: Silver Double Ace at point%d!	%s : double as argent au point%d !	fait	
+b35e60	%s: Silver Double Ace at point%d!	%s : double as argent, point%d !	fait	
 b35e90	%s: Silver at point%d!	%s : argent au point%d !	fait	
-b35eec	%s missed point%d...	%s a rate le point%d...	fait	
+b35eec	%s missed point%d...	%s rate le point%d...	fait	
 b36560	Double Ace!	Double as !	fait	
 b36570	Miss	Rate	fait	
 b36580	None	Aucun	fait	
-b36588	Partner Rival	Rival partenaire	fait	
+b36588	Partner Rival	Rival du part.	fait	
 b3659c	Partner	Partenaire	fait	
 b365a8	Rival	Rival	fait	
-b365b4	You	Toi	fait	
+b365b4	You	Vous	fait	
 b365bc	Bubble: %s %s	Bulle : %s %s	fait	
 b3a798	needed	necessaires	doute	fragment, voir 193
 b3a7a4	%u coins	%u pieces	doute	fragment assemble avec 192 (%u coins needed) : verifier en jeu
-b3ab30	New car added	Nouvelle voiture	fait	
+b3ab30	New car added	Nouvelle auto	fait	
 b3ab40	Cancel	Annuler	fait	
 b3aca8	Malaysia	Malaisie	fait	
 b3acb8	Singapore	Singapour	fait	
@@ -202,7 +202,7 @@ b3ace0	Philippines	Philippines	fait
 b3acec	Step-up parts	Pieces evolution	fait	
 b3b5a0	%u coins	%u pieces	doute	fragment assemble avec 192 (%u coins needed) : verifier en jeu
 b3b5b0	needed	necessaires	doute	fragment, voir 193
-b3b8d8	Member until %02u.%02u	Membre jusqu'au %02u.%02u	fait	
+b3b8d8	Member until %02u.%02u	Membre : %02u.%02u	fait	
 b3ba68	Special	Special	fait	
 b3ba80	Stocky	Trapu	fait	
 b3ba98	Middle-aged	Quinqua	fait	
@@ -229,8 +229,8 @@ b3bcdc	Leather	Blouson cuir	fait
 b3bcfc	Denim	Veste jean	fait	
 b3bd1c	Overalls	Salopette	fait	
 b3bd3c	Jumper	Blouson	fait	
-b3bd58	Blouson	Blouson court	fait	
-b3bd70	Leather blouson	Blouson en cuir	fait	
+b3bd58	Blouson	Bomber	fait	
+b3bd70	Leather blouson	Bomber cuir	fait	
 b3bd94	Down	Doudoune	fait	
 b3bda8	Down vest	Doudoune SM	fait	
 b3bdc8	Suit	Costume	fait	
@@ -242,8 +242,8 @@ b3be54	Tank top	Debardeur	fait
 b3be74	String vest	Maillot filet	fait	
 b3be98	Henley neck	Col tunisien	fait	
 b3bec0	Polo shirt	Polo	fait	
-b3bedc	Shirt (thick)	Chemise (epaisse)	fait	
-b3befc	Shirt (thin)	Chemise (fine)	fait	
+b3bedc	Shirt (thick)	Chemise 1	fait	
+b3befc	Shirt (thin)	Chemise 2	fait	
 b3bf1c	T-shirt	T-shirt	fait	
 b3bf34	Tie blazer	Blazer cravate	fait	
 b3bf5c	Gakuran	Gakuran	fait	

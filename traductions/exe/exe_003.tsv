@@ -24,7 +24,7 @@ b3da5c	Stendhal	Stendhal	fait
 b3da7c	Mantis	Mantis	fait	
 b3da94	Shiny silver	Argent brillant	fait	
 b3dabc	Brilliant gold	Or brillant	fait	
-b3daf8	Monotone	Monochrome	fait	
+b3daf8	Monotone	Noir et blanc	fait	
 b3db10	Tricolor	Tricolore	fait	
 b3db30	Olive	Olive	fait	
 b3db48	Russet	Roux	fait	
@@ -41,11 +41,11 @@ b3dc30	Leaf	Feuille	fait
 b3dc44	Cobalt	Cobalt	fait	
 b3dc5c	Red	Rouge	fait	
 b3dc6c	Cobalt	Cobalt	fait	
-b3dc84	Persimmon	Kaki fruit	fait	
+b3dc84	Persimmon	Kaki (fruit)	fait	
 b3dca0	Turquoise	Turquoise	fait	
 b3dcbc	Bunta's eyes	Yeux de Bunta	fait	
-b3dcdc	Nakazato's eyes	Yeux de Nakazato	fait	
-b3dce8	[Nakazato's Eyes]	[Le regard de Nakazato]	fait	
+b3dcdc	Nakazato's eyes	Yeux Nakazato	fait	
+b3dce8	[Nakazato's Eyes]	[Yeux Nakazato]	fait	
 b3dcf8	Dejected	Abattu	fait	
 b3dd00	[Dejected]	[Abattu]	fait	
 b3dd0c	Excited	Excite	fait	
@@ -72,7 +72,7 @@ b3de74	Surprise	Surprise	fait
 b3de7c	[Surprise]	[Surprise]	fait	
 b3de88	Outraged	Indigne	fait	
 b3de98	Crying	En pleurs	fait	
-b3dea0	[Crying]	[pleure]	fait	
+b3dea0	[Crying]	[En pleurs]	fait	
 b3deac	Taunting	Provocant	fait	
 b3dec4	Normal	Normal	fait	
 b3ded8	Serious	Serieux	fait	
@@ -80,7 +80,7 @@ b3deec	Surprise	Surprise	fait
 b3def4	[Surprise]	[Surprise]	fait	
 b3df00	Outraged	Indigne	fait	
 b3df10	Crying	En pleurs	fait	
-b3df18	[Crying]	[pleure]	fait	
+b3df18	[Crying]	[En pleurs]	fait	
 b3df24	Taunting	Provocant	fait	
 b3df3c	Normal	Normal	fait	
 b3df50	Serious	Serieux	fait	
@@ -88,7 +88,7 @@ b3df64	Surprise	Surprise	fait
 b3df6c	[Surprise]	[Surprise]	fait	
 b3df78	Outraged	Indigne	fait	
 b3df88	Crying	En pleurs	fait	
-b3df90	[Crying]	[pleure]	fait	
+b3df90	[Crying]	[En pleurs]	fait	
 b3df9c	Taunting	Provocant	fait	
 b3dfb4	Normal	Normal	fait	
 b3dfc8	Serious	Serieux	fait	
@@ -96,7 +96,7 @@ b3dfdc	Surprise	Surprise	fait
 b3dfe4	[Surprise]	[Surprise]	fait	
 b3dff0	Outraged	Indigne	fait	
 b3e000	Crying	En pleurs	fait	
-b3e008	[Crying]	[pleure]	fait	
+b3e008	[Crying]	[En pleurs]	fait	
 b3e014	Taunting	Provocant	fait	
 b3e02c	Normal	Normal	fait	
 b3e040	Serious	Serieux	fait	
@@ -104,15 +104,15 @@ b3e054	Surprise	Surprise	fait
 b3e05c	[Surprise]	[Surprise]	fait	
 b3e068	Outraged	Indigne	fait	
 b3e078	Crying	En pleurs	fait	
-b3e080	[Crying]	[pleure]	fait	
+b3e080	[Crying]	[En pleurs]	fait	
 b3e08c	Taunting	Provocant	fait	
 b3e0a4	Gentleman	Gentleman	fait	
 b3e0ac	[Gentleman]	[Gentleman]	fait	
-b3e0b8	Scarf	Echarpe	fait	
+b3e0b8	Scarf	Foulard	fait	
 b3e0d0	Mask	Masque	fait	
 b3e0e4	Bubblegum	Bubble-gum	fait	
 b3e100	Lollipop	Sucette	fait	
-b3e10c	Lollipop	Sucette	fait	
+b3e10c	Lollipop	[Sucette]	fait	
 b3e11c	Sulking	Boudeur	fait	
 b3e130	Fired Up	Motive	fait	
 b3e144	Tight-Lipped	Pincee	fait	
@@ -120,77 +120,77 @@ b3e150	[Tight-Lipped]	[Pincee]	fait
 b3e160	Normal	Normal	fait	
 b3e174	Smile	Sourire	fait	
 b3e18c	Laughing	Rire	fait	
-b3e194	[laughs]	[Rires]	fait	
+b3e194	[laughs]	[Rire]	fait	
 b3e1a0	Frustrated	Depite	fait	
-b3e1a8	[So frustrating!]	[C'est rageant]	fait	
+b3e1a8	[So frustrating!]	[Depite]	fait	
 b3e1b8	Startled	Etonne	fait	
-b3e1c4	[Surprise]	[Surpris]	fait	
+b3e1c4	[Surprise]	[Etonne]	fait	
 b3e1d4	Normal	Normal	fait	
 b3e1e8	Smile	Sourire	fait	
 b3e200	Laughing	Rire	fait	
-b3e208	[laughs]	[Rires]	fait	
+b3e208	[laughs]	[Rire]	fait	
 b3e214	Frustrated	Depite	fait	
-b3e21c	[So frustrating!]	[C'est rageant]	fait	
+b3e21c	[So frustrating!]	[Depite]	fait	
 b3e22c	Startled	Etonne	fait	
-b3e238	[Surprise]	[Surpris]	fait	
+b3e238	[Surprise]	[Etonne]	fait	
 b3e248	Normal	Normal	fait	
 b3e25c	Smile	Sourire	fait	
 b3e274	Laughing	Rire	fait	
-b3e27c	[laughs]	[Rires]	fait	
+b3e27c	[laughs]	[Rire]	fait	
 b3e288	Frustrated	Depite	fait	
-b3e290	[So frustrating!]	[C'est rageant]	fait	
+b3e290	[So frustrating!]	[Depite]	fait	
 b3e2a0	Startled	Etonne	fait	
-b3e2ac	[Surprise]	[Surpris]	fait	
+b3e2ac	[Surprise]	[Etonne]	fait	
 b3e2bc	Normal	Normal	fait	
 b3e2d0	Smile	Sourire	fait	
 b3e2e8	Laughing	Rire	fait	
-b3e2f0	[laughs]	[Rires]	fait	
+b3e2f0	[laughs]	[Rire]	fait	
 b3e2fc	Frustrated	Depite	fait	
-b3e304	[So frustrating!]	[C'est rageant]	fait	
+b3e304	[So frustrating!]	[Depite]	fait	
 b3e314	Startled	Etonne	fait	
-b3e320	[Surprise]	[Surpris]	fait	
+b3e320	[Surprise]	[Etonne]	fait	
 b3e330	Normal	Normal	fait	
 b3e344	Smile	Sourire	fait	
 b3e35c	Laughing	Rire	fait	
-b3e364	[laughs]	[Rires]	fait	
+b3e364	[laughs]	[Rire]	fait	
 b3e370	Frustrated	Depite	fait	
-b3e378	[So frustrating!]	[C'est rageant]	fait	
+b3e378	[So frustrating!]	[Depite]	fait	
 b3e388	Startled	Etonne	fait	
-b3e394	[Surprise]	[Surpris]	fait	
+b3e394	[Surprise]	[Etonne]	fait	
 b3e3a4	Normal	Normal	fait	
 b3e3b8	Smile	Sourire	fait	
 b3e3d0	Laughing	Rire	fait	
-b3e3d8	[laughs]	[Rires]	fait	
+b3e3d8	[laughs]	[Rire]	fait	
 b3e3e4	Frustrated	Depite	fait	
-b3e3ec	[So frustrating!]	[C'est rageant]	fait	
+b3e3ec	[So frustrating!]	[Depite]	fait	
 b3e3fc	Startled	Etonne	fait	
-b3e408	[Surprise]	[Surpris]	fait	
+b3e408	[Surprise]	[Etonne]	fait	
 b3e418	Normal	Normal	fait	
 b3e42c	Smile	Sourire	fait	
 b3e444	Laughing	Rire	fait	
-b3e44c	[laughs]	[Rires]	fait	
+b3e44c	[laughs]	[Rire]	fait	
 b3e458	Frustrated	Depite	fait	
-b3e460	[So frustrating!]	[C'est rageant]	fait	
+b3e460	[So frustrating!]	[Depite]	fait	
 b3e470	Startled	Etonne	fait	
-b3e47c	[Surprise]	[Surpris]	fait	
+b3e47c	[Surprise]	[Etonne]	fait	
 b3e48c	Keisuke's necklace	Collier de Keisuke	fait	
-b3e4b4	Keisuke's crew's necklace	Collier bande a Keisuke	fait	
+b3e4b4	Keisuke's crew's necklace	Collier clan Keisuke	fait	
 b3e4e8	Takumi's necklace	Collier de Takumi	fait	
 b3e510	Itsuki's tears	Larmes d'Itsuki	fait	
-b3e52c	Shingo Shoji's cast	Platre Shingo Shoji	fait	
-b3e550	Iketani's corset	Corset d'Iketani	fait	
-b3e578	Blushing	Rougissant	fait	
-b3e58c	Freckles	Taches de rousseur	fait	
+b3e52c	Shingo Shoji's cast	Platre de Shingo	fait	
+b3e550	Iketani's corset	Corset Iketani	fait	
+b3e578	Blushing	Rougeur	fait	
+b3e58c	Freckles	Taches rousses	fait	
 b3e5b8	Blushing	Gene	fait	
-b3e5cc	Nose Scar	Cicatrice nez	fait	
-b3e5e4	Tape (nose)	Pansement (nez)	fait	
+b3e5cc	Nose Scar	Cicatrice	fait	
+b3e5e4	Tape (nose)	Pansement	fait	
 b3e604	Patterned	A motifs	fait	
 b3e618	Plain	Uni	fait	
 b3e62c	Brown	Marron	fait	
 b3e644	Light Brown	Brun clair	fait	
 b3e664	Red	Rouge	fait	
 b3e674	Hard rock	Hard rock	fait	
-b3e694	Short	Short	fait	
+b3e694	Short	Court	fait	
 b3e6ac	Plate	Plaque	fait	
 b3e6c4	Horn	Corne	fait	
 b3e6d8	Ring	Anneau	fait	
@@ -211,7 +211,7 @@ b3e808	Black	Noir	fait
 b3e820	Gold	Or	fait	
 b3e838	Sepia	Sepia	fait	
 b3e84c	White	Blanc	fait	
-b3e864	Nobuhiko's glasses	Lunettes de Nobuhiko	fait	
+b3e864	Nobuhiko's glasses	Lunettes Nobuhiko	fait	
 b3e884	Mirror	Miroir	fait	
 b3e898	Bad boy	Bad boy	fait	
 b3e8b0	Round	Rond	fait	
@@ -225,10 +225,10 @@ b3e954	Round	Rond	fait
 b3e96c	Student	Etudiant	fait	
 b3e980	Square	Carre	fait	
 b3e99c	Slender	Svelte	fait	
-b3e9b4	Black frame	Monture noire	fait	
+b3e9b4	Black frame	Bord noir	fait	
 b3e9cc	Hexagon	Hexagone	fait	
 b3e9e8	Foggy	Embuees	fait	
-b3e9f0	[Cloudy]	[Nuageux]	fait	
+b3e9f0	[Cloudy]	[Embuees]	fait	
 b3e9fc	Camo	Camouflage	fait	
 b3ea04	[Camo]	[Camouflage]	fait	
 b3ea10	Motorbike	Moto	fait	

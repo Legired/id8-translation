@@ -37,12 +37,12 @@ def lignes(im, mots, b, h, pas, coul):
     for mot, x in zip(mots, b): m = ac.rodin(mot, h, 0.2); d = m.height - ac.rodin('H', h, 0.2).height if any(k in mot for k in 'gjpqy') else 0; m = ac.cadrer(m, pas); m = sur(e.size, m, x[0] + 2, x[3] - 3 - m.height + d); e.alpha_composite(ac.ombre(m, 1, 1, 0.8, 1, 1)); e.alpha_composite(couche(m, coul))
     return e
 # ---- table of the passes: the columns are 30 px wide, the names are turned
-COLS = ['Lac Akina', 'Usui', 'Myogi', 'Akagi', 'Akina', 'Irohazaka', 'Hakone', 'Tsukuba', 'Sadamine', 'Tsuchisaka', 'Momiji Line', 'Happogahara', 'Nanamagari', 'Nagao', 'Tsubaki Line']
+COLS = ['Usui', 'Myogi', 'Akagi', 'Akina', 'Irohazaka', 'Hakone', 'Tsukuba', 'Sadamine', 'Tsuchisaka', 'Momiji Line', 'Happogahara', 'Nanamagari', 'Nagao', 'Tsubaki Line']
 def cols(im, mots):
     a = arr(im)
     for k in range(16): fm.remplir(a, (46 + 30 * k, 24, 70 + 30 * k, 88), 1)
     fm.remplir(a, (22, 26, 40, 106), 1); e = img(a)
-    for k, mot in enumerate(COLS + [mots[0]]):
+    for k, mot in enumerate([mots[2]] + COLS + [mots[0]]):
         m = ac.rodin(mot, 12, 0); d = m.height - ac.rodin('H', 12, 0).height if any(c in mot for c in 'gjpqy(') else 0; m = ac.cadrer(m, 62, 0.5).rotate(-90, expand=True); m = sur(e.size, m, 58 + 30 * k - 5 - d, 26); e.alpha_composite(ac.ombre(m, 1, 1.5, 0.9, 1, 1)); e.alpha_composite(couche(m, (196, 212, 220)))
     m = ac.cadrer(ac.rodin(mots[1], 12, 0), 76).rotate(-90, expand=True); e.alpha_composite(couche(sur(e.size, m, 25, 66 - m.height // 2), (20, 20, 20))); return e
 ICONES = [(50, 6, 244, 24), (50, 36, 244, 54)] + [(7, 150 + 22 * k, 134, 164 + 22 * k) for k in range(5)]
@@ -63,7 +63,7 @@ R = {'GARnewc040_transmission_01_n_D8': (boite, 'AUTOMATIC', 'AUTOMATIQUE'), 'GA
      'GARnewc010_bg_data_n_D8': (donnees, ('5MT', '6MT'), ('BV5', 'BV6')), 'GARmain010_panel_n_D8': (garage, ('5MT', '6MT', 'FULL', 'CAR TO SCRAP'), ('BV5', 'BV6', 'PLEIN', 'À LA CASSE')),
      'GARnewc010_bg_note_n_D8': (lambda i, m: lignes(i, m, ((18, 14, 163, 30), (18, 30, 163, 46)), 9, 138, (214, 240, 250)), ("Aero parts can't be", 'fitted to this car.'), ('Pas de pièces aéro', 'sur cette voiture.')),
      'GARnewc010_bg_location_n_D8': (lambda i, m: lignes(i, m, ((60, 32, 200, 60),), 17, 134, (160, 178, 188)), ('Location:',), ('Lieu :',)),
-     'HDEprov010_base_n_D8': (cols, ('Akina(snow)', 'MASTERY'), ('Akina(neige)', 'MAÎTRISE')),
+     'HDEprov010_base_n_D8': (cols, ('Akina(snow)', 'MASTERY', 'Lake Akina'), ('Akina(neige)', 'MAÎTRISE', 'Lac Akina')),
      'HDEpair010_n_D8': (bulles, (('TEAM', 'UP!'), ('STORE', 'BATTLE!')), (('JOUEZ', 'EN DUO!'), ('DUEL', 'EN SALLE!'))),
      'HDEpair020_n_D7': (icones, ('Store battle invitation!', 'Tag invitation!', 'Store: waiting', 'Tag: waiting', 'Tag battle: waiting', 'Nat. battle: waiting', 'Event: waiting'), ('Invitation : duel en salle', 'Invitation : duo', 'Salle : attente', 'Duo : attente', 'Duel en duo : attente', 'National : attente', 'Event : attente'))}
 R.update({'GARnewc010_bg_chara_%02d_n_D8' % (k + 1): (carte, (n[0], V[0]), (n[-1], V[1])) for k, n in enumerate(NOMS)})

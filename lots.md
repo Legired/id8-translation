@@ -175,7 +175,8 @@ French review against the Japanese, 2026-12-22 (Legired's Claude): about 3,200 l
 | `extraire.py` rewrote Endprodukt's exe TSVs (reverted); `construire.py` now pairs lines by id. Please look over it | Endprodukt | open |
 | Race subtitles (2026-12-21): the monologue lines are now drawn under the picture during the race (`outils/soustitres.py`, `id8sub.dll` beside the exe, game bubble font). Endprodukt: try in game, window and full screen; Legired: look over the tool. Sheet tab `subtitles`: size, position, duration etc. with verdict and comments (the wording stays in the tab `monologues`) | both | to test |
 | Passenger lines of the "make them faint" races (2026-12-24): Iketani, Mika, Natsuki, 107 lines that only exist as voices, `traductions/voix/syncope.tsv`, shown by `id8sub.dll`. Endprodukt: try in game; Legired: review the French, and listen to the 16 lines marked `doute` (also at the end of the sheet tab `monologues`) | both | to test |
-| Talk window with name and portrait for the race subtitles (2026-12-24), names and portraits in `traductions/portraits.tsv`. Endprodukt: try in game; Legired: check the French names, add `id8sub.pic` to the file list in `installateur/fabriquer.py` | both | to test |
+| Talk window with name and portrait for the race subtitles (2026-12-24), names and portraits in `traductions/portraits.tsv`. Endprodukt: try in game; Legired: check the French names, do NOT pack `id8sub.pic` in the public installer (it holds pictures of the game). To do: make it on the player's machine from their own .xaf; without it the subtitles are plain text as before | both | to test |
+| Merge of 2026-12-24: families changed by Legired drawn again for both languages; the English mastery table had "Lac Akina", back to "Lake Akina" (`famille_voiture.py`). The public installer of v1.0-en should be checked for this picture | Legired | open |
 
 ## Tools still to build
 | Tool | Who | Status |

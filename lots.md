@@ -164,6 +164,7 @@ Put in by `construire.py --monologues fait`. All 43 files are translated from th
 | Hardcoded `H:/outils-trad/...` paths in `fonds.py`, `famille_ouinon.py`, `efface_images.py`, `tri_images.py`, `style.py` (LaMa) | | libre |
 | Race subtitles (2026-12-21): the monologue lines are now drawn under the picture during the race (`outils/soustitres.py`, `id8sub.dll` beside the exe, game bubble font). Endprodukt: try in game, window and full screen; Legired: look over the tool. Sheet tab `subtitles`: size, position, duration etc. with verdict and comments (the wording stays in the tab `monologues`) | both | to test |
 | Passenger lines of the "make them faint" races (2026-12-24): Iketani, Mika, Natsuki, 107 lines that only exist as voices, `traductions/voix/syncope.tsv`, shown by `id8sub.dll`. Endprodukt: try in game; Legired: review the French, and listen to the 16 lines marked `doute` (also at the end of the sheet tab `monologues`) | both | to test |
+| Talk window with name and portrait for the race subtitles (2026-12-24), names and portraits in `traductions/portraits.tsv`. Endprodukt: try in game; Legired: check the French names, add `id8sub.pic` to the file list in `installateur/fabriquer.py` | both | to test |
 
 ## Tools still to build
 | Tool | Who | Status |

@@ -1,6 +1,6 @@
 """Subtitles of the race monologues (the game only plays the voice; the translated text is in the .mlg files put in by construire.py).
   python outils/soustitres.py dll      -> builds outils/soustitres/id8sub.dll from id8sub.c (llvm-mingw, i686; the built DLL is kept in git)
-  python outils/soustitres.py poser [en|fr] -> writes id8sub.dll, id8sub.fnt, id8sub.txt (passenger lines, from traductions/voix/) and (if missing) id8sub.ini beside the exe of the game copy (construire.py does it too)
+  python outils/soustitres.py poser [en|fr] -> writes id8sub.dll, id8sub.fnt, id8sub.txt (passenger lines, from traductions/voix/), id8sub.pic (names and portraits of the talk window) and (if missing) id8sub.ini beside the exe of the game copy (construire.py does it too)
   python outils/soustitres.py retirer  -> removes them
 How it works: see the top of outils/soustitres/id8sub.c. patch_exe (called by construire.py) makes the exe load id8sub.dll before
 anything else: a few bytes in a gap of the code (LoadLibraryA, then the normal start). Without the DLL the game starts as before.
@@ -51,15 +51,33 @@ def voix(langue):
             if not t.isascii(): raise SystemExit(l['id'] + ' : caractere non ASCII')
             out.append('%s\t%s\t%s\n' % (l['id'], l['ms'], t))
     return ''.join(out)
+def portraits(langue):
+    """traductions/portraits.tsv (voix = start of the voice names, portraits = numbers of KDS_rivalportrait, the usual one first,
+    101 and up = KDS_rivalportrait_EX_01...) -> id8sub.pic: names and portraits of the talk window. The pictures come from the .xaf: game data, never in git."""
+    F = images.fichiers_jp(('.efo',)); Q = []; P = {}
+    for l in csv.DictReader(open(os.path.join(R, 'traductions', 'portraits.tsv'), encoding='utf-8'), delimiter='\t'):
+        n = [int(x) for x in l['portraits'].split()]; v, t = l['voix'].encode('ascii'), l[langue].encode('ascii')
+        if len(v) > 15 or len(t) > 31 or not 0 < len(n) < 9: raise SystemExit('portraits.tsv : ' + l['voix'])
+        Q.append(struct.pack('<16s32s8i', v, t, *(n + [0] * (8 - len(n))))); P.update(dict.fromkeys(n))
+    for n in P:
+        m = 'KDS_rivalportrait_%s' % ('EX_%02d' % (n - 100) if n > 100 else '%02d' % n); c = [x for x in sorted(F) if os.path.basename(x).startswith(m + '_n_')]
+        if len(c) != 1: raise SystemExit(m + ' : %d files' % len(c))
+        d = images.lire(*F[c[0]]); t = max(tex.textures(d), key=lambda t: t['l'] * t['h'])
+        if t['fmt'] not in ('DXT5', 'RGBA32'): raise SystemExit(m + ' : ' + t['fmt'])
+        P[n] = (t['l'], t['h'], d[t['pos'] + 128:t['pos'] + 128 + (t['l'] * t['h'] * 4 if t['fmt'] == 'RGBA32' else ((t['l'] + 3) // 4) * ((t['h'] + 3) // 4) * 16)])
+    pos = 12 + 20 * len(P) + 80 * len(Q); T = b''
+    for n, (w, h, d) in P.items(): T += struct.pack('<5i', n, w, h, pos, len(d)); pos += len(d)
+    return struct.pack('<3i', 0x50384449, len(P), len(Q)) + T + b''.join(Q) + b''.join(d for _, _, d in P.values())
 def poser(langue='en'):
     if not os.path.exists(DLL): raise SystemExit('outils/soustitres/id8sub.dll missing: python outils/soustitres.py dll')
     shutil.copyfile(DLL, os.path.join(J, 'id8sub.dll')); open(os.path.join(J, 'id8sub.fnt'), 'wb').write(police())
     open(os.path.join(J, 'id8sub.txt'), 'w', encoding='ascii', newline='\n').write(voix(langue))
+    open(os.path.join(J, 'id8sub.pic'), 'wb').write(portraits(langue))
     ini = os.path.join(J, 'id8sub.ini')      # settings (size, position, colours): never overwrite the player's own
     if not os.path.exists(ini): shutil.copyfile(os.path.join(ICI, 'id8sub.ini'), ini)
-    return 'id8sub.dll + id8sub.fnt + id8sub.txt + id8sub.ini'
+    return 'id8sub.dll + id8sub.fnt + id8sub.txt + id8sub.pic + id8sub.ini'
 def retirer():
-    for f in ('id8sub.dll', 'id8sub.fnt', 'id8sub.txt', 'id8sub.ini'):
+    for f in ('id8sub.dll', 'id8sub.fnt', 'id8sub.txt', 'id8sub.pic', 'id8sub.ini'):
         p = os.path.join(J, f)
         if os.path.exists(p): os.remove(p)
 def dll():

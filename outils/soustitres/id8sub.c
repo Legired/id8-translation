@@ -1,10 +1,13 @@
 /* id8sub.dll: subtitles of the race monologues of Initial D Arcade Stage 8 Infinity (fan translation EN + FR).
-   Loaded by the exe at start (a few bytes put in by outils/soustitres.py). Three hooks:
+   Loaded by the exe at start (a few bytes put in by outils/soustitres.py). Four hooks:
    - the routine that starts a monologue line (0x779d93: the line is kept in object + 0x58c): we keep its text;
    - the routine that plays a passenger's voice in the "make them faint" races (0x6dc939: Iketani, Mika, Natsuki): the game
      has no text for these lines, so it is looked up by voice name in id8sub.txt (name TAB voice length in ms TAB text);
    - SwapBuffers (the exe's import table): just before the picture is shown, the text is drawn over it with OpenGL,
      so it works in a window and in full screen alike.
+   - the routine that loads the rival's face for the race screen (0x50f879): we keep the number of the portrait.
+   The text is shown in a talk window (translucent bar, speaker's name, portrait), drawn here; the portraits and the names come from
+   id8sub.pic, cut out of the game's own files by soustitres.py. window=0 in the settings gives the plain text.
    The letters come from the game's own bubble font (data/DEMO/balloon.rfo), cut out by soustitres.py into id8sub.fnt.
    Nothing is drawn outside a race: only a monologue line starts a subtitle, and it goes away after a few seconds.
    Settings: id8sub.ini beside the exe (size, position, width, colours...), read again when it changes.
@@ -17,9 +20,11 @@
 
 #define HOOK_LINE   0x779d93u   /* mov [esi+0x58c], eax ; mov dword [esi+0x590], 300 (16 bytes) */
 #define HOOK_VOIX   0x6dc939u   /* call [std::string::c_str] -> eax = voice name, just before it is played (6 bytes) */
+#define HOOK_FACE   0x50f879u   /* mov edx, [ebx+0x730] -> number of the rival's portrait (6 bytes) */
 #define IAT_SWAP    0xf29070u   /* gdi32!SwapBuffers in the exe's import table */
 static const unsigned char ORIG_LINE[16] = {0x89,0x86,0x8c,0x05,0,0, 0xc7,0x86,0x90,0x05,0,0, 0x2c,0x01,0,0};
 static const unsigned char ORIG_VOIX[6] = {0xff,0x15,0xc8,0x92,0xf2,0};
+static const unsigned char ORIG_FACE[6] = {0x8b,0x93,0x30,0x07,0,0};
 
 typedef BOOL (WINAPI *swap_t)(HDC);
 static swap_t swap_orig;
@@ -40,7 +45,36 @@ static int charger_police(void) {
     fclose(f); return 1;
 }
 
+/* ---- talk window: id8sub.pic = 'ID8P', number of portraits, number of speakers, the two tables, then the portraits (DXT5, or BGRA when the size is w * h * 4) */
+typedef struct { int num, w, h, pos, taille; } portrait;
+typedef struct { char voix[16], nom[32]; int num[8]; } parleur;      /* num: portraits of this speaker, the usual one first, 0 = end */
+static portrait *P; static parleur *Q; static int nP, nQ; static unsigned char *pics;
+static const parleur *qui; static int face;      /* who is talking, with which portrait (0 = none) */
+static GLuint tex_face, tex_points; static int face_tex;
+volatile int visage;                             /* portrait the game loaded for this race */
+
+static void charger_portraits(void) {
+    char p[MAX_PATH]; FILE *f; long n; int i, *hd; snprintf(p, sizeof p, "%sid8sub.pic", dossier); f = fopen(p, "rb"); if (!f) return;
+    fseek(f, 0, SEEK_END); n = ftell(f); fseek(f, 0, SEEK_SET);
+    if (n > 12 && n < 64000000 && (pics = (unsigned char *)malloc(n)) && fread(pics, 1, n, f) == (size_t)n) {
+        hd = (int *)pics;
+        if (hd[0] == 0x50384449 && hd[1] >= 0 && hd[1] < 1000 && hd[2] >= 0 && hd[2] < 1000 && 12 + hd[1] * (int)sizeof(portrait) + hd[2] * (int)sizeof(parleur) <= n) {
+            P = (portrait *)(pics + 12); Q = (parleur *)(P + hd[1]); nP = hd[1]; nQ = hd[2];
+            for (i = 0; i < nP; i++) if (P[i].pos < 0 || P[i].taille < 0 || P[i].pos > n - P[i].taille) nP = 0;
+        }
+    }
+    fclose(f);
+}
+/* voice name (ITSUKI_R080) -> speaker; the portrait of this race if it is one of theirs (clothes of the episode), else the usual one */
+static void chercher_parleur(const char *v) {
+    int i, j, v0 = visage; size_t k; qui = 0; face = 0; if (IsBadStringPtrA(v, 64)) return; k = strcspn(v, "_");
+    for (i = 0; i < nQ; i++) if (strlen(Q[i].voix) == k && !strncmp(Q[i].voix, v, k)) {
+        qui = &Q[i]; face = qui->num[0]; for (j = 0; j < 8 && qui->num[j]; j++) if (qui->num[j] == v0) face = v0; return;
+    }
+}
+
 /* ---- settings (id8sub.ini) */
+static struct { int fen; float f_pos, f_ech, f_texte, f_op, f_coul[3];} F;
 static struct { int on, lignes; float taille, pos, larg, larg_h, inter, contour, ombre; float coul[3], coul_c[3]; DWORD t0, t_lettre, t_max; } R;
 static FILETIME ini_t; static DWORD ini_vu;
 static float lire_f(const char *ini, const char *cle, float def) { char b[32]; GetPrivateProfileStringA("subtitles", cle, "", b, sizeof b, ini); return b[0] ? (float)atof(b) : def; }
@@ -57,11 +91,16 @@ static void reglages(void) {
     R.contour = lire_f(ini, "outline", 5) / 100; R.ombre = lire_f(ini, "shadow", 55) / 100;
     R.t0 = (DWORD)lire_f(ini, "time_base", 2200); R.t_lettre = (DWORD)lire_f(ini, "time_per_letter", 55); R.t_max = (DWORD)lire_f(ini, "time_max", 7500);
     lire_c(ini, "color", 0xFFFFFF, R.coul); lire_c(ini, "outline_color", 0x05050D, R.coul_c);
+    F.fen = (int)lire_f(ini, "window", 1); F.f_pos = lire_f(ini, "window_position", 65) / 100; F.f_ech = lire_f(ini, "window_size", 100) / 100;
+    F.f_texte = lire_f(ini, "window_text", 100) / 100; F.f_op = lire_f(ini, "window_opacity", 25) / 100; lire_c(ini, "window_color", 0xF2EED4, F.f_coul);
+    if (F.f_ech < 0.3f) F.f_ech = 0.3f; if (F.f_ech > 3) F.f_ech = 3; if (F.f_texte < 0.3f) F.f_texte = 0.3f; if (F.f_texte > 2) F.f_texte = 2;
     if (R.taille < 0.005f) R.taille = 0.005f; if (R.taille > 0.2f) R.taille = 0.2f; if (R.lignes < 1) R.lignes = 1; if (R.lignes > 7) R.lignes = 7;
     if (R.larg < 0.1f) R.larg = 0.1f; if (R.larg > 1) R.larg = 1; if (R.inter < 0.8f) R.inter = 0.8f;
 }
 
 /* ---- the line being shown */
+#define FENETRE (F.fen && qui)
+static DWORD temps(int n) { DWORD t = R.t0 + R.t_lettre * n; return t > R.t_max && !(FENETRE && n > 150) ? R.t_max : t; }      /* window: long texts go on page by page */
 static volatile LONG neuf; static char texte[600]; static DWORD debut, duree;
 
 void __stdcall nouvelle_ligne(const unsigned char *bloc) {
@@ -74,8 +113,9 @@ void __stdcall nouvelle_ligne(const unsigned char *bloc) {
         tmp[n++] = (t[i] == '\r') ? ' ' : (char)t[i];
     }
     if (!n) return;
+    chercher_parleur((const char *)t - 0x4c);
     tmp[n] = 0; memcpy(texte, tmp, n + 1);
-    duree = R.t0 + R.t_lettre * n; if (duree > R.t_max) duree = R.t_max;
+    duree = temps(n);
     debut = GetTickCount(); InterlockedExchange(&neuf, 1);
 }
 
@@ -109,8 +149,9 @@ void __stdcall nouvelle_voix(const char *nom) {
         if (*l != '\t') return;
         for (l++; *l && *l != '\n' && *l != '\r' && n < 599; l++) { if ((unsigned char)*l >= 0x80) return; tmp[n++] = *l; }
         if (!n) return;
+        chercher_parleur(nom);
         tmp[n] = 0; memcpy(texte, tmp, n + 1);
-        duree = R.t0 + R.t_lettre * n; if (duree > R.t_max) duree = R.t_max; if (duree < ms + 300) duree = ms + 300;      /* at least as long as the voice */
+        duree = temps(n); if (duree < ms + 300) duree = ms + 300;      /* at least as long as the voice */
         debut = GetTickCount(); return;
     }
 }
@@ -125,9 +166,13 @@ __attribute__((naked)) static void crochet_voix(void) {
         "ret\n\t");
 }
 
+/* in place of the move at 0x50f879: does it and keeps the number (moves only, flags untouched) */
+__attribute__((naked)) static void crochet_face(void) { __asm__ volatile("movl 0x730(%ebx), %edx\n\t" "movl %edx, _visage\n\t" "ret\n\t"); }
+
 /* ---- drawing */
 typedef void (APIENTRY *pf_uint)(GLuint); typedef void (APIENTRY *pf_enum_uint)(GLenum, GLuint); typedef void (APIENTRY *pf_enum)(GLenum);
 static pf_uint useProgram; static pf_enum_uint bindFb, bindBuf; static pf_enum activeTex, blendEq;
+typedef void (APIENTRY *pf_comp)(GLenum, GLint, GLenum, GLsizei, GLsizei, GLint, GLsizei, const void *); static pf_comp compTex;
 
 static void quad(const glyphe *g, float x, float y, float k) {
     float u0 = (float)g->x / fw, v0 = (float)g->y / fh, u1 = (float)(g->x + g->w) / fw, v1 = (float)(g->y + g->h) / fh;
@@ -137,20 +182,95 @@ static void quad(const glyphe *g, float x, float y, float k) {
 }
 static float largeur(const char *s, int n, float k) { float w = 0; int i; for (i = 0; i < n; i++) w += G[(unsigned char)s[i]].adv * k; return w; }
 
-static void dessiner(HDC dc) {
-    RECT r; HWND w = WindowFromDC(dc); float W, H, k, x, y, pas, larg; int i, nl = 0, deb[64], fin[64], d, o, prog = 0, fb = 0, at = 0, j0;
-    DWORD age = GetTickCount() - debut; float a;
-    if (!w || !GetClientRect(w, &r)) return; W = (float)(r.right - r.left); H = (float)(r.bottom - r.top); if (W < 64 || H < 64) return;
-    if (wglGetCurrentContext() != tex_ctx) tex = 0;      /* new context: the texture has to be made again */
-    if (!useProgram) { useProgram = (pf_uint)wglGetProcAddress("glUseProgram"); bindFb = (pf_enum_uint)wglGetProcAddress("glBindFramebufferEXT");
-                       bindBuf = (pf_enum_uint)wglGetProcAddress("glBindBufferARB"); activeTex = (pf_enum)wglGetProcAddress("glActiveTextureARB"); blendEq = (pf_enum)wglGetProcAddress("glBlendEquationEXT"); }
-    k = H * R.taille / ligne_h; pas = ligne_h * k * R.inter; larg = W * R.larg; if (R.larg_h > 0 && larg > H * R.larg_h) larg = H * R.larg_h;      /* ultra-wide: lines no wider than on 16:9 */
-    /* lines: break at '\n', then at spaces, at most larg wide */
-    for (i = 0, d = 0, o = -1; ; i++) {
+/* lines: break at '\n', then at spaces, at most larg wide */
+static int couper(float k, float larg, int *deb, int *fin) {
+    int i, nl = 0, d = 0, o = -1;
+    for (i = 0; ; i++) {
         char c = texte[i];
         if (c == ' ' || c == 0 || c == '\n') { if (largeur(texte + d, i - d, k) > larg && o > d) { deb[nl] = d; fin[nl++] = o; d = o + 1; if (nl == 63) break; } o = i; }
         if (c == 0 || c == '\n') { deb[nl] = d; fin[nl++] = i; d = i + 1; o = -1; if (c == 0 || nl == 63) break; }
     }
+    return nl;
+}
+/* one line of text with its outline (e wide), a little bolder than the font itself, x = left, y = base line; the font texture is bound */
+static void ecrire_ligne(const char *s, int n, float x, float y, float k, float e, const float *c, float a) {
+    static const float ox[12] = {1, .87f, .5f, 0, -.5f, -.87f, -1, -.87f, -.5f, 0, .5f, .87f}, oy[12] = {0, .5f, .87f, 1, .87f, .5f, 0, -.5f, -.87f, -1, -.87f, -.5f};
+    int pass, i, q; float x0 = x;
+    glBegin(GL_QUADS);
+    for (pass = 0; pass < 2; pass++) for (i = 0, x = x0, pass ? glColor4f(c[0], c[1], c[2], a) : glColor4f(R.coul_c[0], R.coul_c[1], R.coul_c[2], a); i < n; i++) {
+        const glyphe *g = &G[(unsigned char)s[i]];
+        if (g->w > 0) { if (pass) { quad(g, x - e * .16f, y, k); quad(g, x + e * .16f, y, k); } else for (q = 0; q < 12; q++) quad(g, x + ox[q] * e, y + oy[q] * e, k); }
+        x += g->adv * k;
+    }
+    glEnd();
+}
+/* The talk window. Measures in pixels of a 1920x1080 picture from the middle of the bar, scaled with the height of the picture. */
+static void fenetre(float W, float H, DWORD age) {
+    static const float bx[6] = {-534, -318, 330, 466, 510, 534}, ba[6] = {.2f, 1, 1, .5f, .2f, 0}, creme[3] = {1, 1, .85f};
+    float s = H / 1080 * F.f_ech, cx = W / 2, cy = H * F.f_pos, a = 1, k, kn, e, w, droite, gauche = -500, larg, m, pas, b, d;
+    int i, j, nl, deb[64], fin[64], p0[64], np, pg, n, c0; DWORD t, fait; const portrait *im = 0;
+    if (W < 1100 * s) s = W / 1100;                                   /* 4:3 and narrower */
+    if (age < 150) a = age / 150.f; else if (age + 150 > duree) a = duree > age ? (duree - age) / 150.f : 0;
+    cy += 100 * s * (1 - a);                                          /* comes up and goes down again */
+    for (i = 0; i < nP; i++) if (P[i].num == face) im = &P[i];
+    if (im && !compTex && im->taille != im->w * im->h * 4) im = 0;
+    droite = im ? 325 : 480;
+    /* bar, with fine dots */
+    if (!tex_points) {
+        unsigned char z[64]; memset(z, 255, 64); z[0 * 8 + 5] = z[0 * 8 + 6] = z[4 * 8 + 1] = z[4 * 8 + 2] = 200; glGenTextures(1, &tex_points); glBindTexture(GL_TEXTURE_2D, tex_points);
+        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_LINEAR); glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_LINEAR);
+        glTexImage2D(GL_TEXTURE_2D, 0, GL_LUMINANCE, 8, 8, 0, GL_LUMINANCE, GL_UNSIGNED_BYTE, z);
+    } else glBindTexture(GL_TEXTURE_2D, tex_points);
+    glBegin(GL_QUAD_STRIP);
+    for (i = 0; i < 6; i++) for (j = 0; j < 2; j++) {
+        b = bx[i] - (j && i > 2 && i < 5 ? 30 : 0); d = j ? 67 : -57; glColor4f(F.f_coul[0], F.f_coul[1], F.f_coul[2], ba[i] * F.f_op * a);
+        glTexCoord2f(b / 8, d / 8); glVertex2f(cx + b * s, cy + d * s);
+    }
+    glEnd();
+    /* portrait: stands on the lower edge of the bar, its sides (cut-off shoulders) fade out */
+    if (im) {
+        if (!tex_face || face_tex != im->num) {
+            if (!tex_face) glGenTextures(1, &tex_face); glBindTexture(GL_TEXTURE_2D, tex_face); face_tex = im->num;
+            glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_LINEAR); glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_LINEAR);
+            glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, 0x812F); glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, 0x812F);
+            if (im->taille == im->w * im->h * 4) glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA, im->w, im->h, 0, 0x80E1, GL_UNSIGNED_BYTE, pics + im->pos);
+            else compTex(GL_TEXTURE_2D, 0, 0x83F3, im->w, im->h, 0, im->taille, pics + im->pos);
+        } else glBindTexture(GL_TEXTURE_2D, tex_face);
+        for (i = 0; i < 4; i++) {
+            static const float u[5] = {0, .06f, .5f, .86f, 1}, f[5] = {0, 1, 1, 1, 0};
+            glBegin(GL_QUADS);
+            glColor4f(1, 1, 1, f[i] * a); glTexCoord2f(u[i], 0); glVertex2f(cx + (322 + 204 * u[i]) * s, cy - 137 * s); glTexCoord2f(u[i], 1); glVertex2f(cx + (322 + 204 * u[i]) * s, cy + 67 * s);
+            glColor4f(1, 1, 1, f[i + 1] * a); glTexCoord2f(u[i + 1], 1); glVertex2f(cx + (322 + 204 * u[i + 1]) * s, cy + 67 * s); glTexCoord2f(u[i + 1], 0); glVertex2f(cx + (322 + 204 * u[i + 1]) * s, cy - 137 * s);
+            glEnd();
+        }
+    }
+    /* name */
+    glBindTexture(GL_TEXTURE_2D, tex); m = G['T'].h > 0 ? G['T'].h : ligne_h * .7f;
+    kn = 19 * s / m; n = (int)strlen(qui->nom); w = largeur(qui->nom, n, kn); b = -290 * s - w / 2; if (b < gauche * s) b = gauche * s;
+    e = 2.6f * s; if (e < 1) e = 1;
+    ecrire_ligne(qui->nom, n, cx + b, cy - 61 * s, kn, e, creme, a);
+    /* text: at most three lines, a longer one is shown page by page, each as long as its share of the letters */
+    k = 24 * s * F.f_texte / m; larg = (droite - gauche) * s; pas = 36 * s * F.f_texte; nl = couper(k, larg, deb, fin);
+    for (i = 0, np = 0; i < nl; i++) if (!i || i - p0[np - 1] == 3 || (nl > 3 && texte[deb[i] - 1] == '\n')) p0[np++] = i;
+    p0[np] = nl; n = (int)strlen(texte); if (n < 1) n = 1;
+    for (pg = 0, fait = 0; pg < np - 1; pg++) { t = (DWORD)((float)duree * (deb[p0[pg + 1]] - deb[p0[pg]]) / n); if (age < fait + t) break; fait += t; }
+    c0 = p0[pg]; n = p0[pg + 1] - c0; for (i = c0, w = 0; i < c0 + n; i++) if (largeur(texte + deb[i], fin[i] - deb[i], k) > w) w = largeur(texte + deb[i], fin[i] - deb[i], k);
+    b = w / 2 > droite * s ? droite * s - w / 2 : 0;                  /* in the middle, or further left when it would touch the portrait */
+    e = 3 * s; if (e < 1) e = 1;
+    for (i = 0; i < n; i++)
+        ecrire_ligne(texte + deb[c0 + i], fin[c0 + i] - deb[c0 + i], cx + b - largeur(texte + deb[c0 + i], fin[c0 + i] - deb[c0 + i], k) / 2, cy + 5 * s + 12 * s * F.f_texte + (i - (n - 1) / 2.f) * pas, k, e, R.coul, a);
+}
+
+static void dessiner(HDC dc) {
+    RECT r; HWND w = WindowFromDC(dc); float W, H, k, x, y, pas, larg; int i, nl, deb[64], fin[64], prog = 0, fb = 0, at = 0, j0;
+    DWORD age = GetTickCount() - debut; float a;
+    if (!w || !GetClientRect(w, &r)) return; W = (float)(r.right - r.left); H = (float)(r.bottom - r.top); if (W < 64 || H < 64) return;
+    if (wglGetCurrentContext() != tex_ctx) tex = tex_face = tex_points = 0;      /* new context: the texture has to be made again */
+    if (!useProgram) { useProgram = (pf_uint)wglGetProcAddress("glUseProgram"); bindFb = (pf_enum_uint)wglGetProcAddress("glBindFramebufferEXT");
+                       bindBuf = (pf_enum_uint)wglGetProcAddress("glBindBufferARB"); activeTex = (pf_enum)wglGetProcAddress("glActiveTextureARB"); blendEq = (pf_enum)wglGetProcAddress("glBlendEquationEXT");
+                       compTex = (pf_comp)wglGetProcAddress("glCompressedTexImage2DARB"); if (!compTex) compTex = (pf_comp)wglGetProcAddress("glCompressedTexImage2D"); }
+    k = H * R.taille / ligne_h; pas = ligne_h * k * R.inter; larg = W * R.larg; if (R.larg_h > 0 && larg > H * R.larg_h) larg = H * R.larg_h;      /* ultra-wide: lines no wider than on 16:9 */
+    nl = couper(k, larg, deb, fin);
     a = age < 200 ? age / 200.f : (age > duree - 300 ? (duree - age) / 300.f : 1.f); if (a < 0) a = 0;
 
     glGetIntegerv(0x8B8D, &prog); glGetIntegerv(0x8CA6, &fb); glGetIntegerv(0x84E0, &at);
@@ -173,6 +293,8 @@ static void dessiner(HDC dc) {
         glTexImage2D(GL_TEXTURE_2D, 0, GL_ALPHA, fw, fh, 0, GL_ALPHA, GL_UNSIGNED_BYTE, pix); tex_ctx = wglGetCurrentContext();
     } else glBindTexture(GL_TEXTURE_2D, tex);
     glTexEnvi(GL_TEXTURE_ENV, GL_TEXTURE_ENV_MODE, GL_MODULATE);
+    if (FENETRE) fenetre(W, H, age);
+    else {
     j0 = nl > R.lignes ? nl - R.lignes : 0;      /* too long: the end of the text is what is being said now */
     glBegin(GL_QUADS);
     {   static const float ox[8] = {-1, 1, 0, 0, -.7f, .7f, -.7f, .7f}, oy[8] = {0, 0, -1, 1, -.7f, -.7f, .7f, .7f}; int pass, j;
@@ -196,6 +318,7 @@ static void dessiner(HDC dc) {
         }
     }
     glEnd();
+    }
     glMatrixMode(GL_TEXTURE); glPopMatrix(); glMatrixMode(GL_MODELVIEW); glPopMatrix(); glMatrixMode(GL_PROJECTION); glPopMatrix();
     glPopClientAttrib(); glPopAttrib();
     if (activeTex) activeTex(at ? at : 0x84C0); if (bindFb) bindFb(0x8D40, fb); if (useProgram) useProgram(prog);
@@ -226,6 +349,10 @@ BOOL WINAPI DllMain(HINSTANCE h, DWORD raison, LPVOID r) {
         if (!IsBadReadPtr((void *)HOOK_VOIX, 6) && !memcmp((void *)HOOK_VOIX, ORIG_VOIX, 6)) {
             charger_voix(); *(int *)(c + 1) = (int)((unsigned char *)crochet_voix - (unsigned char *)(HOOK_VOIX + 5));
             if (voix) ecrire((void *)HOOK_VOIX, c, 6);
+        }
+        charger_portraits();
+        if (nP && !IsBadReadPtr((void *)HOOK_FACE, 6) && !memcmp((void *)HOOK_FACE, ORIG_FACE, 6)) {
+            *(int *)(c + 1) = (int)((unsigned char *)crochet_face - (unsigned char *)(HOOK_FACE + 5)); ecrire((void *)HOOK_FACE, c, 6);
         }
     }
     return TRUE;

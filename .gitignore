@@ -10,5 +10,7 @@ config.json
 *.efo
 *.mlg
 *.dds
+*.dat
+*.zip
 __pycache__/
 *.pyc

@@ -6,6 +6,19 @@ Everything here is written from scratch. No code or translation is taken from ot
 
 **This repository contains no game data**: only our tools and our translations. Everyone works from their own copy of the game.
 
+## Play it: the installer
+**No game file and no .exe is shared.** The downloads in [Releases](../../releases) hold only the differences, the subtitle plugin and its font: the installer changes your own copy, including the .exe.
+
+1. Close the game, download the zip of your language (`InitialD8-EN.zip` or `InitialD8-FR.zip`) and unzip it.
+2. Copy the unzipped folder into the game folder (the one that contains `data`).
+3. Double-click `Install.bat` (French: `Installer.bat`). It takes a minute or two. `Uninstall.bat` (`Desinstaller.bat`) puts the original game back.
+
+You need the Japanese game (SBZZ) **with its update** (`data/ACROBATA_PATCH.xaf`) and its **decrypted** executable, under any name: 25,677,824 bytes (SHA-1 `b8177c07fee38e51ad9c4275fb9e6cf8a496a549`) or 25,673,728 bytes (SHA-1 `51cf31263d25126154afd5470cdf3652063bec7b`). About 1 GB of free space. The installer checks everything first and stops without changing anything if a file is not one it knows. Pictures of another patch in `data/ACROBATA` are set aside, and come back when you uninstall.
+
+**En français (paquet en préparation, les textes sont en cours de relecture) :** aucun .exe ni fichier du jeu n'est partagé, l'installateur modifie ton propre jeu. Dézippe `InitialD8-FR.zip`, copie le dossier dans celui du jeu (à côté de `data`) et double-clique sur `Installer.bat`. `Desinstaller.bat` remet le jeu d'origine. Il faut le jeu japonais avec sa mise à jour et un exécutable déchiffré.
+
+How the packages are built: `installateur/fabriquer.py` (differences between the original and the translated copy), then `installateur/paquets.py` (the zip).
+
 ## Setup
 1. Make a **copy** of the game somewhere (never work on a cabinet or a folder that syncs to one).
 2. Copy `config.example.json` to `config.json` and set `"jeu"` to that copy's folder. `config.json` stays local.

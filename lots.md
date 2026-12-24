@@ -36,51 +36,55 @@ Statuses: `libre` (free), `en cours` (in progress), `fait` (done, en+fr), `relu`
 ## Monologues (`traductions/monologues/`)
 Put in by `construire.py --monologues fait`. All 43 files are translated from the Japanese (9,747 lines `fait`, 15 `ignorer`), 2026-12-19. Some lines have an unsure meaning, see the open points.
 
+French review against the Japanese, 2026-12-22 (Legired's Claude): about 3,200 lines changed in 42 files (meaning, tone, person and gender agreement, typography, Gemma leftovers, accent-tool slips such as `4À-G`). Every change is logged in `travail/relecture_monologues.md` (local, `travail/` is not in git: ask Legired for it). Names made the same in all files: RedSuns, NightKids, SpeedStars, Team 246, Shinigami, and **Todo Juku** (as in the bubbles; was "Todo School" / "l'école Todo"). Cars are feminine (la FD, la Hachi-Roku), mountain courses are "parcours". English not reviewed.
+
+**Second voices (2026-12-22):** 329 lines of the `.mlg` files hold two voice+text blocks (an exchange, mostly in duos: MAKO/SAYUKI, NISEK/NISET, DEBU/MEGANE, also KAI, RYOSUKE...). `mlg.py` only read the first one, so the second texts were never extracted, and it never moved the offset of the second block, so **every package built before this date points 284 of these blocks at the wrong bytes** (rebuild before shipping). They now have the id `FILE.mlg:n.2` in the TSVs, translated from the Japanese into en and fr by Legired's Claude (status `fait`, note `seconde voix`): Endprodukt, please review the English.
+
 | Character | Who | Status | Date |
 |---|---|---|---|
-| BUNTA | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| DAIKI | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| DEBU | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| EVO5MAN | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| EVO6MAN | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| GOU | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| HOSHINO | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| IKEDA | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| IKETANI | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| ITSUKI | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| JOSHIMA | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| KAI | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| KAWAI | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| KEISUKE | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| KENJI | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| KENTA | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| KOBA | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| KUBO | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| KYOICHI | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| KYOKO | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| MAKO | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| MEGANE | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| MIKI | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| MINAGAWA | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| NAKAZATO | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| NISEK | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| NISET | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| NOBU | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| OKUYAMA | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| OMIYA | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| RIN | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| RYOSUKE | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| SAKAI | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| SAKAMOTO | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| SAYUKI | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| SEIJI | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| SHINGO | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| SHINIGAMI | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| SHINJI | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| TAKUMI | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| TOMO | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| TORU | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
-| WATARU | Endprodukt (Claude) | fait, Legired to review | 2026-12-19 |
+| BUNTA | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| DAIKI | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| DEBU | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| EVO5MAN | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| EVO6MAN | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| GOU | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| HOSHINO | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| IKEDA | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| IKETANI | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| ITSUKI | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| JOSHIMA | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| KAI | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| KAWAI | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| KEISUKE | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| KENJI | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| KENTA | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| KOBA | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| KUBO | Endprodukt (Claude) | fr relu par Legired (Claude), rien à changer (lignes `ignorer`) | 2026-12-22 |
+| KYOICHI | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| KYOKO | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| MAKO | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| MEGANE | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| MIKI | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| MINAGAWA | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| NAKAZATO | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| NISEK | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| NISET | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| NOBU | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| OKUYAMA | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| OMIYA | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| RIN | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| RYOSUKE | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| SAKAI | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| SAKAMOTO | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| SAYUKI | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| SEIJI | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| SHINGO | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| SHINIGAMI | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| SHINJI | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| TAKUMI | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| TOMO | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| TORU | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
+| WATARU | Endprodukt (Claude) | fr relu par Legired (Claude), en pas relu | 2026-12-22 |
 
 ## Images (`traductions/images/textures.tsv`, method in `docs/images.md`)
 | Family | Who | Status | Date |
@@ -108,6 +112,7 @@ Put in by `construire.py --monologues fait`. All 43 files are translated from th
 | images/continuer2 (continue screen, 11 buttons, redrawn without LaMa) | Endprodukt (Claude) | a valider (first draft, Legired to review) | 2026-12-19 |
 | images/reste3 (textures missing from the list: places, auras, meters, shop loading screens, rank dragons) | Endprodukt (Claude) | a valider (first draft, Legired to review) | 2026-12-19 |
 | images/reste4 (19 old Kanto, pass and crossing screens that were still Japanese in the sheet) | Endprodukt (Claude) | a valider (first draft, Legired to review) | 2026-12-19 |
+| images: FR review of all families (one word per Japanese term, see `glossaire.tsv`): MY SLOT / MY CHARA / MY FRAME = PROFIL / AVATAR / CADRE, stage = étape, licence = permis, TAG = DUO, DÉBLOQUÉ, DERNIER JOUR, ÉLITE / EXPERT / CONFIRMÉ, no more EVENT / TEAM / RUN; RivalSide leftover 開け removed (EN too); Todo Juku = école Todo in the FR monologues and bubbles | Legired (Claude) | fait, scripts changed, renders to check on the sheets | 2026-12-22 |
 
 ## Text layers that were missing from the project (found 2026-12-19)
 | Batch | What | Who | Status |
@@ -144,6 +149,8 @@ Put in by `construire.py --monologues fait`. All 43 files are translated from th
 | Glow and mask copies checked against their letters on 2026-12-19: several were too small (RANK UP! / AT RISK!, PRIZE WON!, FACE BUNTA!!, GAS ON!, 3 WINS IN A ROW!, PROMOTION / RELEGATION), now at the Japanese scale; soft masks are blurred like the Japanese ones. Sheets bilans, duels, recompenses, reste1 to reste3 sent again | Legired | open |
 | exe_000: `b31494` says "ton statut", all the other French menus say "votre" | Legired | open |
 | Seen in game in both languages: start-up, license, car select, missions, mode select, factory, shop, config, story episode 1, time attack, results, tuning, continue. Not seen: later episodes, monologues during a battle, Kanto Project, tag, national and store battles, events, ranking (most need a network or a card) | both | open |
+| Monologue lines still unsure after the French review: DEBU_STRIDE:12 (English "high-beam" is wrong, パッシング is the overtaking here: "My overtaking is top-tier too!!"?). EVO5MAN_PASSLEADER:0 is settled by its second voice (知らねえのか = "don't you know (about the roadwork)", en and fr fixed). The other lines of the old list are settled in French | both | open |
+| Left in Japanese in the pictures on purpose: logos, photos, number plates, manga sounds, tea cup, the kana keys of the name entry (they type kana) | Legired | to confirm |
 | Monologue lines with an unsure meaning: KENJI_BEHIND:65, KENJI_LEADER:61, MAKO_LEADER:101, SHINGO_BEHIND:25/58, NAKAZATO_LEADER:31, GOU_BEHIND:82, MINAGAWA_BEHIND:18, KAWAI_LEADER:0, KAWAI_TAKEN:9, HOSHINO_BEHIND:30, DEBU_STRIDE:12, TAKUMI_BEHIND:172/177, TORU_SCOREBEHINDMERGE:3, RYOSUKE_PASSLEADER:2/5, SHINJI_PASSBEHIND:0, IKETANI_BEHIND:25, MIKI_STRIDE:12, KAI_BEHIND:91, DAIKI_STRIDE:8, OKUYAMA_TAKEN:5, KEISUKE_LEADER:19, KEISUKE_BEHIND:35, TOMO_TAKEN:8 | Legired | open |
 | Left in Japanese in the pictures on purpose: logos, photos, number plates, manga sounds drawn into the story art (not the separate sound sprites of the race), tea cup, the kana keys of the name entry (they type kana) | Legired | to confirm |
 | Texts wider than their box: every data text (`traductions/donnees/`) was measured against the widest Japanese text of the same kind of box (NewRodin widths, 10 % tolerance, calibrated on the result bubble and the mission tiles seen in game) and about 150 were shortened in en and fr (area endings, tuning effects, part and shop labels, missions, Infinity titles). Not done: exe, exe16 and `.abr` texts, where the box is not known (titles of exe_021 to 024 and scenery names of exe_010 are the likeliest), rival and course names (proper names) | both | open |
@@ -162,6 +169,10 @@ Put in by `construire.py --monologues fait`. All 43 files are translated from th
 | A few lines of `traductions/exe/` have their columns shifted (status `gemma` or `ID circuit=%d"`) | | libre |
 | `ADVmain010_warning` (already English) and `ADVmain040_font` (font trademarks) are legal notices: left as they are | Legired | to confirm |
 | Hardcoded `H:/outils-trad/...` paths in `fonds.py`, `famille_ouinon.py`, `efface_images.py`, `tri_images.py`, `style.py` (LaMa) | | libre |
+| Monologues as race subtitles: drawn by Endprodukt's id8sub.dll (with id8sub.fnt / .ini); `construire.py` adds a LoadLibraryA("id8sub.dll") stub at the exe entry point. French accents through control codes 1 to 31 mapped in id8sub.fnt (`outils/sous_titres.py`, `outils/accents_fr.txt`). Built in `jeu-test` only. Seen in game 2026-12-22 (Legired's Claude, story ep 1 vs Itsuki, window mode): subtitles show, accents drawn ("J'ai un peu trop creusé l'écart, non ?"), placed low in the middle. Text is small and thin, hard to read on light road or sky: maybe a larger size or an outline in id8sub.ini / the DLL | both | open |
+| Rival talk before the race (AKK01_1B_001_001, `seqRivalTalk`): no bubble seen in `jeu-test` over two runs (once a dark grey box for 1 to 3 s). Legired looked at the screenshots 2026-12-22: nothing wrong. Result bubble after the race reads well | Legired | done |
+| `donnees.py poser --langue fr` stops on a UnicodeDecodeError | | libre |
+| `extraire.py` rewrote Endprodukt's exe TSVs (reverted); `construire.py` now pairs lines by id. Please look over it | Endprodukt | open |
 | Race subtitles (2026-12-21): the monologue lines are now drawn under the picture during the race (`outils/soustitres.py`, `id8sub.dll` beside the exe, game bubble font). Endprodukt: try in game, window and full screen; Legired: look over the tool. Sheet tab `subtitles`: size, position, duration etc. with verdict and comments (the wording stays in the tab `monologues`) | both | to test |
 | Passenger lines of the "make them faint" races (2026-12-24): Iketani, Mika, Natsuki, 107 lines that only exist as voices, `traductions/voix/syncope.tsv`, shown by `id8sub.dll`. Endprodukt: try in game; Legired: review the French, and listen to the 16 lines marked `doute` (also at the end of the sheet tab `monologues`) | both | to test |
 | Talk window with name and portrait for the race subtitles (2026-12-24), names and portraits in `traductions/portraits.tsv`. Endprodukt: try in game; Legired: check the French names, add `id8sub.pic` to the file list in `installateur/fabriquer.py` | both | to test |
@@ -169,5 +180,5 @@ Put in by `construire.py --monologues fait`. All 43 files are translated from th
 ## Tools still to build
 | Tool | Who | Status |
 |---|---|---|
-| Font: check glyphs, accents via remapping (optional) | | libre |
+| Font: check glyphs, accents via remapping (optional) | Legired (Claude) | fait for the monologue subtitles (`sous_titres.py`), not for the game font |
 | In-game check of monologues | | libre |

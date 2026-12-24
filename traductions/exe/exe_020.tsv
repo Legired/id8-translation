@@ -17,12 +17,12 @@ bf2568			ignorer
 bf2590			ignorer	
 bf267c	Racer Class	Classe Pilote	fait	
 bf268c	None	Aucun	fait	
-bf2694	Promotion Match	Match de promotion	fait	
-bf269c	Relegation Match	Match de relegation	fait	
+bf2694	Promotion Match	Promotion	fait	
+bf269c	Relegation Match	Relegation	fait	
 bf48a4			ignorer	
 bf4d1c	Missing resource (%s).	Ressource manquante (%s).	fait	
 bf5154	Sports catalyst	Catalyseur sport	fait	
-bf5164	Sports catalyst owned	Catalyseur sport possede	fait	
+bf5164	Sports catalyst owned	Catalyseur obtenu	fait	
 bf5178	Sports catalyst	Catalyseur sport	fait	
 bf5188	Sports catalyst owned	Catalyseur sport possede	fait	
 bf57a8	Sapporo	Sapporo	fait	
@@ -143,9 +143,9 @@ c28880			ignorer
 c4b2ac	%sCleared TeamSide Ep. %d!	%sTeamSide episode %d fini !	fait	
 c4b2cc	%sCleared RivalSide!	%sRivalSide termine !	fait	
 c4b2ec	Got the Soaring Aura!%s	Aura Envol obtenue !%s	fait	
-c4b308	National Battle:%s %d wins!	Duel national :%s %d victoires !	fait	
-c4b320	National Battle:%s %d in a row!	Duel national :%s serie de %d !	fait	
-c4b338	Store Battle:%s %d plays!	Duel en salle :%s %d parties !	fait	
+c4b308	National Battle:%s %d wins!	National :%s %d victoires !	fait	
+c4b320	National Battle:%s %d in a row!	National :%s serie de %d !	fait	
+c4b338	Store Battle:%s %d plays!	En salle :%s %d parties !	fait	
 c4b354	Store Battle:%s %d in a row!	Duel en salle :%s serie de %d !	fait	
 c4b36c	Time Attack: %s on all courses!	Time Attack : %s partout !	fait	
 c4b390	%sBecame a SPECIALIST!	%sSPECIALIST obtenu !	fait	
@@ -182,38 +182,38 @@ c4b850	Hachi-Roku	Hachi-Roku	fait
 c4b868	Impreza	Impreza	fait	
 c4b878	Lan Evo	Lan Evo	fait	
 c4b89c	Rotary car	Voiture a rotatif	fait	
-c4b8b8	World's Fastest CCW (Lake Akina)	Roi mondial antihoraire (Lake Akina)	fait	
+c4b8b8	World's Fastest CCW (Lake Akina)	Roi gauche (Lac Akina)	fait	
 c4b8d0	World's Fastest CCW (Usui)	Roi mondial antihoraire (Usui)	fait	
 c4b8e8	World's Fastest DH (Myogi)	Roi mondial descente (Myogi)	fait	
-c4b908	World's Fastest DH (Akagi)	Roi mondial descente (Akagi)	fait	
-c4b928	World's Fastest DH (Akina)	Roi mondial descente (Akina)	fait	
-c4b948	World's Fastest DH (Irohazaka)	Roi mondial descente (Irohazaka)	fait	
-c4b968	World's Fastest DH (Hakone)	Roi mondial descente (Hakone)	fait	
-c4b988	World's Fastest DH (Tsukuba)	Roi mondial descente (Tsukuba)	fait	
-c4b9a8	World's Fastest DH (Sadamine)	Roi mondial descente (Sadamine)	fait	
-c4b9c8	World's Fastest DH (Tsuchisaka)	Roi mondial descente (Tsuchisaka)	fait	
-c4b9e8	World's Fastest DH (Momiji Line)	Roi mondial descente (Momiji Line)	fait	
-c4ba08	World's Fastest DH (Happogahara)	Roi mondial descente (Happogahara)	fait	
-c4ba28	World's Fastest DH (Nanamagari)	Roi mondial descente (Nanamagari)	fait	
-c4ba48	World's Fastest DH (Nagao)	Roi mondial descente (Nagao)	fait	
-c4ba68	World's Fastest DH (Tsubaki Line)	Roi mondial descente (Tsubaki Line)	fait	
-c4ba88	World's Fastest DH (Akina Snow)	Roi mondial descente (Akina Snow)	fait	
-c4baa8	World's Fastest CW (Lake Akina)	Roi mondial horaire (Lake Akina)	fait	
+c4b908	World's Fastest DH (Akagi)	Roi descente (Akagi)	fait	
+c4b928	World's Fastest DH (Akina)	Roi descente (Akina)	fait	
+c4b948	World's Fastest DH (Irohazaka)	Roi descente (Irohazaka)	fait	
+c4b968	World's Fastest DH (Hakone)	Roi descente (Hakone)	fait	
+c4b988	World's Fastest DH (Tsukuba)	Roi descente (Tsukuba)	fait	
+c4b9a8	World's Fastest DH (Sadamine)	Roi descente (Sadamine)	fait	
+c4b9c8	World's Fastest DH (Tsuchisaka)	Roi descente (Tsuchisaka)	fait	
+c4b9e8	World's Fastest DH (Momiji Line)	Roi descente (Momiji)	fait	
+c4ba08	World's Fastest DH (Happogahara)	Roi descente (Happogahara)	fait	
+c4ba28	World's Fastest DH (Nanamagari)	Roi descente (Nanamagari)	fait	
+c4ba48	World's Fastest DH (Nagao)	Roi descente (Nagao)	fait	
+c4ba68	World's Fastest DH (Tsubaki Line)	Roi descente (Tsubaki)	fait	
+c4ba88	World's Fastest DH (Akina Snow)	Roi descente (Akina neige)	fait	
+c4baa8	World's Fastest CW (Lake Akina)	Roi droite (Lac Akina)	fait	
 c4bac0	World's Fastest CW (Usui)	Roi mondial horaire (Usui)	fait	
-c4bad8	World's Fastest HC (Myogi)	Roi mondial montee (Myogi)	fait	
-c4baf8	World's Fastest HC (Akagi)	Roi mondial montee (Akagi)	fait	
-c4bb18	World's Fastest HC (Akina)	Roi mondial montee (Akina)	fait	
-c4bb38	World's Fastest HC (Irohazaka)	Roi mondial montee (Irohazaka)	fait	
-c4bb58	World's Fastest HC (Hakone)	Roi mondial montee (Hakone)	fait	
-c4bb78	World's Fastest HC (Tsukuba)	Roi mondial montee (Tsukuba)	fait	
-c4bb98	World's Fastest HC (Sadamine)	Roi mondial montee (Sadamine)	fait	
-c4bbb8	World's Fastest HC (Tsuchisaka)	Roi mondial montee (Tsuchisaka)	fait	
-c4bbd8	World's Fastest HC (Momiji Line)	Roi mondial montee (Momiji Line)	fait	
-c4bbf8	World's Fastest HC (Happogahara)	Roi mondial montee (Happogahara)	fait	
-c4bc18	World's Fastest HC (Nanamagari)	Roi mondial montee (Nanamagari)	fait	
-c4bc38	World's Fastest HC (Nagao)	Roi mondial montee (Nagao)	fait	
-c4bc58	World's Fastest HC (Tsubaki Line)	Roi mondial montee (Tsubaki Line)	fait	
-c4bc78	World's Fastest HC (Akina Snow)	Roi mondial montee (Akina Snow)	fait	
+c4bad8	World's Fastest HC (Myogi)	Roi montee (Myogi)	fait	
+c4baf8	World's Fastest HC (Akagi)	Roi montee (Akagi)	fait	
+c4bb18	World's Fastest HC (Akina)	Roi montee (Akina)	fait	
+c4bb38	World's Fastest HC (Irohazaka)	Roi montee (Irohazaka)	fait	
+c4bb58	World's Fastest HC (Hakone)	Roi montee (Hakone)	fait	
+c4bb78	World's Fastest HC (Tsukuba)	Roi montee (Tsukuba)	fait	
+c4bb98	World's Fastest HC (Sadamine)	Roi montee (Sadamine)	fait	
+c4bbb8	World's Fastest HC (Tsuchisaka)	Roi montee (Tsuchisaka)	fait	
+c4bbd8	World's Fastest HC (Momiji Line)	Roi montee (Momiji)	fait	
+c4bbf8	World's Fastest HC (Happogahara)	Roi montee (Happogahara)	fait	
+c4bc18	World's Fastest HC (Nanamagari)	Roi montee (Nanamagari)	fait	
+c4bc38	World's Fastest HC (Nagao)	Roi montee (Nagao)	fait	
+c4bc58	World's Fastest HC (Tsubaki Line)	Roi montee (Tsubaki)	fait	
+c4bc78	World's Fastest HC (Akina Snow)	Roi montee (Akina neige)	fait	
 c4bc98	I Played Initial D 7	J'ai joue a Initial D 7	fait	
 c4bcb0	Experienced Racer	Pilote experimente	fait	
 c4bcc0	Veteran Racer	Pilote aguerri	fait	
@@ -226,18 +226,18 @@ c4bd1c	Owner of Vast Wealth	Detenteur d'une fortune	fait
 c4bd30	Majestic	Majestueux	fait	
 c4bd54	Racer Debut	Debuts de pilote	fait	
 c4bd64	Fainted in 3 Corners	Evanoui en 3 virages	fait	
-c4bd7c	Fastest on Mt. Akina	Le plus rapide du mont Akina	fait	
-c4bd88	Master of Weight Transfer	As du transfert de charge	fait	
+c4bd7c	Fastest on Mt. Akina	Roi du mont Akina	fait	
+c4bd88	Master of Weight Transfer	As du transfert	fait	
 c4bd98	Challenging All of Kanto	A l'assaut du Kanto	fait	
-c4bda8	Totally Insane Mode	Mode completement fou	fait	
-c4bdc0	I Don't Mind the Rain	La pluie ne me gene pas	fait	
+c4bda8	Totally Insane Mode	Mode totalement fou	fait	
+c4bdc0	I Don't Mind the Rain	La pluie, sans souci	fait	
 c4bdd8	TA Performer	Performeur TA	fait	
 c4bdec	Lone Spirit	Esprit solitaire	fait	
-c4be00	Rule-Breaking Local Run	Conduite locale hors regles	fait	
+c4be00	Rule-Breaking Local Run	Pilotage local interdit	fait	
 c4be18	Storming the Nation!!	A l'assaut du pays !!	fait	
 c4be34	Fickle Joker	Joker capricieux	fait	
 c4be4c	Farewell Ritual	Rituel d'adieu	fait	
-c4be5c	Invincible Fighter Jet	Avion de chasse invincible	fait	
+c4be5c	Invincible Fighter Jet	Chasseur invincible	fait	
 c4be6c	Battle of Motivation	Duel de motivation	fait	
 c4be84	Cocky Racer	Pilote frimeur	fait	
 c4be94	One-Handed Steering	Volant a une main	fait	
@@ -248,4 +248,4 @@ c4bee0	Mind of Zero	L'esprit zero	fait
 c4bef0	Pure Raw Talent	Talent a l'etat brut	fait	
 c4befc	Craftsman of the Pass	Artisan du col	fait	
 c4bf08	Conqueror of the Snow	Maitre de la neige	fait	
-c4bf18	R of the Undefeated Myth	Le R du mythe invaincu	fait	
+c4bf18	R of the Undefeated Myth	La R invaincue	fait	

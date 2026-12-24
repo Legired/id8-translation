@@ -11,8 +11,8 @@ baf7cc			ignorer
 baf7dc			ignorer	
 baf7e8			ignorer	
 baf7f8			ignorer	
-bafc3c	Body-integrated large resin bumper	Grand pare-chocs resine integre	fait	
-bafc5c	Body-integrated large resin bumper	Grand pare-chocs resine integre	fait	
+bafc3c	Body-integrated large resin bumper	Grand pare-chocs resine	fait	
+bafc5c	Body-integrated large resin bumper	Grand pare-chocs resine	fait	
 bafee4			ignorer	
 baff10			ignorer	
 bb02e0	Reverse	Inverse	fait	
@@ -201,8 +201,8 @@ bed024	All Routes	Tous les sens	fait
 bed030	Random	Aleatoire	fait	
 bed03c	Conquest	Conquete	fait	
 bed044	Qualifier	Qualification	fait	
-bed04c	Regional Qualifier	Qualif. regionale	fait	
-bed058	National Qualifier	Qualif. nationale	fait	
+bed04c	Regional Qualifier	Regionale	fait	
+bed058	National Qualifier	Nationale	fait	
 bed064	Fastest	Plus rapide	fait	
 bed06c	Strongest	Plus fort	fait	
 bed074	Champion	Champion	fait	
@@ -211,12 +211,12 @@ bed084	Champion	Champion	fait
 bed094	Ace	As	fait	
 bed09c	Time	Temps	fait	
 bed0a4	Drift	Drift	fait	
-bed0b0	Drift Contest	Concours de drift	fait	
+bed0b0	Drift Contest	Defi drift	fait	
 bed0bc	Time Attack	Time Attack	fait	
 bed0cc	Ranking	Classement	fait	
 bed0d8	Blazing	Fulgurant	fait	
 bed0e0	Super Fast	Ultra rapide	fait	
-bed0e8	Hard Race	Course acharnee	fait	
+bed0e8	Hard Race	Course folle	fait	
 bed0f0	Drift King	Drift King	fait	
 bed100	Time Attack	Time Attack	fait	
 bed110	Battle	Duel	fait	

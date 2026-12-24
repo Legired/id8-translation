@@ -51,7 +51,7 @@ TEXTES = {
     C + 'adv_cardnouse': (carte, {'en': ([[('Initial D licenses cannot', L1), ('be used right now.', L2)]],),
                                   'fr': ([[('Les permis Initial D sont', L1), ('inutilisables actuellement.', L2)]],)}),
     C + 'adv_cardnoresponse': (carte, {'en': ([[('Initial D licenses cannot', L1), ('be used right now.', L2)], [('The card reader is not responding', (76, 86))], [('Call the staff.', (93, 116))]],),
-                                       'fr': ([[('Les permis Initial D sont', L1), ('inutilisables actuellement.', L2)], [('Le lecteur de cartes ne répond pas', (76, 86))], [('Appelez le staff.', (93, 116))]],)}),
+                                       'fr': ([[('Les permis Initial D sont', L1), ('inutilisables actuellement.', L2)], [('Le lecteur de cartes ne répond pas', (76, 86))], [('Appelez le personnel.', (93, 116))]],)}),
     # the game writes the minutes in the gap (x 36-66): it must stay where it is
     C + 'adv_close0': (bandeau, {'en': ([('In', 12, 34), ('min, license use and issuing will end.', 68, 418)], 426),
                                  'fr': ([('Dans', 6, 34), ('min, fin des permis (usage et délivrance).', 68, 418)], 426)}),

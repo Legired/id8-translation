@@ -138,13 +138,13 @@ babb20			ignorer
 babb50			ignorer	
 babb64			ignorer	
 babb70			ignorer	
-bacf88	Body-integrated large resin bumper	Grand pare-chocs resine integre	fait	
-bacfa8	Body-integrated large resin bumper	Grand pare-chocs resine integre	fait	
+bacf88	Body-integrated large resin bumper	Grand pare-chocs resine	fait	
+bacfa8	Body-integrated large resin bumper	Grand pare-chocs resine	fait	
 bad240			ignorer	debogage (auto)
 bad2c4	Ejecting card	Ejection de la carte	fait	
 bad2d8	Please wait	Veuillez patienter	fait	
 bad2f0	No card inserted	Aucune carte inseree	fait	
-bad30c	Please insert your card	Veuillez inserer votre carte	fait	
+bad30c	Please insert your card	Inserez votre carte	fait	
 bad328			ignorer	debogage (auto)
 bad344	Please wait	Veuillez patienter	fait	
 bad35c			ignorer	debogage (auto)

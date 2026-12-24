@@ -30,7 +30,9 @@ print('exe', exe.injecter(src, EXE, trad))
 M = os.path.join(J, 'data', 'MONOLOGUE')
 for i, f in enumerate(sorted(os.listdir(M))):
     p = os.path.join(M, f); s = sauver(p); r = mlg.lire(s)
-    for n, x in enumerate(r): x['texte'] = 'M%d.%d' % (i, n)
+    for n, x in enumerate(r):
+        x['texte'] = 'M%d.%d' % (i, n)
+        for b, y in enumerate(x['suite']): y['texte'] = 'M%d.%d.%d' % (i, n, b + 2)
     mlg.ecrire(p, r)
 print('monologues', len(os.listdir(M)))
 # 3. ecran d'avertissement

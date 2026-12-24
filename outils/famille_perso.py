@@ -72,11 +72,11 @@ def pieces(im, mot):
         z = (x - 1, 136, x + 20, 162); efface(e, z); m = ac.cadrer(ac.rodin(mot, 12, 0.2), 17, 0.5); m = sur(e.size, m, x, 156 - m.height); e.alpha_composite(ac.ombre(m, 1, 1, 0.9, 1, 1) if c else couche(ac.ombre(m, 2, 1, 1.0).getchannel('A'), (255, 255, 255))); e.alpha_composite(couche(m, c or (255, 255, 255)))
     return e
 R = {'LICnewc020_advertising_license_a_D8': (pub, ('MORE FUN WITH A LICENSE!', 'INITIAL D LICENSE', 'BONUS!', 'Free continue ticket!', ('Save the car', 'and character', 'you just used!')),
-                                             ('PERMIS = PLUS DE FUN !', 'PERMIS INITIAL D', 'BONUS !', 'Un ticket continue offert !', ('Garde la voiture', 'et le perso de', 'cette partie !'))),
+                                             ('PERMIS = PLUS DE FUN !', 'PERMIS INITIAL D', 'BONUS !', 'Un ticket continue offert !', ('Garde la voiture', "et l'avatar de", 'cette partie !'))),
      'CMN_image_ticket_n_D8': (ticket, 'Valid until:', 'Expire le :'),
      'LIC_panel_mychara_a_D8': (perso, ('BOY', 'GIRL'), ('LUI', 'ELLE')),
      'LICnewc040_explanation_a_D8': (aide, (('ARROWS', 'to select,'), ('START', 'to confirm')), (('FLÈCHES', 'pour choisir,'), ('START', 'pour valider'))),
-     'CMN_inst_n_D8': (touches, ('SELECT', 'OK', 'NEXT', 'BACK', 'CATEGORY', 'PARTS', 'VIEW', 'MODES', 'ON/OFF', 'MAKER', 'CAR', '', 'TEAM', 'STAGE'), ('CHOIX', 'OK', 'SUITE', 'RETOUR', 'CATÉGORIE', 'PIÈCES', 'VUE', 'MODES', 'ON/OFF', 'MARQUE', 'MODÈLE', '', 'ÉQUIPE', 'STAGE')),
+     'CMN_inst_n_D8': (touches, ('SELECT', 'OK', 'NEXT', 'BACK', 'CATEGORY', 'PARTS', 'VIEW', 'MODES', 'ON/OFF', 'MAKER', 'CAR', '', 'TEAM', 'STAGE'), ('CHOIX', 'OK', 'SUITE', 'RETOUR', 'CATÉGORIE', 'PIÈCES', 'VUE', 'MODES', 'ON/OFF', 'MARQUE', 'MODÈLE', '', 'ÉQUIPE', 'ÉTAPE')),
      'CMN_inst_n_D7': (touches7, ('SELECT', 'OK', 'NEXT', 'VIEW', 'CATEGORY', 'PARTS', 'MODES'), ('CHOIX', 'OK', 'SUITE', 'VUE', 'CATÉGORIE', 'PIÈCES', 'MODES')),
      'CMN_point_n_D8': (pieces, 'pcs', 'pcs')}
 if __name__ == '__main__': ac.produire(R, 'perso')

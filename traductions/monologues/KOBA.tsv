@@ -1,65 +1,68 @@
 id	en	fr	statut	note
-KOBA_BEHIND.mlg:0	Looks fast... you've got a real impressive aura.	T'as l'air rapide... tu degages une sacree aura.	fait	
-KOBA_BEHIND.mlg:1	I'm gonna take my time and see what you're really made of.	Je vais bien te montrer ce que tu as vraiment dans le ventre.	fait	
+KOBA_BEHIND.mlg:0	Looks fast... you've got a real impressive aura.	T'as l'air rapide... tu dégages une sacrée aura.	fait	
+KOBA_BEHIND.mlg:1	I'm gonna take my time and see what you're really made of.	Je vais bien observer ce que tu as dans le ventre.	fait	
 KOBA_BEHIND.mlg:2	I'll keep an eye on things for a bit...	Je vais rester en observation...	fait	
-KOBA_BEHIND.mlg:3	Against a 2WD, they won't shake me off right away...	Face a une deux roues motrices, on ne se fait pas larguer d'un coup...	fait	
-KOBA_BEHIND.mlg:4	It's got some decent intimidation, but... it's still lacking something.	Il y a une certaine presence, mais... ca manque encore d'un petit quelque chose.	fait	
-KOBA_BEHIND.mlg:5	That efficient driving... it's so damn clinical, it really gets on my nerves.	Cette conduite si epuree... on dirait vraiment un pro, ca m'insupporte !	fait	
-KOBA_BEHIND.mlg:6	His footwork is impressive, even on the high-speed sections...	Il a un sacre jeu de jambes dans les sections rapides...	fait	
+KOBA_BEHIND.mlg:3	Against a 2WD, they won't shake me off right away...	Face à une deux roues motrices, je ne risque pas de me faire larguer d'un coup...	fait	
+KOBA_BEHIND.mlg:4	It's got some decent intimidation, but... it's still lacking something.	Il y a une certaine présence, mais... ça manque encore d'un petit quelque chose.	fait	
+KOBA_BEHIND.mlg:5	That efficient driving... it's so damn clinical, it really gets on my nerves.	Cette conduite si épurée... on dirait vraiment un pro, ça m'insupporte !	fait	
+KOBA_BEHIND.mlg:6	His footwork is impressive, even on the high-speed sections...	Il a un sacré jeu de jambes dans les sections rapides, forcément...	fait	
 KOBA_BEHIND.mlg:7	Not bad at all.	C'est pas mal du tout.	fait	
 KOBA_BEHIND.mlg:8	That's a well-built car...	Elle est bien foutue, ta caisse...	fait	
 KOBA_BEHIND.mlg:9	That was impressive...	Impressionnant...	fait	
-KOBA_BEHIND.mlg:10	In this section, I have enough breathing room to size up my opponent's car.	Dans ce secteur, j'ai assez de marge pour evaluer la puissance de ta voiture.	fait	
+KOBA_BEHIND.mlg:10	In this section, I have enough breathing room to size up my opponent's car.	Dans ce secteur, j'ai assez de marge pour évaluer la puissance de ta voiture.	fait	
 KOBA_BEHIND.mlg:11	Keep the distance... not too close, but not too far...	Garder une distance ni trop proche, ni trop loin...	fait	
-KOBA_BEHIND.mlg:12	I can tell you're hesitating just by watching from behind.	En te regardant par l'arriere, je vois bien que tu hesites.	fait	
-KOBA_BEHIND.mlg:13	Most cars flaunt their power with those tail-swinging dances... but...	La plupart des voitures etalent leur puissance en balancant l'arriere comme des danseuses... mais...	fait	
-KOBA_BEHIND.mlg:14	It's nothing special... Not with technique like that.	C'est vraiment derisoire... avec une technique pareille.	fait	
-KOBA_BEHIND.mlg:15	Whoa... you don't see a hill climb this sharp very often...	Ho... On ne voit pas souvent une montee aussi tranchante que ca...	fait	
-KOBA_BEHIND.mlg:16	I guess you're as good as they say...	Comme prevu... on dirait bien.	fait	
+KOBA_BEHIND.mlg:12	I can tell you're hesitating just by watching from behind.	En te regardant par l'arrière, je vois bien que tu hésites.	fait	
+KOBA_BEHIND.mlg:13	Most cars flaunt their power with those tail-swinging dances... but...	La plupart des voitures croient étaler leur puissance en se dandinant de l'arrière... mais...	fait	
+KOBA_BEHIND.mlg:13.2	If you ask me, that's just plain stupid!!	Si tu veux mon avis, c'est juste débile !!	fait	seconde voix, Claude (Legired) 2026-12-22
+KOBA_BEHIND.mlg:14	It's nothing special... Not with technique like that.	C'est vraiment dérisoire... avec une technique pareille.	fait	
+KOBA_BEHIND.mlg:15	Whoa... you don't see a hill climb this sharp very often...	Ho... On ne voit pas souvent une montée aussi tranchante que ça...	fait	
+KOBA_BEHIND.mlg:16	I guess you're as good as they say...	Comme on pouvait s'y attendre... on dirait.	fait	
+KOBA_BEHIND.mlg:16.2	But... something's off...	Mais... il y a un truc qui cloche...	fait	seconde voix, Claude (Legired) 2026-12-22
 KOBA_BEHIND.mlg:17	What is this feeling...? Something's missing...!!	C'est quoi ce sentiment... ? Il manque quelque chose... !!	fait	
-KOBA_BEHIND.mlg:18	It's true that the more refined your driving becomes, the more understated it gets...	C'est vrai qu'une conduite, plus elle devient raffinee, plus elle en devient sobre...	fait	
+KOBA_BEHIND.mlg:18	It's true that the more refined your driving becomes, the more understated it gets...	C'est vrai qu'une conduite, plus elle devient raffinée, plus elle en devient sobre...	fait	
+KOBA_BEHIND.mlg:18.2	I just don't like how he only drives the way the car wants...	Ce qui me déplaît, c'est qu'il se contente de suivre sa voiture...	fait	seconde voix, Claude (Legired) 2026-12-22
 KOBA_BEHIND.mlg:19	You're definitely fast, but you're boring as hell!!	C'est vrai que tu es rapide, mais c'est d'un ennui !	fait	
-KOBA_BEHIND.mlg:20	You're so clever it's anticlimactic!!	Tu es trop malin... ca en devient decevant !!	fait	
-KOBA_BEHIND.mlg:21	It's time to settle this.	C'est l'heure de passer aux choses serieuses.	fait	
-KOBA_BEHIND.mlg:22	I'm not in the mood to admit that so easily...	Je n'ai aucune envie de l'admettre honnetement...	fait	
-KOBA_BEHIND.mlg:23	It's coming from somewhere... but where...!?	Ca va arriver quelque part... mais ou... !?	fait	
-KOBA_BEHIND.mlg:24	Where is he... damn it, where is he coming from...!?	Ou est-il... Merde, d'ou il sort... !?	fait	
-KOBA_BEHIND.mlg:25	I'll make sure to crush your plans... once and for all!!	Ton plan... je vais absolument le faire echouer !!	fait	
-KOBA_BEHIND.mlg:26	It should be around here... Is he coming...!?	Ca doit etre par ici... Il arrive... !?	fait	
-KOBA_BEHIND.mlg:27	He's here...!? Is he speeding up!? No... he isn't.	T'es la... !? Et l'acceleration !? Non... il n'y a rien.	fait	
+KOBA_BEHIND.mlg:20	You're so clever it's anticlimactic!!	Tu es trop malin... ça en devient décevant !!	fait	
+KOBA_BEHIND.mlg:21	It's time to settle this.	C'est l'heure de passer aux choses sérieuses.	fait	
+KOBA_BEHIND.mlg:22	I'm not in the mood to admit that so easily...	Je n'ai pas envie de l'admettre franchement...	fait	
+KOBA_BEHIND.mlg:23	It's coming from somewhere... but where...!?	Il va attaquer quelque part... mais où... !?	fait	
+KOBA_BEHIND.mlg:24	Where is he... damn it, where is he coming from...!?	Où... Merde, où va-t-il attaquer... !?	fait	
+KOBA_BEHIND.mlg:25	I'll make sure to crush your plans... once and for all!!	Ton plan... je vais absolument le faire échouer !!	fait	
+KOBA_BEHIND.mlg:26	It should be around here... Is he coming...!?	C'est par ici, non... Il attaque... !?	fait	
+KOBA_BEHIND.mlg:27	He's here...!? Is he speeding up!? No... he isn't.	Ça y est... !? Il accélère !? Non... rien.	fait	
 KOBA_BEHIND.mlg:28	Not yet... Not here...!!	Pas encore... pas ici... !!	fait	
-KOBA_BEHIND.mlg:29	The next one...!? Where is it...?	Le prochain... !? Mais ou est-il... ?	fait	
-KOBA_BEHIND.mlg:30	No way he'd come here...	Il ne viendra quand meme pas ici...	fait	
-KOBA_BEHIND.mlg:31	Where are you... not yet...!!	Ou est-il... il n'arrive pas... !!	fait	
-KOBA_BEHIND.mlg:32	I know for a fact they'll try to push it somewhere.	Je sais que tu vas forcement tenter une acceleration a un moment donne.	fait	
-KOBA_BEHIND.mlg:33	He should be here any moment now...	Il devrait arriver d'un moment a l'autre...	fait	
-KOBA_BEHIND.mlg:34	Damn it!! This is getting frustrating!	Merde !! Ca m'enerve !	fait	
-KOBA_BEHIND.mlg:35	I'm not letting you reach the finish like this!!	Je ne te laisserai pas arriver au bout comme ca !!	fait	
-KOBA_BEHIND.mlg:36	I'm gonna overtake you right here and end this!!	Je vais te doubler ici et en finir avec ca !!	fait	
-KOBA_BEHIND.mlg:37	That's enough... from here on, I'm fighting back!!	Ca suffit comme ca... A partir de maintenant, c'est moi qui vais contre-attaquer !!	fait	
-KOBA_BEHIND.mlg:38	Alright, I've caught up to you...!!	Ca y est, je t'ai rattrape... !!	fait	
-KOBA_BEHIND.mlg:39	It's a miracle you managed to hold me back this far!!	C'est un miracle que tu aies reussi a me tenir en respect jusqu'ici !!	fait	
-KOBA_BEHIND.mlg:40	Don't think it'll be that easy... I'm not that soft!!	Ne crois pas que ca va etre si facile... Je ne suis pas aussi tendre que ca !!	fait	
-KOBA_BEHIND.mlg:41	It's time to settle this!!	C'est l'heure de decider du vainqueur !!	fait	
-KOBA_BEHIND.mlg:42	I'm definitely going to overtake you!!	Je te depasserai, c'est certain !!	fait	
-KOBA_BEHIND.mlg:43	This is tough... He's picking up the pace right when we get here!!	C'est dur... il a accelere juste au moment d'arriver ici !!	fait	
-KOBA_BEHIND.mlg:44	I never thought it would be this much of a struggle...!!	Je ne pensais pas que ca serait aussi difficile... !!	fait	
-KOBA_BEHIND.mlg:45	If I keep pushing, an opening will appear... I just have to wait for it!!	Si tu continues a pousser, il finira par y avoir une faille... C'est ca qu'il faut attendre !!	fait	
-KOBA_BEHIND.mlg:46	I won't let it end like this, not with the pride of Team 246 on the line!!	Je ne peux pas laisser ca se finir comme ca, pas avec la fierte de l'equipe 246 !!	fait	
-KOBA_BEHIND.mlg:47	I'm starting to feel seriously cornered.	Je commence a me sentir serieusement accule, la.	fait	
+KOBA_BEHIND.mlg:29	The next one...!? Where is it...?	La prochaine... !? Où ça...	fait	
+KOBA_BEHIND.mlg:30	No way he'd come here...	Il ne viendra quand même pas ici...	fait	
+KOBA_BEHIND.mlg:31	Where are you... not yet...!!	Où... toujours rien... !!	fait	
+KOBA_BEHIND.mlg:32	I know for a fact they'll try to push it somewhere.	Je sais que tu vas forcément accélérer à un moment donné.	fait	
+KOBA_BEHIND.mlg:33	He should be here any moment now...	Il devrait attaquer d'un moment à l'autre...	fait	
+KOBA_BEHIND.mlg:34	Damn it!! This is getting frustrating!	Merde !! Ça me ronge !	fait	
+KOBA_BEHIND.mlg:35	I'm not letting you reach the finish like this!!	Je ne te laisserai pas arriver au bout comme ça !!	fait	
+KOBA_BEHIND.mlg:36	I'm gonna overtake you right here and end this!!	Je vais te doubler ici et en finir avec ça !!	fait	
+KOBA_BEHIND.mlg:37	That's enough... from here on, I'm fighting back!!	Ça suffit comme ça... À partir de maintenant, c'est moi qui vais contre-attaquer !!	fait	
+KOBA_BEHIND.mlg:38	Alright, I've caught up to you...!!	Ça y est, je t'ai rattrapé... !!	fait	
+KOBA_BEHIND.mlg:39	It's a miracle you managed to hold me back this far!!	Me tenir derrière toi jusqu'ici, c'est une résistance miraculeuse !!	fait	
+KOBA_BEHIND.mlg:40	Don't think it'll be that easy... I'm not that soft!!	Ne crois pas que ça va être si facile... Je ne suis pas aussi tendre que ça !!	fait	
+KOBA_BEHIND.mlg:41	It's time to settle this!!	C'est l'heure de décider du vainqueur !!	fait	
+KOBA_BEHIND.mlg:42	I'm definitely going to overtake you!!	Je te dépasserai, c'est certain !!	fait	
+KOBA_BEHIND.mlg:43	This is tough... He's picking up the pace right when we get here!!	C'est dur... il a accéléré à ce stade de la course !!	fait	
+KOBA_BEHIND.mlg:44	I never thought it would be this much of a struggle...!!	Je ne pensais pas que ça serait aussi difficile... !!	fait	
+KOBA_BEHIND.mlg:45	If I keep pushing, an opening will appear... I just have to wait for it!!	Si je continue à pousser, une faille va apparaître... Il faut attendre ça !!	fait	
+KOBA_BEHIND.mlg:46	I won't let it end like this, not with the pride of Team 246 on the line!!	Je ne peux pas laisser ça se finir comme ça, pas avec la fierté de la Team 246 !!	fait	
+KOBA_BEHIND.mlg:47	I'm starting to feel seriously cornered.	Je commence à me sentir sérieusement acculé, là.	fait	
 KOBA_BEHIND.mlg:48	I'm losing ground in the corners...	Il me distance dans les virages...	fait	
 KOBA_BEHIND.mlg:49	Calm down... don't panic.	Calme-toi... ne panique pas.	fait	
 KOBA_BEHIND.mlg:50	A mistake here will be fatal...	Une erreur ici, et c'est fini...	fait	
-KOBA_BEHIND.mlg:51	Even so... this guy... is... tough...!!	Mais quand meme... ce type... est... trop... dur... !!	fait	
-KOBA_BEHIND.mlg:52	Was that guy really this fast...!?	Il etait aussi rapide que ca... !?	fait	
-KOBA_BEHIND.mlg:53	From here... it's still not over!	C'est pas fini... c'est seulement le debut !	fait	
-KOBA_BEHIND.mlg:54	I'm almost right there... I'll definitely close the gap...!!	Je suis presque sur toi... l'ecart va forcement se reduire... !!	fait	
-KOBA_BEHIND.mlg:55	If I can just pull up alongside him again... I still have a chance...!!	Si je parviens a le coller a nouveau... j'ai encore une chance... !!	fait	
+KOBA_BEHIND.mlg:51	Even so... this guy... is... tough...!!	Mais quand même... ce type... est... coriace... !!	fait	
+KOBA_BEHIND.mlg:52	Was that guy really this fast...!?	Il était aussi rapide que ça... !?	fait	
+KOBA_BEHIND.mlg:53	From here... it's still not over!	Il était si rapide que ça... !?	fait	
+KOBA_BEHIND.mlg:54	I'm almost right there... I'll definitely close the gap...!!	Je suis presque sur lui... l'écart se réduit, c'est sûr... !!	fait	
+KOBA_BEHIND.mlg:55	If I can just pull up alongside him again... I still have a chance...!!	Si je parviens à le coller à nouveau... j'ai encore une chance... !!	fait	
 KOBA_BEHIND.mlg:56	I'll catch up... I'm gonna catch up...	Je vais le rattraper... Je vais finir par le rattraper...	fait	
 KOBA_BEHIND.mlg:57	It's not over yet!	Ce n'est pas encore fini.	fait	
-KOBA_BEHIND.mlg:58	Even if I can't see him... he should be... just past the blind corner...!!	Meme si je ne le vois pas... il doit etre juste apres le virage aveugle... !!	fait	
-KOBA_BEHIND.mlg:59	I absolutely have to... catch up to you one more time!!	Je dois absolument... te rattraper, peu importe le prix !!	fait	
-KOBA_BEHIND.mlg:60	More... If I push even closer to the limit, I'll see it...!!	Encore... si je pousse encore plus mes limites, je finirai par y arriver... !!	fait	
+KOBA_BEHIND.mlg:58	Even if I can't see him... he should be... just past the blind corner...!!	Même si je ne le vois pas... il doit être juste après le virage aveugle... !!	fait	
+KOBA_BEHIND.mlg:59	I absolutely have to... catch up to you one more time!!	Je dois absolument... le rattraper, peu importe le prix !!	fait	
+KOBA_BEHIND.mlg:60	More... If I push even closer to the limit, I'll see it...!!	Encore... si je pousse encore plus, je finirai par le voir... !!	fait	
 KOBA_BEHIND.mlg:61	Tch!	Tch !	fait	
 KOBA_BEHIND.mlg:62	*Tsk, tsk...*	Tch, tch...	fait	
 KOBA_BEHIND.mlg:63	Ugh!	Tch !	fait	
@@ -67,164 +70,167 @@ KOBA_BEHIND.mlg:64	Guh...!!	Argh... !!	fait
 KOBA_BEHIND.mlg:65	So... fast...	C'est... trop... rapide...	fait	
 KOBA_BEHIND.mlg:66	Damn it!!	Merde !!	fait	
 KOBA_BEHIND.mlg:67	Don't get cocky.	Ne te crois pas invincible.	fait	
-KOBA_BEHIND.mlg:68	You're definitely... not an opponent I can handle...	Tu n'etais vraiment pas un adversaire a ma portee...	fait	
+KOBA_BEHIND.mlg:68	You're definitely... not an opponent I can handle...	Tu n'étais vraiment pas un adversaire à ma portée...	fait	
 KOBA_BEHIND.mlg:69	He's pushing way too hard..!!	Il attaque vraiment fort... !!	fait	
-KOBA_BEHIND.mlg:70	Driving like that, there's no way those tires will hold up...	A ce rythme-la, les pneus ne vont absolument pas tenir...	fait	
-KOBA_BEHIND.mlg:71	That abnormal exhaust note... what kind of guy is this? Does he mean there's never a moment when the throttle isn't wide open!?	Ce son d'echappement anormal... C'est quoi ce type ? Il ne lache jamais l'accelerateur !?	fait	
-KOBA_BEHIND.mlg:72	His weight transfer is incredible... To think he's mastered such a terrifyingly high level of technique...	Le transfert de charge est parfait... maitriser une technique d'un niveau aussi terrifiant...	fait	
+KOBA_BEHIND.mlg:70	Driving like that, there's no way those tires will hold up...	À ce rythme-là, les pneus ne vont absolument pas tenir...	fait	
+KOBA_BEHIND.mlg:71	That abnormal exhaust note... what kind of guy is this? Does he mean there's never a moment when the throttle isn't wide open!?	Ce son d'échappement anormal... Quel type... Il ne coupe jamais complètement les gaz !?	fait	
+KOBA_BEHIND.mlg:72	His weight transfer is incredible... To think he's mastered such a terrifyingly high level of technique...	Le transfert de charge est parfait... maîtriser une technique d'un niveau aussi terrifiant...	fait	
 KOBA_BEHIND.mlg:73	I knew you'd try to make your move here!!	Je me disais bien que tu allais tenter le coup ici !!	fait	
-KOBA_BEHIND.mlg:74	Impossible... his traction is better than my Evo's...?!	Impossible... sa motricite serait meilleure que celle de mon Evo... !?	fait	
-KOBA_LEADER.mlg:0	I'm gonna take the lead and leave you in the dust!	Je vais te laisser loin derriere en prenant la tete.	fait	
-KOBA_LEADER.mlg:1	I guess you really can keep up...	Je m'attendais a ce que tu me suives...	fait	
-KOBA_LEADER.mlg:2	It feels like you're barely keeping up...	T'as juste de quoi essayer de me suivre... on dirait bien.	fait	
-KOBA_LEADER.mlg:3	What's wrong...? That's not the level of technique you should have.	Qu'est-ce qui t'arrive... C'est pas ce genre de technique que tu as, non ?	fait	
-KOBA_LEADER.mlg:4	I'm driving at my own pace.	Je roule a mon propre rythme.	fait	
-KOBA_LEADER.mlg:5	I'll show you the difference in level between Kanagawa and here!!	Je vais te montrer la difference de niveau avec Kanagawa !!	fait	
-KOBA_LEADER.mlg:6	Thinking you can challenge me and the Evo on an uphill climb? You're way too naive.	Tu es bien trop naif de vouloir defier l'Evo et moi en montee.	fait	
-KOBA_LEADER.mlg:7	Maybe I'll actually have some fun...	Je vais peut-etre m'amuser un peu...	fait	
-KOBA_LEADER.mlg:8	I like you... Looks like it's been a while since I felt this much heat.	Tu me plais bien... Ca fait un bail que je n'ai pas ressenti une telle adrenaline.	fait	
-KOBA_LEADER.mlg:9	He's actually keeping up with the speed of my Evo... Who the hell is this guy!?	Il arrive a tenir la cadence de mon Evo... C'est qui, ce type !?	fait	
+KOBA_BEHIND.mlg:74	Impossible... his traction is better than my Evo's...?!	Impossible... sa motricité serait meilleure que celle de mon Evo... !?	fait	
+KOBA_LEADER.mlg:0	I'm gonna take the lead and leave you in the dust!	Ici, je prends la tête et je te sème.	fait	
+KOBA_LEADER.mlg:1	I guess you really can keep up...	Bien sûr, il me suit...	fait	
+KOBA_LEADER.mlg:2	It feels like you're barely keeping up...	On dirait que tu as tout juste de quoi me suivre.	fait	
+KOBA_LEADER.mlg:3	What's wrong...? That's not the level of technique you should have.	Qu'est-ce qui t'arrive... Ta technique ne se limite pas à ça, non ?	fait	
+KOBA_LEADER.mlg:4	I'm driving at my own pace.	Je roule à mon propre rythme.	fait	
+KOBA_LEADER.mlg:5	I'll show you the difference in level between Kanagawa and here!!	Je vais te montrer le niveau de Kanagawa !!	fait	
+KOBA_LEADER.mlg:6	Thinking you can challenge me and the Evo on an uphill climb? You're way too naive.	Tu es bien trop naïf de vouloir défier l'Evo et moi en montée.	fait	
+KOBA_LEADER.mlg:7	Maybe I'll actually have some fun...	Je vais peut-être m'amuser un peu...	fait	
+KOBA_LEADER.mlg:8	I like you... Looks like it's been a while since I felt this much heat.	Tu me plais bien... Ça fait un bail que je n'ai pas ressenti une telle adrénaline.	fait	
+KOBA_LEADER.mlg:9	He's actually keeping up with the speed of my Evo... Who the hell is this guy!?	Il arrive à tenir la cadence de mon Evo... C'est qui, ce type !?	fait	
 KOBA_LEADER.mlg:10	I'm gonna floor it!	Je vais enfoncer le champignon !	fait	
-KOBA_LEADER.mlg:11	If it's just a repetitive cycle of letting the car drift and then slamming on the gas... I won't lose.	Si ce n'est que de tourner en faisant confiance a la voiture et d'accelerer d'un coup sec... je ne perdrai jamais.	fait	
+KOBA_LEADER.mlg:11	If it's just a repetitive cycle of letting the car drift and then slamming on the gas... I won't lose.	Si ce n'est que de tourner en faisant confiance à la voiture et d'accélérer d'un coup sec... je ne perdrai jamais.	fait	
 KOBA_LEADER.mlg:12	If it's a battle of horsepower, there's no way the Lan Evo could lose.	Si c'est une question de puissance, il n'y a aucune chance que la Lan Evo perde.	fait	
 KOBA_LEADER.mlg:13	You're slow... Are you hiding your true strength?	T'es lent... Tu caches ton vrai niveau ?	fait	
 KOBA_LEADER.mlg:14	I think you're a good driver, but...	Je pense que tu es un bon pilote, mais...	fait	
+KOBA_LEADER.mlg:14.2	...but that doesn't mean I think you're any better than me.	... mais je ne pense pas pour autant que tu sois meilleur que moi.	fait	seconde voix, Claude (Legired) 2026-12-22
 KOBA_LEADER.mlg:15	There's no way I can lose... Besides, I'm in an Evo!!	Je ne peux pas me permettre de perdre... surtout que j'ai une Lan Evo !	fait	
-KOBA_LEADER.mlg:16	I've already seen through your level...	J'ai deja perce ton niveau...	fait	
-KOBA_LEADER.mlg:17	In a series of tight corners, the traction of 4WD is overwhelmingly superior.	Dans une succession de virages serres, la traction d'une 4WD est nettement plus avantageuse.	fait	
+KOBA_LEADER.mlg:16	I've already seen through your level...	J'ai déjà percé ton niveau...	fait	
+KOBA_LEADER.mlg:17	In a series of tight corners, the traction of 4WD is overwhelmingly superior.	Dans une succession de virages serrés, la motricité d'une 4WD est un énorme avantage.	fait	
 KOBA_LEADER.mlg:18	It's not like the driver's skill is anything special...	C'est pas comme si le pilote avait un talent hors du commun...	fait	
-KOBA_LEADER.mlg:19	When it comes to acceleration, the Evo won't lose to any car!!	En termes d'acceleration, l'Evo ne perdra face a aucune voiture !!	fait	
-KOBA_LEADER.mlg:20	If you're driving some half-assed, fake tuned car, you won't stand a chance here!!	Une bagnole de tuning truquee, ca ne vaut rien ici !!	fait	
-KOBA_LEADER.mlg:21	It's a waste of effort... The race is already decided.	C'est un effort inutile... La partie est deja jouee.	fait	
-KOBA_LEADER.mlg:22	Not bad for an outsider...	Pour un intrus, tu t'en sors plutot bien...	fait	
+KOBA_LEADER.mlg:19	When it comes to acceleration, the Evo won't lose to any car!!	En termes d'accélération, l'Evo ne perdra face à aucune voiture !!	fait	
+KOBA_LEADER.mlg:20	If you're driving some half-assed, fake tuned car, you won't stand a chance here!!	Une voiture tunée à moitié et bidon, ça ne fait pas le poids ici !!	fait	
+KOBA_LEADER.mlg:21	It's a waste of effort... The race is already decided.	C'est un effort inutile... La partie est déjà jouée.	fait	
+KOBA_LEADER.mlg:22	Not bad for an outsider...	Pour un type d'ailleurs, il ne s'en sort pas trop mal...	fait	
 KOBA_LEADER.mlg:23	I can't let my guard down against this opponent.	C'est un adversaire qu'on ne peut pas sous-estimer.	fait	
-KOBA_LEADER.mlg:24	I'll admit you're fast... but that's about it!!	Je reconnais que tu es rapide... mais ca s'arrete la !!	fait	
+KOBA_LEADER.mlg:24	I'll admit you're fast... but that's about it!!	Je reconnais que tu es rapide... mais ça s'arrête là !!	fait	
 KOBA_LEADER.mlg:25	Ugh... the pressure from that car is getting stronger and stronger!!	Argh... la pression de cette voiture devient de plus en plus forte !!	fait	
-KOBA_LEADER.mlg:26	I'm driving at full throttle, so why can't I shake you?	Je roule a fond, alors pourquoi je n'arrive pas a te semer ?	fait	
-KOBA_LEADER.mlg:27	No way... is the gap slowly closing?	C'est pas possible... Est-ce que l'ecart est en train de se reduire ?	fait	
-KOBA_LEADER.mlg:28	So that's all you've got...!? No... there's gotta be more coming.	C'est donc tout ce que tu as... !? Non... il va bien finir par arriver.	fait	
+KOBA_LEADER.mlg:26	I'm driving at full throttle, so why can't I shake you?	Je roule à fond, alors pourquoi je n'arrive pas à le semer ?	fait	
+KOBA_LEADER.mlg:27	No way... is the gap slowly closing?	C'est pas possible... Est-ce que l'écart est en train de se réduire ?	fait	
+KOBA_LEADER.mlg:28	So that's all you've got...!? No... there's gotta be more coming.	C'est donc tout ce qu'il a... !? Non... il va bien attaquer quelque part.	fait	
 KOBA_LEADER.mlg:29	Don't underestimate me... I can see right through you...	Ne me sous-estime pas... Je lis parfaitement dans ton jeu...	fait	
-KOBA_LEADER.mlg:30	I can't let my guard down for even a second.	Je ne peux pas relacher ma vigilance une seule seconde.	fait	
-KOBA_LEADER.mlg:31	I'm keeping this margin no matter what!	Je vais garder cette marge, coute que coute !	fait	
-KOBA_LEADER.mlg:32	I'm gonna keep pushing through all the way to the finish line!!	Je fonce comme ca jusqu'a l'arrivee !!	fait	
-KOBA_LEADER.mlg:33	They've reached their limit... In that case, I'm going all out!!	Il est a bout de forces... Dans ce cas, je vais continuer a foncer !	fait	
-KOBA_LEADER.mlg:34	I never thought I'd be pushed this far.	Je ne pensais pas etre accule a ce point.	fait	
-KOBA_LEADER.mlg:35	He disappeared!? Did he do something...? Well, I'm not gonna let you get away with that!!	Il a disparu !? Il a fait un truc... Mais je ne te laisserai pas faire ce que tu veux !!	fait	
-KOBA_LEADER.mlg:36	You're telling me you've made it this far with just this?	C'est donc avec ca que tu as reussi a gagner jusqu'ici ?	fait	
+KOBA_LEADER.mlg:30	I can't let my guard down for even a second.	Je ne peux pas relâcher ma vigilance une seule seconde.	fait	
+KOBA_LEADER.mlg:31	I'm keeping this margin no matter what!	Je vais garder cette marge, coûte que coûte !	fait	
+KOBA_LEADER.mlg:32	I'm gonna keep pushing through all the way to the finish line!!	Je fonce comme ça jusqu'à l'arrivée !!	fait	
+KOBA_LEADER.mlg:33	They've reached their limit... In that case, I'm going all out!!	Il est à bout de forces... Dans ce cas, je vais continuer à foncer !	fait	
+KOBA_LEADER.mlg:34	I never thought I'd be pushed this far.	Je ne pensais pas être acculé à ce point.	fait	
+KOBA_LEADER.mlg:35	He disappeared!? Did he do something...? Well, I'm not gonna let you get away with that!!	Il a disparu !? Il prépare un coup... Mais je ne le laisserai pas faire !!	fait	
+KOBA_LEADER.mlg:36	You're telling me you've made it this far with just this?	C'est donc avec ça que tu as réussi à gagner jusqu'ici ?	fait	
+KOBA_LEADER.mlg:36.2	Who'd believe that nonsense... You must've been racing really weak guys...!!	Qui croirait ces sornettes... Tu as dû affronter des pilotes vraiment faibles... !!	fait	seconde voix, Claude (Legired) 2026-12-22
 KOBA_LEADER.mlg:37	Now you know your place...	Maintenant, tu connais tes limites...	fait	
-KOBA_LEADER.mlg:38	You're more fragile than I thought.	Tu es plus fragile que prevu.	fait	
-KOBA_LEADER.mlg:39	Tch, this battle's gone totally dead.	Tch, la course est devenue completement naze.	fait	
-KOBA_LEADER.mlg:40	I didn't even need to try that hard.	Je n'avais meme pas besoin de me donner a fond.	fait	
-KOBA_LEADER.mlg:41	Idiot. With skills like that, it's not even worth talking about.	Idiot, avec un niveau pareil, ca ne vaut meme pas la peine d'en parler.	fait	
+KOBA_LEADER.mlg:38	You're more fragile than I thought.	Tu es plus fragile que prévu.	fait	
+KOBA_LEADER.mlg:39	Tch, this battle's gone totally dead.	Tch, la course est devenue franchement ennuyeuse.	fait	
+KOBA_LEADER.mlg:40	I didn't even need to try that hard.	Je n'avais même pas besoin de me donner à fond.	fait	
+KOBA_LEADER.mlg:41	Idiot. With skills like that, it's not even worth talking about.	Imbécile, avec un niveau pareil, tu ne fais pas le poids.	fait	
 KOBA_LEADER.mlg:42	I don't feel anything extra from you...	Je ne ressens rien de plus chez toi...	fait	
+KOBA_LEADER.mlg:42.2	The driver's presence is way too faint.	Le pilote ne dégage presque rien.	fait	seconde voix, Claude (Legired) 2026-12-22
 KOBA_LEADER.mlg:43	Let's get this over with...	On va en finir rapidement...	fait	
 KOBA_LEADER.mlg:44	This area isn't a place for country bumpkins.	Ce coin n'est pas fait pour les campagnards.	fait	
-KOBA_LEADER.mlg:45	Looks like you've finally realized just how amazing 246 is.	On dirait que tu as enfin compris a quel point le 246 est redoutable.	fait	
-KOBA_LEADER.mlg:46	Man... what a letdown.	Franchement... c'est decevant.	fait	
-KOBA_LEADER.mlg:47	You got my hopes up... what a letdown.	Tu m'as fait esperer... Quelle deception.	fait	
+KOBA_LEADER.mlg:45	Looks like you've finally realized just how amazing 246 is.	On dirait que tu as enfin compris à quel point le 246 est redoutable.	fait	
+KOBA_LEADER.mlg:46	Man... what a letdown.	Franchement... c'est décevant.	fait	
+KOBA_LEADER.mlg:47	You got my hopes up... what a letdown.	Tu m'as fait espérer... Quelle déception.	fait	
 KOBA_LEADER.mlg:48	Hmph...	Hmph...	fait	
-KOBA_LEADER.mlg:49	Not bad...	Tu te debrouilles pas mal...	fait	
+KOBA_LEADER.mlg:49	Not bad...	Tu te débrouilles pas mal...	fait	
 KOBA_LEADER.mlg:50	Is this all you've got?	C'est tout ce que t'as ?	fait	
-KOBA_LEADER.mlg:51	So you can actually keep up, huh?	Alors, tu arrives a me suivre ?	fait	
+KOBA_LEADER.mlg:51	So you can actually keep up, huh?	Tu arrives quand même à suivre, hein.	fait	
 KOBA_LEADER.mlg:52	You're too slow!	T'es trop lent !	fait	
 KOBA_LEADER.mlg:53	I'm not holding back!!	Je ne vais pas me retenir !!	fait	
-KOBA_LEADER.mlg:54	I won't let my guard down.	Je ne vais pas me relacher.	fait	
-KOBA_LEADER.mlg:55	Traction is the key to hill climbs...	Pour la montee, tout est dans la traction...	fait	
-KOBA_LEADER.mlg:56	I wonder which set of tires will give out first... From here on, it's a battle of pure willpower!!	On va voir quel pneu lachera en premier... A partir de la, c'est une question de pure volonte !!	fait	
-KOBA_LEADER.mlg:57	I'm pushing my tires to the absolute limit here... so how is our speed still neck and neck!?	J'utilise mes pneus a leur maximum, et pourtant... comment se fait-il que nos vitesses soient si proches !?	fait	
+KOBA_LEADER.mlg:54	I won't let my guard down.	Je ne vais pas me relâcher.	fait	
+KOBA_LEADER.mlg:55	Traction is the key to hill climbs...	Pour la montée, tout est dans la traction...	fait	
+KOBA_LEADER.mlg:56	I wonder which set of tires will give out first... From here on, it's a battle of pure willpower!!	On va voir quel pneu lâchera en premier... À partir de là, c'est une question de pure volonté !!	fait	
+KOBA_LEADER.mlg:57	I'm pushing my tires to the absolute limit here... so how is our speed still neck and neck!?	J'utilise mes pneus à leur maximum, et pourtant... comment se fait-il que nos vitesses soient si proches !?	fait	
 KOBA_LEADER.mlg:58	In a test of stubbornness, the Evo won't lose!!	Dans un bras de fer, l'Evo ne perd pas !!	fait	
-KOBA_LEADER.mlg:59	Once we clear this hairpin, there's not much course left...!!	Apres ce virage en epingle, il ne restera plus beaucoup de circuit... !!	fait	
-KOBA_LEADER.mlg:60	Don't tell me... you don't even understand the rules of this battle?	Dis-moi, tu ne comprendrais pas... les regles de cette bataille ?	fait	
+KOBA_LEADER.mlg:59	Once we clear this hairpin, there's not much course left...!!	Après cette épingle, il ne restera plus beaucoup de parcours... !!	fait	
+KOBA_LEADER.mlg:60	Don't tell me... you don't even understand the rules of this battle?	Dis donc... tu ne comprendrais pas les règles de cette bataille ?	fait	
 KOBA_PASSBEHIND.mlg:0	I won't let you get away! I'm coming for you too, Evo!!	Je ne te laisserai pas filer, j'arrive aussi, Evo !!	fait	
-KOBA_PASSLEADER.mlg:0	Still right on my tail as we pass the midpoint... So far, everything is going exactly as I expected...	Toujours colle a moi au passage du point milieu... Jusqu'ici, tout se deroule comme prevu...	fait	
-KOBA_SCOREBEHIND.mlg:0	I feel like flooring it right now... but I've gotta hold back...	J'ai juste envie de mettre un coup d'accelerateur et d'en finir... mais je dois encore patienter...	fait	
+KOBA_PASSLEADER.mlg:0	Still right on my tail as we pass the midpoint... So far, everything is going exactly as I expected...	Toujours collé à moi au passage du point milieu... Jusqu'ici, tout se déroule comme prévu...	fait	
+KOBA_SCOREBEHIND.mlg:0	I feel like flooring it right now... but I've gotta hold back...	J'ai juste envie de mettre un coup d'accélérateur et d'en finir... mais je dois encore patienter...	fait	
 KOBA_SCOREBEHIND.mlg:1	I won't let you get away... I'll hunt you down to the very end with my Evo!!	Je ne te laisserai pas filer... Avec mon Evo, je vais te traquer jusqu'au bout !!	fait	
-KOBA_SCOREBEHIND.mlg:2	Don't... screw with me... I've gotta catch up...!!	Fais pas... le con... faut que je le rattrape... !!	fait	
-KOBA_SCOREBEHIND.mlg:3	Ugh... I let my guard down... I never imagined things would turn out like this...	Argh... j'ai baisse ma garde... je n'aurais jamais cru que ca finirait comme ca...	fait	
+KOBA_SCOREBEHIND.mlg:2	Don't... screw with me... I've gotta catch up...!!	Pas... question... il faut que je le rattrape... !!	fait	
+KOBA_SCOREBEHIND.mlg:3	Ugh... I let my guard down... I never imagined things would turn out like this...	Argh... j'ai baissé ma garde... je n'aurais jamais cru que ça finirait comme ça...	fait	
 KOBA_SCOREBEHINDMERGE.mlg:0	There's a lot you won't notice until you actually try it...	Il y a tellement de choses qu'on ne remarque qu'en conduisant vraiment...	fait	
 KOBA_SCOREBEHINDMERGE.mlg:1	Hmph... enjoy it while you can...	Hmpf... profite bien tant que tu le peux...	fait	
 KOBA_SCOREBEHINDMERGE.mlg:2	Tch... I've still got a way to go.	Tch... il reste encore du chemin.	fait	
-KOBA_SCOREBEHINDMERGE.mlg:3	This is a clash of wills... I will definitely win!!	C'est un choc de volontes... Je vais absolument gagner !!	fait	
+KOBA_SCOREBEHINDMERGE.mlg:3	This is a clash of wills... I will definitely win!!	C'est un choc de volontés... Je vais absolument gagner !!	fait	
 KOBA_SCOREBEHINDMERGE.mlg:4	Ohhh!! I'm gonna push this to the limit!!	Ohhh !! Je vais foncer de toutes mes forces !!	fait	
-KOBA_SCOREBEHINDMERGE.mlg:5	Is he... someone I can't handle...!?	Ce n'est pas un adversaire a ma portee... !?	fait	
-KOBA_SCOREEVEN.mlg:0	So frustrating... Just come and face me already...	C'est agacant... Viens en decoudre avec moi, plus vite !	fait	
+KOBA_SCOREBEHINDMERGE.mlg:5	Is he... someone I can't handle...!?	Ce n'est pas un adversaire à ma portée... !?	fait	
+KOBA_SCOREEVEN.mlg:0	So frustrating... Just come and face me already...	C'est agaçant... Attaque donc, qu'on en finisse...	fait	
 KOBA_SCOREEVEN.mlg:1	Not bad... but that's some boring driving.	Pas mal... mais c'est une conduite bien ennuyeuse...	fait	
-KOBA_SCOREEVEN.mlg:2	If you lose your cool in this situation, you're done... Stay calm...	Si tu paniques dans cette situation, c'est fini... Calme-toi...	fait	
-KOBA_SCOREEVEN.mlg:3	I can't settle down... where is he going to spurt!?	Je ne me sens pas tranquille... Ou est-ce qu'il va accelerer... !?	fait	
-KOBA_SCOREEVENMERGE.mlg:0	I'll show you too... what real strength looks like...	Moi aussi, je vais te montrer... ce qu'est la vraie force...	fait	
-KOBA_SCOREEVENMERGE.mlg:1	Is this the limit of your technique...?	Ta technique... c'est tout ce que tu as a offrir... ?	fait	
+KOBA_SCOREEVEN.mlg:2	If you lose your cool in this situation, you're done... Stay calm...	Si je m'impatiente, je perds... Calme-toi...	fait	
+KOBA_SCOREEVEN.mlg:3	I can't settle down... where is he going to spurt!?	Je ne me sens pas tranquille... Où est-ce qu'il va accélérer... !?	fait	
+KOBA_SCOREEVENMERGE.mlg:0	I'll show you too... what real strength looks like...	Moi aussi, je vais leur montrer... ce qu'est la vraie force...	fait	
+KOBA_SCOREEVENMERGE.mlg:1	Is this the limit of your technique...?	Votre technique... c'est tout ce que vous avez... ?	fait	
 KOBA_SCOREEVENMERGE.mlg:2	*Tsk...* I can't bring myself to admit it.	Tch... j'ai vraiment pas envie de l'admettre.	fait	
-KOBA_SCOREEVENMERGE.mlg:3	You're right... If I spend all my time calculating, I'll just end up getting overtaken...!!	C'est vrai... Si je reste la a faire des calculs, il va finir par me doubler... !!	fait	
-KOBA_SCOREEVENMERGE.mlg:4	I see... so that's why... It's one moment after another where I can't let my guard down for even a second...!!	Je vois... C'est donc pour ca... Je ne peux pas relacher ma vigilance une seule seconde... !!	fait	
-KOBA_SCOREEVENMERGE.mlg:5	They can take on anyone, even visitors... Is that the secret to their strength...?	Ils peuvent affronter n'importe quel visiteur sans distinction... C'est donc ca, le secret de leur force... ?	fait	
-KOBA_SCORELEADER.mlg:0	You really don't know the basics of racing, do you... Idiot.	Tu ne connais donc rien aux bases de la course... Espece d'abruti.	fait	
-KOBA_SCORELEADER.mlg:1	Hmph... I'm starting to see what you guys are made of...	Hum... Je commence a voir votre niveau...	fait	
-KOBA_SCORELEADER.mlg:2	I haven't even started my spurt yet... Don't let me down...!!	Je n'ai meme pas encore commence a accelerer... Ne me decois pas... !!	fait	
+KOBA_SCOREEVENMERGE.mlg:3	You're right... If I spend all my time calculating, I'll just end up getting overtaken...!!	C'est vrai... Si je reste là à faire des calculs, il va finir par me doubler... !!	fait	
+KOBA_SCOREEVENMERGE.mlg:4	I see... so that's why... It's one moment after another where I can't let my guard down for even a second...!!	Je vois... C'est donc pour ça... Je ne peux pas relâcher ma vigilance une seule seconde... !!	fait	
+KOBA_SCOREEVENMERGE.mlg:5	They can take on anyone, even visitors... Is that the secret to their strength...?	Se battre sans complexe même à l'extérieur... c'est ça, le secret de leur force... ?	fait	
+KOBA_SCORELEADER.mlg:0	You really don't know the basics of racing, do you... Idiot.	Tu ne connais donc rien aux bases de la course... Espèce d'abruti.	fait	
+KOBA_SCORELEADER.mlg:1	Hmph... I'm starting to see what you guys are made of...	Hum... Je commence à voir votre niveau...	fait	
+KOBA_SCORELEADER.mlg:2	I haven't even started my spurt yet... Don't let me down...!!	Je n'ai même pas encore lancé mon sprint... Ne me déçois pas... !!	fait	
 KOBA_SCORELEADER.mlg:3	This is my home turf... It's ridiculous to even think you can win!!	Je suis chez moi ici... alors c'est ridicule de vouloir me battre !!	fait	
-KOBA_SCORELEADERMERGE.mlg:0	I've been at the 246 pace from start to finish!!	C'est le rythme du 246, du debut a la fin !!	fait	
+KOBA_SCORELEADERMERGE.mlg:0	I've been at the 246 pace from start to finish!!	C'est le rythme du 246, du début à la fin !!	fait	
 KOBA_SCORELEADERMERGE.mlg:1	Clever tricks won't work on me...	Tes petits calculs ne marcheront pas contre moi...	fait	
-KOBA_SCORELEADERMERGE.mlg:2	Heh... lagging behind, are we? You're pathetic...	Heh... tu traines en route... t'es vraiment naze.	fait	
+KOBA_SCORELEADERMERGE.mlg:2	Heh... lagging behind, are we? You're pathetic...	Heh... tu traînes en route... t'es vraiment naze.	fait	
 KOBA_SCORELEADERMERGE.mlg:3	Incredible... I'm pushing myself to the limit too...!!	C'est impressionnant... Je vais aussi pousser mes limites au maximum... !!	fait	
-KOBA_SCORELEADERMERGE.mlg:4	Ah... I'm going to crush guys like this without mercy!!	Ah... ces types-la... je vais les ecraser sans aucune pitie !!	fait	
-KOBA_SCORELEADERMERGE.mlg:5	I knew it... This is just what I expected from an outsider.	C'est bien ce que je pensais... pour un intrus.	fait	
+KOBA_SCORELEADERMERGE.mlg:4	Ah... I'm going to crush guys like this without mercy!!	Ah... ces types-là... je vais les écraser sans aucune pitié !!	fait	
+KOBA_SCORELEADERMERGE.mlg:5	I knew it... This is just what I expected from an outsider.	C'est bien ce que je pensais... les types d'ailleurs, c'est rien.	fait	
 KOBA_START.mlg:0	I'm curious to see just how much technique you've got.	Je me demande quel genre de technique tu as dans le ventre.	fait	
 KOBA_START.mlg:1	I'll show you what 246 is really capable of!	Je vais te montrer ce que 246 a dans le ventre !	fait	
-KOBA_START.mlg:2	Something about you really bugs me... that cocky attitude of yours!!	Ca m'enerve... cette facon d'etre si sur de toi !!	fait	
-KOBA_START.mlg:3	If I get serious, this will be over in a flash... Don't take it personally.	Si je me mets serieusement, ca en sera regle en un clin d'oeil... Ne m'en veux pas.	fait	
-KOBA_START.mlg:4	A Hachi-Roku... I've got no intention of losing to a fossil like that...	Une Hachi-Roku... j'ai aucune intention de perdre contre une voiture pareille, on dirait un fossile...	fait	
-KOBA_START.mlg:5	An FD... Rotary engines are a thing of the past!!	Une FD... Le moteur rotatif, c'est deja fini !!	fait	
-KOBA_START.mlg:6	I already know what you're capable of... I'm gonna crush you with everything I've got!!	Je connais deja ton niveau... Je vais t'ecraser de toutes mes forces !!	fait	
-KOBA_START.mlg:7	I'm going all out from the start... so get ready!!	Je vais y aller a fond des le debut... Prepare-toi !!	fait	
+KOBA_START.mlg:2	Something about you really bugs me... that cocky attitude of yours!!	Ça m'énerve... cette façon d'être si sûr de toi !!	fait	
+KOBA_START.mlg:3	If I get serious, this will be over in a flash... Don't take it personally.	Si je me mets sérieusement, ça en sera réglé en un clin d'œil... Ne m'en veux pas.	fait	
+KOBA_START.mlg:4	A Hachi-Roku... I've got no intention of losing to a fossil like that...	Une Hachi-Roku... aucune chance que je perde contre un fossile pareil...	fait	
+KOBA_START.mlg:5	An FD... Rotary engines are a thing of the past!!	Une FD... Le moteur rotatif, c'est déjà fini !!	fait	
+KOBA_START.mlg:6	I already know what you're capable of... I'm gonna crush you with everything I've got!!	Je connais déjà ton niveau... Je vais t'écraser de toutes mes forces !!	fait	
+KOBA_START.mlg:7	I'm going all out from the start... so get ready!!	Je vais y aller à fond dès le début... Prépare-toi !!	fait	
 KOBA_START.mlg:8	I won't let you get away this time! I'm definitely gonna catch you!!	Cette fois, je ne te laisserai pas filer ! Je vais t'attraper, c'est certain !!	fait	
 KOBA_START.mlg:9	With me and the Evo, I won't fall behind anyone.	Avec l'Evo et moi, je ne me laisserai distancer par personne.	fait	
 KOBA_START.mlg:10	I'll win, even if it means putting the pride of 246 on the line!	Je vais gagner, ne serait-ce que pour l'honneur du 246 !	fait	
-KOBA_START.mlg:11	I don't know how good you really are... but you'd better entertain me a little.	Je ne sais pas jusqu'ou tu peux aller... mais essaie de m'amuser un peu.	fait	
+KOBA_START.mlg:11	I don't know how good you really are... but you'd better entertain me a little.	Je ne sais pas jusqu'où tu peux aller... mais essaie de m'amuser un peu.	fait	
 KOBA_START.mlg:12	I don't care what kind of street racer you are... I'm not holding anything back...!!	Peu importe qui tu es en tant que pilote de rue... je ne me retiendrai pas... !!	fait	
 KOBA_STRIDE.mlg:0	I got it!!	Je l'ai eu !!	fait	
-KOBA_STRIDE.mlg:1	There!	C'est la !!	fait	
+KOBA_STRIDE.mlg:1	There!	C'est là !!	fait	
 KOBA_STRIDE.mlg:2	You're full of openings!!	T'es plein de failles !!	fait	
-KOBA_STRIDE.mlg:3	What, is it over already?	C'est quoi ca, c'est deja fini ?	fait	
-KOBA_STRIDE.mlg:4	Sorry, but I'm taking this win.	Desole, mais je vais te battre.	fait	
-KOBA_STRIDE.mlg:5	I don't get what makes this guy so strong.	Je ne pige vraiment pas d'ou vient sa force.	fait	
-KOBA_STRIDE.mlg:6	I can't stand this!!	Ca me sort par les yeux !!	fait	
-KOBA_STRIDE.mlg:7	Just as I thought. There's no way I'm losing!!	C'est exactement ce que je pensais, j'ai aucune intention de perdre !!	fait	
-KOBA_STRIDE.mlg:8	No more watching from the sidelines... I'm settling this now!!	L'observation est terminee... On va en finir avec ca !!	fait	
+KOBA_STRIDE.mlg:3	What, is it over already?	C'est quoi ça, c'est déjà fini ?	fait	
+KOBA_STRIDE.mlg:4	Sorry, but I'm taking this win.	Désolé, mais je vais te battre.	fait	
+KOBA_STRIDE.mlg:5	I don't get what makes this guy so strong.	Je ne pige vraiment pas d'où vient sa force.	fait	
+KOBA_STRIDE.mlg:6	I can't stand this!!	Ça me sort par les yeux !!	fait	
+KOBA_STRIDE.mlg:7	Just as I thought. There's no way I'm losing!!	C'est exactement ce que je pensais, je ne me vois pas perdre !!	fait	
+KOBA_STRIDE.mlg:8	No more watching from the sidelines... I'm settling this now!!	L'observation est terminée... On va en finir avec ça !!	fait	
 KOBA_STRIDE.mlg:9	Idiot... your level is way too low.	Abruti... ton niveau est beaucoup trop bas.	fait	
-KOBA_STRIDE.mlg:10	I'm gonna floor it from here, Evo!!	A partir de maintenant, je lache tout, Evo !!	fait	
-KOBA_STRIDE.mlg:11	Your comfortable cruising is over.	La croisiere tranquille, c'est termine.	fait	
+KOBA_STRIDE.mlg:10	I'm gonna floor it from here, Evo!!	À partir de maintenant, je lâche tout, Evo !!	fait	
+KOBA_STRIDE.mlg:11	Your comfortable cruising is over.	La croisière tranquille, c'est terminé.	fait	
 KOBA_STRIDE.mlg:12	This is the end!!	C'est fini pour toi !!	fait	
-KOBA_STRIDE.mlg:13	Did you see that!! This is the power of 246!!	T'as vu ca !! C'est ca, la puissance du 246 !!	fait	
-KOBA_STRIDE.mlg:14	Sorry, but I'm done playing with you!!	Desole, mais je ne vais pas te laisser faire plus longtemps !!	fait	
-KOBA_STRIDE.mlg:15	I've already seen through your true skill!!	J'ai deja perce ton jeu !!	fait	
-KOBA_STRIDE.mlg:16	So all those wins until now were nothing but tall tales.	Toutes tes victoires passees n'etaient que des histoires a dormir debout.	fait	
-KOBA_STRIDE.mlg:17	Is this all you've got when you're actually trying?	C'est donc tout ce que tu as quand tu te decides a etre serieux ?	fait	
+KOBA_STRIDE.mlg:13	Did you see that!! This is the power of 246!!	T'as vu ça !! C'est ça, la puissance du 246 !!	fait	
+KOBA_STRIDE.mlg:14	Sorry, but I'm done playing with you!!	Désolé, mais je ne vais pas jouer avec toi plus longtemps !!	fait	
+KOBA_STRIDE.mlg:15	I've already seen through your true skill!!	J'ai déjà percé ton jeu !!	fait	
+KOBA_STRIDE.mlg:16	So all those wins until now were nothing but tall tales.	Toutes tes victoires passées n'étaient que des histoires à dormir debout.	fait	
+KOBA_STRIDE.mlg:17	Is this all you've got when you're actually trying?	Voilà ce que ça donne quand je m'y mets sérieusement.	fait	
 KOBA_STRIDE.mlg:18	You're too soft!!	Trop facile !!	fait	
 KOBA_STRIDE.mlg:19	You're no match for me.	Tu ne fais pas le poids.	fait	
-KOBA_TAGSTART.mlg:0	If everything goes according to the scenario I've envisioned... there's no way anything other than victory is possible.	Si tout se passe comme je l'ai prevu... la victoire est la seule issue possible.	fait	
+KOBA_TAGSTART.mlg:0	If everything goes according to the scenario I've envisioned... there's no way anything other than victory is possible.	Si tout se passe comme je l'ai prévu... la victoire est la seule issue possible.	fait	
 KOBA_TAGSTART.mlg:1	Hmph... I don't know how good you guys are, but don't make this a boring battle.	Hum... Je ne sais pas ce que vous valez, mais ne rendez pas ce combat ennuyeux.	fait	
-KOBA_TAGSTARTMERGE.mlg:0	Omiya... you've got some serious spirit. Guess I'll have to match that energy...!!	Omiya... t'as l'air bien motive. Je vais essayer de m'en inspirer moi aussi... !!	fait	
-KOBA_TAGSTARTMERGE.mlg:1	I know... First, I'm going to carefully gauge your true strength...	Je sais bien... Je vais d'abord prendre le temps de jauger ton niveau...	fait	
-KOBA_TAGSTARTMERGE.mlg:2	You look better than I expected... but that's all.	Tu as l'air meilleur que prevu... mais c'est tout...	fait	
+KOBA_TAGSTARTMERGE.mlg:0	Omiya... you've got some serious spirit. Guess I'll have to match that energy...!!	Omiya... t'as l'air bien motivé. Je vais essayer de m'en inspirer moi aussi... !!	fait	
+KOBA_TAGSTARTMERGE.mlg:1	I know... First, I'm going to carefully gauge your true strength...	Je sais... Je vais d'abord prendre le temps de jauger leur force...	fait	
+KOBA_TAGSTARTMERGE.mlg:2	You look better than I expected... but that's all.	Tu as l'air meilleur que prévu... mais c'est tout...	fait	
 KOBA_TAKEN.mlg:0	Ho... Not bad...!!	Oh... pas mal... !!	fait	
 KOBA_TAKEN.mlg:1	So you're making your move... but the real battle starts now!!	Il tente une attaque... Mais le vrai combat ne fait que commencer !!	fait	
-KOBA_TAKEN.mlg:2	Even if you get overtaken, all you have to do is overtake them right back.	Meme si tu me doubles, il suffit de te repasser aussitot.	fait	
-KOBA_TAKEN.mlg:3	I'll just watch you from behind.	Je vais te regarder faire depuis l'arriere.	fait	
-KOBA_TAKEN.mlg:4	I rushed it...	J'ai voulu aller trop vite...	fait	
+KOBA_TAKEN.mlg:2	Even if you get overtaken, all you have to do is overtake them right back.	Même s'il me double, il suffit de le repasser aussitôt.	fait	
+KOBA_TAKEN.mlg:3	I'll just watch you from behind.	Je vais te regarder faire depuis l'arrière.	fait	
+KOBA_TAKEN.mlg:4	I rushed it...	Tu es bien pressé d'en finir...	fait	
 KOBA_TAKEN.mlg:5	Tch, whatever...	Tch, tant pis...	fait	
-KOBA_TAKEN.mlg:6	Ugh, maybe I underestimated you a little...	Tch, je t'ai peut-etre un peu sous-estime...	fait	
-KOBA_TAKEN.mlg:7	So you're not going to give in that easily, huh...	Tu ne comptes pas ceder si facilement, hein...	fait	
+KOBA_TAKEN.mlg:6	Ugh, maybe I underestimated you a little...	Tch, je t'ai peut-être un peu sous-estimé...	fait	
+KOBA_TAKEN.mlg:7	So you're not going to give in that easily, huh...	Tu ne comptes pas céder si facilement, hein...	fait	
 KOBA_TAKEN.mlg:8	Wh... What!!	Quoi... quoi ?!	fait	
 KOBA_TAKEN.mlg:9	Damn it!!	Merde !!	fait	
 KOBA_TAKEN.mlg:10	That's impossible!?	C'est pas possible !?	fait	
 KOBA_TAKEN.mlg:11	Damn it...!!	Merde... !!	fait	
 KOBA_TAKEN.mlg:12	I can't believe it... I actually got overtaken!?	C'est pas possible... Je me suis fait doubler !?	fait	
-KOBA_TAKEN.mlg:13	I let my guard down... I didn't expect that to come from there...!!	J'ai baisse ma garde... Je ne m'attendais pas a ca, venant de cet endroit...!!	fait	
-KOBA_TAKEN.mlg:14	I was the one supposed to be timing my moves... I can't believe I got outplayed.	C'est moi qui devais calculer le bon timing... Je ne pensais pas me faire avoir comme ca.	fait	
-KOBA_TAKEN.mlg:15	Damn, I messed up in a place like this!!	Merde, j'ai fait une erreur a un moment pareil !!	fait	
-KOBA_TAKEN.mlg:16	I knew you'd show up here... so why now!?	Je savais qu'il allait arriver ici... mais pourquoi !?	fait	
-KOBA_TAKEN.mlg:17	Whoa, he actually did it!? Is he planning to keep pushing the sprint like that!!	Oh ! Il l'a fait !? Tu comptes continuer a accelerer comme ca !!	fait	
-KOBA_TAKEN.mlg:18	Something impossible just happened!!	C'est du delire, c'est impossible !!	fait	
-KOBA_TAKEN.mlg:19	Whoa... you're pretty fast.	Oups... Tu es plutot rapide.	fait	
+KOBA_TAKEN.mlg:13	I let my guard down... I didn't expect that to come from there...!!	J'ai baissé ma garde... Je ne m'attendais pas à ce qu'il passe à cet endroit... !!	fait	
+KOBA_TAKEN.mlg:14	I was the one supposed to be timing my moves... I can't believe I got outplayed.	C'est moi qui devais calculer le bon timing... Je ne pensais pas me faire avoir comme ça.	fait	
+KOBA_TAKEN.mlg:15	Damn, I messed up in a place like this!!	Merde, j'ai fait une erreur à un moment pareil !!	fait	
+KOBA_TAKEN.mlg:16	I knew you'd show up here... so why now!?	Je savais qu'il attaquerait ici... alors pourquoi !?	fait	
+KOBA_TAKEN.mlg:17	Whoa, he actually did it!? Is he planning to keep pushing the sprint like that!!	Oh ! Il l'a fait !? Il compte lancer son sprint dans la foulée !!	fait	
+KOBA_TAKEN.mlg:18	Something impossible just happened!!	C'est du délire, c'est impossible !!	fait	
+KOBA_TAKEN.mlg:19	Whoa... you're pretty fast.	Oups... Tu es plutôt rapide.	fait	
 KOBA_TAKEN.mlg:20	Damn it... I can't hold him back any longer!!	Merde... je ne peux plus le contenir !!	fait	
-KOBA_TAKEN.mlg:21	Getting overtaken here... something's definitely wrong. What the hell happened...?	Se faire doubler ici... c'est anormal. Qu'est-ce qui s'est passe... ?	fait	
-KOBA_TAKEN.mlg:22	I'm not happy about it... but I'll let you have this one...!!	Je n'aime pas ca... mais je vais te laisser passer... !!	fait	
+KOBA_TAKEN.mlg:21	Getting overtaken here... something's definitely wrong. What the hell happened...?	Se faire doubler ici... c'est anormal. Qu'est-ce qui s'est passé... ?	fait	
+KOBA_TAKEN.mlg:22	I'm not happy about it... but I'll let you have this one...!!	Je n'aime pas ça... mais je vais te laisser passer... !!	fait	

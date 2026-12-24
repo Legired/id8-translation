@@ -1,24 +1,24 @@
 id	en	fr	statut	note
 8cfb0e	Muffler	Silencieux	fait	
-2a7211	Muffler (Itsuki Takeuchi spec)	Silencieux (version Itsuki Takeuchi)	fait	
+2a7211	Muffler (Itsuki Takeuchi spec)	Silencieux Itsuki Takeuchi	fait	
 c1ab12	Carbon Hood	Capot carbone	fait	
 d38e6a	Airtech Carbon Hood	Capot carbone Airtech	fait	
 b34fb0	Hood	Capot	fait	
 05f630	Rear Bumper	Pare-chocs arriere	fait	
 3cd459	Side Steps	Bas de caisse	fait	
 176cee	Front Bumper	Pare-chocs avant	fait	
-321d7a	Front Bumper Spoiler	Spoiler de pare-chocs avant	fait	
+321d7a	Front Bumper Spoiler	Lame avant	fait	
 438081	FRP Aero Hood	Capot aero FRP	fait	
 dde77e	Round Ducted Fenders	Ailes a conduit rond	fait	
 65b132	Rear Blister Fenders	Ailes bombees arriere	fait	
-920ebf	Rear Bumper Spoiler	Spoiler de pare-chocs arriere	fait	
-b70c97	Front Bumper Spoiler TYPE2	Spoiler de pare-chocs avant TYPE2	fait	
+920ebf	Rear Bumper Spoiler	Lame arriere	fait	
+b70c97	Front Bumper Spoiler TYPE2	Lame avant TYPE2	fait	
 b84135	Hood TYPE3	Capot TYPE3	fait	
 bcdaef	Front Blister Fenders	Ailes bombees avant	fait	
 8f9100	Rear Under Spoiler	Spoiler inferieur arriere	fait	
 5d986a	Front Spoiler	Spoiler avant	fait	
-ad2f23	Integrated Large Resin Bumper	Grand pare-chocs integre en resine	fait	
-af394b	Door Mirrors	Retroviseurs	fait	
+ad2f23	Integrated Large Resin Bumper	Grand pare-chocs en resine	fait	
+af394b	Door Mirrors	Retros	fait	
 a16f81	Mud Guards	Bavettes	fait	
 25296c	Hood	Capot	fait	
 a682f7	Fenders	Ailes	fait	
@@ -36,8 +36,8 @@ f4fb7f	Early Grille	Calandre phase 1	fait
 7d8294	Airtech Bumper	Pare-chocs Airtech	fait	
 48cab4	CBY N2 Front Bumper	Pare-chocs avant CBY N2	fait	
 333604	Aerodynamic Grille	Calandre aerodynamique	fait	
-f79ea3	Aero Mirrors	Retroviseurs aero	fait	
-0b2785	Super Mirrors	Retroviseurs Super	fait	
+f79ea3	Aero Mirrors	Retros aero	fait	
+0b2785	Super Mirrors	Retros Super	fait	
 c2d4ef	Side Mud Guards	Bavettes laterales	fait	
 99a1b1	CBY Side Steps	Bas de caisse CBY	fait	
 582500	N2 Over Fenders	Elargisseurs d'ailes N2	fait	
@@ -46,11 +46,11 @@ b9aaed	CBY Rear Gate TYPE $u[2161]	Hayon arriere CBY TYPE $u[2161]	fait
 fbc0a8	T-Spec Titanium	Titane T-Spec	fait	
 11e903	Bullet Straight-Pipe Muffler	Silencieux droit obus	fait	
 dbf6e8	Rear Lower Half	Partie inferieure arriere	fait	
-c1c7bc	User Character Model	Modele personnage joueur	fait	
-cf04ce	Itsuki Takeuchi Driver Model	Modele conducteur Itsuki Takeuchi	fait	
-d38bad	Takumi Fujiwara Driver Model	Modele conducteur Takumi Fujiwara	fait	
-b872e7	Itsuki Takeuchi Navigator Model	Modele passager Itsuki Takeuchi	fait	
-b89414	Takumi Fujiwara Navigator Model	Modele passager Takumi Fujiwara	fait	
+c1c7bc	User Character Model	Modele joueur	fait	
+cf04ce	Itsuki Takeuchi Driver Model	Pilote Itsuki Takeuchi	fait	
+d38bad	Takumi Fujiwara Driver Model	Pilote Takumi Fujiwara	fait	
+b872e7	Itsuki Takeuchi Navigator Model	Copilote Itsuki Takeuchi	fait	
+b89414	Takumi Fujiwara Navigator Model	Copilote Takumi Fujiwara	fait	
 5230ad	Stock Brake Calipers	Etriers de frein d'origine	fait	
 1ed8a7	Initial D Reinforced Brake Calipers	Etriers de frein renforces Initial D	fait	
 11bb25	Roll Bar	Arceau	fait	
@@ -63,15 +63,15 @@ a0e001	Emperor Sticker	Sticker Emperor	fait
 34d2e8	Front Wipers	Essuie-glaces avant	fait	
 0a4aa5	Event Sticker	Sticker evenement	fait	
 1a28cf	Default Engine Sound	Son moteur par defaut	fait	
-ff0a39	AE85 Levin Stock Wheels (SILVER)	Jantes d'origine Levin AE85 (SILVER)	fait	
+ff0a39	AE85 Levin Stock Wheels (SILVER)	Jantes origine Levin AE85 (SILVER)	fait	
 4ca1ae	Alloy Wheels (SILVER)	Jantes alu (SILVER)	fait	
 8927b7	TOM'S Rally (SILVER)	TOM'S Rally (SILVER)	fait	
-838fec	Muffler (Wataru Akiyama spec)	Silencieux (version Wataru Akiyama)	fait	
-800d6d	Power Door Mirrors	Retroviseurs electriques	fait	
+838fec	Muffler (Wataru Akiyama spec)	Silencieux Wataru Akiyama	fait	
+800d6d	Power Door Mirrors	Retros electriques	fait	
 02f25b	N2 Over Fenders	Elargisseurs d'ailes N2	fait	
 1eabb9	Front Grille-less	Sans calandre avant	fait	
-f7e4f4	Wataru Akiyama Driver Model	Modele conducteur Wataru Akiyama	fait	
-ca8415	AE86 Levin Stock Wheels (SILVER)	Jantes d'origine Levin AE86 (SILVER)	fait	
+f7e4f4	Wataru Akiyama Driver Model	Pilote Wataru Akiyama	fait	
+ca8415	AE86 Levin Stock Wheels (SILVER)	Jantes origine Levin AE86 (SILVER)	fait	
 e55fac	Alloy Wheels (WHITE)	Jantes alu (WHITE)	fait	
 169766	Body	Carrosserie	fait	
 b11687	Window	Vitre	fait	
@@ -79,7 +79,7 @@ b11687	Window	Vitre	fait
 69f125	Fixed Interior	Interieur fixe	fait	
 dfa620	Pop-Up Lights	Phares escamotables	fait	
 9e06bf	Tail Lights	Feux arriere	fait	
-6f4f9e	Side Mirrors	Retroviseurs	fait	
+6f4f9e	Side Mirrors	Retros	fait	
 006c2a	Swapped Front Fenders	Ailes avant de remplacement	fait	
 63de48	Swapped Rear Fenders	Ailes arriere de remplacement	fait	
 729ebe	Trunk	Coffre	fait	
@@ -99,27 +99,27 @@ ec1b1d	[Set-2] Rear Blister Fenders	[Set-2] Ailes bombees arriere	fait
 dcefd3	[Set-2] Round Ducted Fenders	[Set-2] Ailes a conduit rond	fait	
 524bea	[Set-2] Side Steps	[Set-2] Bas de caisse	fait	
 df7214	[Set-2] Rear Bumper	[Set-2] Pare-chocs arriere	fait	
-6ff319	[Set3] Front Bumper Spoiler	[Set3] Spoiler de pare-chocs avant	fait	
+6ff319	[Set3] Front Bumper Spoiler	[Set3] Lame avant	fait	
 a471de	[Set-3] Side Steps	[Set-3] Bas de caisse	fait	
 442cd5	[Set-3] Over Front Fenders	[Set-3] Ailes avant elargies	fait	
 3fb092	[Set-3] Over Rear Fenders	[Set-3] Ailes arriere elargies	fait	
 c8f044	[Set-3a] Rear Lower Half	[Set-3a] Partie inferieure arriere	fait	
-ebffce	[Set4] Front Bumper Spoiler	[Set4] Spoiler de pare-chocs avant	fait	
-366324	[Set12] Late Rear Bumper	[Set12] Pare-chocs arriere phase 2	fait	
+ebffce	[Set4] Front Bumper Spoiler	[Set4] Lame avant	fait	
+366324	[Set12] Late Rear Bumper	[Set12] Pare-chocs arriere ph. 2	fait	
 0a3f3f	[Set-4] Front Blister Fenders	[Set-4] Ailes bombees avant	fait	
 32c510	[Set-4] Rear Blister Fenders	[Set-4] Ailes bombees arriere	fait	
 487988	[Set-4] Side Steps	[Set-4] Bas de caisse	fait	
 9f2f92	[Set5] CBY N2 Front Bumper	[Set5] Pare-chocs avant CBY N2	fait	
 4f76de	[SetB] Front Fenders	[SetB] Ailes avant	fait	
-401408	[Set6] Front Bumper Spoiler	[Set6] Spoiler de pare-chocs avant	fait	
+401408	[Set6] Front Bumper Spoiler	[Set6] Lame avant	fait	
 fa13bf	[Set7] Front Bumper	[Set7] Pare-chocs avant	fait	
 545531	[Set10] Rear Under Spoiler	[Set10] Spoiler inferieur arriere	fait	
 e95a80	[Set11] GT Wing Type 2	[Set11] Aileron GT Type 2	fait	
 1ede24	[SetC] Front Wipers	[SetC] Essuie-glaces avant	fait	
 f41260	Door Visors	Deflecteurs de porte	fait	
-c48502	Muffler (Shinji Inui spec)	Silencieux (version Shinji Inui)	fait	
+c48502	Muffler (Shinji Inui spec)	Silencieux Shinji Inui	fait	
 0d7e9c	Mud Guards (Rear)	Bavettes (arriere)	fait	
-659616	AE86T2 Stock Wheels (SILVER)	Jantes d'origine AE86T2 (SILVER)	fait	
+659616	AE86T2 Stock Wheels (SILVER)	Jantes origine AE86T2 (SILVER)	fait	
 72155d	Late Alloy Wheels (SILVER)	Jantes alu phase 2 (SILVER)	fait	
 d821df	Pop-Up Headlights	Phares escamotables	fait	
 a53bdf	Late Combination Lights	Feux combines phase 2	fait	
@@ -128,20 +128,20 @@ cc3a72	Early Combination Lights	Feux combines phase 1	fait
 466427	Fujiwara Tofu Shop Sticker	Sticker Tofu Fujiwara	fait	
 4a628a	Front Fenders	Ailes avant	fait	
 42b17b	Fake Project D Sticker	Sticker Faux Projet D	fait	
-c6f14c	Muffler (Fake Project D spec)	Silencieux (version Faux Projet D)	fait	
+c6f14c	Muffler (Fake Project D spec)	Silencieux Faux Projet D	fait	
 9f050f	Acrylic-Window Rear Gate	Hayon arriere a vitre acrylique	fait	
 d449c1	Project D Window	Vitre Projet D	fait	
-08baf1	Fake Takumi Driver Model	Modele conducteur Faux Takumi	fait	
-b0f292	Fake Keisuke Passenger Model	Modele passager Faux Keisuke	fait	
+08baf1	Fake Takumi Driver Model	Pilote Faux Takumi	fait	
+b0f292	Fake Keisuke Passenger Model	Copilote Faux Keisuke	fait	
 9d9434	Late Tail Lights	Feux arriere phase 2	fait	
 be085e	Late Trunk	Coffre phase 2	fait	
-6f58a6	Bunta Fujiwara Character Model	Modele personnage Bunta Fujiwara	fait	
-56aa1c	AE86 Trueno Stock Wheels (SILVER)	Jantes d'origine Trueno AE86 (SILVER)	fait	
-a7a895	AP1C Default Wheels (MERCURY SILVER)	Jantes par defaut AP1C (MERCURY SILVER)	fait	
+6f58a6	Bunta Fujiwara Character Model	Modele Bunta Fujiwara	fait	
+56aa1c	AE86 Trueno Stock Wheels (SILVER)	Jantes origine Trueno AE86 (SILVER)	fait	
+a7a895	AP1C Default Wheels (MERCURY SILVER)	Jantes serie AP1C (MERCURY SILVER)	fait	
 a5b7c0	SSP Muffler	Silencieux SSP	fait	
 e9bc0f	N1 Muffler Kit	Kit silencieux N1	fait	
 613bf7	Sport Muffler	Silencieux sport	fait	
-9ee142	Circuit Muffler Titanium Dual 60RS	Silencieux circuit double titane 60RS	fait	
+9ee142	Circuit Muffler Titanium Dual 60RS	Silencieux double titane 60RS	fait	
 ff970d	Front Aero Bumper	Pare-chocs aero avant	fait	
 0f65cc	Carbon Front Formula Wing	Aileron Formula avant carbone	fait	
 c56fce	N1 Front Bumper	Pare-chocs avant N1	fait	
@@ -150,10 +150,10 @@ c56fce	N1 Front Bumper	Pare-chocs avant N1	fait
 c40312	Lightweight Hood	Capot leger	fait	
 6ccff3	Aero Hood$u[2161]	Capot aero $u[2161]	fait	
 e2344a	Hood (Ducted)	Capot (a conduit)	fait	
-2be263	Cooling Hood	Capot de refroidissement	fait	
+2be263	Cooling Hood	Capot ventile	fait	
 e5ca79	Aero Hood TYPE-S	Capot aero TYPE-S	fait	
 103c5a	Soft Top	Capote	fait	
-904f76	Carbon Mirrors	Retroviseurs carbone	fait	
+904f76	Carbon Mirrors	Retros carbone	fait	
 962391	Side Diffuser	Diffuseur lateral	fait	
 67b4eb	TYPE-S Side Steps	Bas de caisse TYPE-S	fait	
 dd3ba9	Aero GT Fenders	Ailes GT aero	fait	
@@ -170,21 +170,21 @@ be964c	Rear Wing	Aileron arriere	fait
 962517	Carbon Hardtop Kit	Kit hard-top carbone	fait	
 503d26	Hardtop	Hard-top	fait	
 16dada	3D GT-WING DRY Carbon TYPE2	3D GT-WING DRY carbone TYPE2	fait	
-7ac8bd	Toshiya Joshima Driver Model	Modele conducteur Toshiya Joshima	fait	
-e46c22	AP1 Stock Wheels (SILVER)	Jantes d'origine AP1 (SILVER)	fait	
-15c54b	Muffler (Takeshi Nakazato spec)	Silencieux (version Takeshi Nakazato)	fait	
+7ac8bd	Toshiya Joshima Driver Model	Pilote Toshiya Joshima	fait	
+e46c22	AP1 Stock Wheels (SILVER)	Jantes origine AP1 (SILVER)	fait	
+15c54b	Muffler (Takeshi Nakazato spec)	Silencieux Takeshi Nakazato	fait	
 4b1b60	Air Intake Bumper	Pare-chocs a prise d'air	fait	
 97f9ee	Rear Wing Spoiler	Aileron arriere	fait	
 cc96db	Front Lip Wing	Aileron a levre avant	fait	
 ab3ca0	Active Rear Wing Wing	Aileron arriere actif	fait	
-4377a5	NEW Type Front Bumper Spoiler$u[2161]	Spoiler de pare-chocs avant Type NEW $u[2161]	fait	
+4377a5	NEW Type Front Bumper Spoiler$u[2161]	Lame avant Type NEW $u[2161]	fait	
 bd9ec8	Carbon Aero Hood	Capot aero carbone	fait	
 a67c24	Side Shell Protector	Protection de coque laterale	fait	
 b423aa	Rear Lip Spoiler	Spoiler a levre arriere	fait	
-b295d8	Power Folding Colored Mirrors	Retroviseurs couleur caisse electriques rabattables	fait	
+b295d8	Power Folding Colored Mirrors	Retros peints elec. rabattables	fait	
 9cf4d6	Side Sill Protector	Protection de seuil	fait	
 1df808	Chin Spoiler	Levre de spoiler	fait	
-c32ad8	Carbon Aero Mirrors TYPE $u[2161]	Retroviseurs aero carbone TYPE $u[2161]	fait	
+c32ad8	Carbon Aero Mirrors TYPE $u[2161]	Retros aero carbone TYPE $u[2161]	fait	
 a44b77	Front Grille	Calandre avant	fait	
 0082bc	Air Scoop Hood	Capot prise d'air	fait	
 79dffb	Side Skirts	Jupes laterales	fait	
@@ -196,14 +196,14 @@ c54322	Rear Fenders	Ailes arriere	fait
 9cf6f4	Burn Out Muffler	Silencieux Burn Out	fait	
 aba9b8	Hyper Muffler	Silencieux Hyper	fait	
 e14679	Chipping Protector	Protection anti-gravillons	fait	
-de24e5	Takeshi Nakazato Driver Model	Modele conducteur Takeshi Nakazato	fait	
+de24e5	Takeshi Nakazato Driver Model	Pilote Takeshi Nakazato	fait	
 68ac10	Front-Mount Intercooler	Intercooler frontal	fait	
 5a446c	GT Wing	Aileron GT	fait	
-2cfba6	Muffler (Rin Hojo spec)	Silencieux (version Rin Hojo)	fait	
-c6460b	Rin Hojo Character Model	Modele personnage Rin Hojo	fait	
-17a7d3	BNR32 Stock Wheels (SILVER)	Jantes d'origine BNR32 (SILVER)	fait	
+2cfba6	Muffler (Rin Hojo spec)	Silencieux Rin Hojo	fait	
+c6460b	Rin Hojo Character Model	Modele Rin Hojo	fait	
+17a7d3	BNR32 Stock Wheels (SILVER)	Jantes origine BNR32 (SILVER)	fait	
 64c074	Alloy Wheels Set (SILVER)	Kit jantes alu (SILVER)	fait	
-7226e5	Muffler (Kozo Hoshino spec)	Silencieux (version Kozo Hoshino)	fait	
+7226e5	Muffler (Kozo Hoshino spec)	Silencieux Kozo Hoshino	fait	
 71bd3f	Carbon Front Diffuser	Diffuseur avant carbone	fait	
 cfe106	N1 Front Bumper$u[2162]	Pare-chocs avant N1 $u[2162]	fait	
 716c33	N1 Front Bumper$u[2161]	Pare-chocs avant N1 $u[2161]	fait	
@@ -214,7 +214,7 @@ ad6a34	Front Diffuser	Diffuseur avant	fait
 95d47b	R-tune Carbon Hood	Capot carbone R-tune	fait	
 27b2b9	Hood Duct	Conduit de capot	fait	
 c1d6bf	Xenon Headlights	Phares xenon	fait	
-e03627	Power Folding Colored Door Mirrors	Retroviseurs couleur caisse electriques rabattables	fait	
+e03627	Power Folding Colored Door Mirrors	Retros peints elec. rabattables	fait	
 c46fad	Side Skirts Set	Kit jupes laterales	fait	
 29fc23	Side Steps$u[2161]	Bas de caisse $u[2161]	fait	
 66a938	Super Trunk Lid	Coffre Super	fait	
@@ -225,107 +225,107 @@ c46fad	Side Skirts Set	Kit jupes laterales	fait
 4b803c	Rear Side Skirts	Jupes laterales arriere	fait	
 ca86e4	Carbon Rear Diffuser	Diffuseur arriere carbone	fait	
 a2a1ec	Rear Spoiler (Flap)	Spoiler arriere (Volet)	fait	
-733ab5	Front Bumper Spoiler (Z-tune Type)	Spoiler de pare-chocs avant (Type Z-tune)	fait	
+733ab5	Front Bumper Spoiler (Z-tune Type)	Lame avant (Type Z-tune)	fait	
 b58d13	Front Fenders Set (Z-tune Type)	Kit ailes avant (Type Z-tune)	fait	
 cce168	R Titanium Muffler	Silencieux titane R	fait	
 f278e2	Front Clear Turn Signals	Clignotants avant clairs	fait	
-505e0e	Kozo Hoshino Driver Model	Modele conducteur Kozo Hoshino	fait	
+505e0e	Kozo Hoshino Driver Model	Pilote Kozo Hoshino	fait	
 9fafa8	Front Under Spoiler	Spoiler inferieur avant	fait	
-4fd593	BNR34 Stock Wheels (GUN METALLIC)	Jantes d'origine BNR34 (GUN METALLIC)	fait	
+4fd593	BNR34 Stock Wheels (GUN METALLIC)	Jantes origine BNR34 (GUN METALLIC)	fait	
 d15489	Original Wheels (BLACK)	Jantes originales (BLACK)	fait	
 1cda66	Wide Fenders Kit	Kit ailes larges	fait	
-dbac8d	Muffler (Kyoichi Sudo spec)	Silencieux (version Kyoichi Sudo)	fait	
-9187f5	Power Folding Door Mirrors	Retroviseurs electriques rabattables	fait	
+dbac8d	Muffler (Kyoichi Sudo spec)	Silencieux Kyoichi Sudo	fait	
+9187f5	Power Folding Door Mirrors	Retros electriques rabattables	fait	
 e00e27	Under Guard	Protection inferieure	fait	
 4a706e	Ultra-Light Carbon Rear Wing	Aileron arriere carbone ultra-leger	fait	
-4f5f05	Carbon Hood Top Molding	Moulure superieure de capot carbone	fait	
-c299dd	Universal Carbon Rear Wing TYPE-T	Aileron arriere carbone universel TYPE-T	fait	
+4f5f05	Carbon Hood Top Molding	Moulure de capot carbone	fait	
+c299dd	Universal Carbon Rear Wing TYPE-T	Aileron carbone universel TYPE-T	fait	
 b7a01b	Rear Under Side Steps	Bas de caisse inferieur arriere	fait	
-8f05ad	Lightweight Aero Mirrors	Retroviseurs aero legers	fait	
+8f05ad	Lightweight Aero Mirrors	Retros aero legers	fait	
 628b7a	O-tan FRP Front Bumper	Pare-chocs avant FRP O-tan	fait	
 41e100	O-tan FRP Side Steps	Bas de caisse FRP O-tan	fait	
 ffca59	O-tan FRP Rear Under Spoiler	Spoiler inferieur arriere FRP O-tan	fait	
 4b1104	Large Side Air Dam	Grand air dam lateral	fait	
 7fd914	Large Rear Spoiler	Grand spoiler arriere	fait	
-69dd97	Large Air Outlet Special Aluminum Hood	Capot alu special a grande sortie d'air	fait	
+69dd97	Large Air Outlet Special Aluminum Hood	Capot alu a grande sortie d'air	fait	
 970fd0	Blister Fenders	Ailes bombees	fait	
-451700	Grille Integrated Special Colored Bumper	Pare-chocs special couleur caisse a calandre	fait	
+451700	Grille Integrated Special Colored Bumper	Pare-chocs peint a calandre	fait	
 7c0855	Fog Lights	Antibrouillards	fait	
 f96464	Dirt Trial Rear Wing	Aileron arriere Dirt Trial	fait	
 b2e95a	Exhaust Muffler	Silencieux d'echappement	fait	
 280983	SILENCE-VX Muffler	Silencieux SILENCE-VX	fait	
 252d73	Circuit Muffler V2	Silencieux circuit V2	fait	
-9a2669	Kyoichi Sudo Driver Model	Modele conducteur Kyoichi Sudo	fait	
+9a2669	Kyoichi Sudo Driver Model	Pilote Kyoichi Sudo	fait	
 491c07	Large Front-Mount Intercooler	Grand intercooler frontal	fait	
-d2d7f8	CE9A Stock Wheels (WHITE)	Jantes d'origine CE9A (WHITE)	fait	
-1adedf	Muffler (Seiji Iwaki spec)	Silencieux (version Seiji Iwaki)	fait	
+d2d7f8	CE9A Stock Wheels (WHITE)	Jantes origine CE9A (WHITE)	fait	
+1adedf	Muffler (Seiji Iwaki spec)	Silencieux Seiji Iwaki	fait	
 5fc05d	MONSTER Decal	Autocollant MONSTER	fait	
 a13c26	Rear High Wing	Aileron haut arriere	fait	
 bad233	Carbon Trunk	Coffre carbone	fait	
-38c86a	Aero Mirrors Carbon Look	Retroviseurs aero look carbone	fait	
-058043	Carbon Aero Mirrors	Retroviseurs aero carbone	fait	
+38c86a	Aero Mirrors Carbon Look	Retros aero look carbone	fait	
+058043	Carbon Aero Mirrors	Retros aero carbone	fait	
 37d6a8	Air Outlet Special Aluminum Hood	Capot alu special a sortie d'air	fait	
-7cfcab	Front Grille Integrated Special Colored Bumper	Pare-chocs special couleur caisse a calandre avant	fait	
+7cfcab	Front Grille Integrated Special Colored Bumper	Pare-chocs peint a calandre avant	fait	
 e5ea86	Carbon Heat Shield	Bouclier thermique carbone	fait	
 fd6dca	Motorsport Muffler Set	Kit silencieux Motorsport	fait	
 0b23ee	Original Power Muffler	Silencieux Power original	fait	
 5db28b	FRP Wide Front Fenders	Ailes avant larges FRP	fait	
-26cbf0	Seiji Iwaki Driver Model	Modele conducteur Seiji Iwaki	fait	
-f27e6e	CN9A Stock Wheels (SILVER)	Jantes d'origine CN9A (SILVER)	fait	
+26cbf0	Seiji Iwaki Driver Model	Pilote Seiji Iwaki	fait	
+f27e6e	CN9A Stock Wheels (SILVER)	Jantes origine CN9A (SILVER)	fait	
 e4ce14	Super Aero Front Bumper	Pare-chocs avant aero Super	fait	
 4e8de3	Front Bumper (& Canard Kit)	Pare-chocs avant (& kit canards)	fait	
 9aa225	Chokets Front Bumper	Pare-chocs avant Chokets	fait	
 82f9a9	Rear Side Spoiler	Spoiler lateral arriere	fait	
 5784b5	GT Wing	Aileron GT	fait	
-0bd3dc	Carbon GT Wing S Endurance Version	Aileron GT carbone S version endurance	fait	
+0bd3dc	Carbon GT Wing S Endurance Version	Aileron GT carbone S endurance	fait	
 84f76c	Dry Carbon Hood	Capot carbone sec	fait	
-4a3710	GT Mirrors	Retroviseurs GT	fait	
-fa5803	GSR Mirrors	Retroviseurs GSR	fait	
+4a3710	GT Mirrors	Retros GT	fait	
+fa5803	GSR Mirrors	Retros GSR	fait	
 866275	Circuit Muffler Ver.$u[2161]	Silencieux circuit Ver.$u[2161]	fait	
-5ad5ec	Lan Evo $u[2164] Man Character Model	Modele personnage Homme Lan Evo $u[2164]	fait	
+5ad5ec	Lan Evo $u[2164] Man Character Model	Modele Homme Lan Evo $u[2164]	fait	
 629ada	VARIS EXTREMOR Aero Set Front	Kit aero VARIS EXTREMOR avant	fait	
 a63001	VARIS EXTREMOR Aero Set Side	Kit aero VARIS EXTREMOR lateral	fait	
-b37df6	VARIS EXTREMOR Aero Set Rear Bumper	Kit aero VARIS EXTREMOR pare-chocs arriere	fait	
-777163	Front Bumper Special Fenders	Ailes speciales pour pare-chocs avant	fait	
+b37df6	VARIS EXTREMOR Aero Set Rear Bumper	VARIS EXTREMOR pare-chocs arriere	fait	
+777163	Front Bumper Special Fenders	Ailes pour pare-chocs avant	fait	
 13d43f	Full Carbon GT Wing	Aileron GT tout carbone	fait	
-cd9e14	VARIS EXTREMOR Aero Set F Fenders	Kit aero VARIS EXTREMOR ailes avant	fait	
-651fe0	VARIS EXTREMOR Aero Set R Fenders	Kit aero VARIS EXTREMOR ailes arriere	fait	
-3b4959	CP9A5 Stock Wheels (SILVER)	Jantes d'origine CP9A5 (SILVER)	fait	
+cd9e14	VARIS EXTREMOR Aero Set F Fenders	VARIS EXTREMOR ailes avant	fait	
+651fe0	VARIS EXTREMOR Aero Set R Fenders	VARIS EXTREMOR ailes arriere	fait	
+3b4959	CP9A5 Stock Wheels (SILVER)	Jantes origine CP9A5 (SILVER)	fait	
 8971d9	Seat (Driver)	Siege (conducteur)	fait	
 d6d5cd	Seat (Passenger)	Siege (passager)	fait	
 d8cae8	Wingless Kit	Kit sans aileron	fait	
-efa5aa	Manual Aero Mirrors	Retroviseurs aero manuels	fait	
-99dd8d	Lan Evo $u[2165] Man Character Model	Modele personnage Homme Lan Evo $u[2165]	fait	
+efa5aa	Manual Aero Mirrors	Retros aero manuels	fait	
+99dd8d	Lan Evo $u[2165] Man Character Model	Modele Homme Lan Evo $u[2165]	fait	
 cd3efb	VARIS EXTREMOR Aero Set Front	Kit aero VARIS EXTREMOR avant	fait	
 398e8f	VARIS EXTREMOR Aero Set Side	Kit aero VARIS EXTREMOR lateral	fait	
-11a4d2	VARIS EXTREMOR Aero Set F Fenders	Kit aero VARIS EXTREMOR ailes avant	fait	
-d3b1ed	CP9A6T Stock Wheels (WHITE)	Jantes d'origine CP9A6T (WHITE)	fait	
+11a4d2	VARIS EXTREMOR Aero Set F Fenders	VARIS EXTREMOR ailes avant	fait	
+d3b1ed	CP9A6T Stock Wheels (WHITE)	Jantes origine CP9A6T (WHITE)	fait	
 ef4739	Titanium Muffler 808Ti	Silencieux titane 808Ti	fait	
-0cb155	Carbon Bumper Heat Insulator	Isolant thermique de pare-chocs carbone	fait	
+0cb155	Carbon Bumper Heat Insulator	Isolant pare-chocs carbone	fait	
 1c2845	HID Headlights	Phares xenon	fait	
 674cb5	Roof Antenna	Antenne de toit	fait	
-bccd10	Power Folding Door Mirrors	Retroviseurs electriques rabattables	fait	
-053525	Carbon Hollow Wing Large Rear Spoiler (Fixed Angle)	Grand spoiler arriere a aileron creux carbone (angle fixe)	fait	
+bccd10	Power Folding Door Mirrors	Retros electriques rabattables	fait	
+053525	Carbon Hollow Wing Large Rear Spoiler (Fixed Angle)	Grand aileron creux carbone (fixe)	fait	
 f976a6	Rear Special Bumper	Pare-chocs special arriere	fait	
-e10e80	Kobayakawa Driver Model	Modele conducteur Kobayakawa	fait	
+e10e80	Kobayakawa Driver Model	Pilote Kobayakawa	fait	
 fcaa18	Large Tailpipe with Silencer	Gros tuyau a silencieux	fait	
 79d251	High-Mount Rear Spoiler Base	Base de spoiler arriere sureleve	fait	
 dcdbef	Front Lip Spoiler	Spoiler a levre avant	fait	
-a85186	N1 Front Bumper + Front Canards	Pare-chocs avant N1 + canards avant	fait	
+a85186	N1 Front Bumper + Front Canards	Pare-chocs avant N1 + canards	fait	
 844faf	Rear Air Spats	Deflecteurs arriere	fait	
 ba23b3	Carbon Side Protector	Protection laterale carbone	fait	
 64007c	Gurney Flap	Becquet Gurney	fait	
 0e3340	LWS Hood	Capot LWS	fait	
-57724a	Cooling Hood VERSION1	Capot de refroidissement VERSION1	fait	
+57724a	Cooling Hood VERSION1	Capot ventile VERSION1	fait	
 81ee9a	Super Aero Hood	Capot aero Super	fait	
 3623de	Aero Mirrors Kit Carbon Look	Kit retroviseurs aero look carbone	fait	
-72ee2c	Muffler (Kobayakawa spec)	Silencieux (version Kobayakawa)	fait	
+72ee2c	Muffler (Kobayakawa spec)	Silencieux Kobayakawa	fait	
 c5785d	HRS Sport Muffler	Silencieux sport HRS	fait	
 93dec8	SUPER SIDE Step	Marchepied SUPER SIDE	fait	
 2a8bb2	Vortex Generator	Generateur de vortex	fait	
 844674	Front Grille Integrated Bumper	Pare-chocs a calandre avant	fait	
 20c1b6	Carbon Trunk (Body-Colored)	Coffre carbone (couleur caisse)	fait	
-8a2a96	AERO GT FENDER (Side Air Panel included)	AERO GT FENDER (panneau d'air lateral inclus)	fait	
+8a2a96	AERO GT FENDER (Side Air Panel included)	AERO GT FENDER (+ panneau lateral)	fait	
 529930	HRS Original Wide Fenders Kit	Kit ailes larges HRS	fait	
 f55f1e	SPL Twin Canards	Canards doubles SPL	fait	
 32e625	SPL Rear Over Fenders	Elargisseurs d'ailes arriere SPL	fait	
@@ -333,26 +333,26 @@ deef90	N1 Front Bumper	Pare-chocs avant N1	fait
 6d349b	SPL Front Under Wing	Aileron inferieur avant SPL	fait	
 107147	Rear Diffuser	Diffuseur arriere	fait	
 984652	F Bumper	Pare-chocs F	fait	
-4c1d1b	CT9A Stock Wheels ()	Jantes d'origine CT9A ()	fait	
+4c1d1b	CT9A Stock Wheels ()	Jantes origine CT9A ()	fait	
 c9f0ff	Sport Alloy Wheels (GUN METALLIC)	Jantes alu sport (GUN METALLIC)	fait	
-8c5b2e	Front Grille Integrated Bumper (Cooling Vents)	Pare-chocs a calandre avant (aerations)	fait	
+8c5b2e	Front Grille Integrated Bumper (Cooling Vents)	Pare-chocs a calandre (aere)	fait	
 c1999f	HID Headlights (Adjustable)	Phares xenon (reglables)	fait	
-da2bb7	Power Folding Door Mirrors (Colored)	Retroviseurs electriques rabattables (couleur caisse)	fait	
-ceb6d6	Rear Special Bumper (Diffuser Design)	Pare-chocs special arriere (design diffuseur)	fait	
+da2bb7	Power Folding Door Mirrors (Colored)	Retros elec. rabattables (peints)	fait	
+ceb6d6	Rear Special Bumper (Diffuser Design)	Pare-chocs arriere (diffuseur)	fait	
 59084f	Air Dam Extension	Extension Air dam	fait	
 b8b412	Sport Front Under Spoiler	Spoiler inferieur avant sport	fait	
 76fd12	Air Outlet Hood	Capot a sortie d'air	fait	
 f8421c	Aerodynamics Bumper	Pare-chocs aerodynamique	fait	
-52b9f3	CT9A Stock Wheels (SILVER)	Jantes d'origine CT9A (SILVER)	fait	
+52b9f3	CT9A Stock Wheels (SILVER)	Jantes origine CT9A (SILVER)	fait	
 3e1cc2	Lightweight Alloy Wheels (GUN METALLIC)	Jantes alu legeres (GUN METALLIC)	fait	
 5dbcef	Roof	Toit	fait	
 809c79	[set1] Front Bumper	[set1] Pare-chocs avant	fait	
-318d39	Front Grille Chrome Molding + Fog Lights	Moulure chromee calandre + antibrouillards	fait	
+318d39	Front Grille Chrome Molding + Fog Lights	Calandre chromee + antibrouillards	fait	
 f86af7	Front Cowl	Capotage avant	fait	
 70ca9f	Front Bumper$u[0027]09Version	Pare-chocs avant $u[0027]09Version	fait	
-f25464	Carbon Front Bumper Protector	Protection de pare-chocs avant carbone	fait	
+f25464	Carbon Front Bumper Protector	Protection avant carbone	fait	
 b13384	[set1] Side Steps	[set1] Bas de caisse	fait	
-b84a75	Rear Bumper Heat Protector	Protection thermique de pare-chocs arriere	fait	
+b84a75	Rear Bumper Heat Protector	Protection thermique arriere	fait	
 2b1514	Super Side Steps	Bas de caisse Super	fait	
 7e1933	[set1] Front Fenders	[set1] Ailes avant	fait	
 4da21d	Rear Cowl	Capotage arriere	fait	
@@ -368,10 +368,10 @@ e932bf	Carbon Mirror Covers	Coques de retroviseurs carbone	fait
 addfbb	[set3] Side Steps	[set3] Bas de caisse	fait	
 1b99ba	[set3] Rear Bumper	[set3] Pare-chocs arriere	fait	
 0583cf	Carbon Hood TYPE-2	Capot carbone TYPE-2	fait	
-b99dd4	CZ4A Stock Wheels (SILVER)	Jantes d'origine CZ4A (SILVER)	fait	
+b99dd4	CZ4A Stock Wheels (SILVER)	Jantes origine CZ4A (SILVER)	fait	
 f25248	Forged Alloy Wheels (SILVER)	Jantes alu forge (SILVER)	fait	
 6c9bfd	Sport Alloy Wheels RA04 (BLACK)	Jantes alu sport RA04 (BLACK)	fait	
-e2f2d0	Muffler (Smiley Sakai spec)	Silencieux (version Smiley Sakai)	fait	
+e2f2d0	Muffler (Smiley Sakai spec)	Silencieux Smiley Sakai	fait	
 238084	TAIL SILENCER (N1 Type)	TAIL SILENCER (Type N1)	fait	
 2e8a4a	Circuit Muffler Titanium 60RS	Silencieux circuit titane 60RS	fait	
 652673	G Spec$u[2162]	G Spec $u[2162]	fait	
@@ -384,9 +384,9 @@ c86f02	Front Bumper Face	Face de pare-chocs avant	fait
 1b18e7	Ultra-Light Hood	Capot ultra-leger	fait	
 2d576b	Aero Hood TYPE-T	Capot aero TYPE-T	fait	
 c77165	Rear Roof	Toit arriere	fait	
-4e2b06	Body-Colored Power Door Mirrors	Retroviseurs electriques couleur caisse	fait	
-5a4395	Carbon Racing Mirrors	Retroviseurs racing carbone	fait	
-16d6f0	Touring Competition Mirrors	Retroviseurs Touring Competition	fait	
+4e2b06	Body-Colored Power Door Mirrors	Retros electriques peints	fait	
+5a4395	Carbon Racing Mirrors	Retros racing carbone	fait	
+16d6f0	Touring Competition Mirrors	Retros Touring Competition	fait	
 60f658	Side Steps Kit	Kit bas de caisse	fait	
 4e7080	Aero Wide Fenders	Ailes larges aero	fait	
 6e88f1	Rear Half Spoiler	Demi spoiler arriere	fait	
@@ -396,10 +396,10 @@ ab35d1	Rear Adjustable Wing	Aileron reglable arriere	fait
 87d859	Hammer Shark	Hammer Shark	fait	
 04ab3e	Rear Ducktail	Ducktail arriere	fait	
 ad93d6	Air Spoiler Kit	Kit spoiler	fait	
-e2dcf9	Smiley Sakai Driver Model	Modele conducteur Smiley Sakai	fait	
-81b0d9	DC2 Stock Wheels (WHITE)	Jantes d'origine DC2 (WHITE)	fait	
+e2dcf9	Smiley Sakai Driver Model	Pilote Smiley Sakai	fait	
+81b0d9	DC2 Stock Wheels (WHITE)	Jantes origine DC2 (WHITE)	fait	
 80d9c4	Alloy Wheels (BLACK)	Jantes alu (BLACK)	fait	
-5bb4e7	Muffler (Sakamoto spec)	Silencieux (version Sakamoto)	fait	
+5bb4e7	Muffler (Sakamoto spec)	Silencieux Sakamoto	fait	
 d1b4d3	TYPE-Ti Titanium Muffler	Silencieux titane TYPE-Ti	fait	
 42e20e	T10 Tuning Muffler	Silencieux prepare T10	fait	
 75ff73	Megaphone R	Megaphone R	fait	
@@ -410,10 +410,10 @@ c6481a	Front Bumper TYPE $u[2161]	Pare-chocs avant TYPE $u[2161]	fait
 f2dd0d	Ikeike Front Bumper TYPE $u[2160]	Pare-chocs avant Ikeike TYPE $u[2160]	fait	
 1faac8	Ikeike Front Bumper TYPE $u[2161]	Pare-chocs avant Ikeike TYPE $u[2161]	fait	
 2482c1	Twin Charge Carbon Hood TYPE $u[2161]	Capot carbone Twin Charge TYPE $u[2161]	fait	
-1076ab	Outside Mirrors	Retroviseurs exterieurs	fait	
+1076ab	Outside Mirrors	Retros exterieurs	fait	
 10619e	Projector Headlights	Phares a projecteur	fait	
 000af4	Detachable Top (3 Split-Type)	Toit amovible (en 3 parties)	fait	
-f91957	Sport Mirrors 2	Retroviseurs sport 2	fait	
+f91957	Sport Mirrors 2	Retros sport 2	fait	
 3af028	Side Protector	Protection laterale	fait	
 1000ab	Yokoyoko Side Steps	Bas de caisse Yokoyoko	fait	
 d7c79a	Rear Mud Flaps	Bavettes arriere	fait	
@@ -421,53 +421,53 @@ d7c79a	Rear Mud Flaps	Bavettes arriere	fait
 822d4e	Rear Short Bumper	Pare-chocs court arriere	fait	
 b47f46	Trunk Lid Spoiler	Spoiler de coffre	fait	
 d03142	Adjustable Carbon Wing	Aileron carbone reglable	fait	
-d84544	Top Garnish Formula Style	Garniture superieure style Formula	fait	
+d84544	Top Garnish Formula Style	Garniture haute style Formula	fait	
 d2ccbe	Turn Signals	Clignotants	fait	
 e44666	Front Clear Signal Lenses	Verres de clignotants avant clairs	fait	
 2bf726	FRP Front Bumper	Pare-chocs avant FRP	fait	
 e28ea9	Integrated Fenders	Ailes integrees	fait	
 b0d671	Straight Muffler	Silencieux droit	fait	
 598627	High-Mount 3D Rear Wing	Aileron arriere 3D sureleve	fait	
-b0d823	EA11R Stock Wheels (SILVER)	Jantes d'origine EA11R (SILVER)	fait	
+b0d823	EA11R Stock Wheels (SILVER)	Jantes origine EA11R (SILVER)	fait	
 f662fb	Alloy Wheels (GOLD)	Jantes alu (GOLD)	fait	
-8ad4cd	Muffler (Shingo Shoji spec)	Silencieux (version Shingo Shoji)	fait	
-9e5635	Fender Mirrors	Retroviseurs d'aile	fait	
+8ad4cd	Muffler (Shingo Shoji spec)	Silencieux Shingo Shoji	fait	
+9e5635	Fender Mirrors	Retros d'aile	fait	
 fc1312	Rear Bumper Face	Face de pare-chocs arriere	fait	
 49e6b8	D-1 Style Vented Fenders	Ailes ventilees style D-1	fait	
 2864b1	FRP Hood	Capot FRP	fait	
 b52174	Side Sill Garnish	Garniture de seuil	fait	
 38925b	Front Air Spoiler	Spoiler avant	fait	
 caba53	Super Aero	Aero Super	fait	
-2279a8	Body-Colored Large Roof End Spoiler	Grand spoiler de bout de toit couleur caisse	fait	
+2279a8	Body-Colored Large Roof End Spoiler	Grand spoiler de toit peint	fait	
 e510f6	Carbon Roof Spoiler	Spoiler de toit carbone	fait	
 3c4406	TAIL SILENCER (N1 Type)	TAIL SILENCER (Type N1)	fait	
-1c2877	Racing Mirrors	Retroviseurs racing	fait	
-a2fe58	Shingo Shoji Driver Model	Modele conducteur Shingo Shoji	fait	
-120390	EG6 Stock Wheels (SILVER)	Jantes d'origine EG6 (SILVER)	fait	
-85fda6	EK9C Default Wheels (WHITE)	Jantes par defaut EK9C (WHITE)	fait	
-2e658f	Muffler (Todo School spec)	Silencieux (version Ecole Todo)	fait	
+1c2877	Racing Mirrors	Retros racing	fait	
+a2fe58	Shingo Shoji Driver Model	Pilote Shingo Shoji	fait	
+120390	EG6 Stock Wheels (SILVER)	Jantes origine EG6 (SILVER)	fait	
+85fda6	EK9C Default Wheels (WHITE)	Jantes serie EK9C (WHITE)	fait	
+2e658f	Muffler (Todo School spec)	Silencieux Ecole Todo	fait	
 49ce27	Side Aero Spoiler	Spoiler aero lateral	fait	
 b0a361	Roof Spoiler	Spoiler de toit	fait	
 d9481e	Front Skirt	Jupe avant	fait	
 c103b1	Aero Hood TYPE-S	Capot aero TYPE-S	fait	
 2ec664	Rear Aero Bumper	Pare-chocs aero arriere	fait	
-5693ca	Front Bumper Spoiler (Street Type)	Spoiler de pare-chocs avant (Type route)	fait	
-a669ec	Daiki Ninomiya Driver Model	Modele conducteur Daiki Ninomiya	fait	
-e82588	Tomoyuki Tachi Character Model	Modele personnage Tomoyuki Tachi	fait	
-d31953	EK9 Stock Wheels (WHITE)	Jantes d'origine EK9 (WHITE)	fait	
+5693ca	Front Bumper Spoiler (Street Type)	Lame avant (Type route)	fait	
+a669ec	Daiki Ninomiya Driver Model	Pilote Daiki Ninomiya	fait	
+e82588	Tomoyuki Tachi Character Model	Modele Tomoyuki Tachi	fait	
+d31953	EK9 Stock Wheels (WHITE)	Jantes origine EK9 (WHITE)	fait	
 290156	Front Aero Form Bumper	Pare-chocs Aero Form avant	fait	
-0c14ee	Big Mouth Type Front Bumper Spoiler	Spoiler de pare-chocs avant type Big Mouth	fait	
+0c14ee	Big Mouth Type Front Bumper Spoiler	Lame avant type Big Mouth	fait	
 690d20	Aero Form Rear Bumper	Pare-chocs arriere Aero Form	fait	
-1d8c0b	Rear Wing Stay + Ornament	Support d'aileron arriere + ornement	fait	
+1d8c0b	Rear Wing Stay + Ornament	Support d'aileron + ornement	fait	
 e02677	Super Wing Type II	Aileron Super Type II	fait	
-6c7679	Aero Mirrors TYPE1	Retroviseurs aero TYPE1	fait	
-704935	Atsuro Kawai Character Model	Modele personnage Atsuro Kawai	fait	
+6c7679	Aero Mirrors TYPE1	Retros aero TYPE1	fait	
+704935	Atsuro Kawai Character Model	Modele Atsuro Kawai	fait	
 870254	TYPE-GT Aero Set Front	Kit aero TYPE-GT avant	fait	
 64edb9	TYPE-GT Aero Set Side	Kit aero TYPE-GT lateral	fait	
-def5a6	TYPE-GT Aero Set Rear Bumper	Pare-chocs arriere Kit aero TYPE-GT	fait	
+def5a6	TYPE-GT Aero Set Rear Bumper	Pare-chocs arriere TYPE-GT	fait	
 ea5afe	TYPE-GT Aero Set Front Fenders	Ailes avant Kit aero TYPE-GT	fait	
 156f21	TYPE-GT Aero Set Rear Fenders	Ailes arriere Kit aero TYPE-GT	fait	
-193e59	ER34 Stock Wheels (SILVER)	Jantes d'origine ER34 (SILVER)	fait	
+193e59	ER34 Stock Wheels (SILVER)	Jantes origine ER34 (SILVER)	fait	
 1e60e6	RS-5 SS (CARBON & CLEAR RIM)	RS-5 SS (CARBON & CLEAR RIM)	fait	
 1c6e2f	Rear Spoiler Flat$u[2161]	Plat Spoiler arriere $u[2161]	fait	
 a066df	Rear Spoiler GT$u[2161]	Spoiler arriere GT $u[2161]	fait	
@@ -476,9 +476,9 @@ a066df	Rear Spoiler GT$u[2161]	Spoiler arriere GT $u[2161]	fait
 c6c6f7	Front Half Cowl TYPE $u[2161]	Demi capotage avant TYPE $u[2161]	fait	
 874c4e	Front Spoiler TYPE $u[2160]	Spoiler avant TYPE $u[2160]	fait	
 64a306	Intercooler Scoop	Prise d'air d'intercooler	fait	
-da5446	Aero Cooling Hood	Capot de refroidissement aero	fait	
+da5446	Aero Cooling Hood	Capot ventile aero	fait	
 d06d8b	FULL COWL Round Eyes 4-Lamp Lights	FULL COWL 4 feux ronds	fait	
-cc03fb	Airfoil Mirrors	Retroviseurs profiles	fait	
+cc03fb	Airfoil Mirrors	Retros profiles	fait	
 d31faf	Rear Side Diffuser	Diffuseur lateral arriere	fait	
 f8f413	Rear Side Steps	Bas de caisse arriere	fait	
 286c30	Rear Spoiler GT	Spoiler arriere GT	fait	
@@ -489,21 +489,21 @@ bfe039	Dual Flap Rear Wing	Aileron arriere a double volet	fait
 350694	Left-Exit Muffler	Silencieux a sortie gauche	fait	
 c40d8b	Sport Sound Muffler	Silencieux a son sport	fait	
 243c7a	Tail 90mm Double Tail Muffler	Silencieux double sortie 90mm	fait	
-450e3b	Ryosuke Takahashi Driver Model	Modele conducteur Ryosuke Takahashi	fait	
+450e3b	Ryosuke Takahashi Driver Model	Pilote Ryosuke Takahashi	fait	
 47302c	[set1] Fixed Headlights	[set1] Phares fixes	fait	
 ff8d96	Aero Hood: Carbon	Capot aero: carbone	fait	
-a7ee6f	Muffler (VS Rin spec)	Silencieux (version contre Rin)	fait	
-022ef4	[set9] Rear Side Steps + Initial D Muffler	[set9] Bas de caisse arriere + silencieux Initial D	fait	
+a7ee6f	Muffler (VS Rin spec)	Silencieux contre Rin	fait	
+022ef4	[set9] Rear Side Steps + Initial D Muffler	[set9] Bas de caisse + silencieux Init. D	fait	
 633e6f	[set1] Combination Lights	[set1] Feux combines	fait	
 6ff7fb	Right-Exit Muffler	Silencieux a sortie droite	fait	
-7bd6c0	FC3S Stock Wheels (SILVER)	Jantes d'origine FC3S (SILVER)	fait	
+7bd6c0	FC3S Stock Wheels (SILVER)	Jantes origine FC3S (SILVER)	fait	
 18915e	V Mount Intercooler	Intercooler monte en V	fait	
 802187	Rear Bumper Face Set	Kit face de pare-chocs arriere	fait	
 6b6b2d	TYPE GT-CONCEPT Front Nose	Nez avant TYPE GT-CONCEPT	fait	
 fe6222	R-SPEC Front Nose Set	Kit nez avant R-SPEC	fait	
-55a2ad	Front Bumper Spoiler TYPE $u[2164]	Spoiler de pare-chocs avant TYPE $u[2164]	fait	
+55a2ad	Front Bumper Spoiler TYPE $u[2164]	Lame avant TYPE $u[2164]	fait	
 303128	Front Cowl Version2 Type R	Capotage avant Version2 Type R	fait	
-903d56	Front Bumper Spoiler TYPE $u[2165]	Spoiler de pare-chocs avant TYPE $u[2165]	fait	
+903d56	Front Bumper Spoiler TYPE $u[2165]	Lame avant TYPE $u[2165]	fait	
 6429b3	TYPE 15th Side Skirts Set	Kit jupes laterales TYPE 15th	fait	
 799534	R-SPEC Side Skirts Set	Kit jupes laterales R-SPEC	fait	
 4b4484	Side Skirts TYPE $u[2163]	Jupes laterales TYPE $u[2163]	fait	
@@ -511,19 +511,19 @@ af9185	TYPE GT-CONCEPT Rear Skirt Set	Kit jupe arriere TYPE GT-CONCEPT	fait
 2b7cc3	Rear Bumper$u[2161]	Pare-chocs arriere $u[2161]	fait	
 dfb9d3	R-SPEC Rear Wing Set	Kit aileron arriere R-SPEC	fait	
 30afa4	Rear Wing Spoiler TYPE $u[2165]	Aileron arriere TYPE $u[2165]	fait	
-0cbd67	Aero Cooling Hood Carbon	Capot de refroidissement aero carbone	fait	
-4d59a3	Cooling Hood TYPE $u[2161]	Capot de refroidissement TYPE $u[2161]	fait	
+0cbd67	Aero Cooling Hood Carbon	Capot ventile aero carbone	fait	
+4d59a3	Cooling Hood TYPE $u[2161]	Capot ventile TYPE $u[2161]	fait	
 505c82	Lightweight Carbon Hood	Capot carbone leger	fait	
-b12dd2	Aero Mirrors Electrical TYPE $u[2161]	Retroviseurs aero electriques TYPE $u[2161]	fait	
+b12dd2	Aero Mirrors Electrical TYPE $u[2161]	Retros aero electriques TYPE $u[2161]	fait	
 942c45	Aero Mirrors Set	Kit retroviseurs aero	fait	
-736fd0	Aero Mirrors TYPE $u[2161]	Retroviseurs aero TYPE $u[2161]	fait	
+736fd0	Aero Mirrors TYPE $u[2161]	Retros aero TYPE $u[2161]	fait	
 4dd896	TA Replica DOLPHIN TAIL MUFFLER	Replique TA DOLPHIN TAIL MUFFLER	fait	
 465993	SONIC Ti-R Type 2	SONIC Ti-R Type 2	fait	
-889cdc	Main 76mmGT Muffler Ti Series	Silencieux principal 76mmGT Ti Series	fait	
+889cdc	Main 76mmGT Muffler Ti Series	Silencieux 76mmGT Ti Series	fait	
 9ca96e	Burn Out Muffler TYPE2	Silencieux Burn Out TYPE2	fait	
 799197	Adjustable Rear Wing	Aileron arriere reglable	fait	
 767e9e	NewGT Wing	Aileron NewGT	fait	
-811c74	TYPE GT-CONCEPT Rear Wing Set	Kit aileron arriere TYPE GT-CONCEPT	fait	
+811c74	TYPE GT-CONCEPT Rear Wing Set	Kit aileron TYPE GT-CONCEPT	fait	
 d344cd	Rear End Finisher	Finition de bout arriere	fait	
 2cf520	N1 Venturi Lip Spoiler TYPE $u[2162]	Spoiler a levre Venturi N1 TYPE $u[2162]	fait	
 0e4f19	REquarterF Fenders	Ailes REquarterF	fait	
@@ -531,54 +531,54 @@ d344cd	Rear End Finisher	Finition de bout arriere	fait
 01a310	N1R Bumper	Pare-chocs N1R	fait	
 fb9fee	Rotor End Muffler	Silencieux Rotor End	fait	
 48a08e	Over Rear Fenders	Ailes arriere elargies	fait	
-9ad313	FD3S Stock Wheels ()	Jantes d'origine FD3S ()	fait	
+9ad313	FD3S Stock Wheels ()	Jantes origine FD3S ()	fait	
 183dcf	Alloy Wheels (GUN METALLIC)	Jantes alu (GUN METALLIC)	fait	
-698c74	FD3SC Default Wheels (HYPER SILVER)	Jantes par defaut FD3SC (HYPER SILVER)	fait	
+698c74	FD3SC Default Wheels (HYPER SILVER)	Jantes serie FD3SC (HYPER SILVER)	fait	
 864f8f	Front Bumper$u[2161]	Pare-chocs avant $u[2161]	fait	
-908b2a	Front Bumper Spoiler TYPE $u[2162]	Spoiler de pare-chocs avant TYPE $u[2162]	fait	
+908b2a	Front Bumper Spoiler TYPE $u[2162]	Lame avant TYPE $u[2162]	fait	
 17a740	Rear Wing TYPE $u[2163]	Aileron arriere TYPE $u[2163]	fait	
-ca70a9	Muffler (Kyoko Iwase spec)	Silencieux (version Kyoko Iwase)	fait	
+ca70a9	Muffler (Kyoko Iwase spec)	Silencieux Kyoko Iwase	fait	
 2baf8b	Rear Wing TYPE $u[2161]	Aileron arriere TYPE $u[2161]	fait	
 d429d8	Front Nose TYPE $u[2161]	Nez avant TYPE $u[2161]	fait	
-bf9ef3	Aero Mirrors Electrical TYPE $u[2160]	Retroviseurs aero electriques TYPE $u[2160]	fait	
+bf9ef3	Aero Mirrors Electrical TYPE $u[2160]	Retros aero electriques TYPE $u[2160]	fait	
 580a47	Front Cowl Version1	Capotage avant Version1	fait	
-472d59	Front Bumper Spoiler TYPE $u[2161]	Spoiler de pare-chocs avant TYPE $u[2161]	fait	
+472d59	Front Bumper Spoiler TYPE $u[2161]	Lame avant TYPE $u[2161]	fait	
 9c935f	Side Steps TYPE $u[2161]	Bas de caisse TYPE $u[2161]	fait	
 64a6c5	Side Skirts TYPE $u[2160]	Jupes laterales TYPE $u[2160]	fait	
 ab732b	Front Wide Aero Fenders	Ailes avant aero larges	fait	
 6665ed	Rear Fenders Trim	Garniture d'ailes arriere	fait	
-f8db2a	Keisuke Takahashi Driver Model	Modele conducteur Keisuke Takahashi	fait	
-9c358a	Kyoko Iwase Driver Model	Modele conducteur Kyoko Iwase	fait	
-601431	FD3S Stock Wheels (SILVER)	Jantes d'origine FD3S (SILVER)	fait	
+f8db2a	Keisuke Takahashi Driver Model	Pilote Keisuke Takahashi	fait	
+9c358a	Kyoko Iwase Driver Model	Pilote Kyoko Iwase	fait	
+601431	FD3S Stock Wheels (SILVER)	Jantes origine FD3S (SILVER)	fait	
 9c4da8	WR Car Type Front Bumper	Pare-chocs avant type WR Car	fait	
 6c1cd0	LED High-Mount Stop Lamp Rear Spoiler	Spoiler arriere a 3e feu stop LED	fait	
 95b2c4	Aluminum Front Hood	Capot avant alu	fait	
-6d851f	Front Skirt Integrated Colored Bumper (Air Dam Sport Type)	Pare-chocs couleur caisse a jupe avant (type air dam sport)	fait	
+6d851f	Front Skirt Integrated Colored Bumper (Air Dam Sport Type)	Pare-chocs peint a jupe (air dam sport)	fait	
 15e795	Large Air Scoop	Grande prise d'air	fait	
-342713	GT Front Bumper Spoiler	Spoiler de pare-chocs avant GT	fait	
+342713	GT Front Bumper Spoiler	Lame avant GT	fait	
 1b16cb	GT Aero Hood	Capot aero GT	fait	
 0c6f85	GT Side Steps	Bas de caisse GT	fait	
 c772be	Front Cowl TYPE2	Capotage avant TYPE2	fait	
-152633	GT Rear Bumper Spoiler	Spoiler de pare-chocs arriere GT	fait	
+152633	GT Rear Bumper Spoiler	Lame arriere GT	fait	
 7affe1	Front Spoiler TYPE-2	Spoiler avant TYPE-2	fait	
 3e782e	Double Aluminum Wing Spoiler	Double aileron alu	fait	
 af06ab	Front Turn Signals	Clignotants avant	fait	
-d86aaa	Front Bumper Colored Radiator Grille	Calandre de pare-chocs avant couleur caisse	fait	
+d86aaa	Front Bumper Colored Radiator Grille	Calandre de pare-chocs peinte	fait	
 0ea907	Multi-Reflector Halogen Headlights	Phares halogenes multireflecteurs	fait	
 ee2df4	GT Front Grille	Calandre avant GT	fait	
 3783cf	Side Steps Type 2	Bas de caisse Type 2	fait	
 95fe9e	Blister Fenders Kit	Kit ailes bombees	fait	
 a69e09	Rear Under Diffuser	Diffuseur inferieur arriere	fait	
 5299b6	Early Front Turn Signals	Clignotants avant phase 1	fait	
-8e6ece	Muffler (Bunta Fujiwara spec)	Silencieux (version Bunta Fujiwara)	fait	
+8e6ece	Muffler (Bunta Fujiwara spec)	Silencieux Bunta Fujiwara	fait	
 2a9d17	EX Muffler	Silencieux EX	fait	
 6f6da4	World Leaguer	World Leaguer	fait	
 6f9b4a	Titanium Muffler	Silencieux titane	fait	
 f1fb72	T-one Muffler	Silencieux T-one	fait	
 bda1c6	All-Titanium Muffler	Silencieux tout titane	fait	
-edd75d	Bunta Fujiwara Driver Model	Modele conducteur Bunta Fujiwara	fait	
-89bf29	Takumi Fujiwara Character Model	Modele personnage Takumi Fujiwara	fait	
-d80c4e	GC8 Stock Wheels (GOLD)	Jantes d'origine GC8 (GOLD)	fait	
+edd75d	Bunta Fujiwara Driver Model	Pilote Bunta Fujiwara	fait	
+89bf29	Takumi Fujiwara Character Model	Modele Takumi Fujiwara	fait	
+d80c4e	GC8 Stock Wheels (GOLD)	Jantes origine GC8 (GOLD)	fait	
 b52ed3	[set1] Fenders	[set1] Ailes	fait	
 bdaebb	Front Under Skirt	Jupe inferieure avant	fait	
 2a34c9	Shin-chan Parts	Pieces Shin-chan	fait	
@@ -595,8 +595,8 @@ fd43b2	[set2] Roof Fin	[set2] Ailette de toit	fait
 1b358a	Legalis VIABLE (Slash Face Silencer)	Legalis VIABLE (silencieux en biseau)	fait	
 b86ab2	[set1] Rear Fenders	[set1] Ailes arriere	fait	
 55d1a9	[set2] Carbon Trunk	[set2] Coffre carbone	fait	
-b85fd3	GDBA Stock Wheels (GOLD)	Jantes d'origine GDBA (GOLD)	fait	
-c0c644	Corner Spoiler Integrated Front Sporty Bumper	Pare-chocs avant sport a spoiler d'angle	fait	
+b85fd3	GDBA Stock Wheels (GOLD)	Jantes origine GDBA (GOLD)	fait	
+c0c644	Corner Spoiler Integrated Front Sporty Bumper	Pare-chocs sport a spoiler d'angle	fait	
 487bc9	Roof Vane	Ailette de toit	fait	
 7e09e4	Colored Side Skirts	Jupes laterales couleur caisse	fait	
 228b84	Front Bumper Skirt	Jupe de pare-chocs avant	fait	
@@ -612,11 +612,11 @@ e1c70d	Rear Bumper Diffuser	Diffuseur de pare-chocs arriere	fait
 9f0150	Sport Muffler (Titanium)	Silencieux sport (titane)	fait	
 41a2f3	Hood Air Duct	Conduit d'air de capot	fait	
 97bc23	Air Outlet Carbon Hood	Capot carbone a sortie d'air	fait	
-42f128	GDBF Stock Wheels (GOLD)	Jantes d'origine GDBF (GOLD)	fait	
-195de7	JZA80C Default Wheels (GOLD)	Jantes par defaut JZA80C (GOLD)	fait	
+42f128	GDBF Stock Wheels (GOLD)	Jantes origine GDBF (GOLD)	fait	
+195de7	JZA80C Default Wheels (GOLD)	Jantes serie JZA80C (GOLD)	fait	
 5fd263	Alloy Wheels (DARK SILVER)	Jantes alu (DARK SILVER)	fait	
-de8271	Muffler (Hideo Minagawa spec)	Silencieux (version Hideo Minagawa)	fait	
-e3fde0	Hideo Minagawa Driver Model	Modele conducteur Hideo Minagawa	fait	
+de8271	Muffler (Hideo Minagawa spec)	Silencieux Hideo Minagawa	fait	
+e3fde0	Hideo Minagawa Driver Model	Pilote Hideo Minagawa	fait	
 47d1bd	Rear Spoiler (GT-WING)	Spoiler arriere (GT-WING)	fait	
 05e562	Front Under Spoiler Type$u[2161]	Spoiler inferieur avant Type $u[2161]	fait	
 e44d8a	Front Bumper Grille	Calandre de pare-chocs avant	fait	
@@ -631,20 +631,20 @@ bea424	F Fenders	Ailes F	fait
 13c1ef	Side Steps Type$u[2160]	Bas de caisse Type $u[2160]	fait	
 d5dd45	3000GT Rear Wing TYPE-S	Aileron arriere 3000GT TYPE-S	fait	
 0e6d45	Rear Bumper Garnish	Garniture de pare-chocs arriere	fait	
-3dea03	JZA80 Stock Wheels ()	Jantes d'origine JZA80 ()	fait	
-e4fcec	FLATOUT GT Front Spoiler Full Kit	Kit complet Spoiler avant FLATOUT GT	fait	
-0d25d4	Rear Window Inner Engine Hood	Capot moteur interieur (vitre arriere)	fait	
+3dea03	JZA80 Stock Wheels ()	Jantes origine JZA80 ()	fait	
+e4fcec	FLATOUT GT Front Spoiler Full Kit	Kit spoiler avant FLATOUT GT	fait	
+0d25d4	Rear Window Inner Engine Hood	Capot moteur sous vitre arriere	fait	
 4c6bd5	Roll Cage	Arceau cage	fait	
-a2ff8d	FLATOUT GT Rear Side Cowl (Ducted)	Capotage lateral arriere FLATOUT GT (a conduit)	fait	
+a2ff8d	FLATOUT GT Rear Side Cowl (Ducted)	Flanc arriere FLATOUT GT (conduit)	fait	
 86d69f	Rear Hatch Duct Kit	Kit conduit de hayon	fait	
 5906fb	FLATOUT GT Titanium Muffler	Silencieux titane FLATOUT GT	fait	
 09113c	Separate Stainless Muffler	Silencieux inox separe	fait	
-b5e0d6	Titanium Exhaust System FX 60RS	Systeme d'echappement titane FX 60RS	fait	
+b5e0d6	Titanium Exhaust System FX 60RS	Echappement titane FX 60RS	fait	
 de10f2	Bullet Oval Tail Muffler	Silencieux obus a sortie ovale	fait	
 88815a	FLATOUT GT Hood (FRP)	Capot FLATOUT GT (FRP)	fait	
 9c08de	Cima Oval Tail Muffler	Silencieux Cima a sortie ovale	fait	
 309920	Bullet 4-Outlet Tail Muffler	Silencieux obus a 4 sorties	fait	
-3164e8	FLATOUT GT Rear Wing (Endplate Modified)	Aileron arriere FLATOUT GT (derives modifiees)	fait	
+3164e8	FLATOUT GT Rear Wing (Endplate Modified)	Aileron FLATOUT GT (derives modif.)	fait	
 f4d86e	Full Paint Roof	Toit entierement peint	fait	
 ce4315	[set4] Front Bumper	[set4] Pare-chocs avant	fait	
 7e026c	[set6] Front Bumper	[set6] Pare-chocs avant	fait	
@@ -660,35 +660,35 @@ f652e0	FLATOUT GT Side Steps	Bas de caisse FLATOUT GT	fait
 ff9a9a	[set5] Side Steps	[set5] Bas de caisse	fait	
 c06930	[set7] Side Steps	[set7] Bas de caisse	fait	
 e2d68e	[set6] Side Steps	[set6] Bas de caisse	fait	
-bb09ab	Side Steps Kit + Door Panel Kit	Kit bas de caisse + kit panneaux de porte	fait	
+bb09ab	Side Steps Kit + Door Panel Kit	Bas de caisse + panneaux de porte	fait	
 95c94e	[set2] Front Fenders	[set2] Ailes avant	fait	
 b5f185	[set2] Rear Fenders	[set2] Ailes arriere	fait	
-ef921a	[set5] Swapped Front Fenders	[set5] Ailes avant de remplacement	fait	
-938b03	[set5] Swapped Rear Fenders	[set5] Ailes arriere de remplacement	fait	
-12d84b	[set6] Swapped Front Fenders	[set6] Ailes avant de remplacement	fait	
-700e23	[set6] Swapped Rear Fenders	[set6] Ailes arriere de remplacement	fait	
+ef921a	[set5] Swapped Front Fenders	[set5] Ailes avant	fait	
+938b03	[set5] Swapped Rear Fenders	[set5] Ailes arriere	fait	
+12d84b	[set6] Swapped Front Fenders	[set6] Ailes avant	fait	
+700e23	[set6] Swapped Rear Fenders	[set6] Ailes arriere	fait	
 cda3ad	Rear Under Cowl	Capotage inferieur arriere	fait	
 4ee47b	[set6] Rear Bumper	[set6] Pare-chocs arriere	fait	
-5563bf	Rear Bumper Spoiler + Under Wing Kit	Spoiler de pare-chocs arriere + kit aileron inferieur	fait	
+5563bf	Rear Bumper Spoiler + Under Wing Kit	Lame arriere + aileron bas	fait	
 fa4dac	Rear Spoiler & High Wing	Spoiler arriere & aileron haut	fait	
 f69c99	3D High Wing	Aileron haut 3D	fait	
 e5396f	Original GT WING	Original GT WING	fait	
 cb2576	GT Wing Eagle	Aileron GT Eagle	fait	
-fab70d	[set7] Swapped Front Fenders	[set7] Ailes avant de remplacement	fait	
-1497fb	Go Hojo Character Model	Modele personnage Go Hojo	fait	
-c151fa	NSX Stock Wheels (SILVER)	Jantes d'origine NSX (SILVER)	fait	
-d1bace	NA2C Default Wheels (WHITE)	Jantes par defaut NA2C (WHITE)	fait	
-5c9494	Muffler (Toru Suetsugu spec)	Silencieux (version Toru Suetsugu)	fait	
+fab70d	[set7] Swapped Front Fenders	[set7] Ailes avant	fait	
+1497fb	Go Hojo Character Model	Modele Go Hojo	fait	
+c151fa	NSX Stock Wheels (SILVER)	Jantes origine NSX (SILVER)	fait	
+d1bace	NA2C Default Wheels (WHITE)	Jantes serie NA2C (WHITE)	fait	
+5c9494	Muffler (Toru Suetsugu spec)	Silencieux Toru Suetsugu	fait	
 c81dc1	Front Air Dam Skirt A	Jupe air dam avant A	fait	
-00b179	Front Bumper Spoiler Type S	Spoiler de pare-chocs avant Type S	fait	
-7211b6	Front Bumper Spoiler TYPE $u[2160]	Spoiler de pare-chocs avant TYPE $u[2160]	fait	
-1afd62	Front Bumper Spoiler TYPE-N	Spoiler de pare-chocs avant TYPE-N	fait	
+00b179	Front Bumper Spoiler Type S	Lame avant Type S	fait	
+7211b6	Front Bumper Spoiler TYPE $u[2160]	Lame avant TYPE $u[2160]	fait	
+1afd62	Front Bumper Spoiler TYPE-N	Lame avant TYPE-N	fait	
 a0739c	Projector-Type Fog Lights	Antibrouillards a projecteur	fait	
 c3ee3c	Aero Carbon Hood	Capot carbone aero	fait	
 95e972	Aero Hood TYPE-2	Capot aero TYPE-2	fait	
 69011a	Detachable Hardtop	Hard-top amovible	fait	
 75e179	O-tan Hardtop	Hard-top O-tan	fait	
-8e5a8c	Chrome Door Mirrors	Retroviseurs chromes	fait	
+8e5a8c	Chrome Door Mirrors	Retros chromes	fait	
 26e725	Side Air Dam Skirt	Jupe air dam laterale	fait	
 ffd01a	Side Skirts Set TYPE $u[2161]	Kit jupes laterales TYPE $u[2161]	fait	
 0f7dbc	Side Sill Set	Kit de seuils	fait	
@@ -697,28 +697,28 @@ ffd01a	Side Skirts Set TYPE $u[2161]	Kit jupes laterales TYPE $u[2161]	fait
 7b083e	Front Mud Guards	Bavettes avant	fait	
 18feca	Rear Spoiler A Floating Type	Spoiler arriere A type flottant	fait	
 6a9b4c	Rear Spoiler B	Spoiler arriere B	fait	
-324d8e	Stylish Rear Bumper Spoiler	Spoiler de pare-chocs arriere Stylish	fait	
-6c51c1	Rear Bumper Spoiler TYPE-2	Spoiler de pare-chocs arriere TYPE-2	fait	
+324d8e	Stylish Rear Bumper Spoiler	Lame arriere Stylish	fait	
+6c51c1	Rear Bumper Spoiler TYPE-2	Lame arriere TYPE-2	fait	
 502b31	Front Nose TYPE $u[2160]	Nez avant TYPE $u[2160]	fait	
 491d90	Lightweight Hardtop (Air Outlet)	Hard-top leger (a sortie d'air)	fait	
 35a308	Universal GT Wing	Aileron GT universel	fait	
 c8e5ee	Alpha Wing	Aileron Alpha	fait	
 4c1610	Ducktail Trunk	Coffre Ducktail	fait	
-6852f7	NA6CE Stock Wheels (SILVER)	Jantes d'origine NA6CE (SILVER)	fait	
-e9a27d	NA8CC Stock Wheels (SILVER)	Jantes d'origine NA8CC (SILVER)	fait	
-dc4597	Satoshi Omiya Driver Model	Modele conducteur Satoshi Omiya	fait	
-4341bc	GRAND EFFECT Rear Bumper Spoiler TYPE-1	Spoiler de pare-chocs arriere GRAND EFFECT TYPE-1	fait	
-feda08	GRAND EFFECT Front Bumper Spoiler TYPE-1	Spoiler de pare-chocs avant GRAND EFFECT TYPE-1	fait	
-40ad09	Rear Bumper Spoiler TYPE-N	Spoiler de pare-chocs arriere TYPE-N	fait	
+6852f7	NA6CE Stock Wheels (SILVER)	Jantes origine NA6CE (SILVER)	fait	
+e9a27d	NA8CC Stock Wheels (SILVER)	Jantes origine NA8CC (SILVER)	fait	
+dc4597	Satoshi Omiya Driver Model	Pilote Satoshi Omiya	fait	
+4341bc	GRAND EFFECT Rear Bumper Spoiler TYPE-1	Lame arriere GRAND EFFECT TYPE-1	fait	
+feda08	GRAND EFFECT Front Bumper Spoiler TYPE-1	Lame avant GRAND EFFECT TYPE-1	fait	
+40ad09	Rear Bumper Spoiler TYPE-N	Lame arriere TYPE-N	fait	
 883f30	Competition GT/ Wing	Aileron GT/ competition	fait	
 20c5e4	Aero Hood + Aero Shark Duct	Capot aero + conduit Aero Shark	fait	
-3a6ef4	Muffler (Satoshi Omiya spec)	Silencieux (version Satoshi Omiya)	fait	
+3a6ef4	Muffler (Satoshi Omiya spec)	Silencieux Satoshi Omiya	fait	
 ebc801	Power Extreme$u[2161] Muffler	Silencieux Power Extreme $u[2161]	fait	
 76eed4	GRAND EFFECT Side Steps TYPE-1	Bas de caisse GRAND EFFECT TYPE-1	fait	
 901453	GT/ Wing Low Type	Aileron GT/ type bas	fait	
 92f975	Stock Rear Spoiler	Spoiler arriere d'origine	fait	
 7180d6	NB8C Alloy Wheels (SILVER)	Jantes alu NB8C (SILVER)	fait	
-adf696	R35 Standard Wheels (BLACK)	Jantes standard R35 (BLACK)	fait	
+adf696	R35 Standard Wheels (BLACK)	Jantes serie R35 (BLACK)	fait	
 80e676	Grille	Calandre	fait	
 96314b	EB STYLE Front Bumper	Pare-chocs avant EB STYLE	fait	
 713820	Twin Duct Hood	Capot a double conduit	fait	
@@ -727,29 +727,29 @@ adf696	R35 Standard Wheels (BLACK)	Jantes standard R35 (BLACK)	fait
 25452c	Rear Spoiler (Wing Type)	Spoiler arriere (type aileron)	fait	
 38c1ae	Wangan Special$u[2161] Rear Spoiler	Spoiler arriere Wangan Special $u[2161]	fait	
 4f98fc	Verdina Semi-Stainless Muffler	Silencieux semi-inox Verdina	fait	
-4786d2	Muffler (Mako Sato & Sayuki spec)	Silencieux (version Mako Sato & Sayuki)	fait	
+4786d2	Muffler (Mako Sato & Sayuki spec)	Silencieux Mako Sato & Sayuki	fait	
 13415a	Side Steps Spoiler	Spoiler de bas de caisse	fait	
-b119ef	Mako Sato Driver Model	Modele conducteur Mako Sato	fait	
-b578ae	Sayuki Navigator Model	Modele passager Sayuki	fait	
-a89828	SilEighty Standard Wheels (SILVER)	Jantes standard SilEighty (SILVER)	fait	
-44b893	Mid Combination Lights	Feux combines phase intermediaire	fait	
-e400dc	Muffler (Kenji spec)	Silencieux (version Kenji)	fait	
+b119ef	Mako Sato Driver Model	Pilote Mako Sato	fait	
+b578ae	Sayuki Navigator Model	Copilote Sayuki	fait	
+a89828	SilEighty Standard Wheels (SILVER)	Jantes serie SilEighty (SILVER)	fait	
+44b893	Mid Combination Lights	Feux combines phase 2	fait	
+e400dc	Muffler (Kenji spec)	Silencieux Kenji	fait	
 a1e721	Clear Combination Lights	Feux combines clairs	fait	
-e91d19	Kenji Driver Model	Modele conducteur Kenji	fait	
-aab244	Koichiro Iketani Navigator Model	Modele passager Koichiro Iketani	fait	
-a355c6	RPS13 Stock Wheels (SILVER)	Jantes d'origine RPS13 (SILVER)	fait	
-340c27	Muffler (Koichiro Iketani spec)	Silencieux (version Koichiro Iketani)	fait	
-6d6dc5	Folding Power Door Mirrors	Retroviseurs electriques rabattables	fait	
+e91d19	Kenji Driver Model	Pilote Kenji	fait	
+aab244	Koichiro Iketani Navigator Model	Copilote Koichiro Iketani	fait	
+a355c6	RPS13 Stock Wheels (SILVER)	Jantes origine RPS13 (SILVER)	fait	
+340c27	Muffler (Koichiro Iketani spec)	Silencieux Koichiro Iketani	fait	
+6d6dc5	Folding Power Door Mirrors	Retros electriques rabattables	fait	
 6a22ea	Late Headlights	Phares phase 2	fait	
 4b9bb7	Rear Spoiler (High-Mount Stop Lamp)	Spoiler arriere (a 3e feu stop)	fait	
 77917b	Rear Side Diffuser TYPE $u[2160]	Diffuseur lateral arriere TYPE $u[2160]	fait	
 f40505	BL Muffler	Silencieux BL	fait	
 531fd6	EB STYLE Rear Mud Guards	Bavettes arriere EB STYLE	fait	
-b79887	Koichiro Iketani Driver Model	Modele conducteur Koichiro Iketani	fait	
-a452ef	Kenji Passenger Model	Modele passager Kenji	fait	
-7bc4e1	S13 Stock Wheels (SILVER)	Jantes d'origine S13 (SILVER)	fait	
+b79887	Koichiro Iketani Driver Model	Pilote Koichiro Iketani	fait	
+a452ef	Kenji Passenger Model	Copilote Kenji	fait	
+7bc4e1	S13 Stock Wheels (SILVER)	Jantes origine S13 (SILVER)	fait	
 32bb56	Alloy Road Wheels (SILVER)	Jantes route alu (SILVER)	fait	
-6108a2	Muffler (Kenta Nakamura spec)	Silencieux (version Kenta Nakamura)	fait	
+6108a2	Muffler (Kenta Nakamura spec)	Silencieux Kenta Nakamura	fait	
 d0cec5	Rear Window Screen	Ecran de vitre arriere	fait	
 765518	Rear Spoiler A	Spoiler arriere A	fait	
 9565d8	Rear Wing Spoiler	Aileron arriere	fait	
@@ -761,23 +761,23 @@ fa775a	Aero Form Bumper	Pare-chocs Aero Form	fait
 f8b044	Rear Side Protector	Protection laterale arriere	fait	
 5e57d9	SILVIA Decal	Autocollant SILVIA	fait	
 c156e6	MX Muffler	Silencieux MX	fait	
-0a8f28	Kenta Nakamura Driver Model	Modele conducteur Kenta Nakamura	fait	
-4b6176	S14Q's Stock Wheels (SILVER)	Jantes d'origine S14Q's (SILVER)	fait	
+0a8f28	Kenta Nakamura Driver Model	Pilote Kenta Nakamura	fait	
+4b6176	S14Q's Stock Wheels (SILVER)	Jantes origine S14Q's (SILVER)	fait	
 67b0f2	Aero Fenders	Ailes aero	fait	
-bbb092	Muffler (Tokyo Duo spec)	Silencieux (version Duo de Tokyo)	fait	
+bbb092	Muffler (Tokyo Duo spec)	Silencieux Duo de Tokyo	fait	
 4840a5	Dual Muffler	Silencieux double	fait	
-c292cd	Tokyo Duo (Otaku 1) Driver Model	Modele conducteur Duo de Tokyo (Otaku 1)	fait	
-5628a3	Tokyo Duo (Otaku 2) Navigator Model	Modele passager Duo de Tokyo (Otaku 2)	fait	
+c292cd	Tokyo Duo (Otaku 1) Driver Model	Pilote Duo de Tokyo (Otaku 1)	fait	
+5628a3	Tokyo Duo (Otaku 2) Navigator Model	Copilote Duo de Tokyo (Otaku 2)	fait	
 5b57ff	No Rear Spoiler	Sans spoiler arriere	fait	
-e31529	[set] ZERO-ONE Full Aero Front Bumper	[set] Pare-chocs avant full aero ZERO-ONE	fait	
-5f0499	[set] ZERO-ONE Full Aero Rear Fenders	[set] Ailes arriere full aero ZERO-ONE	fait	
-5f8092	[set] ZERO-ONE Full Aero Front Fenders	[set] Ailes avant full aero ZERO-ONE	fait	
-ec74c5	[set] ZERO-ONE Full Aero Side Steps	[set] Bas de caisse full aero ZERO-ONE	fait	
-bc2fd6	[set] ZERO-ONE Full Aero Rear Bumper	[set] Pare-chocs arriere full aero ZERO-ONE	fait	
+e31529	[set] ZERO-ONE Full Aero Front Bumper	[set] ZERO-ONE pare-chocs avant	fait	
+5f0499	[set] ZERO-ONE Full Aero Rear Fenders	[set] ZERO-ONE ailes arriere	fait	
+5f8092	[set] ZERO-ONE Full Aero Front Fenders	[set] ZERO-ONE ailes avant	fait	
+ec74c5	[set] ZERO-ONE Full Aero Side Steps	[set] ZERO-ONE bas de caisse	fait	
+bc2fd6	[set] ZERO-ONE Full Aero Rear Bumper	[set] ZERO-ONE pare-chocs arriere	fait	
 4d593f	3D GT Wing	Aileron 3D GT	fait	
 345b30	[set1] Set Trunk	[set1] Coffre du kit	fait	
-6665a3	Hiroya Okuyama Character Model	Modele personnage Hiroya Okuyama	fait	
-739788	S15 Stock Wheels (SILVER)	Jantes d'origine S15 (SILVER)	fait	
+6665a3	Hiroya Okuyama Character Model	Modele Hiroya Okuyama	fait	
+739788	S15 Stock Wheels (SILVER)	Jantes origine S15 (SILVER)	fait	
 09826b	Sound Tune Muffler	Silencieux Sound Tune	fait	
 907deb	MX Muffler	Silencieux MX	fait	
 608cc7	Side Deflector	Deflecteur lateral	fait	
@@ -787,21 +787,21 @@ c4f01c	Air Outlet Garnish	Garniture de sortie d'air	fait
 d87820	Front Nose	Nez avant	fait	
 20d439	Rear Under Skirt	Jupe inferieure arriere	fait	
 ce78c3	Front Fog Lights	Antibrouillards avant	fait	
-d813f9	One-Touch Power Folding Colored Door Mirrors (Ground Illumination)	Retroviseurs couleur caisse rabattables One-Touch (eclairage au sol)	fait	
+d813f9	One-Touch Power Folding Colored Door Mirrors (Ground Illumination)	Retros peints One-Touch (eclairage au sol)	fait	
 9eef72	Rear Trunk Spoiler	Spoiler de coffre arriere	fait	
 df3c51	Front Fenders Duct	Conduit d'ailes avant	fait	
 c77a78	BONNET Scoop	Prise d'air de capot	fait	
-3c388d	SE3P Stock Wheels (SILVER)	Jantes d'origine SE3P (SILVER)	fait	
+3c388d	SE3P Stock Wheels (SILVER)	Jantes origine SE3P (SILVER)	fait	
 5c8e98	Rear Roof Spoiler Set	Kit spoiler de toit arriere	fait	
 44cd67	Lightweight Carbon Hood	Capot carbone leger	fait	
-b679f6	Miki Character Model	Modele personnage Miki	fait	
-e2c67b	Natsuki Navigator Model	Modele passager Natsuki	fait	
-6599f5	ST205 Stock Wheels (SILVER)	Jantes d'origine ST205 (SILVER)	fait	
-15591a	Muffler (Kai Kogashiwa spec)	Silencieux (version Kai Kogashiwa)	fait	
+b679f6	Miki Character Model	Modele Miki	fait	
+e2c67b	Natsuki Navigator Model	Copilote Natsuki	fait	
+6599f5	ST205 Stock Wheels (SILVER)	Jantes origine ST205 (SILVER)	fait	
+15591a	Muffler (Kai Kogashiwa spec)	Silencieux Kai Kogashiwa	fait	
 a1a9ca	Side Intake	Prise d'air laterale	fait	
 0a9360	Rear Under Garnish	Garniture inferieure arriere	fait	
 62c073	Air Intake	Prise d'air	fait	
-0a4e97	Power Aero Mirrors	Retroviseurs aero electriques	fait	
+0a4e97	Power Aero Mirrors	Retros aero electriques	fait	
 4299c1	Flat Board Side Steps	Bas de caisse a planche plate	fait	
 2a3a35	Engine Bay Hood Spoiler	Spoiler de capot moteur	fait	
 576f84	Cooling Flap	Volet de refroidissement	fait	
@@ -810,11 +810,11 @@ ffc3a4	Exhaust System TOM'S Barrel	Echappement TOM'S Barrel	fait
 26bc71	DEPARTURE$u[2161]NA Muffler	Silencieux DEPARTURE $u[2161]NA	fait	
 b87a4d	3 Type Combination Lights	Feux combines Type 3	fait	
 93c152	4 Type Clear Combination Lights	Feux combines clairs Type 4	fait	
-91461f	Kai Kogashiwa Driver Model	Modele conducteur Kai Kogashiwa	fait	
-9de6d5	SW20 Stock Wheels (SILVER)	Jantes d'origine SW20 (SILVER)	fait	
+91461f	Kai Kogashiwa Driver Model	Pilote Kai Kogashiwa	fait	
+9de6d5	SW20 Stock Wheels (SILVER)	Jantes origine SW20 (SILVER)	fait	
 91b5ad	Kansai Street Muffler	Silencieux route Kansai	fait	
 c53b9d	Aero Bumper	Pare-chocs aero	fait	
-53114a	Front Bumper Grille Ver.2	Calandre de pare-chocs avant Ver.2	fait	
+53114a	Front Bumper Grille Ver.2	Calandre de pare-chocs Ver.2	fait	
 d8a30b	Sport Grille	Calandre sport	fait	
 2fb300	Aero Grille	Calandre aero	fait	
 eed227	Wide Duct Hood	Capot a large conduit	fait	
@@ -822,19 +822,19 @@ eed227	Wide Duct Hood	Capot a large conduit	fait
 aaf56f	Rear Combination Garnish	Garniture de feux arriere	fait	
 d59dd2	Rear Aero Spoiler	Spoiler aero arriere	fait	
 27440f	Front Aero Spoiler	Spoiler aero avant	fait	
-6337df	Front Projector Fog Lights (White)	Antibrouillards avant a projecteur (blanc)	fait	
+6337df	Front Projector Fog Lights (White)	Antibrouillards avant (blanc)	fait	
 53f46b	Rear Bumper Fin	Ailette de pare-chocs arriere	fait	
 aef093	Lexus Brand IS200 Default Interior	Interieur par defaut Lexus IS200	fait	
 bb54a5	Lexus Brand IS200 Default Grille	Calandre par defaut Lexus IS200	fait	
-626d11	Lexus Brand IS200 Default Front Bumper	Pare-chocs avant par defaut Lexus IS200	fait	
+626d11	Lexus Brand IS200 Default Front Bumper	Pare-chocs avant serie Lexus IS200	fait	
 79616b	Lexus Brand IS200 Default Trunk	Coffre par defaut Lexus IS200	fait	
-74353a	Lexus Brand IS200 Default Wipers	Essuie-glaces par defaut Lexus IS200	fait	
+74353a	Lexus Brand IS200 Default Wipers	Essuie-glaces serie Lexus IS200	fait	
 709d22	Lexus Brand IS200 Driver Seat	Siege conducteur Lexus IS200	fait	
 3c6aac	Lexus Brand IS200 Passenger Seat	Siege passager Lexus IS200	fait	
-f73918	SXE10 Stock Wheels (SILVER)	Jantes d'origine SXE10 (SILVER)	fait	
-579987	Lexus Brand IS200 Stock Wheels (SILVER)	Jantes d'origine Lexus IS200 (SILVER)	fait	
-675116	Front Bumper Spoiler Ver.2	Spoiler de pare-chocs avant Ver.2	fait	
-e785a1	HID Fog-Lit Front Bumper	Pare-chocs avant a antibrouillards HID	fait	
+f73918	SXE10 Stock Wheels (SILVER)	Jantes origine SXE10 (SILVER)	fait	
+579987	Lexus Brand IS200 Stock Wheels (SILVER)	Jantes origine Lexus IS200 (SILVER)	fait	
+675116	Front Bumper Spoiler Ver.2	Lame avant Ver.2	fait	
+e785a1	HID Fog-Lit Front Bumper	Pare-chocs avant a feux HID	fait	
 97df20	Front Spoiler + Air Scoop Type$u[2161]	Spoiler avant + prise d'air Type $u[2161]	fait	
 2c1e8c	Front Under Spoiler + Canards	Spoiler inferieur avant + canards	fait	
 a11b41	N-spec Side Steps	Bas de caisse N-spec	fait	
@@ -850,7 +850,7 @@ a54b6e	Super GT Wing	Aileron GT Super	fait
 c4eb95	Ducted Hood (Carbon)	Capot a conduit (carbone)	fait	
 bac7b8	Original Titanium 70mm	Titane original 70mm	fait	
 8ee955	Ryuji Ikeda Rival Model	Modele rival Ryuji Ikeda	fait	
-a6419f	Z33 Standard Wheels ()	Jantes standard Z33 ()	fait	
+a6419f	Z33 Standard Wheels ()	Jantes serie Z33 ()	fait	
 f5f3b4	Front Under Lip	Levre inferieure avant	fait	
 a72699	Bumper Kit	Kit pare-chocs	fait	
 ba7243	Side Under Step	Marchepied inferieur lateral	fait	
@@ -858,14 +858,14 @@ ba7243	Side Under Step	Marchepied inferieur lateral	fait
 0dea68	Carbon Rear Side Spoiler	Spoiler lateral arriere carbone	fait	
 48497d	Trunk (Carbon)	Coffre (carbone)	fait	
 854d46	Carbon Rear Garnish KAT602	Garniture arriere carbone KAT602	fait	
-5c838c	ZC6 Stock Wheels (SILVER)	Jantes d'origine ZC6 (SILVER)	fait	
+5c838c	ZC6 Stock Wheels (SILVER)	Jantes origine ZC6 (SILVER)	fait	
 8cb4c5	Steel Wheels (BLACK)	Jantes acier (BLACK)	fait	
 a6df4a	RS-5 SS HYPER 18 (CARBON & RED RIM)	RS-5 SS HYPER 18 (CARBON & RED RIM)	fait	
 e5d8b4	Rear Spats	Deflecteurs arriere	fait	
 12a8f5	High Response Muffler Ver.R	Silencieux haute reponse Ver.R	fait	
 600aaf	Aero Stabilizing Fin	Ailette stabilisatrice aero	fait	
-6eca94	Exhaust System TOM'S Barrel W Tail	Echappement TOM'S Barrel double sortie	fait	
-6ee555	ZN6 Stock Wheels (BLACK)	Jantes d'origine ZN6 (BLACK)	fait	
+6eca94	Exhaust System TOM'S Barrel W Tail	Echappement TOM'S Barrel double	fait	
+6ee555	ZN6 Stock Wheels (BLACK)	Jantes origine ZN6 (BLACK)	fait	
 e016e6	EP-2 Plus (SILVER)	EP-2 Plus (SILVER)	fait	
 4b63a7	Front Aero Spats	Deflecteurs aero avant	fait	
 60b53c	Front Bottom Line	Bas de caisse avant	fait	
@@ -874,37 +874,37 @@ e016e6	EP-2 Plus (SILVER)	EP-2 Plus (SILVER)	fait
 b8885a	GREEN Rear Wing	Aileron arriere GREEN	fait	
 8a5d10	Hyper Eco Sport Filter	Hyper Eco Sport Filter	fait	
 7418e7	Border S Plus	Border S Plus	fait	
-1f934b	ZVW30 Stock Wheels (SILVER)	Jantes d'origine ZVW30 (SILVER)	fait	
+1f934b	ZVW30 Stock Wheels (SILVER)	Jantes origine ZVW30 (SILVER)	fait	
 19700d	LM (GOLD)	LM (GOLD)	fait	
-f56805	Side Skirts + Rear Fenders Intake Duct	Jupes laterales + conduit d'air d'ailes arriere	fait	
+f56805	Side Skirts + Rear Fenders Intake Duct	Jupes + conduit d'ailes arriere	fait	
 307a98	TRY FORCE Side Steps	Bas de caisse TRY FORCE	fait	
-9d4977	TRY FORCE Rear Bumper Spoiler	Spoiler de pare-chocs arriere TRY FORCE	fait	
+9d4977	TRY FORCE Rear Bumper Spoiler	Lame arriere TRY FORCE	fait	
 1663c2	Carbon Duct Hood	Capot a conduit carbone	fait	
-510869	Chrome Door Mirrors	Retroviseurs chromes	fait	
+510869	Chrome Door Mirrors	Retros chromes	fait	
 2c55d8	Performance Muffler	Silencieux performance	fait	
 604da5	Original Muffler	Silencieux original	fait	
 beadbf	Rear Wing	Aileron arriere	fait	
 e0c3f1	Front Wide Fenders	Ailes larges avant	fait	
 3e5fa4	Rear Wide Fenders	Ailes larges arriere	fait	
-0f325b	Side Steps + Carbon Side Intake Cover	Bas de caisse + cache de prise d'air carbone	fait	
-565aad	TRY FORCE Front Bumper Spoiler	Spoiler de pare-chocs avant TRY FORCE	fait	
+0f325b	Side Steps + Carbon Side Intake Cover	Bas de caisse + prise d'air carbone	fait	
+565aad	TRY FORCE Front Bumper Spoiler	Lame avant TRY FORCE	fait	
 b3da0d	Detachable Top	Toit amovible	fait	
 1ef518	Carbon Rear Engine Hood	Capot moteur arriere carbone	fait	
 92ae63	Cooling Engine Hood	Capot moteur de refroidissement	fait	
 09ce44	Engine Hood Duct	Conduit de capot moteur	fait	
 da73cc	GT Wing Carbon	Aileron GT carbone	fait	
 a91fb6	Engine Hood (No High-Mount Lamp)	Capot moteur (sans 3e feu stop)	fait	
-fa8f05	Zzw30 Stock Wheels (SILVER)	Jantes d'origine ZZW30 (SILVER)	fait	
+fa8f05	Zzw30 Stock Wheels (SILVER)	Jantes origine ZZW30 (SILVER)	fait	
 72ee2b	TRD Aero Set	Kit aero TRD	fait	
 f2f6c6	Techno PRO Spirit Aero Set	Kit aero Techno PRO Spirit	fait	
 ee95d5	J.blood Aero Set	Kit aero J.blood	fait	
 cf63ae	GOOD LINE Aero Set	Kit aero GOOD LINE	fait	
-884710	CBY Rear Gate TYPE $u[2161] + CUSCO GT Wing	Hayon CBY TYPE $u[2161] + aileron CUSCO GT	fait	
+884710	CBY Rear Gate TYPE $u[2161] + CUSCO GT Wing	Hayon CBY $u[2161] + aileron CUSCO	fait	
 78075f	D.speed Aero Set	Kit aero D.speed	fait	
 f99edd	[Set1] TRD Set Front Bumper	[Set1] Pare-chocs avant Kit TRD	fait	
-b6f9ee	[Set2] GOODLINE Set Front Bumper	[Set2] Pare-chocs avant Kit GOODLINE	fait	
-721005	[Set3] D.speed Set Front Bumper	[Set3] Pare-chocs avant Kit D.speed	fait	
-6ba1e5	[Set4] J.blood Set Front Bumper	[Set4] Pare-chocs avant Kit J.blood	fait	
+b6f9ee	[Set2] GOODLINE Set Front Bumper	[Set2] Pare-chocs avant GOODLINE	fait	
+721005	[Set3] D.speed Set Front Bumper	[Set3] Pare-chocs avant D.speed	fait	
+6ba1e5	[Set4] J.blood Set Front Bumper	[Set4] Pare-chocs avant J.blood	fait	
 bded62	Rear Under Spoiler	Spoiler inferieur arriere	fait	
 3dd0d4	VARIS Aero Set	Kit aero VARIS	fait	
 439f5c	BN Sports Aero Set	Kit aero BN Sports	fait	
@@ -918,7 +918,7 @@ c5f47a	Kakimoto Kai Aero Set	Kit aero Kakimoto Kai	fait
 422b97	TAKE OFF Aero Set	Kit aero TAKE OFF	fait	
 0a5db8	Crux Aero Set	Kit aero Crux	fait	
 495c81	TYPE-GT Aero Set	Kit aero TYPE-GT	fait	
-2d54b2	Rear Side Steps + Initial D Muffler	Bas de caisse arriere + silencieux Initial D	fait	
+2d54b2	Rear Side Steps + Initial D Muffler	Bas de caisse + silencieux Initial D	fait	
 fe9e4d	RE Amemiya Aero Set	Kit aero RE Amemiya	fait	
 978084	RE QUARTER Wide Body Kit	Kit carrosserie large RE QUARTER	fait	
 9d6c23	R Magic Aero Set	Kit aero R Magic	fait	
@@ -934,9 +934,9 @@ bd077e	Alpha Wing + Ducktail Trunk	Aileron Alpha + coffre Ducktail	fait
 3a8f79	ZERO-ONE Full Aero	Full aero ZERO-ONE	fait	
 eb387e	Super GT Wide Body Kit	Kit carrosserie large GT Super	fait	
 cb425e	ASI GREEN Aero Set	Kit aero ASI GREEN	fait	
-a9c361	Aero Cowl Wide Body Kit	Kit carrosserie large a capotage aero	fait	
+a9c361	Aero Cowl Wide Body Kit	Kit large a capotage aero	fait	
 12c786	HALFWAY Aero Set	Kit aero HALFWAY	fait	
-90267a	Carbon Rear Engine Hood + Hardtop	Capot moteur arriere carbone + hard-top	fait	
+90267a	Carbon Rear Engine Hood + Hardtop	Capot arriere carbone + hard-top	fait	
 5eaf6f	Itsuki Takeuchi part	Piece Itsuki Takeuchi	fait	
 e93f85	Wataru part (early)	Piece Wataru (debut)	fait	
 126d40	Wataru part (late)	Piece Wataru (fin)	fait	

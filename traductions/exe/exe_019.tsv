@@ -11,15 +11,15 @@ bed260	13th	13e	fait
 bed268	14th	14e	fait	
 bed270	15th	15e	fait	
 bed28c	Golden Week	Golden Week	fait	
-bed2a0	Spring Break	Vacances de printemps	fait	
+bed2a0	Spring Break	Printemps	fait	
 bed2a8	Christmas	Noel	fait	
 bed2b4	Year End	Fin d'annee	fait	
 bed2c0	New Year's Eve	Reveillon	fait	
 bed2c8	New Year	Nouvel An	fait	
-bed2d0	Summer Break	Vacances d'ete	fait	
-bed2d8	Winter Break	Vacances d'hiver	fait	
-bed2e0	Valentine's	Saint-Valentin	fait	
-bed2f0	Rainy Season	Saison des pluies	fait	
+bed2d0	Summer Break	Ete	fait	
+bed2d8	Winter Break	Hiver	fait	
+bed2e0	Valentine's	St-Valentin	fait	
+bed2f0	Rainy Season	Pluies	fait	
 bed2f8	Hachi-Roku	Hachi-Roku	fait	
 bed304	Rotary	Rotatif	fait	
 bed318	Hachi-Go	Hachi-Go	fait	
@@ -58,13 +58,13 @@ bed508	Initial D 8	Initial D 8	fait
 bed514	Kodansha	Kodansha	fait	
 bed51c	YanMaga	YanMaga	fait	
 bed528	Young Magazine	Young Magazine	fait	
-bed538	Weekly Young Magazine	Weekly Young Magazine	fait	
-bed54c	Shuichi Shigeno	Shuichi Shigeno	fait	
+bed538	Weekly Young Magazine	Young Magazine	fait	
+bed54c	Shuichi Shigeno	S. Shigeno	fait	
 bed558	Weekly Famitsu	Weekly Famitsu	fait	
 bed578	SEGA	SEGA	fait	
 bed588	L.Akina	L.Akina	fait	
 bed590	Drift	Drift	fait	
-bed59c	Drift Contest	Concours de drift	fait	
+bed59c	Drift Contest	Defi drift	fait	
 bed5a8	Night	Nuit	fait	
 bed5b4	One Day	Un jour	fait	
 bed5c0	One Day Only	Un seul jour	fait	
@@ -74,8 +74,8 @@ bed5e0	One Chance	Une chance	fait
 bed5f0	Day	Jour	fait	
 bed600	Double Ace	Double as	fait	
 bed610	One Day Only	Un seul jour	fait	
-bed61c	Mirror Event	Evenement miroir	fait	
-bed62c	Other Dimension Event	Evenement hors dimension	fait	
+bed61c	Mirror Event	Miroir	fait	
+bed62c	Other Dimension Event	Autre dimension	fait	
 beda04			ignorer	
 bedb04			ignorer	
 bedb14	Please wait	Veuillez patienter	fait	
@@ -92,7 +92,7 @@ bedd78	Wheel	Jante	fait
 bedd84	Aero set	Kit aero	fait	
 bedd94			ignorer	
 bedda0			ignorer	
-bedda8	Rear bumper	Pare-chocs ar.	fait	
+bedda8	Rear bumper	Arriere	fait	
 beddb8	Rear spoiler	Aileron	fait	
 beddc8	Hood	Capot	fait	
 beddd4	Mirror	Miroir	fait	
@@ -102,7 +102,7 @@ bede1c			ignorer
 bedf90	Ejecting card	Ejection de la carte	fait	
 bedfa4	Please wait	Veuillez patienter	fait	
 bedfbc	No card inserted	Aucune carte inseree	fait	
-bedfd8	Please insert your card	Veuillez inserer votre carte	fait	
+bedfd8	Please insert your card	Inserez votre carte	fait	
 bedff4			ignorer	debogage (auto)
 bee010	Please wait	Veuillez patienter	fait	
 bee028			ignorer	debogage (auto)
@@ -115,7 +115,7 @@ befe5c			ignorer
 befe70			ignorer	
 bf0068	North Kanto	Kanto Nord	fait	
 bf0070	South Kanto	Kanto Sud	fait	
-bf0078	Hokuriku/Koshinetsu	Hokuriku/Koshinetsu	fait	
+bf0078	Hokuriku/Koshinetsu	Hokuriku/Koshin	fait	
 bf0088	Tokai	Tokai	fait	
 bf0090	Kinki	Kinki	fait	
 bf0098	Chugoku/Shikoku	Chugoku/Shikoku	fait	
@@ -154,15 +154,15 @@ bf0220	South Kanto	Kanto Sud	fait
 bf0228	Tokyo	Tokyo	fait	
 bf0234	South Kanto	Kanto Sud	fait	
 bf023c	Kanagawa	Kanagawa	fait	
-bf024c	Hokuriku/Koshinetsu	Hokuriku/Koshinetsu	fait	
+bf024c	Hokuriku/Koshinetsu	Hokuriku/Koshin	fait	
 bf025c	Yamanashi	Yamanashi	fait	
-bf0268	Hokuriku/Koshinetsu	Hokuriku/Koshinetsu	fait	
+bf0268	Hokuriku/Koshinetsu	Hokuriku/Koshin	fait	
 bf0278	Niigata	Niigata	fait	
-bf0284	Hokuriku/Koshinetsu	Hokuriku/Koshinetsu	fait	
+bf0284	Hokuriku/Koshinetsu	Hokuriku/Koshin	fait	
 bf0294	Nagano	Nagano	fait	
-bf02a0	Hokuriku/Koshinetsu	Hokuriku/Koshinetsu	fait	
+bf02a0	Hokuriku/Koshinetsu	Hokuriku/Koshin	fait	
 bf02b0	Toyama	Toyama	fait	
-bf02bc	Hokuriku/Koshinetsu	Hokuriku/Koshinetsu	fait	
+bf02bc	Hokuriku/Koshinetsu	Hokuriku/Koshin	fait	
 bf02cc	Ishikawa	Ishikawa	fait	
 bf02d8	Tokai	Tokai	fait	
 bf02e0	Aichi	Aichi	fait	
@@ -172,7 +172,7 @@ bf0300	Tokai	Tokai	fait
 bf0308	Gifu	Gifu	fait	
 bf0314	Tokai	Tokai	fait	
 bf031c	Mie	Mie	fait	
-bf0328	Hokuriku/Koshinetsu	Hokuriku/Koshinetsu	fait	
+bf0328	Hokuriku/Koshinetsu	Hokuriku/Koshin	fait	
 bf0338	Fukui	Fukui	fait	
 bf0344	Kinki	Kinki	fait	
 bf034c	Osaka	Osaka	fait	

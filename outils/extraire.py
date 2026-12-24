@@ -36,7 +36,8 @@ MO = os.path.join(R, 'travail', 'orig', 'data', 'MONOLOGUE')
 for f in sorted(os.listdir(M)):
     perso = f.split('_')[0]
     for n, r in enumerate(mlg.lire(os.path.join(MO if os.path.exists(os.path.join(MO, f)) else M, f))):
-        par_perso.setdefault(perso, []).append(['%s:%d' % (f, n), mlg.voix(r), r['texte']])
+        for suffixe, v, t in mlg.textes(r):                     # suffixe '.2' : seconde voix d'un echange (duo)
+            par_perso.setdefault(perso, []).append(['%s:%d%s' % (f, n, suffixe), v, t])
 for perso, lignes in par_perso.items():
     ecrire_tsv(os.path.join(R, 'extraits', 'monologues', perso + '.tsv'), ['id', 'voix', 'japonais'], lignes)
     preparer_traduction(os.path.join(R, 'traductions', 'monologues', perso + '.tsv'), [l[0] for l in lignes])

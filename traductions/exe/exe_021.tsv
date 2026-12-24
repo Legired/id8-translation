@@ -1,10 +1,10 @@
 id	en	fr	statut	note
 c4bf28	King of the Pass	Roi du col	fait	
 c4bf34	Emperor of Irohazaka	Empereur d'Irohazaka	fait	
-c4bf54	400 HP Turbo Power	Turbo de 400 chevaux	fait	
-c4bf70	Spirit of Todo School	Esprit de l'ecole Todo	fait	
+c4bf54	400 HP Turbo Power	Turbo de 400 ch	fait	
+c4bf70	Spirit of Todo School	Esprit de Todo	fait	
 c4bf80	Blind Attack	Blind Attack	fait	
-c4bf94	World's Best Street Car	Meilleure voiture de route	fait	
+c4bf94	World's Best Street Car	Reine de la route	fait	
 c4bfa8	God of the Pass	Dieu du col	fait	
 c4bfb4	Pinpoint Control	Controle chirurgical	fait	
 c4bfcc	Astonishing Speed	Vitesse stupefiante	fait	
@@ -13,17 +13,17 @@ c4bff0	Supernatural Miracle	Miracle surnaturel	fait
 c4c008	Kaori	Kaori	fait	
 c4c010	Ghost of Akina	Le Fantome d'Akina	fait	
 c4c01c	Pegasus in the Sky	Pegase du ciel	fait	
-c4c02c	National Battle Debut	Debuts en Duel National	fait	
+c4c02c	National Battle Debut	Debuts en national	fait	
 c4c040	Rising Star	Etoile montante	fait	
 c4c04c	Battle Expert	Expert du duel	fait	
 c4c058	Battle Professional	Professionnel du duel	fait	
-c4c074	Street Charisma	Charisme de la route	fait	
+c4c074	Street Charisma	Star de la route	fait	
 c4c08c	God of War	Dieu de la guerre	fait	
 c4c094	Undefeated Myth	Mythe invaincu	fait	
 c4c0a0	3 Easy Wins in a Row!	3 victoires faciles !	fait	
 c4c0b4	10-Win Streak King	Roi des 10 victoires	fait	
-c4c0c0	Miraculous 50-Win Streak	50 victoires miraculeuses	fait	
-c4c0d0	Legendary 100-Win Streak	100 victoires legendaires	fait	
+c4c0c0	Miraculous 50-Win Streak	50 victoires d'affilee	fait	
+c4c0d0	Legendary 100-Win Streak	100 victoires d'affilee	fait	
 c4c0e4	Undefeated at Home	Invaincu a domicile	fait	
 c4c0f4	Worthy Rival	Digne rival	fait	
 c4c0fc	Challenger	Challenger	fait	
@@ -34,22 +34,22 @@ c4c13c	Best Groove Ever	Au top comme jamais	fait
 c4c150	Nerve-Racking Attack	Attaque eprouvante	fait	
 c4c16c	Fierce Akagi Wind!!	Terrible vent d'Akagi !!	fait	
 c4c184	Legendary Technician	Technicien legendaire	fait	
-c4c1a0	Local Special Line	Trajectoire speciale locale	fait	
+c4c1a0	Local Special Line	Trajectoire du coin	fait	
 c4c1bc	On the Very Edge	A l'extreme limite	fait	
 c4c1cc	Natural Burst of Speed	Explosivite naturelle	fait	
 c4c1e0	Divine Inspiration	Inspiration divine	fait	
-c4c1f8	Deadly Polygon Braking!!	Freinage polygonal fatal !!	fait	
-c4c214	How to Run an Open Gutter	Dompter la rigole ouverte	fait	
+c4c1f8	Deadly Polygon Braking!!	Freinage polygonal !!	fait	
+c4c214	How to Run an Open Gutter	Expert des rigoles	fait	
 c4c22c	Fantastic Ninja Tactics	Tactique ninja insolite	fait	
-c4c240	Unimaginable Performance	Performance inimaginable	fait	
+c4c240	Unimaginable Performance	Performance inouie	fait	
 c4c25c	Miraculous High Pace	Rythme miraculeux	fait	
 c4c270	Precious Work of Art	Joyau artistique	fait	
 c4c27c	Joshu's Famous Dry Wind	Le vent sec de Joshu	fait	
-c4c290	Time Attack Maniac	Maniaque du Time Attack	fait	
+c4c290	Time Attack Maniac	Accro au Time Attack	fait	
 c4c2a8	Ultimate Form	Forme ultime	fait	
 c4c2b8	Realm of the Gods	Domaine des dieux	fait	
 c4c2c4	Even I Have Friends	Moi aussi, j'ai des amis	fait	
-c4c2d4	Racer with Many Friends	Pilote aux nombreux amis	fait	
+c4c2d4	Racer with Many Friends	Pilote plein d'amis	fait	
 c4c2e8	Well-Connected Racer	Pilote connu de tous	fait	
 c4c2f8	Racer Who Draws Allies	Pilote bien entoure	fait	
 c4c30c	Eternal Bond	Lien eternel	fait	
@@ -59,24 +59,24 @@ c4c348	Twin Dragons	Dragons jumeaux	fait
 c4c354	Wins with a Sworn Ally	Victoires entre allies	fait	
 c4c368	Good Tag Team	Bon duo	fait	
 c4c374	Synchronized Tag Team	Duo synchronise	fait	
-c4c390	Resonating Racer Souls	Ames de pilotes en echo	fait	
+c4c390	Resonating Racer Souls	Ames a l'unisson	fait	
 c4c3a4	Ultimate Double Ace	Double as ultime	fait	
-c4c3b8	Legendary Kanto Tag Team	Duo legendaire du Kanto	fait	
+c4c3b8	Legendary Kanto Tag Team	Duo roi du Kanto	fait	
 c4c3d0	Initial D 8 Infinity	Initial D 8 Infinity	fait	
-c4c3ec	New Car Shakedown	Rodage d'une voiture neuve	fait	
+c4c3ec	New Car Shakedown	Rodage auto neuve	fait	
 c4c400	Long-Distance Driver	Pilote longue distance	fait	
-c4c414	Drove Tokyo to Osaka	Tokyo-Osaka au volant	fait	
+c4c414	Drove Tokyo to Osaka	Tokyo-Osaka en auto	fait	
 c4c428	The Thousand	The Thousand	fait	
 c4c438	Across Japan	Traversee du Japon	fait	
-c4c444	Round Trip to America!?	Aller-retour en Amerique !?	fait	
+c4c444	Round Trip to America!?	Tour d'Amerique !?	fait	
 c4c458	Around the World	Tour du monde	fait	
 c4c468	Akina Racer	Pilote d'Akina	fait	
 c4c478	Irohazaka Racer	Pilote d'Irohazaka	fait	
 c4c48c	Momiji Line Racer	Pilote de Momiji Line	fait	
 c4c4a4	Usui Racer	Pilote d'Usui	fait	
 c4c4b4	Nanamagari Racer	Pilote de Nanamagari	fait	
-c4c4c4	Akina Snow Racer	Pilote d'Akina Snow	fait	
-c4c4d8	Lake Akina Racer	Pilote de Lake Akina	fait	
+c4c4c4	Akina Snow Racer	Pilote d'Akina neige	fait	
+c4c4d8	Lake Akina Racer	Pilote du Lac Akina	fait	
 c4c4e8	Akagi Racer	Pilote d'Akagi	fait	
 c4c4f8	Tsukuba Racer	Pilote de Tsukuba	fait	
 c4c508	Nagao Racer	Pilote de Nagao	fait	
@@ -91,8 +91,8 @@ c4c58c	Irohazaka Expert	Expert d'Irohazaka	fait
 c4c59c	Momiji Line Expert	Expert de Momiji Line	fait	
 c4c5b0	Usui Expert	Expert d'Usui	fait	
 c4c5bc	Nanamagari Expert	Expert de Nanamagari	fait	
-c4c5cc	Akina Snow Expert	Expert d'Akina Snow	fait	
-c4c5e0	Lake Akina Expert	Expert de Lake Akina	fait	
+c4c5cc	Akina Snow Expert	Expert d'Akina neige	fait	
+c4c5e0	Lake Akina Expert	Expert du Lac Akina	fait	
 c4c5f0	Akagi Expert	Expert d'Akagi	fait	
 c4c5fc	Tsukuba Expert	Expert de Tsukuba	fait	
 c4c608	Nagao Expert	Expert de Nagao	fait	
@@ -104,41 +104,41 @@ c4c648	Happogahara Expert	Expert de Happogahara	fait
 c4c658	Myogi Expert	Expert de Myogi	fait	
 c4c664	Akina Specialist	Specialiste d'Akina	fait	
 c4c67c	Irohazaka Specialist	Specialiste d'Irohazaka	fait	
-c4c698	Momiji Line Specialist	Specialiste de Momiji Line	fait	
+c4c698	Momiji Line Specialist	Specialiste Momiji	fait	
 c4c6b8	Usui Specialist	Specialiste d'Usui	fait	
-c4c6d0	Nanamagari Specialist	Specialiste de Nanamagari	fait	
-c4c6e8	Akina Snow Specialist	Specialiste d'Akina Snow	fait	
-c4c704	Lake Akina Specialist	Specialiste de Lake Akina	fait	
+c4c6d0	Nanamagari Specialist	Specialiste Nanamagari	fait	
+c4c6e8	Akina Snow Specialist	Specialiste neige	fait	
+c4c704	Lake Akina Specialist	Specialiste du lac	fait	
 c4c71c	Akagi Specialist	Specialiste d'Akagi	fait	
-c4c734	Tsukuba Specialist	Specialiste de Tsukuba	fait	
+c4c734	Tsukuba Specialist	Specialiste Tsukuba	fait	
 c4c74c	Nagao Specialist	Specialiste de Nagao	fait	
-c4c764	Tsubaki Line Specialist	Specialiste de Tsubaki Line	fait	
-c4c780	Sadamine Specialist	Specialiste de Sadamine	fait	
-c4c798	Tsuchisaka Specialist	Specialiste de Tsuchisaka	fait	
+c4c764	Tsubaki Line Specialist	Specialiste Tsubaki	fait	
+c4c780	Sadamine Specialist	Specialiste Sadamine	fait	
+c4c798	Tsuchisaka Specialist	Specialiste Tsuchisaka	fait	
 c4c7b0	Hakone Specialist	Specialiste de Hakone	fait	
-c4c7c8	Happogahara Specialist	Specialiste de Happogahara	fait	
+c4c7c8	Happogahara Specialist	Specialiste Happogahara	fait	
 c4c7e4	Myogi Specialist	Specialiste de Myogi	fait	
-c4c7fc	Living Legend of Akina	Legende vivante d'Akina	fait	
-c4c810	Living Legend of Irohazaka	Legende vivante d'Irohazaka	fait	
-c4c828	Living Legend of Momiji Line	Legende vivante de Momiji Line	fait	
-c4c844	Living Legend of Usui	Legende vivante d'Usui	fait	
-c4c858	Living Legend of Nanamagari	Legende vivante de Nanamagari	fait	
-c4c86c	Living Legend of Akina Snow	Legende vivante d'Akina Snow	fait	
-c4c884	Living Legend of Lake Akina	Legende vivante de Lake Akina	fait	
-c4c898	Living Legend of Akagi	Legende vivante d'Akagi	fait	
-c4c8ac	Living Legend of Tsukuba	Legende vivante de Tsukuba	fait	
-c4c8c0	Living Legend of Nagao	Legende vivante de Nagao	fait	
-c4c8d4	Living Legend of Tsubaki Line	Legende vivante de Tsubaki Line	fait	
-c4c8ec	Living Legend of Sadamine	Legende vivante de Sadamine	fait	
-c4c900	Living Legend of Tsuchisaka	Legende vivante de Tsuchisaka	fait	
-c4c914	Living Legend of Hakone	Legende vivante de Hakone	fait	
-c4c928	Living Legend of Happogahara	Legende vivante de Happogahara	fait	
-c4c940	Living Legend of Myogi	Legende vivante de Myogi	fait	
-c4c954	Living Legend of the Pass	Legende vivante des cols	fait	
+c4c7fc	Living Legend of Akina	Legende d'Akina	fait	
+c4c810	Living Legend of Irohazaka	Legende d'Irohazaka	fait	
+c4c828	Living Legend of Momiji Line	Legende de Momiji Line	fait	
+c4c844	Living Legend of Usui	Legende d'Usui	fait	
+c4c858	Living Legend of Nanamagari	Legende de Nanamagari	fait	
+c4c86c	Living Legend of Akina Snow	Legende d'Akina neige	fait	
+c4c884	Living Legend of Lake Akina	Legende du Lac Akina	fait	
+c4c898	Living Legend of Akagi	Legende d'Akagi	fait	
+c4c8ac	Living Legend of Tsukuba	Legende de Tsukuba	fait	
+c4c8c0	Living Legend of Nagao	Legende de Nagao	fait	
+c4c8d4	Living Legend of Tsubaki Line	Legende de Tsubaki Line	fait	
+c4c8ec	Living Legend of Sadamine	Legende de Sadamine	fait	
+c4c900	Living Legend of Tsuchisaka	Legende de Tsuchisaka	fait	
+c4c914	Living Legend of Hakone	Legende de Hakone	fait	
+c4c928	Living Legend of Happogahara	Legende de Happogahara	fait	
+c4c940	Living Legend of Myogi	Legende de Myogi	fait	
+c4c954	Living Legend of the Pass	Legende des cols	fait	
 c4c964	Garage Fully Complete	Garage au complet	fait	
 c4c980	My Pride and Joy	Ma fierte sur roues	fait	
 c4c98c	Beyond the Limit!	Au-dela des limites !	fait	
-c4c998	EX FULL SPEC Maniac	Maniaque EX FULL SPEC	fait	
+c4c998	EX FULL SPEC Maniac	Accro EX FULL SPEC	fait	
 c4c9b8	EX FULL SPEC Craftsman	Artisan EX FULL SPEC	fait	
 c4c9d4	Extraordinary Mechanic	Mecano hors pair	fait	
 c4c9e8	Supreme Machine Tuner	Preparateur supreme	fait	
@@ -151,96 +151,96 @@ c4ca68	FF Meister	Maitre FF	fait
 c4ca78	MR Meister	Maitre MR	fait	
 c4ca88	FR Meister	Maitre FR	fait	
 c4ca98	Rotary Meister	Maitre du rotatif	fait	
-c4cab0	Shiver of Dizzying Revs	Frisson des hauts regimes	fait	
-c4cacc	Noble Will, Soaring Spirit	Noble volonte, ame elevee	fait	
-c4caec	Three-Diamond Lancer	Lancier aux trois diamants	fait	
-c4cb04	Noble Sun, Single Cloud	Noble soleil, nuage unique	fait	
+c4cab0	Shiver of Dizzying Revs	Frisson a haut regime	fait	
+c4cacc	Noble Will, Soaring Spirit	Noble volonte	fait	
+c4caec	Three-Diamond Lancer	Lancier aux 3 diamants	fait	
+c4cb04	Noble Sun, Single Cloud	Noble soleil et nuage	fait	
 c4cb24	Six Stars on Earth	Six etoiles sur Terre	fait	
 c4cb3c	Guided by Crossing Rings	Guide par les anneaux	fait	
 c4cb5c	Small but Spicy	Petit mais costaud	fait	
 c4cb78	Grotesque Familiar	Familier monstrueux	fait	
-c4cb88	Fastest TA Team	Equipe la plus rapide en TA	fait	
-c4cba0	Strongest VS Team	Equipe la plus forte en VS	fait	
-c4cbd0	Team's Fastest Attacker	Le plus rapide de l'equipe	fait	
+c4cb88	Fastest TA Team	Equipe reine en TA	fait	
+c4cba0	Strongest VS Team	Equipe reine en VS	fait	
+c4cbd0	Team's Fastest Attacker	Roi de l'equipe	fait	
 c4cbe8	Person of Virtue	Personne de vertu	fait	
 c4cbf8	Racers Drawn by Charisma	Pilotes attires par l'aura	fait	
 c4cc14	Fastest in the Galaxy	Plus rapide de la galaxie	fait	
-c4cc2c	Fastest on the Ground	Plus rapide sur terre ferme	fait	
+c4cc2c	Fastest on the Ground	Le roi sur terre	fait	
 c4cc44	Beyond the Eye's Reach	Invisible a l'oeil nu	fait	
-c4cc5c	Loved by Car and Pass	Aime des voitures et des cols	fait	
+c4cc5c	Loved by Car and Pass	Aime des cols	fait	
 c4cc74	Godspeed Racer	Pilote fulgurant	fait	
-c4cc84	Light-Speed Racer	Pilote a vitesse lumiere	fait	
+c4cc84	Light-Speed Racer	Pilote eclair	fait	
 c4cc94	Sonic Racer	Pilote supersonique	fait	
 c4cca4	Racer Loved by the Pass	Pilote aime des cols	fait	
 c4ccd0	Clear and Serene Mind	Esprit limpide	fait	
-c4ccdc	Initial D Quiz Winner	Vainqueur du quiz Initial D	fait	
-c4ccf0	Charisma Producer	Producteur charismatique	fait	
+c4ccdc	Initial D Quiz Winner	Champion du quiz	fait	
+c4ccf0	Charisma Producer	Producteur star	fait	
 c4cd08	Todo School Student	Eleve de l'ecole Todo	fait	
 c4cd14	Drift King	Drift King	fait	
 c4cd24	Initial D Fan	Fan d'Initial D	fait	
-c4cd34	Everyone's Big Brother	Le grand frere de tous	fait	
-c4cd44	Demon Instructor	Instructeur demoniaque	fait	
-c4cd4c	Legendary Pass Craftsman	Artisan legendaire du col	fait	
+c4cd34	Everyone's Big Brother	Grand frere de tous	fait	
+c4cd44	Demon Instructor	Prof infernal	fait	
+c4cd4c	Legendary Pass Craftsman	Artisan du col	fait	
 c4cd5c	Fastest on Earth	Plus rapide du monde	fait	
 c4cd74	King of Top Speed	Roi de la vitesse	fait	
 c4cd80	Flash of Purple Lightning	Eclair pourpre	fait	
 c4cd8c	Unstoppable Force	Force irresistible	fait	
-c4cd98	Heir to the D Genes	Heritier des genes du D	fait	
+c4cd98	Heir to the D Genes	Heritier du D	fait	
 c4cdac	SEGA SpeedStars	SEGA SpeedStars	fait	
 c4cdc8	Raging Lion	Fougue du lion	fait	
-c4cdd4	Granter of D's Wish	Celui qui exauca le D	fait	
+c4cdd4	Granter of D's Wish	Voeu du D exauce	fait	
 c4cdec	Thunder in the Void	Tonnerre dans le vide	fait	
 c4cdfc	Meteor in the Dark	Meteore des tenebres	fait	
-c4ce10	Creator of Speed Legends	Createur des legendes	fait	
+c4ce10	Creator of Speed Legends	Dieu des legendes	fait	
 c4ce24	Flash in the Twilight	Eclair du crepuscule	fait	
-c4ce38	Phoenix Back on the Pass	Phenix de retour au col	fait	
-c4ce4c	Hailed as the Fastest	Celebre pour sa vitesse	fait	
+c4ce38	Phoenix Back on the Pass	Phenix du col	fait	
+c4ce4c	Hailed as the Fastest	Celebre et rapide	fait	
 c4ce60	Prince of Speed Control	Prince du controle	fait	
 c4ce74	Limitless Racer Spirit	Pilote sans limites	fait	
 c4ce8c	Weaver of Speed Legends	Tisseur de legendes	fait	
-c4cea0	Radiant Realm of Zero	Domaine eclatant du zero	fait	
-c4ceb4	Gleam of a Racer's Soul	Eclat d'une ame de pilote	fait	
+c4cea0	Radiant Realm of Zero	Domaine du zero	fait	
+c4ceb4	Gleam of a Racer's Soul	Eclat d'un pilote	fait	
 c4cec8	Shining King of the Pass	Roi eclatant du col	fait	
-c4cedc	Unleash Forbidden Speed	Libere la vitesse interdite	fait	
+c4cedc	Unleash Forbidden Speed	Vitesse interdite	fait	
 c4cef4	Final Weapon of the Pass	Arme ultime du col	fait	
-c4cf04	Emperor of Every Pass	Empereur de tous les cols	fait	
+c4cf04	Emperor of Every Pass	Empereur des cols	fait	
 c4cf18	Carver of the Moment	Graveur de l'instant	fait	
 c4cf2c	Eternal Gale	Bourrasque eternelle	fait	
 c4cf3c	Unrivaled	Sans egal	fait	
 c4cf48	The Sleeping Lion	Le lion endormi	fait	
 c4cf54	Gust of Wind	Coup de vent	fait	
-c4cf60	True Fastest in the World	Vrai roi de la vitesse	fait	
-c4cf70	Fierce Racing Roar	Rugissement en course	fait	
+c4cf60	True Fastest in the World	Roi du monde	fait	
+c4cf70	Fierce Racing Roar	Rugissement	fait	
 c4cf84	Infinite Possibilities	Possibilites infinies	fait	
-c4cf94	10-Step Throttle Work	Accelerateur a 10 crans	fait	
+c4cf94	10-Step Throttle Work	Pied droit a 10 crans	fait	
 c4cfac	Sector 1 Demon	Demon du secteur 1	fait	
-c4cfb8	Lower, Even by 1 mm	Plus bas, meme d'1 mm	fait	
-c4cfcc	Sector 2 General	General du secteur 2	fait	
-c4cfd8	Dumped 3 Times in 2 Days	Largue 3 fois en 2 jours	fait	
-c4cfec	No Second Run Needed	Pas besoin de 2e manche	fait	
+c4cfb8	Lower, Even by 1 mm	Au ras du sol	fait	
+c4cfcc	Sector 2 General	General secteur 2	fait	
+c4cfd8	Dumped 3 Times in 2 Days	3 rateaux en 2 jours	fait	
+c4cfec	No Second Run Needed	Une manche suffit	fait	
 c4cffc	Two Star Attractions	Les deux vedettes	fait	
 c4d008	Former Biker	Ancien motard	fait	
-c4d014	Sector 3 Strategist	Stratege du secteur 3	fait	
+c4d014	Sector 3 Strategist	Stratege secteur 3	fait	
 c4d020	4WD Complex	Complexe 4WD	fait	
-c4d038	Sector 4 Emperor	Empereur du secteur 4	fait	
+c4d038	Sector 4 Emperor	Roi du secteur 4	fait	
 c4d044	Automatic-Only License	Permis boite auto	fait	
 c4d094	I LOVE Initial D	I LOVE Initial D	fait	
 c4d0c4	Mr. Massive Understeer	M. Gros Sous-virage	fait	
 c4d0d8	MT Technician	Technicien BVM	fait	
-c4d0ec	S High's Super Student	Super lyceen du lycee S	fait	
+c4d0ec	S High's Super Student	Super lyceen	fait	
 c4d104	Identity Comes First	L'identite avant tout	fait	
 c4d11c	Out of My Sight	Hors de ma vue	fait	
-c4d130	Throttle Master	Maitre de l'accelerateur	fait	
+c4d130	Throttle Master	Maitre des gaz	fait	
 c4d148	Full throttle!	Plein gaz !	fait	
 c4d158	Asphalt Dancer	Danseur du bitume	fait	
 c4d170	Overturner of Leads	Briseur d'avance	fait	
-c4d18c	Adrenaline Generator	Generateur d'adrenaline	fait	
-c4d1a4	Can't Lose to That Person	Pas question de perdre	fait	
+c4d18c	Adrenaline Generator	Dose d'adrenaline	fait	
+c4d1a4	Can't Lose to That Person	Pas question de ceder	fait	
 c4d1bc	Absolute Zero	Zero Absolu	fait	
 c4d1d4	Afterfire	Retour de flamme	fait	
 c4d1e8	Amateur	Amateur	fait	
 c4d1f4	Ultimate Driver	Pilote ultime	fait	
-c4d210	I Always Understeer	Toujours en sous-virage	fait	
+c4d210	I Always Understeer	Trop sous-vireur	fait	
 c4d228	You're the boss!	C'est toi le chef !	fait	
 c4d238	Spins at a Nice Angle	As du tete-a-queue	fait	
 c4d254	Yes-Man	Beni-oui-oui	fait	

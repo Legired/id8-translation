@@ -14,24 +14,24 @@ TT = np.linspace(0, 1, 15); DD = (1.5, 2.5, 3.5, 5, 6.5, 8)      # grid of the m
 BORD = (50, 62, 62); OMBRE = ((0, 1.5, 2.5, 3.5, 4.5, 5.5, 6.5, 7.5, 8.5, 9.5), (255, 255, 245, 167, 108, 62, 33, 14, 3, 0))      # line around the letter, alpha of the black shadow by distance
 # texture without _n_D8 / _a_D8: (en, fr); '/' = small line above; list = several titles in the texture
 MOTS = {
-    'CINmain010_headline': ('D COIN CHARGE', 'RECHARGE D COINS'), 'CNT_headline': ('CONTINUE', 'CONTINUER'), 'CNTmain020_T_headline': ('GHOST', 'FANTÔME'),
+    'CINmain010_headline': ('D COIN CHARGE', 'RECHARGE D-COINS'), 'CNT_headline': ('CONTINUE', 'CONTINUER'), 'CNTmain020_T_headline': ('GHOST', 'FANTÔME'),
     'CRS_headline': ('COURSE', 'PARCOURS'), 'GARmain010_headline': ('GARAGE', 'GARAGE'), 'GARpart10_headline': ('SHOP SELECT', 'CHOIX BOUTIQUE'),
-    'GARnewc010_headline': ('NEW CAR SELECT', 'NOUVELLE VOITURE'), 'GOVestc010_headline': ('EVENT STICKERS', "STICKERS D'EVENT"),
+    'GARnewc010_headline': ('NEW CAR SELECT', 'NOUVELLE VOITURE'), 'GOVestc010_headline': ('EVENT STICKERS', 'STICKERS ÉVÉNEMENT'),
     'GOVmile010_headline': ('MILEAGE', 'KILOMÉTRAGE'), 'GOVpass010_headline': (NET + '/TEMP PASSWORD', NET + '/CODE PROVISOIRE'),
     'GOVscsh010_headline': ('SCREENSHOT', "CAPTURE D'ÉCRAN"), 'GOVstmp010_headline': ('PLAY STAMPS', 'TAMPONS DE JEU'),
     'LICeven020_headline': ('EVENT RESULTS', 'BILAN ÉVÉNEMENT'), 'LICeven070_headline': ('EVENT PRIZES', 'PRIX ÉVÉNEMENT'),
-    'LICstar030_headline': ('INITIAL D LICENSE', 'PERMIS INITIAL D'), 'LICnewc_040_headline': ('CHARA SELECT', 'CHOIX PERSO'),
-    'LICnewc_050_headline': ('NAME ENTRY', 'TON NOM'), 'LICnewc_060_headline': ('DONE!', 'VALIDÉ !'),
+    'LICstar030_headline': ('INITIAL D LICENSE', 'PERMIS INITIAL D'), 'LICnewc_040_headline': ('CHARA SELECT', 'VOTRE AVATAR'),
+    'LICnewc_050_headline': ('NAME ENTRY', 'VOTRE NOM'), 'LICnewc_060_headline': ('DONE!', 'VALIDÉ !'),
     'LICrene010_headline': ('LICENSE RENEWAL', 'RENOUVELLEMENT'), 'LICupdt010_headline': ('LICENSE TRANSFER', 'TRANSFERT PERMIS'),
     'LICupdt050_headline': ('TRANSFER BONUS', 'BONUS TRANSFERT'), 'MOD_headline': ('MODE SELECT', 'CHOIX DU MODE'), 'XRSmain070_headline': ('MODE SELECT', 'CHOIX DU MODE'),
     'PRTmain010_parts_headline': ('ACCESSORY SHOP', 'ACCESSOIRES'), 'PRTmain010_aero_headline': ('AERO SHOP', 'BOUTIQUE AÉRO'),
     'RSLmain010_headline': ('RESULTS', 'RÉSULTATS'), 'RSLmain020_headline': ('REWARDS', 'RÉCOMPENSES'), 'RSLmain021_headline_XZ': ('TAG LEVEL', 'NIVEAU DUO'),
-    'RSLmain021_headline': ('RACER CLASS', 'CLASSE PILOTE'), 'RSLmain040_headline': ('TITLE SELECT', 'CHOIX DU TITRE'), 'RSLmain070_headline': ('MY CHARA GAUGE', 'JAUGE DU PERSO'),
-    'TMLadvt010_headline': ('INITIAL D FACTORY', 'GARAGE INITIAL D'), 'TMLcnfg010_headline': ('CONFIG', 'CONFIGURATION'), 'TMLcstm010_headline': ('MY SLOT', 'MY SLOT'),
+    'RSLmain021_headline': ('RACER CLASS', 'CLASSE PILOTE'), 'RSLmain040_headline': ('TITLE SELECT', 'CHOIX DU TITRE'), 'RSLmain070_headline': ('MY CHARA GAUGE', "JAUGE D'AVATAR"),
+    'TMLadvt010_headline': ('INITIAL D FACTORY', 'GARAGE INITIAL D'), 'TMLcnfg010_headline': ('CONFIG', 'CONFIGURATION'), 'TMLcstm010_headline': ('MY SLOT', 'PROFIL'),
     'TMLdnet010_headline': (NET + '/BUY ACCESS', NET + "/ACHAT D'ACCÈS"), 'TMLmain010_headline': ('FACTORY MENU', 'MENU GARAGE'),
-    'TMLslot010_headline_mych': ('MY CHARA', 'MON PERSO'), 'TMLslot010_headline_myfm': ('MY FRAME', 'MON CADRE'), 'TMLslot010_headline_000': ('TITLE', 'TITRE'),
+    'TMLslot010_headline_mych': ('MY CHARA', 'AVATAR'), 'TMLslot010_headline_myfm': ('MY FRAME', 'CADRE'), 'TMLslot010_headline_000': ('TITLE', 'TITRE'),
     'TMLplad010_headline': ('PLAY DATA', 'DONNÉES DE JEU'), 'TUNmain010_headline': (['TUNING', 'STEP UP'], ['TUNING', 'ÉVOLUTION']),
-    'XRKmain010_headline': ('STAGE SELECT', 'CHOIX DU STAGE'), 'XRSmain030_headline': ('ROUTE ENTRY', 'CHOIX DE ROUTE'),
+    'XRKmain010_headline': ('STAGE SELECT', "CHOIX DE L'ÉTAPE"), 'XRSmain030_headline': ('ROUTE ENTRY', 'CHOIX DE ROUTE'),
     'XRZmain070_headline': ('BOOST SPLIT', 'RÉPARTITION BOOST'), 'ZENmain010_headline': ('SET BARRICADES', 'POSER BARRICADES'),
 }
 def cle(t): return t.rsplit('_', 2)[0]

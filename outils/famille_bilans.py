@@ -32,14 +32,14 @@ def prochain(mots):
         c = cv2.resize(a[200:300, 160:550, :3].mean(-1), None, fx=1, fy=1); q = np.zeros((100, 680), np.float32); q[:, 145:535] = np.where(c > 60, c, 0); s = L.rayons(np.repeat(q[..., None], 4, -1), 20, 0.6)[..., 0] * 1.1
         s = np.maximum(s, s[:, ::-1]); M, _ = L.masque(m, 62); h = M.height // L.SS; w = min(330, M.width // L.SS); M = np.array(M.resize((w, h))) / 255; x = 340 - w // 2; y = max(10, 85 - h); B = np.zeros_like(s); B[y:y + h, x:x + w] = M; s = np.maximum(s, 235 * np.clip(cv2.GaussianBlur(cv2.dilate(B, np.ones((7, 7), np.uint8)), (0, 0), 4) * 1.3, 0, 1)) * (1 - B); v, u = np.mgrid[0:100, 0:680]; s = s * np.clip((330 - np.abs(u - 340)) / 130, 0, 1) ** 1.5 * np.clip((50 - np.abs(v - 50)) / 22, 0, 1); a[200:300, 680:1360, :3] = np.clip(s, 0, 255)[..., None]; a[200:300, 680:1360, 3] = 255; return L.img(a)
     return f
-OUV = ('OPEN!', 'DISPO')
+OUV = ('OPEN!', 'DÉBLOQUÉ')
 def deux(en, fr): return paires([(0, 160, 200, 320), (200, 160, 400, 320)], en, fr, pas=150, police='serifd', plein=True) + [([(0, 160, 200, 320), (200, 160, 400, 320)], L.eclats, [(400, 160, 600, 320), (600, 160, 800, 320)])]
 R = {
     'RSLmain023_Z_pro_succeed_n_D8': [((8, 10, 676, 150), 'PROMOTED!!', 'PROMU !!', D)], 'RSLmain023_Z_pro_fail_n_D8': [((40, 10, 640, 150), 'NO PROMO', 'NON PROMU', dict(D, large=500, dx=-71, etire=1.25))],
     'RSLmain023_Z_dem_succeed_n_D8': [((8, 10, 676, 150), 'RANK KEPT!!', 'MAINTENU !!', D)], 'RSLmain023_Z_dem_fail_n_D8': [((40, 10, 640, 150), 'DEMOTED', 'RELÉGUÉ', D)],
-    'RSLmain022_Z_promote_n_D8': prochain(('NEXT: PROMO', 'PROMOTION !')), 'RSLmain022_Z_demote_n_D8': prochain(('RELEGATION!', 'RELÉGATION !')),
-    'RACopen010_status_a_D8': [dict(plancher=0.7), ((3, 2, 196, 70), 'RANK UP!', 'MONTÉE !', cadres((255, 80, 10, 255), (60, 4, 0, 255))), ((3, 74, 196, 142), 'AT RISK!', 'DANGER !', cadres((50, 45, 130, 255), (110, 20, 45, 255))), ((200, 0, 304, 36), 'RANK UP!', 'MONTÉE !', dict(face='sombre', comme=(3, 2, 196, 70))),
-                               ((200, 36, 304, 72), 'AT RISK!', 'DANGER !', dict(face='sombre', comme=(3, 74, 196, 142))), ((200, 72, 304, 108), 'AT RISK!', 'DANGER !', dict(face='alpha', comme=(3, 74, 196, 142))), ((200, 108, 304, 144), 'RANK UP!', 'MONTÉE !', dict(face='alpha', comme=(3, 2, 196, 70))), ((200, 72, 304, 108), L.flou, None), ((200, 108, 304, 144), L.flou, None)],
+    'RSLmain022_Z_promote_n_D8': prochain(('NEXT: PROMO', 'MATCH DE PROMOTION')), 'RSLmain022_Z_demote_n_D8': prochain(('RELEGATION!', 'MATCH DE MAINTIEN')),
+    'RACopen010_status_a_D8': [dict(plancher=0.7), ((3, 2, 196, 70), 'RANK UP!', 'PROMOTION !', cadres((255, 80, 10, 255), (60, 4, 0, 255))), ((3, 74, 196, 142), 'AT RISK!', 'MAINTIEN !', cadres((50, 45, 130, 255), (110, 20, 45, 255))), ((200, 0, 304, 36), 'RANK UP!', 'PROMOTION !', dict(face='sombre', comme=(3, 2, 196, 70))),
+                               ((200, 36, 304, 72), 'AT RISK!', 'MAINTIEN !', dict(face='sombre', comme=(3, 74, 196, 142))), ((200, 72, 304, 108), 'AT RISK!', 'MAINTIEN !', dict(face='alpha', comme=(3, 74, 196, 142))), ((200, 108, 304, 144), 'RANK UP!', 'PROMOTION !', dict(face='alpha', comme=(3, 2, 196, 70))), ((200, 72, 304, 108), L.flou, None), ((200, 108, 304, 144), L.flou, None)],
     'RSLmain010_win_fame_n_D8': [dict(police='pinceau', gras=1.35, plancher=0.6, haut=0.78), ((60, 2, 440, 50), 'CONGRATULATIONS', 'FÉLICITATIONS'), ((10, 50, 455, 112), '3 WINS IN A ROW!', '3 VICTOIRES DE SUITE'), ((60, 122, 440, 170), 'CONGRATULATIONS', 'FÉLICITATIONS'),
                                  ((10, 170, 455, 232), '2 WINS IN A ROW!', '2 VICTOIRES DE SUITE'), ((2, 244, 227, 268), 'CONGRATULATIONS', 'FÉLICITATIONS', dict(V, comme=(60, 2, 440, 50))), ((2, 268, 227, 296), '3 WINS IN A ROW!', '3 VICTOIRES DE SUITE', dict(V, comme=(10, 50, 455, 112))),
                                  ((232, 244, 457, 268), 'CONGRATULATIONS', 'FÉLICITATIONS', dict(V, comme=(60, 122, 440, 170))), ((232, 268, 457, 296), '2 WINS IN A ROW!', '2 VICTOIRES DE SUITE', dict(V, comme=(10, 170, 455, 232)))],
@@ -47,22 +47,22 @@ R = {
     'LICeven020_prize_n_D8': [dict(police='serifd', plein=True)] + paires([(0, 0, 340, 200), (340, 0, 680, 200)], 'PRIZE!', 'PRIX !', pas=280) + [((4, 204, 334, 294), 'PRIZE!', 'PRIMÉ !', dict(face='alpha', comme=(0, 0, 340, 200))), ((342, 203, 646, 296), 'PRIZE!', 'PRIMÉ !', dict(V, comme=(0, 0, 340, 200)))]
                              + [((20, 310, 676, 450), 'PRIZE WON!', 'PRIX GAGNÉ !'), ((2, 462, 337, 536), 'PRIZE WON!', 'PRIX GAGNÉ !', dict(V, comme=(20, 310, 676, 450)))],
     'LICeven040_rankin_n_D8': rankin,
-    'RSLmain010_bunta_head1_n_D8': [((30, 5, 780, 165), 'FACE BUNTA', 'DÉFIE BUNTA', dict(police='pinceau', plein=True, gras=1.35, plancher=0.6, haut=0.72, dy=-6))] + deux(*OUV),
+    'RSLmain010_bunta_head1_n_D8': [((30, 5, 780, 165), 'FACE BUNTA', 'DÉFI BUNTA', dict(police='pinceau', plein=True, gras=1.35, plancher=0.6, haut=0.72, dy=-6))] + deux(*OUV),
     'RSLmain010_rivalside_head1_n_D8': deux(*OUV), 'KDSmain220_head1_n_D8': deux('ADDED', 'BONUS'),
     'RSLmain010_bunta_head2_n_D8': [((240, 20, 960, 105), 'THE STRONGEST RACER APPEARS!!', 'LE MEILLEUR PILOTE EST LÀ !!', dict(police='serif', ita=0))],
-    'RSLmain010_rivalside_head2_n_D8': [((215, 20, 970, 105), 'A NEW STAGE HAS APPEARED!!', 'UN NOUVEAU STAGE APPARAÎT !!', dict(police='serif', ita=0))],
-    'KDSmain220_head2_n_D8': [((40, 15, 970, 105), 'YOUR LEGEND IS NOT OVER YET!!', "TA LÉGENDE N'EST PAS FINIE !!", dict(police='serif', ita=0))],
-    'KDSmain010_bunta_n_D8': [dict(police='pinceau', gras=1.35, plancher=0.6, haut=0.68), ((6, 4, 674, 160), 'FACE BUNTA!!', 'DÉFIE BUNTA !!'), ((690, 8, 1018, 80), 'FACE BUNTA!!', 'DÉFIE BUNTA !!', dict(V, comme=(6, 4, 674, 160)))],
+    'RSLmain010_rivalside_head2_n_D8': [((215, 20, 970, 105), 'A NEW STAGE HAS APPEARED!!', 'UNE NOUVELLE ÉTAPE APPARAÎT !!', dict(police='serif', ita=0))],
+    'KDSmain220_head2_n_D8': [((40, 15, 970, 105), 'YOUR LEGEND IS NOT OVER YET!!', "LA LÉGENDE CONTINUE !!", dict(police='serif', ita=0))],
+    'KDSmain010_bunta_n_D8': [dict(police='pinceau', gras=1.35, plancher=0.6, haut=0.68), ((6, 4, 674, 160), 'FACE BUNTA!!', 'DÉFI BUNTA !!'), ((690, 8, 1018, 80), 'FACE BUNTA!!', 'DÉFI BUNTA !!', dict(V, comme=(6, 4, 674, 160)))],
     'LICeve000_head_n_D7': [((16, 4, 690, 90), 'RACER EVENT RESULTS', 'BILAN ÉVÉNEMENT', dict(ita=0, plancher=0.7))],
     'XRKmain030_clear_cmn_n_D7': [dict(ita=0)] + paires([(0, 0, 256, 220), (256, 0, 512, 220)], 'DONE!', 'FINI !', pas=256, plat=ACIER) + paires([(0, 220, 256, 440), (256, 220, 512, 440)], 'CLEAR!', 'GAGNÉ !', pas=256, plat=ACIER) +
                                  [((4, 444, 254, 548), 'DONE!', 'FINI !', dict(fond='h', comme=(0, 0, 256, 220))), ((258, 444, 510, 548), 'CLEAR!', 'GAGNÉ !', dict(fond='h', comme=(0, 220, 256, 440)))],
     'LICeven020_bg_head2_n_D8': [dict(police='serifd', pas=200, plein=True)] + paires(suite(1, 0, 160, 198, 4, 200), 'RESULTS!', 'BILAN FINAL') + [(suite(0, 0, 160, 200, 4, 200), L.eclats, suite(0, 160, 320, 200, 4, 200))],
     'LICeven020_bg_head1_n_D8': [((5, 8, 755, 172), 'RACER EVENT', 'ÉVÉNEMENT', dict(police='pinceau', gras=1.35, plancher=0.6, haut=0.8))],
     'GOVmiso010_reward_title_n_D8': [((15, 4, 775, 98), 'MISSION COMPLETE', 'MISSION ACCOMPLIE')],
-    'GOVestc010_title_n_D7': [((4, 4, 510, 90), 'EVENT STICKERS', "STICKERS D'EVENT", dict(ita=0, plancher=0.7))],
+    'GOVestc010_title_n_D7': [((4, 4, 510, 90), 'EVENT STICKERS', 'STICKERS ÉVÉNEMENT', dict(ita=0, plancher=0.7))],
     'RACmain050_notice_wrongway_n_D7': [((2, 2, 298, 108), 'WRONG WAY', 'CONTRESENS', dict(plancher=0.55))],
-    'XRSmain040_head_n_D8': [dict(pas=(140, 140, 160, 160), plein=True)] + paires(suite(0, 0, 160, 200, 5, 200), 'TAG UP!', 'EN DUO') + [(suite(0, 0, 160, 200, 5, 200), L.eclats, suite(0, 160, 320, 200, 5, 200))],
-    'ADVrank_E_rank_top_a_D8': [dict(plancher=0.6, police='serifd'), ((4, 12, 370, 125), 'WINNER!', 'VAINQUEUR'), ((2, 142, 187, 206), 'WINNER!', 'VAINQUEUR', dict(V, comme=(4, 12, 370, 125))), ((194, 142, 379, 208), 'WINNER!', 'VAINQUEUR', dict(face='alpha', comme=(4, 12, 370, 125)))],
-    'DIA_cmn_dcoin_n_D8': [((4, 2, 296, 100), 'D COIN', 'D COIN')],
+    'XRSmain040_head_n_D8': [dict(pas=(140, 140, 160, 160), plein=True)] + paires(suite(0, 0, 160, 200, 5, 200), 'TAG UP!', 'DUO FORMÉ') + [(suite(0, 0, 160, 200, 5, 200), L.eclats, suite(0, 160, 320, 200, 5, 200))],
+    'ADVrank_E_rank_top_a_D8': [dict(plancher=0.6, police='serifd'), ((4, 12, 370, 125), 'WINNER!', 'GAGNANT'), ((2, 142, 187, 206), 'WINNER!', 'GAGNANT', dict(V, comme=(4, 12, 370, 125))), ((194, 142, 379, 208), 'WINNER!', 'GAGNANT', dict(face='alpha', comme=(4, 12, 370, 125)))],
+    'DIA_cmn_dcoin_n_D8': [((4, 2, 296, 100), 'D COIN', 'D-COIN')],
 }
 if __name__ == '__main__': import sys; L.produire(R, 'bilans', sys.argv[1:])

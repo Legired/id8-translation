@@ -2,11 +2,11 @@ id	en	fr	statut	note
 b710b0	goes to you...	je l'ai perdu...	fait	
 b710d4	Amazing...!!	Incroyable... !!	fait	
 b710e4	I saw wings on the back	J'ai vu des ailes	fait	
-b710f8	of that car...	au dos de cette voiture...	fait	
+b710f8	of that car...	sur cette voiture...	fait	
 b71114	I want to see them again!!	Je veux les revoir !!	fait	
 b71140	That's more like it...	J'aime mieux ca...	fait	
 b71158	This was just to say hello	C'etait juste un bonjour	fait	
-b71174	It gets tougher. Don't forget	La suite sera rude... retiens	fait	
+b71174	It gets tougher. Don't forget	La suite sera rude...	fait	
 b711a4	That's the way...	C'est bien...	fait	
 b711b4	Becoming nothing	Atteindre le vide,	fait	
 b711c4	is the ideal style...	voila le style ideal...	fait	
@@ -17,10 +17,10 @@ b71238	That strength of mind is	Ce mental, c'est	fait
 b71250	the ideal zero I aim for...	le zero que je vise...	fait	
 b71278	I was getting somewhere...	J'y etais presque...	fait	
 b71290	I didn't lose	J'ai pas perdu	fait	
-b712a4	I'm just a little lost...	Je suis juste un peu perdu...	fait	
+b712a4	I'm just a little lost...	Je suis juste un peu perdu	fait	
 b712d8	Racing you, I feel like	En courant avec toi,	fait	
-b712f0	something let go of me...	je me suis enfin libere...	fait	
-b71308	The Shinigami GT-R is gone	La GT-R Shinigami est morte	fait	
+b712f0	something let go of me...	je me suis libere...	fait	
+b71308	The Shinigami GT-R is gone	Fini, la GT-R Shinigami	fait	
 b7133c	I tried to stay with him	J'ai voulu m'accrocher,	fait	
 b71354	but couldn't...	impossible...	fait	
 b71364	That speed is beyond	Une telle vitesse,	fait	
@@ -30,12 +30,12 @@ b713bc	talked out there...	qu'on s'est tout dit...	fait
 b713d0	There's nothing more	Il n'y a plus rien	fait	
 b713e4	to put into words...	a ajouter...	fait	
 b71410	There are so many fast	Il y a plein de gens	fait	
-b7142c	people... Before I knew it	rapides... Sans m'en rendre	fait	
-b71440	I'd become full of myself...	compte, j'avais pris	fait	
-b71458	I'm ashamed...	la grosse tete... j'ai honte	fait	
+b7142c	people... Before I knew it	rapides... Et moi,	fait	
+b71440	I'd become full of myself...	j'avais pris	fait	
+b71458	I'm ashamed...	la grosse tete... Honte	fait	
 b7147c	So far, all as planned	Jusqu'ici, tout va bien	fait	
-b71494	Ryosuke Takahashi... next	Ryosuke Takahashi... ensuite	fait	
-b714a8	it's my brains against yours	mon cerveau contre le tien	fait	
+b71494	Ryosuke Takahashi... next	Ryosuke Takahashi, a	fait	
+b714a8	it's my brains against yours	nous deux, cote cerveau	fait	
 b714d8	Everything I'd saved up	Tout ce que je gardais	fait	
 b714ec	I let it all out...	en reserve est sorti...	fait	
 b71500	I've never enjoyed a battle	J'ai jamais pris autant	fait	
@@ -43,33 +43,33 @@ b7151c	this much...!!	de plaisir en duel... !!	fait
 b71548	Did something possess	Quelque chose a du	fait	
 b71568	the car I built,	habiter ma voiture,	fait	
 b71588	a miracle...?	un miracle... ?	fait	
-b71598	People are amazing...	L'etre humain, quand meme...	fait	
-b715bc	It stings, but I'm happy...	Ca fait mal, mais content...	fait	
-b715d8	to have faced someone	d'avoir affronte quelqu'un	fait	
-b715f4	I can't beat even	que meme les hauts regimes	fait	
-b7160c	in the high revs...	ne suffisent pas a battre...	fait	
+b71598	People are amazing...	Ah, l'etre humain...	fait	
+b715bc	It stings, but I'm happy...	Decu, mais content...	fait	
+b715d8	to have faced someone	d'avoir trouve quelqu'un	fait	
+b715f4	I can't beat even	que les hauts regimes	fait	
+b7160c	in the high revs...	ne battent pas...	fait	
 b71634	That was a far better	Un bien meilleur duel	fait	
 b7164c	battle than I imagined...	que je l'imaginais...	fait	
 b71664	First thrill in ages	Ca faisait longtemps	fait	
 b7168c	You fool!!	Imbecile !!	fait	
-b71698	This is 4WD,	Moi, j'ai 4 roues motrices,	fait	
-b716b0	it loves the snow!!	la neige, j'adore !!	fait	
-b716d8	Following me and my R	Me suivre, moi et ma R,	fait	
+b71698	This is 4WD,	Moi, j'ai 4 roues	fait	
+b716b0	it loves the snow!!	motrices, la neige !!	fait	
+b716d8	Following me and my R	Me suivre, moi et la R,	fait	
 b716e8	that closely up Myogi...	en montee a Myogi...	fait	
 b71700	I'll give you that,	La, je dis	fait	
 b7171c	impressive!!	chapeau !!	fait	
 b71748	Kyoichi...	Kyoichi...	fait	
 b71754	The way to beat you	Ton point faible,	fait	
 b71770	is on the right...	c'est a droite...	fait	
-b7178c	You're bad at right turns!!	Tu prends mal ces virages !!	fait	
+b7178c	You're bad at right turns!!	Tu les prends mal !!	fait	
 b717b8	So close...	Si pres...	fait	
-b717d0	but however advanced	Mais la meilleure technique,	fait	
-b717e8	the technique, if no speed...	si elle n'est pas rapide...	fait	
+b717d0	but however advanced	La plus belle technique,	fait	
+b717e8	the technique, if no speed...	si elle est pas rapide,	fait	
 b71804	it's just acrobatics!!	c'est du cirque !!	fait	
-b7182c	An R34 is no lightweight,	La R34 n'est pas legere,	fait	
+b7182c	An R34 is no lightweight,	La R34 est lourde,	fait	
 b71848	but this one has the heart	mais elle a le coeur	fait	
 b71864	to pull it along!!	pour tirer tout ca !!	fait	
-b7187c	Uphill means horsepower!!	En cote, faut des chevaux !!	fait	
+b7187c	Uphill means horsepower!!	En cote, vive les ch !!	fait	
 b718a8	Well, I won, but...	Bon, j'ai gagne, mais...	fait	
 b718c0	they're really something,	ils sont vraiment forts,	fait	
 b718d4	Project D...	ces Projet D...	fait	
@@ -77,34 +77,34 @@ b718fc	I can't afford	Je peux pas me permettre	fait
 b71910	to lose...	de perdre...	fait	
 b71920	I've got my pride	J'ai un honneur a tenir	fait	
 b71938	to keep up with the guys!!	devant les copains !!	fait	
-b71964	Borrowing another's car	Emprunter la voiture d'un	fait	
-b71980	just to win...?	autre juste pour gagner... ?	fait	
+b71964	Borrowing another's car	Prendre l'auto d'un	fait	
+b71980	just to win...?	autre pour gagner... ?	fait	
 b71998	How sad...	C'est triste...	fait	
 b719a4	No pride at all...	Aucune fierte...	fait	
-b719cc	Hey, what's wrong!!	Alors, qu'est-ce qu'il y a !!	fait	
+b719cc	Hey, what's wrong!!	Alors, quoi !!	fait	
 b719e4	Is that all	C'est tout	fait	
-b719f4	the rotary rocket	ce qu'elle a dans le ventre,	fait	
+b719f4	the rotary rocket	ce qu'elle a a donner,	fait	
 b71a0c	can do	la fusee rotative	fait	
 b71a2c	Had enough yet!!	Alors, tu te rends !!	fait	
-b71a44	I've often wished I could	Moi aussi j'ai souvent reve	fait	
-b71a5c	pose as Takumi myself...	de passer pour Takumi...	fait	
-b71a78	A-Anyway, I won't allow it!!	B-Bref, c'est intolerable !!	fait	
+b71a44	I've often wished I could	Moi aussi j'ai reve	fait	
+b71a5c	pose as Takumi myself...	d'etre Takumi...	fait	
+b71a78	A-Anyway, I won't allow it!!	B-Bref, ca passe pas !!	fait	
 b71aa4	I was in the zone today	J'etais dans le rythme	fait	
 b71ac0	A real battle	Un vrai duel,	fait	
-b71ad4	that numbs your brain...	a s'en engourdir la tete...	fait	
+b71ad4	that numbs your brain...	a en avoir le vertige...	fait	
 b71aec	I'm so happy...!!	Je suis heureux... !!	fait	
 b71b10	If it's a battle	Si ca se joue	fait	
-b71b28	of tire management...	sur la gestion des pneus...	fait	
+b71b28	of tire management...	sur les pneus...	fait	
 b71b38	there's no way we lose	jamais on perdra	fait	
 b71b4c	to amateurs!!	contre des amateurs !!	fait	
-b71b7c	You try to win honestly	A vouloir gagner a la loyale,	fait	
-b71b94	on driving skill alone	rien qu'au pilotage,	fait	
+b71b7c	You try to win honestly	Tout au pilotage,	fait	
+b71b94	on driving skill alone	en gagnant a la loyale :	fait	
 b71bac	and that's how you trip up!!	tu te fais pieger !!	fait	
-b71bdc	The rotary master, once	Le maitre du rotatif, jadis	fait	
+b71bdc	The rotary master, once	Le maitre du rotatif,	fait	
 b71bf8	the best of north Kanto...	roi du nord du Kanto...	fait	
 b71c14	falls at Hakone...	tombe a Hakone...	fait	
 b71c28	This is for you, Kaori...	C'est pour toi, Kaori...	fait	
-b71c50	Chasing that RX-7,	En poursuivant cette RX-7,	fait	
+b71c50	Chasing that RX-7,	Derriere cette RX-7,	fait	
 b71c6c	I was excited...	j'etais tout excite...	fait	
 b71c80	I never thought driving	J'avais jamais trouve	fait	
 b71c98	could be fun before...	la conduite amusante...	fait	
@@ -112,7 +112,7 @@ b71cc8	I... I won!!	J'ai... j'ai gagne !!	fait
 b71cdc	She's the best,	C'est la meilleure,	fait	
 b71cf0	my Levin...!!	ma Levin... !!	fait	
 b71d1c	Man, what a relief	Ah, quel soulagement	fait	
-b71d2c	If outsiders beat us,	Perdre contre des intrus,	fait	
+b71d2c	If outsiders beat us,	Perdre chez soi,	fait	
 b71d44	we'd lose all face	ca aurait ete la honte	fait	
 b71d74	Mako, you really drive	Mako, toi, tu conduis	fait	
 b71d84	by feeling...	au feeling...	fait	
@@ -120,7 +120,7 @@ b71d94	Something clicks and	Un declic, et d'un coup	fait
 b71da8	suddenly you're on fire...	tu te transformes...	fait	
 b71dd0	Ah...	Ah...	fait	
 b71ddc	Thank you, my ancestors...	Merci, mes ancetres...	fait	
-b71df4	I'll never make	Je ne referai plus jamais	fait	
+b71df4	I'll never make	Je ne referai plus	fait	
 b71e0c	the same mistake again!!	la meme erreur !!	fait	
 b71e30	I decided to put my life	J'ai decide de risquer	fait	
 b71e44	on this battle...	ma vie dans ce duel...	fait	
@@ -128,20 +128,20 @@ b71e60	There's no way	Pas question	fait
 b71e74	I can let you win!!	de te laisser gagner !!	fait	
 b71e98	Looks like Takeshi	On dirait que Takeshi	fait	
 b71eb0	gave it everything...	s'est bien battu...	fait	
-b71ec0	Why were we ever at odds,	Pourquoi on se detestait,	fait	
+b71ec0	Why were we ever at odds,	Pourquoi se detester,	fait	
 b71ed8	with such a good guy...	un type aussi bien...	fait	
 b71f04	Remember how deep	Retiens a quel point	fait	
-b71f18	the street really is...	la route est complexe...	fait	
+b71f18	the street really is...	la route est dure...	fait	
 b71f34	Downhill, total balance	En descente, l'equilibre	fait	
 b71f4c	beats horsepower!!	bat la puissance !!	fait	
 b71f7c	You drive aggressively,	Un pilotage agressif,	fait	
 b71f90	all fighting spirit...	plein de rage...	fait	
-b71fac	Not slow, I'll admit, but not	Pas lent, c'est vrai, mais	fait	
+b71fac	Not slow, I'll admit, but not	Pas lent, c'est vrai,	fait	
 b71fc8	as fast as you think!!	moins rapide que ca !!	fait	
 b71ff4	I could cry...!!	J'en pleurerais... !!	fait	
-b72010	I'm so happy I could	Je suis si content que je	fait	
-b72028	jump into Lake Akina...	sauterais dans le lac Akina...	fait	
-b72058	It's like a dream...!!	C'est comme un reve... !!	fait	
+b72010	I'm so happy I could	Si content que je	fait	
+b72028	jump into Lake Akina...	sauterais dans le lac...	fait	
+b72058	It's like a dream...!!	C'est un reve... !!	fait	
 b72070	We did it, Iketani	On l'a fait, Iketani	fait	
 b72084	Hey, don't cry	He, pleure pas	fait	
 b7209c	Idiot	Idiot	fait	
@@ -149,31 +149,31 @@ b720b4	Me...	Moi...	fait
 b720c0	I'm used to snow	la neige, j'ai l'habitude,	fait	
 b720dc	from the deliveries...	avec les livraisons...	fait	
 b72108	Fujiwara is out there	Fujiwara aussi	fait	
-b72124	training on snow too...	s'entraine sur la neige...	fait	
-b7213c	I can't laze around	Je vais pas rester au chaud	fait	
+b72124	training on snow too...	roule sur la neige...	fait	
+b7213c	I can't laze around	Je vais pas dormir	fait	
 b72150	all winter!!	tout l'hiver !!	fait	
 b7217c	A pro controls	Un pro controle	fait	
 b7218c	the load on the tires!!	l'usure de ses pneus !!	fait	
 b721ac	Do the simple things right...	Faire simple et bien...	fait	
 b721c4	and win!!	et gagner !!	fait	
-b721f0	For me and my Evo IV...	Pour mon Evo IV et moi...	fait	
+b721f0	For me and my Evo IV...	Mon Evo IV et moi...	fait	
 b72208	there's no such thing	le demi-gaz,	fait	
 b72220	as half throttle!!	ca n'existe pas !!	fait	
 b7224c	I'm grateful	Je vous dois	fait	
 b72260	to you guys	un grand merci	fait	
 b72270	You don't feel like this	On vit pas ca	fait	
 b7228c	many times in your life!!	souvent dans une vie !!	fait	
-b722b8	Once I'm on the straight!!	Une fois en ligne droite !!	fait	
-b722d8	Stick to me in the corners,	Colle-moi dans les virages,	fait	
-b722f4	I'll still pull away!!	je te largue quand meme !!	fait	
+b722b8	Once I'm on the straight!!	Une fois en ligne !!	fait	
+b722d8	Stick to me in the corners,	Colle-moi en virage,	fait	
+b722f4	I'll still pull away!!	je te largue apres !!	fait	
 b72320	Maybe you've won	T'as peut-etre toujours	fait	
 b72338	every time so far...	gagne jusqu'ici...	fait	
 b72354	but this time	mais cette fois,	fait	
 b72364	you were out of luck!!	pas de chance !!	fait	
 b72388	Still green...	Encore un bleu...	fait	
-b72394	Tactics that break	Casser le rythme de l'autre	fait	
+b72394	Tactics that break	Casser ton rythme	fait	
 b723b0	your rival's rhythm:	par la ruse : c'est ca,	fait	
-b723c8	that's a Todo School battle!!	un duel de l'ecole Todo !!	fait	
+b723c8	that's a Todo School battle!!	un duel facon Todo !!	fait	
 b723f0	Sorryyy	Pardooon	fait	
 b723fc	She's just got	Elle a juste	fait	
 b72414	too much power...	trop de puissance...	fait	
@@ -192,18 +192,18 @@ b72554	I've got nothing more	J'ai plus rien	fait
 b72568	to say to you...	a te dire...	fait	
 b72594	You're not bad, but	T'es pas mauvais, mais	fait	
 b725a8	I don't feel I could lose	je me vois pas perdre	fait	
-b725bc	It's about the driver...!!	Tout depend du pilote... !!	fait	
+b725bc	It's about the driver...!!	Tout tient au pilote !!	fait	
 b725f0	Heh... seeing you guys	Hehe... voir vos tetes	fait	
 b72604	about to cry...	de pleurnichards...	fait	
 b7261c	makes my day!!	ca me rejouit !!	fait	
 b7264c	Heh heh... make them feel	Hehe... les degouter,	fait	
 b72664	bad, break their spirit...	les demoraliser...	fait	
 b7267c	Planting the seeds	J'ai bien fait	fait	
-b72690	paid off...!!	de preparer le terrain... !!	fait	
+b72690	paid off...!!	de preparer le coup... !!	fait	
 b726b8	The realm of the gods...	Le domaine des dieux...	fait	
-b726d4	The ideal driving I seek	Le pilotage que je cherche	fait	
+b726d4	The ideal driving I seek	Le pilotage ideal	fait	
 b726f0	is a state like that	ressemble a ca	fait	
-b7270c	A dream I've yet to reach...	Un reve encore lointain...	fait	
+b7270c	A dream I've yet to reach...	Un reve lointain...	fait	
 b72738	I didn't plan on	Je pensais pas	fait	
 b72754	going this wild...	en faire autant...	fait	
 b72768	but nobody may complain!!	mais pas de critiques !!	fait	
@@ -228,21 +228,21 @@ b7296c	some room in your mind...	l'esprit disponible...	fait
 b72980	you can never show	tu ne montreras jamais	fait	
 b72998	your full potential	tout ton potentiel	fait	
 b729b8	Serves you right...	Bien fait...	fait	
-b729cc	You try to win honestly	A vouloir gagner a la loyale,	fait	
-b729e8	on driving skill alone...	rien qu'au pilotage...	fait	
+b729cc	You try to win honestly	Tout au pilotage,	fait	
+b729e8	on driving skill alone...	a la loyale...	fait	
 b72a00	that's why you lose...!!	tu finis par perdre... !!	fait	
 b72a28	Too bad...	Dommage...	fait	
-b72a3c	Our data team	Notre equipe de donnees	fait	
+b72a3c	Our data team	Notre equipe	fait	
 b72a50	has already analyzed	a deja analyse	fait	
 b72a60	what you can do...!!	vos forces... !!	fait	
 b72a8c	I've driven this road	J'ai roule ici	fait	
 b72aa0	more than anyone...	plus que n'importe qui...	fait	
 b72abc	It's the only thing I have,	C'est tout ce que j'ai,	fait	
-b72ad8	so I don't want to lose...!!	alors je veux pas perdre... !!	fait	
+b72ad8	so I don't want to lose...!!	je veux pas perdre... !!	fait	
 b72b04	I wished so hard	Je voulais tellement	fait	
 b72b1c	to win that...	gagner que...	fait	
-b72b34	the Hachi-Roku gave me	la Hachi-Roku m'a donne	fait	
-b72b4c	one last push	un dernier coup de pouce	fait	
+b72b34	the Hachi-Roku gave me	l'Hachi-Roku m'a donne	fait	
+b72b4c	one last push	un dernier coup de main	fait	
 b72b78	There's no theory...	Y a pas de theorie...	fait	
 b72b94	Throw out everything	Oublie tout ce que	fait	
 b72bac	you take for granted,	tu crois savoir,	fait	

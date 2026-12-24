@@ -8,11 +8,11 @@ d734774d20			ignorer
 4a8f998d1c	(vide)	$f[0]$x[14]$y[14]Centrez le volant, puis appuyez sur START. 	fait	
 73053fb630			ignorer	
 0650f3c197	(vide)	(vide)	fait	
-9b16cde525	(vide)	$f[0]$x[13]$y[14]Reglage termine. Pour recommencer : TEST MODE, INPUT ASSIGNMENTS.	fait	
+9b16cde525	(vide)	$f[0]$x[13]$y[14]Reglage termine. A refaire via INPUT ASSIGNMENTS (TEST MODE).	fait	
 c1447c54c3			ignorer	
 ba17c71e51			ignorer	
 15d2cd2f64	(vide)	(vide)	fait	
-f0f2a6d7ab	(vide)	$f[0]$x[14]$y[14]Ne touchez ni au volant, ni au frein, ni a l'accelerateur !	fait	
+f0f2a6d7ab	(vide)	$f[0]$x[14]$y[14]Ne touchez pas au volant ni aux pedales !	fait	
 ef87267aa3	(vide)	$f[0]$x[14]$y[14]S'il reste une carte dans le lecteur, retirez-la.	fait	
 5c5d5c321f			ignorer	
 0be981ee92			ignorer	
@@ -46,7 +46,7 @@ b7101c4272	This event is one try only.	Un seul essai pour cet event.	fait
 1eda52daed	[Hokkaido/Tohoku]	[Hokkaido/Tohoku]	fait	
 fa281cde06	(as of 12.31 23:30)	(au 12.31 23:30)	fait	
 a33b404279	National	National	fait	
-16942daac2	Momiji Line/Downhill/Clear/Day	Momiji Line/Descente/Sec/Jour	fait	
+16942daac2	Momiji Line/Downhill/Clear/Day	Momiji Line/Descente/Sec	fait	
 3bdc173479			ignorer	
 1021a994c2	(Hokkaido/Tohoku)	(Hokkaido/Tohoku)	fait	
 7f5af0202c			ignorer	
@@ -60,7 +60,7 @@ e700c315c4			ignorer
 59caf4b9d9	Last event results!	Resultats du dernier event !	fait	
 87d2ebef65			ignorer	
 3acbe1254b	Battle	Duel	fait	
-19a0f72736	Happogahara/CCW/Day/Clear	Happogahara/Gauche/Jour/Sec	fait	
+19a0f72736	Happogahara/CCW/Day/Clear	Happogahara/Gauche/Sec	fait	
 109f7d11a0	Event score	Score event	fait	
 bd7ca915a4	Event best	Record event	fait	
 50bd5bd823	Racer	Pilote	fait	
@@ -88,39 +88,39 @@ f9e375a177	Taking on the nation!	Je defie tout le pays !	fait
 876b883f15	Going for the event!	A fond dans l'event !	fait	
 ca7fd630e9	Be the fastest in Kanto!	Objectif roi du Kanto !	fait	
 94b3a74de8	Let's tag nationwide!	Vive le duo national !	fait	
-a20b380469	In-store battle, for real!	Duel en salle, pour de vrai !	fait	
+a20b380469	In-store battle, for real!	Un vrai duel en salle !	fait	
 6a63e72513	D Missions: help wanted!	Missions D : aidez-moi !	fait	
 cede6f4984	Looking for racer buddies!	Cherche potes pilotes !	fait	
-7c2e3f1aed	Racer buddies welcome!	Invitez-moi, les pilotes !	fait	
+7c2e3f1aed	Racer buddies welcome!	Invitez-moi !	fait	
 b7c4fb8713	One run before home	Un run avant de rentrer	fait	
-bf03f5bfb1	In a bit of a slump...	Petite baisse de regime...	fait	
-4f3aa41a6d	On fire! Feeling great!	En pleine forme ! Ca roule !	fait	
+bf03f5bfb1	In a bit of a slump...	Petite baisse...	fait	
+4f3aa41a6d	On fire! Feeling great!	En pleine forme !	fait	
 0e9e191073	Touge day and night!	Le touge jour et nuit !	fait	
-dda2b031eb	Skill is what you make it!	La technique, ca se forge !	fait	
-add9b26648	A win is a win, style or not	Gagner suffit, pas de style	fait	
+dda2b031eb	Skill is what you make it!	La technique se forge !	fait	
+add9b26648	A win is a win, style or not	Gagner me suffit	fait	
 f6020d163d			ignorer	
 56377d14d4	's	de	fait	
 2c4c3b6ff9	Choose how many to charge	Choisissez la quantite	fait	
-19a6922d34	Coins	Pieces	fait	
+19a6922d34	Coins	Coins	fait	
 6b06efae6a	needed:	requis :	fait	
 dbf7adc49c	(vide)	(vide)	fait	
 d2342ec3a7	- You can hold up to 999 D Coins. No refunds or exchange.	- 999 D Coins maximum. Ni echange ni remboursement.	fait	
-5811562db6	- D Coins expire at the end of the 2nd month after purchase.	- Les D Coins expirent a la fin du 2e mois apres l'achat.	fait	
+5811562db6	- D Coins expire at the end of the 2nd month after purchase.	- Les D Coins expirent fin du 2e mois.	fait	
 651b922e2b	  Expired D Coins are lost.	  Les D Coins expires sont perdus.	fait	
-e663b20fff	- Giving away or selling D Coins is forbidden.	- Ceder ou vendre des D Coins est interdit.	fait	
-7575866c26	  If found out, the IC card is blocked at once.	  En cas d'abus, la carte IC est bloquee.	fait	
-7eedddc59c	[BGM] Change: VIEW CHANGE	[BGM] Changer : VIEW CHANGE	fait	
+e663b20fff	- Giving away or selling D Coins is forbidden.	- Cession et vente interdites.	fait	
+7575866c26	  If found out, the IC card is blocked at once.	  En cas d'abus, la carte est bloquee.	fait	
+7eedddc59c	[BGM] Change: VIEW CHANGE	[BGM] Changer	fait	
 fc225e33b9		INSEREZ DES PIECES	fait	english in the original
 e613a06544		AJOUTEZ DES PIECES	fait	english in the original
 5ef7b7b553		2 CREDIT(S) POUR JOUER	fait	english in the original
 ae8fd904a2		APPUYEZ SUR START	fait	english in the original
 5b499d69c4		JEU GRATUIT	fait	english in the original
 d433b604a7		PASSEZ LA CARTE	fait	english in the original
-190a412bb6	888 expire on 31 December	888 expirent le 31 decembre	fait	
+190a412bb6	888 expire on 31 December	888 expirent fin decembre	fait	
 c5610875bb	Valid until 12.19	Valable : 12.19	fait	
 d372a9d715	Using a continue ticket	Ticket Continue utilise	fait	
 dd81cb9607	Use	Utiliser	fait	
-9a80edf0c4	3 D Coins	3 D Coins	fait	
+9a80edf0c4	3 D Coins	3	fait	
 d9f8ca287f	(vide)	(vide)	fait	
 1f5a0370c1	to turn your last run into a ghost?	pour creer un fantome du run ?	fait	
 b4876a70e4	10	10	fait	
@@ -131,11 +131,11 @@ d322c21605	CCW	Gauche	fait
 46e31f9130	Outbound	Aller	fait	
 c4667ee2c6	Inbound	Retour	fait	
 affa97cfcc	Reverse	Inverse	fait	
-252529e1a9	Lake Akina/CCW	Lake Akina/Gauche	fait	
+252529e1a9	Lake Akina/CCW	Lac Akina/Gauche	fait	
 1d58ac4a0f	Tsubaki Line/Outbound	Tsubaki Line/Aller	fait	
-4ce526c786	Akina (Snow)/Inbound	Akina (Neige)/Retour	fait	
+4ce526c786	Akina (Snow)/Inbound	Akina neige/Retour	fait	
 27190c035d	Momiji Line/Outbound	Momiji Line/Aller	fait	
-45abe6af8f	Raise your racer class to unlock more courses	Montez de classe pour debloquer des cols	fait	
+45abe6af8f	Raise your racer class to unlock more courses	Montez de classe : + de cols	fait	
 07967c6062			ignorer	
 bad84bbe0f			ignorer	
 594fab5285			ignorer	
@@ -156,7 +156,7 @@ b19b702ee6	One free continue:	Un Continue gratuit :	fait
 d238523851	you got a ticket!	ticket obtenu !	fait	
 42a0cd425a	Valid from tomorrow (12.20)	Des demain (12.20)	fait	
 3b3d631af6	You always get one ticket a day	Un ticket garanti par jour	fait	
-64b9ec9c35	Expires at the end of the 2nd month after you get it.	Expire a la fin du 2e mois apres l'obtention.	fait	
+64b9ec9c35	Expires at the end of the 2nd month after you get it.	Expire a la fin du 2e mois.	fait	
 93559ff233			ignorer	
 881053fa48			ignorer	
 5f03c59796			ignorer	
@@ -169,11 +169,11 @@ c92b4cda8b	Yes	Oui	fait
 f901585367	No	Non	fait	
 f3926a90f4	Away	Voyage	fait	
 8d70c0d7f2	Retry	Encore	fait	
-856fa4bd00	n plays until license renewal	Permis a renouveler dans n parties	fait	
-22aedac02f	Renewal next time	Renouvellement bientot	fait	
-81ae7b9b13	Initial D AA Tips	Initial D AA Conseils	fait	
+856fa4bd00	n plays until license renewal	A renouveler dans n parties	fait	
+22aedac02f	Renewal next time	A renouveler	fait	
+81ae7b9b13	Initial D AA Tips	Astuces ID AA	fait	
 573f05813a	Accept the challenge?	Accepter le defi ?	fait	
-f99895ee2f	One battle only. Win to get a My Chara part!!	Un seul duel. Gagnez une piece de perso !!	fait	
+f99895ee2f	One battle only. Win to get a My Chara part!!	Un seul duel. Gagnez une piece d'avatar !!	fait	
 df24cd35a2	$x[38]$y[36]Yes$t[10:0]	$x[38]$y[36]Oui$t[10:0]	fait	
 2a178f9b3e	$x[38]$y[36]No$t[2:0]$t[2:0]	$x[38]$y[36]Non$t[2:0]$t[2:0]	fait	
 249527c6ce	$x[38]$y[36]Again$t[10:0]	$x[38]$y[36]Encore$t[10:0]	fait	
@@ -185,25 +185,25 @@ ab8004fb16	$x[38]$y[36]Away$t[10:0]	$x[38]$y[36]Voyage$t[10:0]	fait
 f4c69f0508	Please choose	Choisissez	fait	
 0d93072fe3	Choose a car	Choisissez une voiture	fait	
 ff7bb35055	Choose a body color	Choisissez la couleur	fait	
-c8ab105388	Choose the transmission	Choisissez la boite de vitesses	fait	
+c8ab105388	Choose the transmission	Choisissez la boite	fait	
 518417a021	Choose a license plate	Choisissez la plaque	fait	
 a4eb590129	Choose tuning parts	Choisissez les pieces tuning	fait	
 6e9b09c1af	6MT	BV6	fait	
-8129b21f9b	Dark Brownish Gray Mica Metallic	Gris brun fonce mica metallise	fait	
+8129b21f9b	Dark Brownish Gray Mica Metallic	Gris brun mica metallise	fait	
 fb3793fe43	Wakayama	Wakayama	fait	
 615b9a6893	CBY Rear Gate TYPE 2 + CUSCO GT Wing	CBY Rear Gate TYPE 2 + CUSCO GT Wing	fait	
-7f1f921f59	Add new car	Ajouter auto	fait	
+7f1f921f59	Add new car	Nouvelle auto	fait	
 269b0f92e4	Cancel	Annuler	fait	
 c1d5750ef7	Choose the car to drive	Choisissez votre voiture	fait	
-ca12c45c4f	Choose the car to scrap	Choisissez l'auto a supprimer	fait	
-1fd448dfba	Adding a model you already bought	Reprendre un modele deja achete	fait	
+ca12c45c4f	Choose the car to scrap	Voiture a supprimer ?	fait	
+1fd448dfba	Adding a model you already bought	Reprendre un modele deja eu	fait	
 682f50afab	costs no coins.	ne coute aucune piece.	fait	
-8355214c3e	The tuning progress of each model	La progression tuning du modele	fait	
+8355214c3e	The tuning progress of each model	Le tuning du modele	fait	
 f642d3d607	carries over.	est conservee.	fait	
 07d9eed56c	First pick the garage car to scrap, then choose your new car.	Choisissez l'auto a supprimer, puis la nouvelle voiture.	fait	
-bad7afa83b	* The chosen car is scrapped once the new car is picked.	* L'auto est supprimee apres le choix de la nouvelle.	fait	
+bad7afa83b	* The chosen car is scrapped once the new car is picked.	* L'auto part apres l'achat de la nouvelle.	fait	
 5c97f30504	Choose a shop	Choisissez un magasin	fait	
-da207a3414	Skip the parts shop and go to mode select	Passer le magasin et choisir le mode	fait	
+da207a3414	Skip the parts shop and go to mode select	Passer et choisir le mode	fait	
 dc9c6d6082	Hide	Non	fait	
 a469243621	Show	Oui	fait	
 1338415704	Initial D.NET:	Initial D.NET :	fait	
@@ -212,35 +212,35 @@ a469243621	Show	Oui	fait
 8eee433307	Play data, event news and much more!	Donnees de jeu, infos events et bien plus !	fait	
 8c209fc929	Access Initial D.NET	Acces a Initial D.NET	fait	
 3d753c027b	and service details here	et infos du service ici	fait	
-d84ffeb2fd	Log in to Initial D.NET with the temporary password within 3 days	Connectez-vous a Initial D.NET avec le mot de passe sous 3 jours	fait	
+d84ffeb2fd	Log in to Initial D.NET with the temporary password within 3 days	Connexion a Initial D.NET sous 3 jours	fait	
 66f64e2346	Rankings, racer teams	Classements, equipes	fait	
 6124b1eee1	and lots more content!	et plein de contenus !	fait	
 2016cf0e23	Choose where to put it	Choisissez l'emplacement	fait	
 907444c75f	Prize sticker	Sticker prix	fait	
-ea8a5b1d6c	Issue a temporary password	Creer un mot de passe provisoire	fait	
+ea8a5b1d6c	Issue a temporary password	Creer un mot de passe	fait	
 14b3e6a71d	for Initial D.NET?	pour Initial D.NET ?	fait	
 df2e3370f7	Temp. password	Mot de passe	fait	
-327efe38d6	You can now take a screenshot!	Capture d'ecran debloquee !	fait	
+327efe38d6	You can now take a screenshot!	Capture debloquee !	fait	
 d89d554bc9	Take a screenshot at the end of the race!	Prenez une capture a la fin de la course !	fait	
 39952d860f			ignorer	
 f817b20239	One stamp per day.	Un tampon par jour.	fait	
 1ba279ba3d	Bucket seat / Yellow	Baquet / Jaune	fait	
 ba24d16ed2	Don't change	Ne pas changer	fait	
-462fcf3823	Team name: 15 characters max	Nom de la team : 15 caracteres max	fait	
+462fcf3823	Team name: 15 characters max	Nom d'equipe	fait	
 511154ca10	Check your team page now!	Voyez vite la page d'equipe !	fait	
 d9e8d064a4	The next screenshot will overwrite this one.	La prochaine capture remplacera celle-ci.	fait	
 c757eeb72d	Save your image soon.	Enregistrez vite l'image.	fait	
 854a7b93f9	1 play = * stamps	1 partie = * tampons	fait	
-a529678b0c	On sale in the garage from your next play	En vente au garage des la prochaine partie	fait	
+a529678b0c	On sale in the garage from your next play	En vente a la prochaine partie	fait	
 0696daff26			ignorer	
 6231d958a5	Member until 12.30	Membre : 12.30	fait	
-a5f9b80965	Complete the missions in rows A, B and C to get rewards!	Finissez les missions A, B et C pour les recompenses !	fait	
+a5f9b80965	Complete the missions in rows A, B and C to get rewards!	Finissez les missions A, B, C : recompenses !	fait	
 b0ab7d7688	Project D missions complete!	Missions Projet D terminees !	fait	
 8c231a9c91			ignorer	
 0d93014932	in	dans	fait	
 40dfa85743	plays: unlock!	parties : bonus !	fait	
 50bd04b02e	to go	restants	fait	
-2fe4ceeaf8	Unlocked cars are on sale in the garage	Autos debloquees en vente au garage	fait	
+2fe4ceeaf8	Unlocked cars are on sale in the garage	En vente au garage	fait	
 4a5515919f			ignorer	
 426de45add			ignorer	
 627a84252b			ignorer	
@@ -251,33 +251,33 @@ c96834eef1	swap paper cups.	peuvent changer de gobelet.	fait
 8e559554bc	swap tachometers.	peuvent changer de compteur.	fait	
 7fa4202140	swap auras.	peuvent changer d'aura.	fait	
 9014c6382d	store and swap titles.	peuvent stocker les titres.	fait	
-d6864c2d3f	On the PRIUS (ZVW30)	Sur la PRIUS (ZVW30)	fait	
-852f63be1f	the meter can't be changed	compteur non modifiable	fait	
+d6864c2d3f	On the PRIUS (ZVW30)	La PRIUS (ZVW30) :	fait	
+852f63be1f	the meter can't be changed	compteur non changeable	fait	
 1e57246810	Auras are shown from racer class A3	L'aura s'affiche des la classe A3	fait	
 3ff126b957	Change it?	Changer ?	fait	
 8154399092	Demoted to D3	Retrograde en D3	fait	
 3b2a72109b	Promoted to B3	Promu en B3	fait	
-76ca3d53ef	Win the next battle to move up a class!	Gagnez le prochain duel pour monter !	fait	
-01042e5661	You must win the next battle!	Gagnez a tout prix le prochain duel !	fait	
+76ca3d53ef	Win the next battle to move up a class!	Un duel gagne et vous montez !	fait	
+01042e5661	You must win the next battle!	Le prochain duel est a gagner !	fait	
 250d80cba1	Try again for 3 D Coins	Retentez pour 3 D Coins	fait	
 459d7ae5d1			ignorer	
-67af7b7f08	Promoted to class infinity	Promu en classe infini	fait	
+67af7b7f08	Promoted to class infinity	Promu infini	fait	
 8c04f6765e	No. 999 in total	No 999 au total	fait	
 3fc379453c	NEW PARTNER is counted per store	NEW PARTNER : compte par salle	fait	
 f250f5ecc6	and resets every month.	remis a zero chaque mois.	fait	
 e58d66b086	Mission level up!	Niveau de mission superieur !	fait	
-7bb046f808	Driver's points ****pts. open!!	Driver's points ****pts. ouverts !!	fait	
-99eff6cfe5	You get it on your next play.	A gagner a la prochaine partie.	fait	
+7bb046f808	Driver's points ****pts. open!!	Points pilote ****pts. ouverts !!	fait	
+99eff6cfe5	You get it on your next play.	A la prochaine partie.	fait	
 448fe8d64f	Issue a temporary password?	Creer un mot de passe ?	fait	
 75bbc20033	Within 3 days,	Sous 3 jours,	fait	
-d8f12a3247	log in to Initial D.NET	connectez-vous a Initial D.NET	fait	
-8c46ce133a	with your temporary password	avec le mot de passe provisoire	fait	
+d8f12a3247	log in to Initial D.NET	allez sur Initial D.NET	fait	
+8c46ce133a	with your temporary password	avec ce mot de passe	fait	
 7f4f549e7f	Complete missions and get rewards!	Finissez les missions, gagnez des prix !	fait	
 4e9150d43e	Choose a stage	Choisissez une etape	fait	
 21d5bc443f			ignorer	
 a9c7922378	Lan Evo V driver	Pilote Lan Evo V	fait	
 6471822b44	Beat your rival by a big gap!	Semez votre rival !	fait	
-8bd201f737	Make them faint 3 times within the time limit!	Faites-le s'evanouir 3 fois dans le temps !	fait	
+8bd201f737	Make them faint 3 times within the time limit!	Evanouissez-le 3 fois a temps !	fait	
 2f9954a9b1	To go pro:	Objectif :	fait	
 f5f1b6b17b	Hokkaido/Tohoku No. 6000	Hokkaido/Tohoku 6000e	fait	
 79faa374ee	You're in the finals	Vous etes en finale	fait	
@@ -293,8 +293,8 @@ d25e87e720	Class down to SSS	Retrograde en SSS	fait
 9fa37e6722	Class up!!	Classe sup. !!	fait	
 647472584d	For the next class,	Classe suivante :	fait	
 15b72d070d	you need LEVEL	LEVEL requis	fait	
-045bcff769	Take a screenshot	Prendre une capture	fait	
-7b86a95eb5	of this race	de cette course	fait	
+045bcff769	Take a screenshot	Capturer	fait	
+7b86a95eb5	of this race	cette course	fait	
 028acbb693	Screenshot taken	Capture prise	fait	
 e9f6f66bdd	(choose at the end of the game)	(choix en fin de partie)	fait	
 492e3f7f36	No. 13 in total	No 13 au total	fait	
@@ -309,42 +309,42 @@ c8f5398ee8	store and swap stickers.	peuvent stocker les stickers.	fait
 d4f49d19ef	store and swap My Frames.	peuvent stocker les cadres.	fait	
 6bab3af480	NEW RIVAL is counted per store	NEW RIVAL : compte par salle	fait	
 608e0dded2	swap My Frames.	peuvent changer de cadre.	fait	
-13680a8e64	Your details will be saved on the license	Vos infos seront inscrites sur le permis	fait	
-2a5de9900d	Fill the My Chara gauge in battles and	Remplissez la jauge du perso en duel ou	fait	
-5f94d41f1c	tag battles to win My Chara parts.	en duo pour gagner des pieces de perso.	fait	
+13680a8e64	Your details will be saved on the license	Vos infos iront sur le permis	fait	
+2a5de9900d	Fill the My Chara gauge in battles and	Remplissez la jauge d'avatar en duel	fait	
+5f94d41f1c	tag battles to win My Chara parts.	pour gagner des pieces.	fait	
 23abcdb10a	What you enter appears in rankings, profiles	Vos infos (classements, profil, replays)	fait	
 2976b7f82a	and replays, on the game screen, on our mobile	sont visibles dans le jeu, sur les sites	fait	
 d4f52de76e	and PC sites, and in magazines.	mobile et PC et dans la presse.	fait	
 98fdfc0a74			ignorer	
-10663c6f59	Choose your My Chara	Choisissez votre perso	fait	
+10663c6f59	Choose your My Chara	Choisissez votre avatar	fait	
 7b98be9c08	Enter your driver name	Entrez votre nom de pilote	fait	
-14359e024c	Your Initial D license is ready	Votre permis Initial D est pret	fait	
+14359e024c	Your Initial D license is ready	Votre permis est pret	fait	
 8457ea8546	License issued	Permis cree	fait	
 87ae252dba	Your home area:	Votre region :	fait	
 af2f002973	(vide)	(vide)	fait	
-b59c40daea	It is set the next time you play online.	Elle sera fixee a la prochaine partie en ligne.	fait	
+b59c40daea	It is set the next time you play online.	Fixee a la prochaine partie en ligne.	fait	
 2852445e54	It is used for Time Attack, street racer events, etc.	Elle sert au Time Attack, aux evenements, etc.	fait	
 a8a3d33cb7	After the game, don't forget	Apres la partie, n'oubliez pas	fait	
 3906475e0f	to take your license with you.	de reprendre votre permis.	fait	
 d3f920c0c2	99 coins	99 pieces	fait	
-868127af34	Save your Time Attack records	Gardez vos records Time Attack	fait	
-b44074014d	and play National Tag Battle.	et jouez au Duel en duo national.	fait	
+868127af34	Save your Time Attack records	Gardez vos records,	fait	
+b44074014d	and play National Tag Battle.	jouez au Duo national.	fait	
 ff7d7decae	<Please note>	<Attention>	fait	
-7a23919bf8	- This Initial D license is for this location test only.	- Ce permis Initial D ne sert que pour ce test en salle.	fait	
+7a23919bf8	- This Initial D license is for this location test only.	- Ce permis ne sert que pour ce test.	fait	
 e2ad2ed123	It can't be carried over to the final version.	Il ne passera pas sur la version finale.	fait	
-e8edc23b97	- All cars you buy start at SPEC-5.	- Toutes les autos achetees demarrent en SPEC-5.	fait	
+e8edc23b97	- All cars you buy start at SPEC-5.	- Les autos demarrent en SPEC-5.	fait	
 8a8877c143	- Force quit is ON from the start on this license.	- L'abandon est active d'office sur ce permis.	fait	
-93c6885848	Use the carry-over bonus frame?	Mettre le cadre bonus de transfert ?	fait	
+93c6885848	Use the carry-over bonus frame?	Mettre le cadre bonus ?	fait	
 20fd8f9b24	Time to renew your license	Permis a renouveler	fait	
 d168f9b4c1	This license has no uses left and can't be used any more.	Ce permis est epuise et ne peut plus servir.	fait	
 09cb00ac25	Renew it to keep playing with your data.	Renouvelez-le pour garder vos donnees.	fait	
 c1b7a6dfb7	Press the	Appuyez sur	fait	
 d91ef65ae9	START button	START	fait	
-e6e90927d0	Win My Chara parts and customize.	Gagnez des pieces de perso.	fait	
+e6e90927d0	Win My Chara parts and customize.	Gagnez des pieces d'avatar.	fait	
 85da118388	Insert your Initial D	Inserez votre permis	fait	
 ec21ebfad5	license to start	Initial D pour jouer	fait	
-f943c58bd4	You can carry over your license	Vous pouvez transferer votre permis	fait	
-d6287a3c69	* The old license still works in Initial D7 AA X	* L'ancien permis marche encore sur Initial D7 AA X	fait	
+f943c58bd4	You can carry over your license	Transferez votre permis	fait	
+d6287a3c69	* The old license still works in Initial D7 AA X	* L'ancien permis marche encore sur ID7 AA X	fait	
 2c4da84a36	You got a limited title	Titre exclusif obtenu	fait	
 e49be74be6	You got bonus D Coins	D Coins bonus obtenus	fait	
 ab5a94a6e1	Choose a limited My Frame	Choisissez un cadre exclusif	fait	
@@ -356,18 +356,18 @@ c666c749a7	Battle record, event results, Time Attack	Duels, events, records Time
 24ebd0e543	Change the settings.	Modifier les reglages.	fait	
 43888cc181	Press [VIEW CHANGE] to finish.	[VIEW CHANGE] pour terminer.	fait	
 ba52d97122	Get an Initial D license.	Creer un permis Initial D.	fait	
-32327509fb	Choose your My Chara for the game.	Choisissez votre perso.	fait	
+32327509fb	Choose your My Chara for the game.	Choisissez votre avatar.	fait	
 9fc51b7b65	Enter your driver name for the game.	Entrez votre nom de pilote.	fait	
 0db439e5a4	Choose your home area.	Choisissez votre zone.	fait	
-bef09a769e	Carry over your Initial D license.	Transferer votre permis Initial D.	fait	
-ab8549c3bf	By playing National Battle mode,	En jouant au Duel national,	fait	
-767ba6894a	Choose whether to get one.	Choisissez : creer ou non.	fait	
-8d576bee9f	Choose whether to upgrade.	Choisissez : mettre a jour ou non.	fait	
-c121ebea4d	Choose whether to renew.	Choisissez : renouveler ou non.	fait	
+bef09a769e	Carry over your Initial D license.	Transferer votre permis.	fait	
+ab8549c3bf	By playing National Battle mode,	Au Duel national,	fait	
+767ba6894a	Choose whether to get one.	Creer ou non ?	fait	
+8d576bee9f	Choose whether to upgrade.	Mettre a jour ou non ?	fait	
+c121ebea4d	Choose whether to renew.	Renouveler ou non ?	fait	
 d482bc2084	A license costs XX coins.	Le permis coute XX pieces.	fait	
-618420ad8b	It will no longer work in Ver EXP.	Il ne marchera plus sur Ver EXP.	fait	
-ecd8a4e975	Renewal costs XX coins.	Le renouvellement coute XX pieces.	fait	
-9bdeb06803	[Motto] Change: VIEW CHANGE	[Devise] Changer : VIEW CHANGE	fait	
+618420ad8b	It will no longer work in Ver EXP.	Inutilisable ensuite sur Ver EXP.	fait	
+ecd8a4e975	Renewal costs XX coins.	Renouvellement : XX pieces.	fait	
+9bdeb06803	[Motto] Change: VIEW CHANGE	[Devise] Changer	fait	
 3c43c54594	Items	Equip.	fait	
 0e5c44b578	Muffler	Echapp.	fait	
 ddec97c4a3	Wheels	Jantes	fait	
@@ -378,30 +378,30 @@ a6fe849c2b	Body color	Couleur	fait
 018b21f24a	Transmission	Transmission	fait	
 e86b49e13f	Aero	Aero	fait	
 2436ce7f1b	Aero set	Kit aero	fait	
-6906da04ec	Front spoiler	Lame avant	fait	
-ddbc19b1eb	Side / Fender	Cote / Ailes	fait	
-28352d325e	Rear bumper	Pare-chocs ar.	fait	
+6906da04ec	Front spoiler	Avant	fait	
+ddbc19b1eb	Side / Fender	Cotes	fait	
+28352d325e	Rear bumper	Arriere	fait	
 7c8e4ee41c	Rear spoiler	Aileron	fait	
 4dc83a6f5c	Hood	Capot	fait	
 bb1b38004d		SORTIE	fait	english in the original
 ec092a4eff	Maker	Marque	fait	
 9d8622f58f	Part	Piece	fait	
 b38a69d848	Price (pts.)	Prix (pts.)	fait	
-d6a2fa0607	Driver's points total	Total Driver's points	fait	
-355949d6d2	Your parts stocker is full.	Votre stock de pieces est plein.	fait	
-df83de9b38	If you buy a part, the fitted one will be scrapped.	La piece montee sera perdue si vous en achetez une.	fait	
+d6a2fa0607	Driver's points total	Total points pilote	fait	
+355949d6d2	Your parts stocker is full.	Stock de pieces plein.	fait	
+df83de9b38	If you buy a part, the fitted one will be scrapped.	A l'achat, la piece montee est perdue.	fait	
 375c1f034f	Please tidy your stocker on Initial D.NET.	Rangez votre stock sur Initial D.NET.	fait	
-0f477498bf	Takumi Fujiwara (late Project D) parts	Pieces de Takumi Fujiwara (Projet D, fin)	fait	
+0f477498bf	Takumi Fujiwara (late Project D) parts	Pieces Takumi Fujiwara (D, fin)	fait	
 c3abd57227	Initial D.NET members can	Les membres Initial D.NET	fait	
 58537cd440	store and swap bought parts.	peuvent stocker leurs pieces.	fait	
 6c9b4e3bab	Choose a part to buy	Choisissez une piece	fait	
 53e8e8c766	Network error	Erreur reseau	fait	
-1ba1de13bd	Switching to a COM battle	Passage en duel contre COM	fait	
+1ba1de13bd	Switching to a COM battle	Passage contre COM	fait	
 4675321ec2	(vide)	(vide)	fait	
 6258b6766e	(vide)	(vide)	fait	
 fcc5a11b37			ignorer	
 bac8b4cc97			ignorer	
-c9965bed00	Your tag partner is still racing	Votre partenaire roule encore	fait	
+c9965bed00	Your tag partner is still racing	Partenaire en course	fait	
 92b3277483	Please wait	Patientez	fait	
 e8469d1ec6			ignorer	
 fe837ba65f	Location	Lieu	fait	
@@ -412,13 +412,13 @@ c711701797	Mako Sato & Sayuki	Mako Sato & Sayuki	fait
 5dc0c43589	Got it!	Je l'ai !	fait	
 8705f4f890	Missed it...	Rate...	fait	
 91ba4a208e	Checkpoint	Checkpoint	fait	
-8346505d9a	relative to your partner	par rapport au partenaire	fait	
+8346505d9a	relative to your partner	contre votre partenaire	fait	
 82d45ef210	Ahead	Av.	fait	
 a1a8cfd1de	Behind	Ar.	fait	
-b38083fffa	Take it for a Double Ace!	Prenez-le : Double Ace !	fait	
-093c8e5bee	Take it to stop their Double Ace!	Prenez-le et bloquez leur Double Ace !	fait	
-4ef8aa5f10	Victory is near!	La victoire est proche !	fait	
-46eb95936d	Aim for a higher score!	Visez un meilleur score !	fait	
+b38083fffa	Take it for a Double Ace!	pour Double Ace !	fait	
+093c8e5bee	Take it to stop their Double Ace!	bloque leur Double Ace !	fait	
+4ef8aa5f10	Victory is near!	Victoire proche !	fait	
+46eb95936d	Aim for a higher score!	Visez plus haut !	fait	
 c3bca11337	Take it	Prenez-le	fait	
 80d616a9ff	and seal the win!	et gagnez !	fait	
 65d2f2ad80	Win with a Blind Attack!	Gagnez au Blind Attack !	fait	
@@ -448,36 +448,36 @@ c9d8cb3697	choosing	choisit	fait
 c07b221c54	Choose	Choisissez	fait	
 ba7e05b4f0	Your partner is choosing	Votre partenaire choisit	fait	
 0691b299c2	Share out the boost	Repartissez le boost	fait	
-2580a2ddcc	Your partner is sharing out the boost	Votre partenaire repartit le boost	fait	
+2580a2ddcc	Your partner is sharing out the boost	Le partenaire regle le boost	fait	
 c5835eed58	Boost shares are set	Boost reparti	fait	
-3766ce2121	Choose a stage	Choisissez une etape	fait	
+3766ce2121	Choose a stage	Choisissez l'etape	fait	
 946aa24fe8	Your partner is	Votre partenaire	fait	
 75124d1d25			ignorer	
-25fb954601	Play your partner's Kanto's Fastest Project	Avancez le Projet Kanto du partenaire	fait	
-14a1a3511f	for a bonus on cross marks.	pour un bonus de Cross Marks.	fait	
+25fb954601	Play your partner's Kanto's Fastest Project	Projet Kanto du partenaire :	fait	
+14a1a3511f	for a bonus on cross marks.	un bonus de Cross Marks.	fait	
 956dc83edb			ignorer	
 5ef9741084			ignorer	
-6665b4e929	Try National Tag Battle for free	Essayez le Duel en duo national gratuitement	fait	
-1ee51cc950	The key to victory:	La cle du succes :	fait	
+6665b4e929	Try National Tag Battle for free	Duo national : essai gratuit	fait	
+1ee51cc950	The key to victory:	La cle :	fait	
 a99e1354bb	"Cornering"	"Virages"	fait	
 dd04188d92	"Fighting spirit"	"Combativite"	fait	
 fbf10f5aa5	Store name	Nom de la salle	fait	
 56ab2060db			ignorer	
 fe8456560d	Challenger	Challenger	fait	
-e68999eb20	99 wins in a row	99 victoires de suite	fait	
-3a5ce78b76	You choose the course	Vous choisissez le circuit	fait	
-83975fb6ea	Your partner chooses the course	Votre partenaire choisit le circuit	fait	
-09a062cce6	Your rival chooses the course	Votre rival choisit le circuit	fait	
-3ff8f91d1c	Akina/Downhill/Clear/Night	Akina/Descente/Sec/Nuit	fait	
+e68999eb20	99 wins in a row	Serie de 99	fait	
+3a5ce78b76	You choose the course	Vous choisissez	fait	
+83975fb6ea	Your partner chooses the course	Le partenaire choisit	fait	
+09a062cce6	Your rival chooses the course	Le rival choisit	fait	
+3ff8f91d1c	Akina/Downhill/Clear/Night	Akina/Descente/Nuit	fait	
 37a135f2dc	If both hold the brake here,	Si les deux freinent ici,	fait	
-82b6e5a8ec	the battle has no boost assist for the car behind	le duel se fait sans Boost Assist pour le suiveur	fait	
+82b6e5a8ec	the battle has no boost assist for the car behind	le duel se fait sans Boost Assist	fait	
 095884bf95			ignorer	
 e152f3068f	Duo from Tokyo	Duo de Tokyo	fait	
 3f88344b02			ignorer	
 1ea5a39ee6			ignorer	
-b93f0ebee3	Momiji Line/CCW/Clear/Night	Momiji Line/Gauche/Sec/Nuit	fait	
+b93f0ebee3	Momiji Line/CCW/Clear/Night	Momiji Line/Gauche/Nuit	fait	
 4e30a783b4	1 D Coin sets up one barricade.	1 D Coin = une barricade.	fait	
-667ad3e0a8	Rivals can't pick a course with a barricade.	Les rivaux ne peuvent pas choisir un circuit barre.	fait	
+667ad3e0a8	Rivals can't pick a course with a barricade.	Le rival evite les parcours barres.	fait	
 57f84d54cf	Placed	Posees	fait	
 65e1211eb1	Left:	Reste :	fait	
 a94be73347			ignorer	
@@ -488,20 +488,20 @@ f1a69c7b45	swap tachometers freely.	peuvent changer de compteur.	fait
 8507a84fa5	swap auras freely.	peuvent changer d'aura.	fait	
 5bb59ef3c5	swap titles freely.	peuvent changer de titre.	fait	
 bbb677fa69	On PRIUS (ZVW30) and GT-R (R35)	Sur PRIUS (ZVW30) et GT-R (R35)	fait	
-7c6e377339	Choose cars, tune them	Choisir et regler l'auto,	fait	
+7c6e377339	Choose cars, tune them	Choix d'auto, tuning,	fait	
 16ae3e6680	and buy aero parts	acheter des pieces aero	fait	
-8e11351c65	Buy My Chara parts,	Acheter pieces de perso,	fait	
+8e11351c65	Buy My Chara parts,	Pieces d'avatar,	fait	
 5d1ed0e06a	My Frames and more	cadres et plus	fait	
 136e941343	Charge Initial D Coins	Acheter des D Coins	fait	
 3fc0284133	See your play data	Voir vos donnees de jeu	fait	
-2719d1465f	Set steering force,	Regler retour de force,	fait	
+2719d1465f	Set steering force,	Regler le volant,	fait	
 9a888d0270	force quit and more	abandon et plus	fait	
 6b90902eba	Buy Initial D.NET access	Acheter l'acces Initial D.NET	fait	
 150e440ee7	Leave the Initial D Factory	Quitter le Garage Initial D	fait	
-cb0383a321	$x[12]$y[12]Charge D Coins, use the garage and shops,	$x[12]$y[12]Acheter des D Coins, garage et magasins,	fait	
+cb0383a321	$x[12]$y[12]Charge D Coins, use the garage and shops,	$x[12]$y[12]D Coins, garage, magasins,	fait	
 18f969d6ec	$x[12]$y[12]check your play data and more.	$x[12]$y[12]voir vos donnees de jeu et plus.	fait	
-aebe093844	$x[11]$y[11]$t[0:-3]Buy the temporary license needed for a reissue.	$x[11]$y[11]$t[0:-3]Acheter le permis provisoire pour un duplicata.	fait	
-e56cd63808	$x[10]$y[10]$t[0:-2]$c[ff0000ff]* Licenses not registered on Initial D.NET	$x[10]$y[10]$t[0:-2]$c[ff0000ff]* Sans inscription du permis sur Initial D.NET,	fait	
+aebe093844	$x[11]$y[11]$t[0:-3]Buy the temporary license needed for a reissue.	$x[11]$y[11]$t[0:-3]Permis provisoire en vente.	fait	
+e56cd63808	$x[10]$y[10]$t[0:-2]$c[ff0000ff]* Licenses not registered on Initial D.NET	$x[10]$y[10]$t[0:-2]$c[ff0000ff]* Sans permis sur Initial D.NET,	fait	
 42cbe2d277	$x[10]$y[10]$t[0:-6]$c[ff0000ff]can't be reissued.	$x[10]$y[10]$t[0:-6]$c[ff0000ff]pas de duplicata possible.	fait	
 39fb5b6dc2	$x[12]$y[12]Leave the Initial D Factory.	$x[12]$y[12]Quitter le Garage Initial D.	fait	
 8910d24f5a	Time is up	Temps ecoule	fait	
@@ -514,8 +514,8 @@ d1972908ab	Corner guide	Guide virages	fait
 a6b8bed211	Barricades	Barricades	fait	
 f3acbaaee6	Ghost	Fantome	fait	
 c9ae4effb0	Default settings	Par defaut	fait	
-80a44c8d16	Press [START] and [VIEW CHANGE] together to quit the race.	[START] et [VIEW CHANGE] ensemble pour abandonner la course.	fait	
-552ed88869	(Legend of the Streets / Time Attack only)	(Legende des routes / Time Attack seulement)	fait	
+80a44c8d16	Press [START] and [VIEW CHANGE] together to quit the race.	[START] + [VIEW CHANGE] ensemble : quitter la course.	fait	
+552ed88869	(Legend of the Streets / Time Attack only)	(Legende et Time Attack)	fait	
 c5e0c15f4f	Adjust the steering force feedback.	Regle la force du volant.	fait	
 a7c4889975	Adjust the in-race volume.	Regle le volume en course.	fait	
 5e32506983	Show or hide the paper cup during races.	Affiche ou non le gobelet en course.	fait	
@@ -526,22 +526,22 @@ b2614428be	Turn ghosts in Time Attack on or off.	Active ou non les fantomes en T
 86e5ab48c9	Press [VIEW CHANGE] to reset all settings.	[VIEW CHANGE] : tout remettre par defaut.	fait	
 c7edf1892c	Press [START] to go to the Factory menu.	[START] : aller au menu Garage.	fait	
 c2dc6081bf	Get custom items with D Coins	Des objets custom contre des D Coins	fait	
-19f1c7a613	If you are not an Initial D.NET member,	Sans etre membre Initial D.NET,	fait	
+19f1c7a613	If you are not an Initial D.NET member,	Sans Initial D.NET,	fait	
 3cb55b29a1	items you don't put on are lost	les objets non mis sont perdus	fait	
-4edc6101af	Buy more Initial D.NET access and get 5 extra days!	Rachetez l'acces Initial D.NET : 5 jours offerts !	fait	
-c24dbba859	Buy access and log in to Initial D.NET	Achetez l'acces et connectez-vous a Initial D.NET	fait	
-dec9bcc1d8	to use the member services	pour profiter des services membres	fait	
-11607f3e46	Membership can't be extended beyond 100 days.	L'adhesion ne peut pas depasser 100 jours.	fait	
-108c709af8	Your access was set up by mobile phone or PC,	Votre acces vient d'un mobile ou d'un PC,	fait	
+4edc6101af	Buy more Initial D.NET access and get 5 extra days!	Rachat de l'acces : 5 jours offerts !	fait	
+c24dbba859	Buy access and log in to Initial D.NET	Achetez l'acces Initial D.NET	fait	
+dec9bcc1d8	to use the member services	pour ses services	fait	
+11607f3e46	Membership can't be extended beyond 100 days.	L'adhesion : 100 jours maximum.	fait	
+108c709af8	Your access was set up by mobile phone or PC,	Acces pris sur mobile ou PC,	fait	
 a370d7263d	so it can't be extended in the Factory.	impossible de le prolonger ici.	fait	
 94028d5f2a	** coins	** pieces	fait	
-ced3dd43b3	store and swap My Chara parts.	peuvent stocker les pieces de perso.	fait	
+ced3dd43b3	store and swap My Chara parts.	peuvent stocker les pieces d'avatar.	fait	
 1ca0285a8c	Stored	Stocke	fait	
 4be8822572	Radiator cooling plate	Plaque de radiateur	fait	
 e2ebe86c17	Takumi Fujiwara	Takumi Fujiwara	fait	
 2cf2cf019c	Parts	Pieces	fait	
-207855a67c	Takumi Fujiwara parts (early Project D)	Pieces de Takumi Fujiwara (Projet D, debut)	fait	
-5e36b8912d	Use driver's points or D Coins	Utilisez Driver's points ou D Coins	fait	
+207855a67c	Takumi Fujiwara parts (early Project D)	Pieces Takumi Fujiwara (D, debut)	fait	
+5e36b8912d	Use driver's points or D Coins	Utilisez points pilote ou D Coins	fait	
 a81b64d71e	to power up your car	pour booster votre voiture	fait	
 eeb2e8040b	Searching for a rival	Recherche d'un rival	fait	
 8e79eaa5bc	Racer level	Niveau	fait	
@@ -552,9 +552,9 @@ d5b2410a2f	Initial D.NET	Initial D.NET	fait
 d873d27b1c	Team	Equipe	fait	
 209e7a0464	Team rank	Rang equipe	fait	
 b440e3c021	Matching group: CHALLENGE	Groupe : CHALLENGE	fait	
-14de867971	You choose the course	Vous choisissez le circuit	fait	
-c7450d3919	Your rival chooses the course	Votre rival choisit le circuit	fait	
-0f795efd52	Happogahara/CW/Clear/Night	Happogahara/Droite/Sec/Nuit	fait	
+14de867971	You choose the course	Vous choisissez	fait	
+c7450d3919	Your rival chooses the course	Le rival choisit	fait	
+0f795efd52	Happogahara/CW/Clear/Night	Happogahara/Droite/Nuit	fait	
 8ca9e93d75			ignorer	
 9ae9f6598d			ignorer	
 220cc00e83	Happogahara/Outbound	Happogahara/Aller	fait	
@@ -583,18 +583,18 @@ ed029d7467	Sadamine	Sadamine	fait
 8852c06db6	National record	Bilan national	fait	
 adc1ed7573	In-store record	Bilan en salle	fait	
 29eabcf617	Choose your route	Choisissez votre route	fait	
-83cd17fdd7	Your partner is choosing a route	Votre partenaire choisit une route	fait	
+83cd17fdd7	Your partner is choosing a route	Le partenaire choisit	fait	
 bcb1582914	Choose a game mode	Choisissez un mode de jeu	fait	
-e132c7597f	Your partner is choosing a game mode	Votre partenaire choisit un mode	fait	
+e132c7597f	Your partner is choosing a game mode	Le partenaire choisit le mode	fait	
 be4579ab05	Fake Project D	Faux Projet D	fait	
-c249230baa	Happogahara/Downhill/Clear/Day	Happogahara/Descente/Sec/Jour	fait	
-9c62a7dcca	Long time no see. So you run all kinds of passes...	Ca fait un bail. Alors, tu cours sur plein de cols...	fait	
-c1af0a9f1b	You're putting your whole life into it, aren't you?	Tu y mets vraiment toute ta vie, hein ?	fait	
-8cc172d3ef	I can't fall behind either... How about a battle?	Je ne peux pas rester derriere... On fait un duel ?	fait	
+c249230baa	Happogahara/Downhill/Clear/Day	Happogahara/Descente	fait	
+9c62a7dcca	Long time no see. So you run all kinds of passes...	Ca fait un bail. T'es de tous les cols...	fait	
+c1af0a9f1b	You're putting your whole life into it, aren't you?	Tu y mets toute ta vie, hein ?	fait	
+8cc172d3ef	I can't fall behind either... How about a battle?	Je dois pas trainer... On fait un duel ?	fait	
 ce3e352b40	Challenger	Challenger	fait	
 28b387d091	Battle course	Circuit	fait	
 ec99b65ead	Choose a parts shop.	Choisissez un magasin.	fait	
 1d06190dbf	Skip	Passer	fait	
-21b40ca699	Special body colors in stock!	Couleurs speciales en stock !	fait	
+21b40ca699	Special body colors in stock!	Couleurs speciales !	fait	
 4a11393c24	Go to mode select.	Vers le choix du mode.	fait	
-d3472dc814	Driver's points	Driver's points	fait	
+d3472dc814	Driver's points	Points pilote	fait	

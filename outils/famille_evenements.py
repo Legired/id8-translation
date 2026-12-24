@@ -9,7 +9,7 @@ MODE = {'ET': (('TIME ATTACK', 'TIME ATTACK'), (0, 60, 10)), 'EV': (('BATTLE', '
 LARGE = {'ET': (40, 420), 'EV': (80, 320), 'ED': (60, 420)}; CANAUX = {'ET': [1, 0, 2, 3], 'EV': [0, 1, 2, 3], 'ED': [2, 1, 0, 3]}
 JAUNE = [(((255, 250, 90, 255), (255, 225, 0, 255), (235, 175, 0, 255)), 0, 0, 0)]
 TAB = [((838, 290, 914, 314), 'SCALE', 'ÉCHELLE'), ((834, 318, 914, 342), 'COURSE', 'PARCOURS'), ((834, 348, 914, 374), 'DETAILS', 'DÉTAILS'), ((834, 404, 914, 428), 'PERIOD', 'PÉRIODE'), ((834, 432, 914, 456), 'PRIZE RULES', 'CONDITIONS')]
-LOTS = [((940, 493, 1050, 511), 'QUALIFIER PRIZE', 'PRIX QUALIFIÉ'), ((1158, 493, 1276, 511), 'RANKING PRIZE', 'PRIX DE RANG'), ((930, 632, 1060, 652), 'CHOOSE ONE', '1 PRIX AU CHOIX'), ((1062, 556, 1116, 574), 'RANK IN', 'CLASSE-TOI'), ((1066, 574, 1150, 593), 'FOR EVEN', 'POUR PLUS'), ((1070, 593, 1147, 614), 'MORE…', 'ENCORE…')]
+LOTS = [((940, 493, 1050, 511), 'QUALIFIER PRIZE', 'PRIX QUALIFIÉ'), ((1158, 493, 1276, 511), 'RANKING PRIZE', 'PRIX DU TOP'), ((930, 632, 1060, 652), 'CHOOSE ONE', '1 PRIX AU CHOIX'), ((1062, 556, 1116, 574), 'RANK IN', 'CLASSEMENT'), ((1066, 574, 1150, 593), 'FOR EVEN', 'POUR PLUS'), ((1070, 593, 1147, 614), 'MORE…', 'ENCORE…')]
 def barre(a, cas, fin):
     """Coloured bar without the word: rows read in the plain part, left end taken from the battle page (the shortest word), colours swapped."""
     y0, y1 = 132, 306; z = a[y0:y1]; rang = np.median(z[:, 640:800], 1); rang[:28] = np.median(z[:28, 1145:1212], 1); v = arr(L.charger('ADVload030_body_EV_n_D8'))[y0:y1, 84:134]; jaune = cv2.dilate(((v[..., 0] > 120) & (v[..., 1] > 90) & (v[..., 2] < 120)).astype(np.uint8), np.ones((7, 7), np.uint8)) > 0

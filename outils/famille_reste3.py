@@ -36,7 +36,7 @@ def dragons(im, k):
     return img(a)
 def choix_stage(im, k):
     """Gold medal 'right to choose the stage' and its black and white mask."""
-    a = arr(im); o = a.copy(); t = (('STAGE', 'PICK'), ('CHOIX', 'STAGE'))[k]; yy, xx = np.mgrid[0:a.shape[0], 0:a.shape[1]]
+    a = arr(im); o = a.copy(); t = (('STAGE', 'PICK'), ('CHOIX', 'DU COL'))[k]; yy, xx = np.mgrid[0:a.shape[0], 0:a.shape[1]]
     for x, plat in ((63.5, [((70, 46, 0, 255), 4.5, 0, 0), ((255, 214, 70, 255), 3, 0, 0), ((20, 14, 4, 255), 1.5, 0, 0), (((255, 255, 255, 255), (225, 220, 210, 255)), 0, 0, 0)]), (193.5, [((0, 0, 0, 255), 0, 0, 0)])):
         r = np.hypot(xx - x, yy - 63.5); d = np.array([np.median(o[:, :, c][(abs(r - 57) < 2) & (yy < 24)]) for c in range(3)]); cote = (r < 61) if x > 128 else (r <= 61); f = np.clip(1 - abs(yy - 40) / 90, 0.55, 1)[..., None]; bande = (np.abs(xx - x) < 66) & (yy < 127)
         if x < 128: a[bande & (r > 62.5)] = 0; a[cote & (r < 53), :3] = (d * f)[cote & (r < 53)]; a[cote & (r >= 53), :3] = (d * (0.82 + 0.18 * f))[cote & (r >= 53)]; a[cote, 3] = 255
@@ -72,8 +72,8 @@ def monnaie(im, k):
     e = unite((398, 396, 460, 460), 24)(im, k)
     return L.appliquer(e, sortie((20, 338), (220, 338)), k)
 R = {
- 'ADVload020_parts_n_D7': un(((10, 194, 500, 254), 'EVENT PREVIEW', 'EVENT À VENIR', dict(police='serif', ita=0, haut=0.85))),
- 'ADVload020_icon_n_D7': un(((16, 460, 172, 490), 'LAST DAY!', 'DERNIER !', dict(H, fond='vide', face='alpha', ita=0, plat=STAMP))), 'LICload020_event_icon_n_D7': un(((10, 300, 150, 332), 'LAST DAY!', 'DERNIER !', dict(H, fond='vide', face='alpha', ita=0, plat=STAMP))),
+ 'ADVload020_parts_n_D7': un(((10, 194, 500, 254), 'EVENT PREVIEW', 'ÉVÉNEMENT À VENIR', dict(police='serif', ita=0, haut=0.85))),
+ 'ADVload020_icon_n_D7': un(((16, 460, 172, 490), 'LAST DAY!', 'DERNIER JOUR !', dict(H, fond='vide', face='alpha', ita=0, plat=STAMP))), 'LICload020_event_icon_n_D7': un(((10, 300, 150, 332), 'LAST DAY!', 'DERNIER JOUR !', dict(H, fond='vide', face='alpha', ita=0, plat=STAMP))),
  'ADVrank_E_rank_top10_a_D8': un(*places((4, 78, 206, 148), [((111, 157 + 72 * i, 182, 213 + 72 * i), i + 2) for i in range(4)] + [((317, 14 + 72 * i, 390, 70 + 72 * i), i + 6) for i in range(4)] + [((337, 301, 412, 357), 10)], police='serif', ita=0.1)),
  'LICeven040_rankin_top10_n_D8': un(*places((10, 130, 356, 240), [((183, 262 + 120 * i, 306, 358 + 120 * i), i + 2) for i in range(4)] + [((528, 22 + 120 * i, 655, 118 + 120 * i), i + 6) for i in range(4)] + [((549, 502, 680, 598), 10)], police='serif', ita=0.1)),
  'TMLplad010_plate_a_D8': [((20, 84, 118, 127), 'WINNER', 'GAGNANT', dict(H, police='serif', ita=0.1, plat=OR, haut=0.75, large=84, plancher=0.5))] + [((80, 154 + 70 * i, 114, 196 + 70 * i), *SUFFIXE(i + 2), dict(H, police='serif', ita=0.1, plat=OR, haut=0.75, large=28, al='g', plancher=0.4)) for i in range(9)] + [((18, 786, 118, 826), 'PRIZE', 'PRIX', dict(H, police='serif', ita=0.1, haut=0.85, plat=[((0, 0, 0, 255), 2, 0, 0), (((245, 255, 255, 255), (170, 195, 205, 255)), 0, 0, 0)]))],
@@ -88,8 +88,8 @@ R = {
  'RSLmain021_bg_panel_n_D8': [((34, 20, 168, 58), 'POINTS WON', 'POINTS GAGNÉS', dict(H, haut=0.8, plat=BLANC, al='g', large=128))],
  'VSSmain040_indicate_n_D7': choix_stage, 'XRKmain060_bonus_a_D8': prime, 'ZENmain010_bg_shutter_n_D8': barriere, 'X000_cmn_panel_n_D6': medailles,
  'E000_event_graph_graphlabel_m_D5': un(((6, 28, 46, 46), 'RACERS', 'PILOTES', dict(ita=0, large=44, plancher=0.5, haut=0.8)), ((68, 56, 104, 76), 'RANK', 'RANG', dict(ita=0, large=38, plancher=0.5, haut=0.8))), 'Kmain100_buttonhelp_n_D6': un(((96, 4, 172, 28), 'BATTLE', 'DUEL', dict(ita=0, al='g', h=14, large=72, gras=0))),
- 'CRSmain010_frame_dnet_a_D8': [((46, 204, 128, 222), 'TEAM RECORD', 'RECORD TEAM', dict(H, face='sombre', plat=[((255, 240, 180, 120), 1, 0, 0), ((40, 24, 0, 255), 0, 0, 0)], h=11, large=78)), ((409, 101, 462, 116), 'TEAM RECORD', 'RECORD TEAM', dict(H, face='clair', plat=[((40, 40, 40, 255), 0, 0, 0)], h=7, large=44))],
- 'RACmain040_final_lap_main_n_D8': [((16, 153, 124, 174), 'SECTION SCORE', 'SCORE SECTION', dict(H, plat=BLANC, haut=0.9, al='g', large=98))],
+ 'CRSmain010_frame_dnet_a_D8': [((46, 204, 128, 222), 'TEAM RECORD', "RECORD D'ÉQUIPE", dict(H, face='sombre', plat=[((255, 240, 180, 120), 1, 0, 0), ((40, 24, 0, 255), 0, 0, 0)], h=11, large=78)), ((409, 101, 462, 116), 'TEAM RECORD', "RECORD D'ÉQUIPE", dict(H, face='clair', plat=[((40, 40, 40, 255), 0, 0, 0)], h=7, large=44))],
+ 'RACmain040_final_lap_main_n_D8': [((16, 153, 124, 174), 'SECTION SCORE', 'SCORE SECTEUR', dict(H, plat=BLANC, haut=0.9, al='g', large=98))],
  'TMLdnet010_other_a_D8': un(((36, 0, 120, 15), 'TERMS OF USE', 'CONDITIONS', dict(face='alpha', plat=NOIR, haut=0.8, large=76, plancher=0.5)), ((58, 15, 102, 30), 'NEXT', 'SUITE', dict(face='alpha', plat=NOIR, haut=0.8, large=44, plancher=0.5))),
  'TMLplad010_frame_K_a_D8': [((44, 38, 236, 80), *MODES[0], dict(BR, fond='grain', ef=6, haut=0.85, plat=None, large=176)), ((254, 56, 312, 76), 'WINS', 'VICT.', dict(G, haut=0.8, al='g', large=46)), ((40, 304, 238, 346), *MODES[4], dict(BR, fond='grain', ef=6, haut=0.85, plat=None, large=176)), ((254, 322, 312, 342), 'WINS', 'VICT.', dict(G, haut=0.8, al='g', large=46))],
  'kex01001_extra_bannar_extra_red_s_D6': [((2, 4, 254, 76), 'EXTRA!', 'HORS-SÉRIE !', dict(V, police='serif', ita=0, face='alpha', haut=0.62, plat=[((230, 10, 10, 110), 6, 0, 0), ((240, 20, 20, 255), 3, 0, 0), ((255, 255, 255, 255), 0, 0, 0)]))],

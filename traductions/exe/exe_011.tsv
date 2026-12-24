@@ -14,7 +14,7 @@ b6a378	Effect/Bubble Ring (Red)	Effet/Bulles (rouge)	fait
 b6a398	Effect/Water Drop	Effet/Goutte d'eau	fait	
 b6a3b8	Effect/Dancing Feathers (Sky)	Effet/Plumes (azur)	fait	
 b6a3d4	Effect/Dancing Feathers (Black)	Effet/Plumes (noir)	fait	
-b6a3f0	Effect/Diamond Ring	Effet/Anneau de diamant	fait	
+b6a3f0	Effect/Diamond Ring	Effet/Anneau diamant	fait	
 b6a410	Effect/Total Eclipse	Effet/Eclipse totale	fait	
 b6a430	Effect/Crescent Light	Effet/Croissant de lune	fait	
 b6a450	Effect/Full Moonlight	Effet/Pleine lune	fait	
@@ -40,13 +40,13 @@ b6a634	Pattern/Squares	Motif/Carres	fait
 b6a64c	Wall/Stone	Mur/Pierre	fait	
 b6a660	Wall/Brick	Mur/Brique	fait	
 b6a674	Wall/Rock	Mur/Roche	fait	
-b6a688	Paper Cut (Flower)/Brown	Decoupage (fleur)/Brun	fait	
-b6a6a0	Paper Cut (Flower)/Black	Decoupage (fleur)/Noir	fait	
-b6a6b8	Paper Cut (Flower)/Rainbow	Decoupage (fleur)/Arc-en-ciel	fait	
-b6a6d0	Comic/Dandelions	Comique/Pissenlits	fait	
-b6a6e4	Comic/Rainbow (Horizon)	Comique/Arc-en-ciel (horizon)	fait	
-b6a6fc	Comic/Rainbow (Waterfall)	Comique/Arc-en-ciel (chute)	fait	
-b6a710	Comic/Fallen Leaves	Comique/Feuilles mortes	fait	
+b6a688	Paper Cut (Flower)/Brown	Papier/Fleur brune	fait	
+b6a6a0	Paper Cut (Flower)/Black	Papier/Fleur noire	fait	
+b6a6b8	Paper Cut (Flower)/Rainbow	Papier/Fleur iris	fait	
+b6a6d0	Comic/Dandelions	Comique/Pissenlit	fait	
+b6a6e4	Comic/Rainbow (Horizon)	Comique/Iris (horizon)	fait	
+b6a6fc	Comic/Rainbow (Waterfall)	Comique/Iris (chute)	fait	
+b6a710	Comic/Fallen Leaves	Comique/Feuilles	fait	
 b6a724	Team/Fujiwara Tofu Shop	Equipe/Tofu Fujiwara	fait	
 b6a73c	Team/SpeedStars	Equipe/SpeedStars	fait	
 b6a758	Team/RedSuns	Equipe/RedSuns	fait	
@@ -87,11 +87,11 @@ b6aa4c	Aurora/Gray	Aurore/Gris	fait
 b6aa60	Aurora/Dark	Aurore/Sombre	fait	
 b6aa74	Aurora/Light	Aurore/Clair	fait	
 b6aa88	Dots/Red	Pois/Rouge	fait	
-b6aa98	Watercolor/Gray Smoke	Aquarelle/Fumee grise	fait	
-b6aab0	Watercolor/Blue Sky	Aquarelle/Ciel bleu	fait	
-b6aac4	Watercolor/Green Wood	Aquarelle/Bois vert	fait	
-b6aadc	Watercolor/Sunset Sky	Aquarelle/Ciel couchant	fait	
-b6aaf4	Watercolor/Purple Smoke	Aquarelle/Fumee violette	fait	
+b6aa98	Watercolor/Gray Smoke	Lavis/Fumee grise	fait	
+b6aab0	Watercolor/Blue Sky	Lavis/Ciel bleu	fait	
+b6aac4	Watercolor/Green Wood	Lavis/Bois vert	fait	
+b6aadc	Watercolor/Sunset Sky	Lavis/Couchant	fait	
+b6aaf4	Watercolor/Purple Smoke	Lavis/Fumee violette	fait	
 b6ab0c	Laurel/Gold	Laurier/Or	fait	
 b6ab20	Laurel/Silver	Laurier/Argent	fait	
 b6ab34	Laurel/Bronze	Laurier/Bronze	fait	
@@ -114,20 +114,20 @@ b6ac94	Oval Flare/Bronze	Ovale/Bronze	fait
 b6acb0	Oval Flare/Prize	Ovale/Prix	fait	
 b6b538	Time Attack	Time Attack	fait	
 b6b548	National Battle Mode	Mode Duel national	fait	
-b6b558	Racer Event	Racer Event	fait	
+b6b558	Racer Event	Evenement	fait	
 b6b568	TAG Streets   	DUO Routes   	fait	
 b6b578	TAG National  	DUO National 	fait	
 b6b588	TAG Store     	DUO Salle    	fait	
 b6b598	Store Battle Mode	Mode Duel en salle	fait	
 b6bd44	(Info printed next play)	(Infos au prochain jeu)	fait	
-b6bebc	Card uses left: %d 	Utilisations restantes : %d 	fait	
+b6bebc	Card uses left: %d 	Usages restants : %d 	fait	
 b6c1bc			ignorer	debogage (auto)
 b6cfb8			ignorer	debogage (auto)
 b6d0c0			ignorer	debogage (auto)
 b6d390	Inside Wheel Lift	Roue interieure levee	fait	
 b6d3a4	Blind Attack!!	Blind Attack !!	fait	
 b6d3bc	Shortcut!!	Raccourci !!	fait	
-b6d3d0	Inside the Inside!!	Encore plus a la corde !!	fait	
+b6d3d0	Inside the Inside!!	A la corde !!	fait	
 b6d3e4	Gutter Run!!	Passage en rigole !!	fait	
 b6d3f4	Brake!?	Frein !?	fait	
 b6d404	Wall Hit!?	Choc mur !?	fait	
@@ -135,7 +135,7 @@ b6d414	Elite	Elite	fait
 b6d41c	First-Class	Premiere classe	fait	
 b6d424	Second-Class	Seconde classe	fait	
 b6d488			ignorer	
-b6e640	$u[00a9]SEGA$u[00a9]Shuichi Shigeno/Kodansha	$u[00a9]SEGA$u[00a9]Shuichi Shigeno/Kodansha	fait	
+b6e640	$u[00a9]SEGA$u[00a9]Shuichi Shigeno/Kodansha	$u[00a9]SEGA$u[00a9]S.Shigeno/Kodansha	fait	
 b6e6fc	Player Name	Nom du joueur	fait	
 b6e720	Rival Name	Nom du rival	fait	
 b6e740	Partner Name	Nom du partenaire	fait	
@@ -151,11 +151,11 @@ b6e800	%5d wins!	%5d victoires !	fait
 b6e81c	Score %5d	Score %5d	fait	
 b6e828	Score %5d	Score %5d	fait	
 b6eaa8	He passed me	Il m'a depasse	fait	
-b6eab8	just like that...	comme si de rien n'etait...	fait	
+b6eab8	just like that...	sans forcer...	fait	
 b6eacc	I saw something so amazing	J'ai vu un truc de fou,	fait	
 b6eae0	it blew my mind...!!	j'en reviens pas... !!	fait	
 b6eb0c	I-Incredible...	E-Enorme...	fait	
-b6eb20	He left my SR20 turbo	Il a laisse mon SR20 turbo	fait	
+b6eb20	He left my SR20 turbo	Il a laisse mon SR20	fait	
 b6eb38	behind as if it was	sur place, comme si	fait	
 b6eb54	parked...	j'etais a l'arret...	fait	
 b6eb80	We gave it	On a donne	fait	
@@ -169,17 +169,17 @@ b6ec20	Damn it...	Bon sang...	fait
 b6ec34	I've got nothing to say	J'ai rien a redire	fait	
 b6ec48	Total defeat...	Defaite totale...	fait	
 b6ec68	We lost? Us?	On a perdu ? Nous ?	fait	
-b6ec80	I can't believe it...	J'arrive pas a y croire...	fait	
-b6ecac	I've never met	Je n'ai jamais rencontre	fait	
-b6ecc0	anyone like you...	quelqu'un comme toi...	fait	
+b6ec80	I can't believe it...	J'y crois pas...	fait	
+b6ecac	I've never met	J'ai jamais rencontre	fait	
+b6ecc0	anyone like you...	un type comme toi...	fait	
 b6ecd0	Let's meet again...!!	A la prochaine... !!	fait	
 b6ecfc	I can't believe it...	J'y crois pas...	fait	
-b6ed10	There's someone even	Il y a des gens que	fait	
-b6ed24	my bro and I	meme mon frangin et moi	fait	
-b6ed34	can't touch...!!	on peut pas battre... !!	fait	
-b6ed60	You really are amazing...	T'es vraiment trop fort...	fait	
+b6ed10	There's someone even	Meme mon frangin et moi	fait	
+b6ed24	my bro and I	on peut rien faire	fait	
+b6ed34	can't touch...!!	contre eux... !!	fait	
+b6ed60	You really are amazing...	T'es trop fort...	fait	
 b6ed74	I'm driving flat out	Je suis a fond et	fait	
-b6ed8c	and I can't catch you...!!	je peux pas te rattraper... !!	fait	
+b6ed8c	and I can't catch you...!!	je te rattrape pas... !!	fait	
 b6edbc	You guys are too strong...	Vous etes trop forts...	fait	
 b6edd4	Wherever you go,	Ou que vous alliez,	fait	
 b6ede4	nobody can beat you, huh?	qui peut vous battre ?	fait	
@@ -188,12 +188,12 @@ b6ee24	Maybe the strongest I've	Peut-etre les plus forts	fait
 b6ee40	ever met on Akina...!!	que j'ai vus a Akina... !!	fait	
 b6ee68	Who rules the winter	Qui domine l'hiver	fait	
 b6ee78	rules the summer...	domine l'ete...	fait	
-b6ee88	Damn!! My bro's words	Mince !! Les mots de mon	fait	
-b6eea4	really hit home...	frangin prennent leur sens	fait	
+b6ee88	Damn!! My bro's words	Mince !! Les mots	fait	
+b6eea4	really hit home...	du frangin font mal...	fait	
 b6eec8	He corners faster	Il tourne plus vite	fait	
 b6eedc	than I do!!	que moi !!	fait	
-b6eef8	It hurts to admit, but I must	Ca fait mal, mais je dois	fait	
-b6ef14	rethink how I drive!!	revoir ma philosophie !!	fait	
+b6eef8	It hurts to admit, but I must	Ca fait mal, mais	fait	
+b6ef14	rethink how I drive!!	je dois tout revoir !!	fait	
 b6ef40	Maybe these guys	Peut-etre bien	fait	
 b6ef5c	will turn out to be	que ces types-la	fait	
 b6ef70	something really big...	vont aller tres loin...	fait	
@@ -211,7 +211,7 @@ b6f0ac	No matter how I pushed,	J'ai beau le presser,	fait
 b6f0c8	he didn't react...!!	aucune reaction... !!	fait	
 b6f0f8	Simply incredible...	Impressionnant...	fait	
 b6f114	When it really counts,	Au moment decisif,	fait	
-b6f130	this driver finds	ce pilote a une explosivite	fait	
+b6f130	this driver finds	une vraie explosivite	fait	
 b6f14c	amazing bursts of speed...!!	incroyable... !!	fait	
 b6f174	That was a fun battle...	C'etait un super duel...	fait	
 b6f18c	I've never had	Je me suis jamais	fait	
@@ -232,20 +232,20 @@ b6f310	I'm mad at myself	Je m'en veux	fait
 b6f328	I'm the one who has	C'est a moi	fait	
 b6f340	to find a way through...!!	d'ouvrir la voie... !!	fait	
 b6f36c	Wow... I've never seen	Fou... j'avais jamais vu	fait	
-b6f380	skill like that...	une technique pareille...	fait	
-b6f398	But I think this battle	Mais je crois que ce duel	fait	
-b6f3b4	gave me an important hint	m'a donne un indice cle	fait	
+b6f380	skill like that...	une telle technique...	fait	
+b6f398	But I think this battle	Mais ce duel m'a donne	fait	
+b6f3b4	gave me an important hint	un indice important...	fait	
 b6f3e4	I don't like it...!!	Ca me plait pas... !!	fait	
 b6f3fc	You're not even local,	T'es meme pas d'ici,	fait	
-b6f414	how can you be so fast!?	comment tu vas si vite !?	fait	
+b6f414	how can you be so fast!?	pourquoi si vite !?	fait	
 b6f440	Damn!!	Zut !!	fait	
 b6f44c	I should've stayed out	J'aurais jamais du	fait	
 b6f468	of this battle from the start	accepter ce duel...	fait	
 b6f498	No doubt about it,	Sans aucun doute,	fait	
 b6f4b0	you two are at a level	votre niveau depasse	fait	
-b6f4c8	beyond what we expected...	tout ce qu'on imaginait...	fait	
+b6f4c8	beyond what we expected...	nos previsions...	fait	
 b6f4dc	I can only applaud	Chapeau	fait	
 b6f508	It's been a while	Ca faisait longtemps	fait	
 b6f518	since I had such a battle...	que j'avais pas eu ca...	fait	
 b6f530	I forgot everything and	J'ai tout oublie,	fait	
-b6f54c	just fought the wheel...	je luttais avec le volant...	fait	
+b6f54c	just fought the wheel...	je luttais au volant...	fait	

@@ -4,7 +4,7 @@ import lettrage as L
 BR = dict(police='pinceau', gras=1.35, haut=0.8, plancher=0.7)
 blanc = lambda z: z[..., :3].min(-1) > 150
 MODE = dict(BR, rayon=9, fond='h', face=blanc, haut=0.86)
-COURSES = {'akinako': ('LAKE AKINA',) * 2, 'usui': ('USUI',) * 2, 'myogi': ('MYOGI',) * 2, 'akagi': ('AKAGI',) * 2, 'akina': ('AKINA',) * 2, 'iroha': ('IROHAZAKA',) * 2, 'hakone': ('HAKONE',) * 2, 'tsukuba': ('TSUKUBA',) * 2, 'sadamine': ('SADAMINE',) * 2,
+COURSES = {'akinako': ('LAKE AKINA', 'LAC AKINA'), 'usui': ('USUI',) * 2, 'myogi': ('MYOGI',) * 2, 'akagi': ('AKAGI',) * 2, 'akina': ('AKINA',) * 2, 'iroha': ('IROHAZAKA',) * 2, 'hakone': ('HAKONE',) * 2, 'tsukuba': ('TSUKUBA',) * 2, 'sadamine': ('SADAMINE',) * 2,
            'tsuchisaka': ('TSUCHISAKA',) * 2, 'momiji': ('MOMIJI LINE',) * 2, 'happo': ('HAPPOGAHARA',) * 2, 'nana': ('NANAMAGARI',) * 2, 'nagao': ('NAGAO',) * 2, 'tsubaki': ('TSUBAKI LINE',) * 2, 'neige': ('AKINA (SNOW)', 'AKINA (NEIGE)'),
            'tsuchisaka2': ('TSUCHISAKA (SNOW)', 'TSUCHISAKA (NEIGE)'), 'tsukuba2': ('TSUKUBA (SNOW)', 'TSUKUBA (NEIGE)'), 'dh': ('DOWNHILL', 'DESCENTE'), 'hc': ('UPHILL', 'MONTÉE'), 'ccw': ('CCW', 'GAUCHE'), 'cw': ('CW', 'DROITE'),
            'aller': ('OUTBOUND', 'ALLER'), 'retour': ('INBOUND', 'RETOUR'), 'contre': ('REVERSE', 'INVERSE'), 'jour': ('DAY', 'JOUR'), 'nuit': ('NIGHT', 'NUIT'), 'sec': ('SUNNY', 'SEC'), 'pluie': ('RAIN', 'PLUIE'), 'hasard': ('RANDOM', 'HASARD')}
@@ -13,7 +13,7 @@ def grille(cols, x, y, dx, dy, w, h, **o):
     xs = x if isinstance(x, (list, tuple)) else [x + i * dx for i in range(len(cols))]; return [((xs[i], round(y + j * dy), xs[i] + w, round(y + j * dy) + h), *COURSES[n], o) for i, c in enumerate(cols) for j, n in enumerate(c) if n]
 R = {
     'RAChud_mode_01_n_D8': [((48, 38, 345, 96), 'STREET LEGEND', 'LÉGENDE', MODE)], 'RAChud_mode_02_n_D8': [((48, 34, 345, 96), 'TIME ATTACK', 'TIME ATTACK', MODE)],
-    'RAChud_mode_03_n_D8': [((66, 34, 335, 96), 'NATIONAL', 'NATIONAL', MODE)], 'RAChud_mode_04_n_D8': [((54, 38, 340, 96), 'RACER EVENT', 'ÉVÉNEMENT', MODE)],
+    'RAChud_mode_03_n_D8': [((66, 34, 335, 96), 'NATIONAL', 'DUEL NATIONAL', MODE)], 'RAChud_mode_04_n_D8': [((54, 38, 340, 96), 'RACER EVENT', 'ÉVÉNEMENT', MODE)],
     'RAChud_mode_05_n_D8': [((48, 32, 360, 96), 'KANTO PROJECT', 'PROJET KANTO', MODE)], 'RAChud_mode_06_n_D8': [((140, 34, 372, 96), 'TAG BATTLE', 'DUEL EN DUO', MODE)], 'RAChud_mode_07_n_D8': [((74, 34, 332, 96), 'STORE BATTLE', 'EN SALLE', MODE)],
     'RAChud_mode_06_opt_n_D8': [dict(BR), ((2, 2, 118, 58), 'NATIONAL', 'NATIONAL'), ((2, 60, 118, 118), 'STORE', 'SALLE')],
     'RAChud_mode_sub_n_D8': [((2, 122, 158, 152), 'FACE BUNTA', 'DÉFIE BUNTA', BR), ((2, 154, 158, 180), 'BATTLE', 'DUEL', dict(large=105, al='g')), ((2, 184, 158, 210), 'TIME ATTACK', 'TIME ATTACK'), ((2, 214, 158, 238), 'DRIFT', 'DRIFT', dict(al='g'))],

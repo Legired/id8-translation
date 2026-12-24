@@ -7,7 +7,7 @@ from famille_boutons import mot as capitales
 from famille_conseils import poser
 arr, img, SS = L.arr, L.img, L.SS; NOM = 'KDSmain010_select_ep_%02d_n_D8'
 EP = {1: (('AKINA', 'SPEED STARS'),) * 2, 2: (('MYOGI', 'NIGHT KIDS'),) * 2, 3: (('AKAGI', 'RED SUNS'),) * 2, 4: (('EMPEROR',),) * 2, 5: (('SEVEN STAR', 'LEAF'),) * 2, 6: (('TODO', 'SCHOOL'), ('ÉCOLE', 'TODO')), 7: (('N-W SAITAMA', 'ALLIANCE'), ('ALLIANCE', 'SAITAMA N-O')),
-    8: (('LAN EVO', 'CREW'), ('LES GARS', 'EN LAN EVO')), 9: (('PURPLE', 'SHADOW'),) * 2, 10: (('FAKE', 'PROJECT D'), ('FAUX', 'PROJET D')), 11: (('TEAM', '246'),) * 2, 12: (('R.T.', 'KATAGIRI S.V.'),) * 2, 13: (('TEAM', 'SPIRAL'),) * 2, 14: (('SIDE', 'WINDER'),) * 2, 15: (('FUJIWARA', 'TOFU SHOP'), ('TOFU', 'FUJIWARA')), 16: (('INFINITY', 'RANK'), ('RANG', 'INFINITY'))}
+    8: (('LAN EVO', 'CREW'), ('LES GARS', 'EN LAN EVO')), 9: (('PURPLE', 'SHADOW'),) * 2, 10: (('FAKE', 'PROJECT D'), ('FAUX', 'PROJET D')), 11: (('TEAM', '246'),) * 2, 12: (('R.T.', 'KATAGIRI S.V.'),) * 2, 13: (('TEAM', 'SPIRAL'),) * 2, 14: (('SIDE', 'WINDER'),) * 2, 15: (('FUJIWARA', 'TOFU SHOP'), ('TOFU', 'FUJIWARA')), 16: (('INFINITY', 'RANK'),) * 2}
 P = None
 def panneaux():
     global P
@@ -39,10 +39,10 @@ def chapitres(im, k):
     """EP. 1 ... : metal letters of the octagon buttons, one copper and one cyan per row."""
     e = Image.new('RGBA', im.size); o = arr(im); ys = [(y, y + 60) for y in range(105, 1160, 90)]
     for n, (y, _) in enumerate(ys):
-        t = ('EPISODE %d', 'ÉPISODE %d')[k] % (n + 1) if n < 9 else (('FINALE', 'STREET LEGENDS', 'VS BUNTA'), ('FINAL', 'LÉGENDES', 'DÉFI BUNTA'))[k][n - 9]
+        t = ('EPISODE %d', 'ÉPISODE %d')[k] % (n + 1) if n < 9 else (('FINALE', 'STREET LEGENDS', 'VS BUNTA'), ('FINALE', 'LÉGENDES', 'DÉFI BUNTA'))[k][n - 9]
         for x, c in ((14, 'cuivre'), (222, 'cyan')): d = Image.new('RGBA', (260, 260)); b = (6, 100, 182, 152); fm.metal(d, capitales(t, b, 'rodin', 4), b, c, 4); d = d.crop((0, 90, 194, 162)); e.paste(d, (x - 2, y - 5))
     return e
-RG = (('ELITE', 'ÉLITE'), ('1ST', '1RE'), ('2ND', '2E')); BB = ('VS BUNTA', 'BUNTA')
+RG = (('ELITE', 'ÉLITE'), ('1ST', 'EXPERT'), ('2ND', 'CONFIRMÉ')); BB = ('VS BUNTA', 'BUNTA')
 ARGENT, OR, BRONZE, VERT, ROUGE = (((255, 255, 255), (170, 190, 190)), ((255, 250, 170), (215, 165, 30)), ((255, 170, 90), (200, 60, 20)), ((150, 185, 180), (70, 100, 96)), ((150, 30, 25), (50, 8, 8)))
 def badge(a, b, mot, coul, fond, bord=(0, 0, 0)):
     """Rank badge b: the swoosh keeps its outline, inside a plain plate fond (top, bottom) with the brush word on it."""

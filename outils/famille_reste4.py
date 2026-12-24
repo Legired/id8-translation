@@ -55,7 +55,7 @@ def medaille(l1, l2, com):
     return f
 def bulle(im, k):
     a = arr(im); a[34:104, 54:486, :3] = 255
-    for y, t in ((41, ('THIS BATTLE PROVES OUR WORTH..', 'CE DUEL DIRA CE QUE NOUS VALONS..')), (77, ("WE'LL CRUSH YOU COMPLETELY!!", 'NOUS VOUS ÉCRASERONS !!'))): phrase_plat(a, 64, y, 400, t[k], 19, [((14, 14, 16, 255), 0, 0, 0)], 'serif', 0.12, 'g')
+    for y, t in ((41, ('THIS BATTLE PROVES OUR WORTH..', 'CE DUEL DIRA CE QUE NOUS VALONS...')), (77, ("WE'LL CRUSH YOU COMPLETELY!!", 'NOUS VOUS ÉCRASERONS !!'))): phrase_plat(a, 64, y, 400, t[k], 19, [((14, 14, 16, 255), 0, 0, 0)], 'serif', 0.12, 'g')
     return img(a)
 def regle(im, k):
     a = arr(L.appliquer(im, [((60, 4, 756, 34), 'GRAB PANELS FOR POINTS! TOP SCORE WINS!', 'PRENDS LES PANNEAUX ! LE MEILLEUR SCORE GAGNE !', H), ((290, 94, 412, 126), 'DOUBLE ACE', 'DOUBLE ACE', dict(S, fond='grain', ita=0, haut=0.7, plat=[((255, 255, 255, 255), 3, 0, 0), ((10, 10, 10, 255), 0, 0, 0)]))], k)); o = a.copy()
@@ -66,15 +66,15 @@ def regle(im, k):
 RANGS = dict(BR, haut=0.9, plancher=0.5); CHIFFRES = dict(V, haut=0.85, ita=0.25); DORE = dict(H, large=70, haut=0.9, al='g', plancher=0.4); P = (245, 246, 250)
 R = {
  'ADVmain040_font_n_D7': textes([((0, 0, 1024, 256), 'vide')], [(12, 9 + y, 980, t, 19, (255, 255, 255)) for y, t in ((0, ('This software uses fonts by Fontworks Inc.,', 'Ce logiciel utilise des polices de Fontworks Inc.,')), (44, ('adapted to match the design of the software.', 'adaptées à son graphisme.')), (88, ('The Fontworks name and the names of its fonts are', 'Le nom Fontworks et ceux de ses polices sont des')), (132, ('trademarks or registered trademarks of Fontworks Inc.', 'marques ou marques déposées de Fontworks Inc.')), (219, ('DynaFont is a registered trademark of DynaComware.', 'DynaFont est une marque déposée de DynaComware.')))]),
- 'ADVrank_E_count_n_D7': [((160, 61, 271, 79), 'EVENT BEST', 'RECORD EVENT', H), ((160, 89, 271, 107), 'EVENT SCORE', 'SCORE EVENT', H)],
- 'ADVrank_E_panel_n_D7': [((870, 90, 956, 108), 'HOME AREA', 'ZONE', dict(DORE, h=9, dy=1, large=80)), ((804, 294, 890, 312), 'HOME AREA', 'ZONE', dict(DORE, h=9, dy=1, large=80)), ((422, 158, 498, 180), 'CAR:', 'VOITURE :', DORE), ((857, 158, 914, 180), 'TEAM:', 'TEAM :', DORE), ((436, 360, 495, 377), 'CAR:', 'VOITURE :', dict(DORE, large=54)), ((797, 360, 841, 377), 'TEAM:', 'TEAM :', dict(DORE, large=44)),
+ 'ADVrank_E_count_n_D7': [((160, 61, 271, 79), 'EVENT BEST', 'RECORD ÉVÉNEMENT', H), ((160, 89, 271, 107), 'EVENT SCORE', 'SCORE ÉVÉNEMENT', H)],
+ 'ADVrank_E_panel_n_D7': [((870, 90, 956, 108), 'HOME AREA', 'ZONE', dict(DORE, h=9, dy=1, large=80)), ((804, 294, 890, 312), 'HOME AREA', 'ZONE', dict(DORE, h=9, dy=1, large=80)), ((422, 158, 498, 180), 'CAR:', 'VOITURE :', DORE), ((857, 158, 914, 180), 'TEAM:', 'ÉQUIPE :', DORE), ((436, 360, 495, 377), 'CAR:', 'VOITURE :', dict(DORE, large=54)), ((797, 360, 841, 377), 'TEAM:', 'ÉQUIPE :', dict(DORE, large=44)),
     ((6, 424, 176, 488), 'WINNER', 'GAGNANT', RANGS), ((1068, 428, 1352, 526), 'WINNER', 'GAGNANT', RANGS), ((910, 426, 1054, 476), 'WINNER', 'GAGNANT', dict(RANGS, fond='h', plat=[((255, 255, 255, 90), 4, 0, 0), ((255, 255, 255, 255), 1, 0, 0)]))]
     + [(b, '%d%s' % (n, {2: 'ND', 3: 'RD'}.get(n, 'TH')), '%dE' % n, CHIFFRES) for n, b in zip(range(2, 11), ((214, 424, 354, 488), (377, 424, 534, 488), (565, 424, 714, 488), (749, 424, 894, 488), (32, 494, 174, 558), (215, 494, 354, 558), (389, 494, 534, 558), (573, 494, 714, 558), (732, 494, 914, 558)))],
  'ADVrank_E_title_n_D7': [((80, 98, 126, 130), 'BATTLE', 'DUEL', dict(G, face='sombre', large=42, haut=0.7, plancher=0.4, plat=[((70, 74, 80, 255), 0, 0, 0)])), ((10, 146, 304, 212), 'NATIONALS', 'NATIONAL', dict(V, haut=0.8)), ((318, 145, 464, 177), 'NATIONALS', 'NATIONAL', dict(V, fond='h', comme=(10, 146, 304, 212)))],
  'ADVrank_inst_n_D7': [((4, 74, 252, 98), 'TO TIME ATTACK RANKING', 'CLASSEMENT TIME ATTACK', H), ((302, 74, 392, 98), 'NATIONAL/STORE', 'NATIONAL/SALLE', dict(H, large=110, al='g')), ((2, 103, 98, 126), 'RANKING', 'CLASSEMENT', dict(H, al='g')), ((101, 103, 161, 126), 'COURSE', 'COL', dict(H, al='g')), ((202, 103, 294, 126), 'ROUTE', 'ROUTE', dict(H, al='g')), ((302, 103, 400, 126), 'MOVE CURSOR', 'CURSEUR', dict(H, al='g'))],
  'RACload010_XK_dialog_n_D7': bulle, 'RACload010_XK_rule_n_D7': regle,
  'RSLmain010_cmn_n_D7': [((62, 4, 344, 84), 'RESULTS', 'RÉSULTATS', dict(V, haut=0.8, plat=GRIS))],
- 'XRSmode030_panel_01_n_D7': medaille(('KANTO', 'PROJET'), ('PROJECT', 'KANTO'), True), 'XRSmode030_panel_02_n_D7': medaille(('NATIONAL', 'DUEL EN DUO'), ('TAG BATTLE', 'NATIONAL'), False), 'XRSmode030_panel_03_n_D7': medaille(('STORE', 'DUEL EN DUO'), ('TAG BATTLE', 'EN SALLE'), False),
+ 'XRSmode030_panel_01_n_D7': medaille(('KANTO', 'PROJET'), ('PROJECT', 'KANTO'), True), 'XRSmode030_panel_02_n_D7': medaille(('NATIONAL', 'DUO'), ('TAG BATTLE', 'NATIONAL'), False), 'XRSmode030_panel_03_n_D7': medaille(('STORE', 'DUO'), ('TAG BATTLE', 'EN SALLE'), False),
 }
 for z, l in enumerate(((1, 5), (7, 8), (10,), (), (12, 14, 15))):
     for n in l: R['XRKmain010_panel_%02d_n_D7' % n] = fichier(z)

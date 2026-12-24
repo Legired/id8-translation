@@ -37,7 +37,7 @@ def lignes(im, mots, b, h, pas, coul):
     for mot, x in zip(mots, b): m = ac.rodin(mot, h, 0.2); d = m.height - ac.rodin('H', h, 0.2).height if any(k in mot for k in 'gjpqy') else 0; m = ac.cadrer(m, pas); m = sur(e.size, m, x[0] + 2, x[3] - 3 - m.height + d); e.alpha_composite(ac.ombre(m, 1, 1, 0.8, 1, 1)); e.alpha_composite(couche(m, coul))
     return e
 # ---- table of the passes: the columns are 30 px wide, the names are turned
-COLS = ['Lake Akina', 'Usui', 'Myogi', 'Akagi', 'Akina', 'Irohazaka', 'Hakone', 'Tsukuba', 'Sadamine', 'Tsuchisaka', 'Momiji Line', 'Happogahara', 'Nanamagari', 'Nagao', 'Tsubaki Line']
+COLS = ['Lac Akina', 'Usui', 'Myogi', 'Akagi', 'Akina', 'Irohazaka', 'Hakone', 'Tsukuba', 'Sadamine', 'Tsuchisaka', 'Momiji Line', 'Happogahara', 'Nanamagari', 'Nagao', 'Tsubaki Line']
 def cols(im, mots):
     a = arr(im)
     for k in range(16): fm.remplir(a, (46 + 30 * k, 24, 70 + 30 * k, 88), 1)

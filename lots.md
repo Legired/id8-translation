@@ -112,6 +112,7 @@ French review against the Japanese, 2026-12-22 (Legired's Claude): about 3,200 l
 | images/continuer2 (continue screen, 11 buttons, redrawn without LaMa) | Endprodukt (Claude) | a valider (first draft, Legired to review) | 2026-12-19 |
 | images/reste3 (textures missing from the list: places, auras, meters, shop loading screens, rank dragons) | Endprodukt (Claude) | a valider (first draft, Legired to review) | 2026-12-19 |
 | images/reste4 (19 old Kanto, pass and crossing screens that were still Japanese in the sheet) | Endprodukt (Claude) | a valider (first draft, Legired to review) | 2026-12-19 |
+| images: FR review of all families (one word per Japanese term, see `glossaire.tsv`): MY SLOT / MY CHARA / MY FRAME = PROFIL / AVATAR / CADRE, stage = étape, licence = permis, TAG = DUO, DÉBLOQUÉ, DERNIER JOUR, ÉLITE / EXPERT / CONFIRMÉ, no more EVENT / TEAM / RUN; RivalSide leftover 開け removed (EN too); Todo Juku = école Todo in the FR monologues and bubbles | Legired (Claude) | fait, scripts changed, renders to check on the sheets | 2026-12-22 |
 
 ## Text layers that were missing from the project (found 2026-12-19)
 | Batch | What | Who | Status |

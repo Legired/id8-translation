@@ -32,7 +32,7 @@ terme_jp	en	fr	note
 星野好造	Kozo Hoshino	Kozo Hoshino	nom propre
 末次トオル	Toru Suetsugu	Toru Suetsugu	nom propre
 酒井	Sakai	Sakai	nom propre
-東堂	Todo	Todo	nom propre (Todo School)
+東堂	Todo	Todo	nom propre ; 東堂塾 = Todo School / Ecole Todo (images : ÉCOLE TODO), never "Todo Juku" (Legired 2026-12-22)
 舎弟	crew / underling	disciple	
 ニセプロジェクトＤ	Fake Project D	Faux Projet D	
 プロジェクトＤ	Project D	Projet D	
@@ -46,10 +46,10 @@ terme_jp	en	fr	note
 ランクイン	get ranked	etre classe	
 入賞	prize	prix	
 ボーダー	line / cutoff	barre	
-Dコイン	D Coins	D Coins	monnaie du jeu
+Dコイン	D-Coin(s)	D-Coin(s)	monnaie du jeu ; images FR : D-COIN, pluriel D-COINS
 称号	title	titre	
-マイキャラ	My Chara	Mon perso	
-マイフレーム	My Frame	Mon cadre	
+マイキャラ	My Chara	Avatar	images FR : AVATAR ; マイキャラ選択 = TON AVATAR (titre) ; 男/女 = LUI / ELLE (pas de place pour HOMME / FEMME) (Legired 2026-12-22)
+マイフレーム	My Frame	Cadre	images FR : CADRE, sans « mon » (Legired 2026-12-22)
 全国対戦	National Battle	Duel national	
 タイムアタック	Time Attack	Time Attack	
 定峰	Sadamine	Sadamine	col, romaji
@@ -58,18 +58,18 @@ Dコイン	D Coins	D Coins	monnaie du jeu
 七曲り	Nanamagari	Nanamagari	col, romaji
 店内対戦	Store Battle	Duel en salle	mode
 残念	Too bad	Dommage	banniere
-優勝	Winner	Gagnant	evenement
-全国タッグ	National Tag	Duo national / Duel en duo national	mode ; never "TAG" in French: DUO
+優勝	Winner	Gagnant	evenement ; images FR : GAGNANT (VAINQUEUR trop long pour les plaques)
+全国タッグ	National Tag	Duo national	mode ; never "TAG" in French: DUO ; 店内タッグ = Duo en salle ; タッグ対戦 = Duel en duo ; タッグ結成/成立 = Duo forme !
 関東最速プロジェクト	Kanto Project	Projet Kanto	mode
 超一流	Elite	Elite	rang, images FR : ÉLITE
-一流	1st	1re	rang
-二流	2nd	2e	rang
+一流	1st	Expert	rang (niveau, pas une place) ; images FR : EXPERT (Legired 2026-12-22)
+二流	2nd	Confirme	rang ; images FR : CONFIRMÉ
 プライド	Pride	Fierte	images FR : FIERTÉ
 覚醒	Awakening	Eveil	images FR : ÉVEIL
 自己ベスト	Personal best	Record perso	
 ミゾ	Gutter	Rigole	
 最終結果	Results	Bilan final	
-開放	Open!	Dispo	banniere
+開放	Open!	Debloque	banniere ; images FR : DÉBLOQUÉ
 追加	Added	Bonus	banniere
 世界対戦	VS World	VS Monde	
 灼熱	Blaze	Brasier	aura
@@ -78,4 +78,22 @@ Dコイン	D Coins	D Coins	monnaie du jeu
 邪気	Evil	Malefice	aura
 覇王	Overlord	Supreme	aura
 飛翔	Soaring	Envol	aura
-マイキャラゲージ	My Chara Gauge	Jauge du perso	chosen by Legired (2026-12-20)
+マイキャラゲージ	My Chara Gauge	Jauge d'avatar	Legired 2026-12-22 (remplace « Jauge du perso »)
+マイスロット	My Slot	Profil	images FR : PROFIL (Legired 2026-12-22)
+ステージ	Stage	Etape	jamais « stage » ; ステージ選択 = CHOIX DE L'ÉTAPE
+コース選択権	Course choice	Choix du col	
+最終日	Last day	Dernier jour	banniere : DERNIER JOUR !
+免許証	license	permis	jamais « licence » ; 再発行 = nouveau permis ; 仮免許証 = permis provisoire
+昇格戦	Promotion match	Match de promotion	次回 = prochain : pas encore joue
+降格戦	Relegation match	Match de maintien	
+ルートエントリー	Route entry	Choix de route	
+セクションスコア	Section score	Score secteur	
+用品系ショップ	Accessory shop	Accessoires	
+エアロ系ショップ	Aero shop	Boutique aero	images FR : BOUTIQUE AÉRO
+ランエボの男	Lan Evo Guy	Pilote Evo	cartes et listes : PILOTE EVO V / VI ; ランエボの男たち = Les gars en Lan Evo
+インフィニティランク	Infinity Rank	Infinity Rank	nom de rang, garde tel quel
+ステップアップ	Step up	Evolution	images FR : ÉVOLUTION
+関東最速プロジェクト完遂	Kanto clear!	Kanto conquis !	
+地方/全国	Regional / National	Regional / National	
+イベント	Event	Evenement	jamais « event » en FR
+チーム	Team	Equipe	jamais « team » en FR

@@ -74,6 +74,33 @@ public static class Moteur {
     }
     static byte[] Contenu(Stream f, Entree e) { byte[] b = Lire(f, e.secteur * SECTEUR, e.stock); return b.Length > 4 && b[0] == 'Y' && b[1] == 'S' ? Lzw(b, 4, e.taille) : b; }
 
+    // ---- fichiers fabriques a partir du jeu du joueur (genre I)
+    // Transparence d'une texture DXT5, un octet par point : meme calcul que alpha_dxt5 dans fabriquer.py.
+    static byte[] Alpha(byte[] b, int pos, int l, int h) {
+        byte[] r = new byte[l * h]; int[] c = new int[8]; int p = pos + 128;
+        for (int y = 0; y < h; y += 4) for (int x = 0; x < l; x += 4, p += 16) {
+            int a = b[p], z = b[p + 1]; c[0] = a; c[1] = z;
+            if (a > z) for (int i = 1; i < 7; i++) c[i + 1] = ((7 - i) * a + i * z + 3) / 7;
+            else { for (int i = 1; i < 5; i++) c[i + 1] = ((5 - i) * a + i * z + 2) / 5; c[6] = 0; c[7] = 255; }
+            ulong bits = 0; for (int i = 0; i < 6; i++) bits |= (ulong)b[p + 2 + i] << (8 * i);
+            for (int i = 0; i < 16; i++) r[(y + i / 4) * l + x + i % 4] = (byte)c[(int)((bits >> (3 * i)) & 7)];
+        }
+        return r;
+    }
+    static string[][] Sources(byte[] d) { return Array.ConvertAll(Encoding.UTF8.GetString(d, 4, BitConverter.ToInt32(d, 0)).Split('\n'), x => x.Split('\t')); }
+    // Les fichiers modifies par la traduction sont lus dans la sauvegarde : il faut ceux d'origine.
+    static byte[] Fabriquer(string jeu, byte[] d, long taille, Stream f, Stream f2, Dictionary<string, Entree> es, Dictionary<string, Entree> es2) {
+        MemoryStream m = new MemoryStream();
+        foreach (string[] c in Sources(d)) {
+            byte[] a; Entree e;
+            if (c[0] == "alpha") { string p = Chemin(Path.Combine(jeu, SAUVE), c[1]); a = Alpha(File.ReadAllBytes(File.Exists(p) ? p : Chemin(jeu, c[1])), int.Parse(c[2]), int.Parse(c[3]), int.Parse(c[4])); }
+            else if (es2 != null && es2.TryGetValue(c[1], out e)) a = Contenu(f2, e);
+            else a = Contenu(f, es[c[1]]);
+            m.Write(a, 0, a.Length);
+        }
+        int n = 4 + BitConverter.ToInt32(d, 0); byte[] reste = new byte[d.Length - n]; Buffer.BlockCopy(d, n, reste, 0, reste.Length); return Appliquer(m.ToArray(), reste, taille);
+    }
+
     // ---- sauvegarde et retour en arriere
     static void Ecrire(string p, byte[] b) { Directory.CreateDirectory(Path.GetDirectoryName(p)); File.WriteAllBytes(p, b); }
     static void Pousser(string de, string vers) { Directory.CreateDirectory(Path.GetDirectoryName(vers)); if (File.Exists(vers)) { File.SetAttributes(vers, FileAttributes.Normal); File.Delete(vers); } File.Move(de, vers); }
@@ -122,6 +149,8 @@ public static class Moteur {
             if (deux && !File.Exists(archive2)) throw new Arret(D("Il manque " + ARCHIVE2 + " : installe d'abord la mise à jour du jeu. Rien n'a été modifié.", ARCHIVE2 + " is missing: install the game update first. Nothing was changed."));
             Dictionary<string, Entree> es, es2 = null; using (FileStream f = File.OpenRead(archive)) es = Entrees(f); if (deux) using (FileStream f = File.OpenRead(archive2)) es2 = Entrees(f);
             foreach (Ligne l in L) { Entree e; bool w = l.genre == "W"; if ((l.genre == "A" || l.genre == "V" || w) && (!(w ? es2 : es).TryGetValue(l.chemin, out e) || e.taille != l.t1)) throw new Arret(D((w ? "ACROBATA_PATCH.xaf" : "ACROBATA.xaf") + " n'est pas celui du jeu d'origine. Rien n'a été modifié.", (w ? "ACROBATA_PATCH.xaf" : "ACROBATA.xaf") + " is not the original one. Nothing was changed.")); }
+            foreach (Ligne l in L) if (l.genre == "I") foreach (string[] c in Sources(Donnee(z, l.entree))) if (c[0] == "alpha" ? !File.Exists(Chemin(jeu, c[1])) : !es.ContainsKey(c[1]) && !(deux && es2.ContainsKey(c[1])))
+                throw new Arret(D("Il manque " + c[1] + " dans le jeu. Rien n'a été modifié.", c[1] + " is missing from the game. Nothing was changed."));
             if (autres.Count > 0) {
                 Dire(autres.Count + " fichier(s) du jeu ne sont pas d'origine, par exemple " + autres[0] + ".", autres.Count + " game file(s) are not original, for example " + autres[0] + ".");
                 throw new Arret(D("Rien n'a été modifié. Repars du jeu japonais d'origine, ou retire l'autre patch.", "Nothing was changed. Start from the original Japanese game, or remove the other patch."));
@@ -154,6 +183,7 @@ public static class Moteur {
                         }
                         fait++; if (fait % 50 == 0) Console.WriteLine("  " + fait + " / " + total);
                     }
+                    foreach (Ligne l in L) { if (l.genre != "I") continue; byte[] r = Fabriquer(jeu, Donnee(z, l.entree), l.t2, f, f2, es, es2); Verifier(r, l); if (File.Exists(Chemin(jeu, l.chemin))) Garder(jeu, l.chemin); Ecrire(Chemin(jeu, l.chemin), r); }
                     if (refaite) { long sect = fin / SECTEUR, idx = BitConverter.ToInt64(tete, 0x20); Buffer.BlockCopy(BitConverter.GetBytes(sect), 0, tete, 0x18, 8); Buffer.BlockCopy(BitConverter.GetBytes(sect - idx), 0, tete, 0x28, 8); o.Position = 0; o.Write(tete, 0, 0x100); }
                 }
                 foreach (Ligne l in L) if (l.genre == "Z" && (new FileInfo(archive).Length != l.t2 || ShaFichier(archive) != l.sha2)) throw new Arret(D("L'archive terminée n'est pas celle attendue.", "The finished archive is not the expected one."));

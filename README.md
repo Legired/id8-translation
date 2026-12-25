@@ -7,7 +7,7 @@ Everything here is written from scratch. No code or translation is taken from ot
 **This repository contains no game data**: only our tools and our translations. Everyone works from their own copy of the game.
 
 ## Play it: the installer
-**No game file and no .exe is shared.** The downloads in [Releases](../../releases) hold only the differences, the subtitle plugin and its font: the installer changes your own copy, including the .exe.
+**No game file and no .exe is shared.** The downloads in [Releases](../../releases) hold only the differences and the subtitle plugin: the installer changes your own copy, including the .exe, and takes the subtitle font and the portraits of the talk window from it.
 
 1. Close the game, download the zip of your language (`InitialD8-EN.zip` or `InitialD8-FR.zip`) and unzip it.
 2. Copy the unzipped folder into the game folder (the one that contains `data`).

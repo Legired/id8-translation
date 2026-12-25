@@ -7,6 +7,7 @@ Manifeste (colonnes separees par des tabulations) : genre, chemin, taille et sha
   A  ecran range dans ACROBATA.xaf : ecrit dans l'archive ET en fichier separe     V  pareil, mais en fichier separe seulement
   Z  l'archive ACROBATA.xaf elle-meme, une fois terminee (controle)     W  comme V, mais l'original est dans ACROBATA_PATCH.xaf
   N  fichier a nous (sous-titres d'ID8) : ajoute a cote de l'executable ; le .ini du joueur n'est jamais ecrase
+  I  fichier a nous fabrique chez le joueur a partir de SON jeu (police et portraits des sous-titres) : l'entree du zip dit ou lire, puis quoi copier
   P  dossier dont les fichiers d'un autre patch sont mis de cote
 Un meme fichier F ou X peut avoir plusieurs lignes : une par version connue de l'original ([autre original] : dossier de ces versions).
 Initial D 8 : tout est en fichiers separes, les archives ne sont pas modifiees."""
@@ -25,7 +26,7 @@ def plages(a, b, trou=16):
     return list(zip(k[np.r_[0, c + 1]].tolist(), (k[np.r_[c, len(k) - 1]] + 1).tolist()))
 def copie(o, n): return struct.pack('<BII', 0, o, n)
 def neuf(b): return struct.pack('<BI', 1, len(b)) + b if b else b''
-def delta(a, b):
+def delta(a, b, N=12):
     r = bytearray()
     if len(a) == len(b):
         p = 0
@@ -35,7 +36,7 @@ def delta(a, b):
         if p < len(b): r += copie(p, len(b) - p)
         return bytes(r)
     if len(a) > 5000000: raise SystemExit('gros fichier de taille differente')
-    N = 12; ou = {}
+    ou = {}
     for k in range(len(a) - N, -1, -1): ou[a[k:k + N]] = k
     p = q = 0; suite = 0                      # suite : endroit de l'original ou l'on s'attend a continuer
     while p < len(b):
@@ -56,6 +57,31 @@ def morceaux_exe(a, b):
     P = plages(a, b[:len(a)], 0); r = struct.pack('<III', len(a), len(b), len(P))
     for d, f in P: r += struct.pack('<III', d, f - d, zlib.crc32(a[d:f])) + b[d:f]
     return r + b[len(a):]
+def alpha_dxt5(b, pos, l, h):
+    """Transparence d'une texture DXT5 (pos : debut du DDS), un octet par point ; meme calcul dans moteur.cs."""
+    d = np.frombuffer(b, 'u1', l * h, pos + 128).reshape(-1, 16).astype(np.uint64); a0, a1 = d[:, 0].astype(int), d[:, 1].astype(int); P = np.zeros((len(d), 8), int); P[:, 0] = a0; P[:, 1] = a1; P[:, 7] = 255; k = a0 > a1
+    for i in range(1, 7): P[k, i + 1] = (((7 - i) * a0 + i * a1 + 3) // 7)[k]
+    for i in range(1, 5): P[~k, i + 1] = (((5 - i) * a0 + i * a1 + 2) // 5)[~k]
+    P[~k, 6] = 0; bits = sum(d[:, 2 + i] << np.uint64(8 * i) for i in range(6)); c = np.stack([P[np.arange(len(d)), ((bits >> np.uint64(3 * i)) & np.uint64(7)).astype(int)] for i in range(16)], 1)
+    return c.reshape(h // 4, l // 4, 4, 4).swapaxes(1, 2).reshape(h, l).astype('u1').tobytes()
+def recette(sources, d):
+    """Entree d'un fichier I : longueur et liste des sources (une par ligne), puis les differences avec ces sources mises bout a bout."""
+    t = '\n'.join(sources).encode('utf-8'); return struct.pack('<I', len(t)) + t + d
+def police(orig, b):
+    """id8sub.fnt : lettres de balloon.rfo (celles d'origine) recopiees point par point, seuls les accents sont neufs."""
+    import tex; c = 'data/DEMO/balloon.rfo'; t = lire(os.path.join(orig, c)); T = tex.textures(t)[0]; a = alpha_dxt5(t, T['pos'], T['l'], T['h']); d = delta(a, b, 4)
+    if appliquer(a, d) != b: raise SystemExit('difference mal calculee : id8sub.fnt')
+    return recette(['alpha\t%s\t%d\t%d\t%d' % (c, T['pos'], T['l'], T['h'])], d)
+def portraits(E, b):
+    """id8sub.pic : table et noms a nous, chaque portrait est recopie depuis les archives du joueur. E : {chemin: (archive, entree)}."""
+    n, q = struct.unpack_from('<2i', b, 4); fin = 12 + 20 * n + 80 * q; src = {}; d = neuf(b[:fin]); base = 0; p = fin
+    for k in range(n):
+        num, _, _, pos, t = struct.unpack_from('<5i', b, 12 + 20 * k); m = 'KDS_rivalportrait_%s_n_' % ('EX_%02d' % (num - 100) if num > 100 else '%02d' % num)
+        c, = [x for x in E if x.endswith('.efo') and x.split('/')[-1].startswith(m)]; a = xaf.lire_fichier(*E[c]); o = a.find(b[pos:pos + t])
+        if o < 0 or pos != p: raise SystemExit('portrait introuvable : ' + c)
+        d += copie(base + o, t); src[c] = a; base += len(a); p += t
+    if p != len(b) or len(src) != n or appliquer(b''.join(src.values()), d) != b: raise SystemExit('difference mal calculee : id8sub.pic')
+    return recette(['archive\t' + c for c in src], d)
 def faire(t):
     g, c, orig, trad, e = t; J = os.path.join
     if g == 'F': a, b = lire(J(orig, c)), lire(J(trad, c))
@@ -88,7 +114,9 @@ def main():
         
         for exe in exes: a, b = lire(J(orig, exe)), lire(J(trad, exe)); ajoute('X', exe, len(a), sha(a), len(b), sha(b), morceaux_exe(a, b))
         if jeu == 'id8':
-            for c in ('id8sub.dll', 'id8sub.fnt', 'id8sub.txt', 'id8sub.ini'): b = lire(J(trad, c)); ajoute('N', c, 0, '-', len(b), sha(b), neuf(b))
+            for c in ('id8sub.dll', 'id8sub.txt', 'id8sub.ini'): b = lire(J(trad, c)); ajoute('N', c, 0, '-', len(b), sha(b), neuf(b))
+            tout = {**{c: (archive, e) for c, e in E.items()}, **{c: (patch, e) for c, e in EP.items()}}
+            for c, f in (('id8sub.fnt', lambda b: police(orig, b)), ('id8sub.pic', lambda b: portraits(tout, b))): b = lire(J(trad, c)); ajoute('I', c, 0, '-', len(b), sha(b), f(b))
             lignes.append('\t'.join(('P', 'data/ACROBATA', '0', '-', '0', '-', '-')))
         for r in pool.map(faire, base, chunksize=4):
             if r: ajoute(*r)
